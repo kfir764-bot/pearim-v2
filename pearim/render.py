@@ -14,6 +14,29 @@ IL = ZoneInfo("Asia/Jerusalem")
 e = html.escape
 DAYS = ["שני", "שלישי", "רביעי", "חמישי", "שישי", "שבת", "ראשון"]
 
+# מיקום משוער על המפה הפוליטית, לתצוגה בלבד. הסדר: ימין ← שמאל.
+LEAN = {
+    "ערוץ 14": "ימין", "ישראל היום": "ימין", "סרוגים": "ימין",
+    "כיפה": "ימין", "ערוץ 7": "ימין",
+    "מעריב": "מרכז", "גלובס": "מרכז", "וואלה": "מרכז",
+    "זמן ישראל": "מרכז־שמאל", "הארץ": "שמאל", "דבר": "שמאל",
+    "שיחה מקומית": "שמאל",
+}
+LEAN_CLASS = {"ימין": "lean-r", "מרכז": "lean-c",
+              "מרכז־שמאל": "lean-cl", "שמאל": "lean-l"}
+
+
+def source_chip(source):
+    lean = LEAN.get(source, "")
+    cls = LEAN_CLASS.get(lean, "lean-c")
+    title = f' title="{e(lean)}"' if lean else ""
+    return f'<span class="chip {cls}"{title}>{e(source)}</span>'
+
+
+def spectrum():
+    cells = "".join(source_chip(s) for s in LEAN)
+    return f'<div class="spectrum" aria-label="הערוצים באתר, מימין לשמאל">{cells}</div>'
+
 
 def _dt(ts):
     return datetime.fromtimestamp(ts, IL)
@@ -47,13 +70,16 @@ def page(title, body, rel="", description="פערים: מי אמר מה, ואי�
 <meta property="og:description" content="{e(description)}">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel}style.css">
 </head><body>
 <div class="topbar"><div class="wrap"><span>יום {DAYS[today.weekday()]}, {today.strftime('%d.%m.%Y')}</span><span>עודכן לאחרונה ב-{today.strftime('%H:%M')}</span></div></div>
-<header><div class="wrap"><a class="logo" href="{rel}index.html">פערים<span class="bars" aria-hidden="true"><i></i><i></i></span></a>
+<header><div class="wrap masthead">
+<nav class="mast-nav"><a href="{rel}about.html">אודות והשיטה</a></nav>
+<a class="logo" href="{rel}index.html">פערים<span class="bars" aria-hidden="true"><i></i><i></i></span></a>
 <span class="tag">מי אמר מה. ואיפה זה לא מסתדר.</span>
-<nav><a href="{rel}about.html">אודות והשיטה</a></nav></div></header>
+{spectrum()}
+</div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">פערים לא קובע מי צודק. אנחנו מראים מי דיווח מה ומתי, עם ציטוט וקישור לכל כתבה. פערים אינו קשור לכלי התקשורת המוזכרים ואינו ממומן על ידם. מצאתם טעות? <a href="mailto:fix@pearim.co.il">דווחו לנו</a> והתא יוסר לבדיקה.</div></footer>
 </body></html>"""
@@ -94,12 +120,14 @@ def story_page(s):
             # הציטוט גלוי בדף ונגיש, לא רק ב-title שדורש ריחוף עכבר.
             tds += (f'<td>{val}<blockquote class="quote">״{e(c["quote"])}״'
                     f'</blockquote></td>')
-        rows += (f'<tr><th scope="row" class="src">{e(it["source"])}</th>'
+        rows += (f'<tr><th scope="row" class="src">{source_chip(it["source"])}</th>'
                  f'<td class="head"><a href="{e(_safe_url(it["url"]))}" rel="nofollow noopener" target="_blank">{e(it["title"])}</a></td>'
                  f"<td>{when(it['published'])}</td>{tds}</tr>")
+    chips = "".join(source_chip(it["source"]) for it in s["items"])
     body = f"""<article>
-<p class="meta"><b>{e(s['section'])}</b> {gap_text(s['gap_count'], len(s['items']))}</p>
+<p class="meta"><b>{e(s['section'])}</b> {gap_text(s['gap_count'], len(s['items']))} · עודכן {when(s.get('latest', 0))}</p>
 <h1>{e(s['title'])}</h1>
+<div class="story-chips">{chips}</div>
 <div class="tablewrap"><table>
 <caption>השוואת הדיווחים על הסיפור בין הערוצים</caption>
 <thead><tr><th scope="col" rowspan="2">ערוץ</th><th scope="col" rowspan="2" class="head">הכותרת שנכתבה</th><th scope="col" rowspan="2">שעה</th><th scope="colgroup" colspan="{max(len(fields), 1)}" class="grp">הנתונים שהוצגו</th></tr>
@@ -115,16 +143,37 @@ def index_page(stories):
                                              -len(s["items"])))
     if not stories:
         return page("פערים", '<p class="empty">עוד אין סיפורים שדווחו בשני ערוצים לפחות. הדף מתעדכן אוטומטית.</p>')
-    cards = "".join(
-        f'<a class="card" href="s/{s["id"]}.html"><span class="sec">{e(s["section"])}</span>'
-        f'<span class="t">{e(s["title"])}</span>{strip(s)}'
-        f'<span class="m">{gap_text(s["gap_count"], len(s["items"]))} · {when(s.get("latest", 0))}</span></a>'
-        for s in stories)
+    def card(s, cls="card"):
+        chips = "".join(source_chip(it["source"]) for it in s["items"])
+        gap = (f'<span class="gap-badge">{s["gap_count"]} פערים</span>'
+               if s["gap_count"] else '<span class="agree-badge">כולם מסכימים</span>')
+        return (f'<a class="{cls}" href="s/{s["id"]}.html">'
+                f'<span class="sec">{e(s["section"])} · {when(s.get("latest", 0))}</span>'
+                f'<span class="t">{e(s["title"])}</span>{strip(s)}'
+                f'<span class="chips">{chips}</span>'
+                f'<span class="m">{gap} · {len(s["items"])} ערוצים</span></a>')
+
+    lead, rest = stories[0], stories[1:]
+    cards = "".join(card(s) for s in rest)
     top = "".join(
         f'<li><a href="s/{s["id"]}.html">{e(s["title"])}</a><span>{gap_text(s["gap_count"], len(s["items"]))}</span></li>'
         for s in stories[:5] if s["gap_count"])
-    body = f"""<div class="cols"><section><h2>הסיפורים האחרונים</h2><div class="grid">{cards}</div></section>
-<aside><h2>הכי שנויים במחלוקת</h2><ol>{top or '<li>כרגע כל הערוצים מסכימים.</li>'}</ol></aside></div>"""
+    total_gaps = sum(s["gap_count"] for s in stories)
+    sources = {it["source"] for s in stories for it in s["items"]}
+    stats = (f'<div class="stats"><span><b>{len(stories)}</b> סיפורים</span>'
+             f'<span><b>{total_gaps}</b> פערים בין דיווחים</span>'
+             f'<span><b>{len(sources)}</b> ערוצים משני הצדדים</span></div>')
+    body = f"""{stats}
+<section class="lead-wrap"><h2 class="kicker">הסיפור עם הכי הרבה פערים</h2>{card(lead, "card lead")}</section>
+<div class="cols"><section><h2>עוד סיפורים</h2><div class="grid">{cards}</div></section>
+<aside><h2>הכי שנויים במחלוקת</h2><ol>{top or '<li>כרגע כל הערוצים מסכימים.</li>'}</ol>
+<div class="how"><h3>איך קוראים את זה?</h3>
+<p>כל כרטיס הוא אירוע אחד שדווח בכמה ערוצים. הרצועה מראה את הערוצים:
+<span class="sw a"></span> מסכים עם הרוב, <span class="sw g"></span> חריג.
+בתוך הסיפור: טבלה עם הערך שכל ערוץ דיווח, והציטוט שעליו הוא מבוסס.</p>
+<p>התגיות צבועות לפי מיקום משוער: <span class="chip lean-r">ימין</span>
+<span class="chip lean-c">מרכז</span> <span class="chip lean-l">שמאל</span></p></div>
+</aside></div>"""
     return page("פערים | מי אמר מה", body)
 
 
@@ -142,6 +191,15 @@ def about_page():
 </ol>
 <p>פערים לא קובע מי צודק. כשערוצים מדווחים אחרת, אנחנו מראים את הגרסאות
 זו לצד זו, עם הציטוט, השעה וקישור לכתבה המקורית.</p>
+<h2>הערוצים</h2>
+<p>האתר עוקב אחרי ערוצים משני צדי המפה הפוליטית, כדי שההשוואה תהיה
+בין גרסאות שבאמת שונות זו מזו:</p>
+<ul>
+<li><b>ימין:</b> ערוץ 14, ישראל היום, סרוגים, כיפה, ערוץ 7</li>
+<li><b>מרכז:</b> מעריב, גלובס, וואלה</li>
+<li><b>מרכז־שמאל ושמאל:</b> זמן ישראל, הארץ, דבר, שיחה מקומית</li>
+</ul>
+<p>המיקום על המפה הוא הערכה גסה לצורך תצוגה בלבד, ולא קביעה על כל כתבה.</p>
 </article>"""
     return page("אודות והשיטה | פערים", body,
                 description="איך פערים משווה דיווחים בין ערוצי החדשות, ואיך כל ערך מאומת מול ציטוט מהכתבה.")
