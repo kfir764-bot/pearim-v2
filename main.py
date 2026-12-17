@@ -106,6 +106,11 @@ def main(demo=False, base_dir=HERE, data_dir=None, site_dir=None):
     by_source = Counter(it["source"] for it in items)
     groups = cluster.group(items, min_sources=min_sources)
     todo = [s for s in groups if s["id"] not in cache]
+    # תקרה לריצה אחת: עם הרבה ערוצים מספר הסיפורים גדל, והמכסה
+    # החינמית של ספקי ה-LLM מוגבלת. קודם הסיפורים עם הכי הרבה ערוצים.
+    max_stories = int(os.environ.get("PEARIM_MAX_STORIES", "24"))
+    todo.sort(key=lambda s: (-len(s["items"]), -s["latest"]))
+    todo = todo[:max_stories]
     double_check = demo or os.environ.get("PEARIM_DOUBLE_CHECK") == "1"
     result = (build.extract(todo, llm, double_check=double_check,
                             min_sources=min_sources)
