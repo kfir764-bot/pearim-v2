@@ -100,39 +100,123 @@ def gap_text(n, sources):
     return f"{sources} ערוצים, {g}"
 
 
-def story_page(s):
-    fields = s["fields"]
-    head = "".join(f"<th scope=\"col\">{e(f['label'])}</th>" for f in fields)
+def coverage(s):
+    """סרגל סיקור בסגנון Ground News: כמה ערוצים מכל צד סיקרו."""
+    counts = {"ימין": 0, "מרכז": 0, "מרכז־שמאל": 0, "שמאל": 0}
+    for it in s["items"]:
+        lean = LEAN.get(it["source"])
+        if lean in counts:
+            counts[lean] += 1
+    total = sum(counts.values()) or 1
+    segs = ""
+    for lean, cls in (("ימין", "cov-r"), ("מרכז", "cov-c"),
+                      ("מרכז־שמאל", "cov-cl"), ("שמאל", "cov-l")):
+        if counts[lean]:
+            pct = round(100 * counts[lean] / total)
+            segs += (f'<span class="cov-seg {cls}" style="width:{pct}%" '
+                     f'title="{lean}: {counts[lean]}"></span>')
+    labels = " · ".join(f"{lean} {n}" for lean, n in counts.items() if n)
+    return (f'<span class="cov" role="img" aria-label="סיקור לפי צד: {e(labels)}">'
+            f'{segs}</span><span class="cov-labels">{e(labels)}</span>')
+
+
+def _field_values(s, field):
+    """[(ערך, [(כתבה, ציטוט), ...]), ...] מקובץ לפי ערך זהה."""
+    groups = {}
+    for it in sorted(s["items"], key=lambda x: x["published"]):
+        c = s["table"].get(it["id"], {}).get(field["key"])
+        if c:
+            groups.setdefault(c["value"], []).append((it, c))
+    return sorted(groups.items(), key=lambda kv: -len(kv[1]))
+
+
+def summary_box(s):
+    """פסקת 'בקצרה': מה מאומת ומוסכם, ומהם הפערים. נבנית רק
+    מהערכים המאומתים בטבלה, בלי המצאות של מודל."""
+    agreed, gaps = [], []
+    for f in s["fields"]:
+        vals = _field_values(s, f)
+        if not vals:
+            continue
+        if s["gaps"].get(f["key"]):
+            parts = []
+            for value, members in vals:
+                who = ", ".join(it["source"] for it, _c in members)
+                parts.append(f"{who} דיווחו «{value}»")
+            gaps.append(f"<b>{e(f['label'])}:</b> " + "; ".join(e(p) for p in parts))
+        else:
+            agreed.append(f"<b>{e(f['label'])}:</b> {e(vals[0][0])}")
+    covered = {it["source"] for it in s["items"]}
+    missing_sides = [lean for lean in ("ימין", "מרכז", "שמאל")
+                     if not any(LEAN.get(src) == lean or
+                                (lean == "שמאל" and LEAN.get(src) == "מרכז־שמאל")
+                                for src in covered)]
+    blind = ""
+    if missing_sides:
+        blind = (f'<p class="blind">👁 נקודת עיוורון: אף ערוץ מה'
+                 f'{e(" וה".join(missing_sides))} לא סיקר את הסיפור הזה אצלנו.</p>')
+    agreed_html = ("<p>✅ <b>מה מאומת ומוסכם:</b> " + " · ".join(agreed) + "</p>"
+                   if agreed else
+                   "<p>✅ <b>מה מאומת:</b> אין פרט שכל הערוצים הסכימו עליו.</p>")
+    gaps_html = ("<p>⚡ <b>איפה הפערים:</b></p><ul>"
+                 + "".join(f"<li>{g}</li>" for g in gaps) + "</ul>"
+                 if gaps else
+                 "<p>⚡ <b>איפה הפערים:</b> אין. כל הערוצים דיווחו את אותם פרטים.</p>")
+    return f'<section class="brief"><h2>בקצרה</h2>{agreed_html}{gaps_html}{blind}</section>'
+
+
+def field_cards(s):
+    """כרטיס לכל שדה: הערכים, ומתחת לכל ערך הערוצים שדיווחו אותו."""
+    out = []
+    for f in s["fields"]:
+        vals = _field_values(s, f)
+        is_gap = bool(s["gaps"].get(f["key"]))
+        badge = ('<span class="gap-badge">פער</span>' if is_gap
+                 else '<span class="agree-badge">הסכמה</span>')
+        blocks = ""
+        for value, members in vals:
+            chips = "".join(source_chip(it["source"]) for it, _c in members)
+            quotes = "".join(
+                f'<details><summary>{e(it["source"])} · {when(it["published"])}</summary>'
+                f'<blockquote class="quote">״{e(c["quote"])}״</blockquote>'
+                f'<a href="{e(_safe_url(it["url"]))}" rel="nofollow noopener" '
+                f'target="_blank">לכתבה ב{e(it["source"])} ←</a></details>'
+                for it, c in members)
+            blocks += (f'<div class="val-block"><div class="val">{e(value)}</div>'
+                       f'<div class="chips">{chips}</div>{quotes}</div>')
+        missing = [it for it in s["items"]
+                   if not s["table"].get(it["id"], {}).get(f["key"])]
+        if missing:
+            blocks += ('<p class="missing">לא צוין ב: '
+                       + ", ".join(e(it["source"]) for it in missing) + "</p>")
+        out.append(f'<section class="field-card{" is-gap" if is_gap else ""}">'
+                   f'<h3>{e(f["label"])} {badge}</h3>{blocks}</section>')
+    return "".join(out)
+
+
+def headlines(s):
     rows = ""
     for it in sorted(s["items"], key=lambda x: x["published"]):
-        row = s["table"][it["id"]]
-        tds = ""
-        for f in fields:
-            c = row.get(f["key"])
-            if not c:
-                tds += '<td class="none">לא צוין</td>'
-                continue
-            val = e(c["value"])
-            if s["gaps"].get(f["key"]):
-                val = f'<span class="hl b">{val}</span>'
-            if f["key"] in s["in_headline"].get(it["id"], ()):
-                val += ' <span class="inh">בכותרת</span>'
-            # הציטוט גלוי בדף ונגיש, לא רק ב-title שדורש ריחוף עכבר.
-            tds += (f'<td>{val}<blockquote class="quote">״{e(c["quote"])}״'
-                    f'</blockquote></td>')
-        rows += (f'<tr><th scope="row" class="src">{source_chip(it["source"])}</th>'
-                 f'<td class="head"><a href="{e(_safe_url(it["url"]))}" rel="nofollow noopener" target="_blank">{e(it["title"])}</a></td>'
-                 f"<td>{when(it['published'])}</td>{tds}</tr>")
+        rows += (f'<li>{source_chip(it["source"])} '
+                 f'<a href="{e(_safe_url(it["url"]))}" rel="nofollow noopener" '
+                 f'target="_blank">{e(it["title"])}</a> '
+                 f'<span class="m">{when(it["published"])}</span></li>')
+    return f'<section class="headlines"><h2>הכותרות כמו שנכתבו</h2><ul>{rows}</ul></section>'
+
+
+def story_page(s):
     chips = "".join(source_chip(it["source"]) for it in s["items"])
     body = f"""<article>
 <p class="meta"><b>{e(s['section'])}</b> {gap_text(s['gap_count'], len(s['items']))} · עודכן {when(s.get('latest', 0))}</p>
 <h1>{e(s['title'])}</h1>
 <div class="story-chips">{chips}</div>
-<div class="tablewrap"><table>
-<caption>השוואת הדיווחים על הסיפור בין הערוצים</caption>
-<thead><tr><th scope="col" rowspan="2">ערוץ</th><th scope="col" rowspan="2" class="head">הכותרת שנכתבה</th><th scope="col" rowspan="2">שעה</th><th scope="colgroup" colspan="{max(len(fields), 1)}" class="grp">הנתונים שהוצגו</th></tr>
-<tr class="sub">{head}</tr></thead><tbody>{rows}</tbody></table></div>
-<p class="legend"><span class="hl">סימון ורוד</span> הערך שונה בין הערוצים. מתחת לכל ערך מופיע הציטוט מהכתבה שעליו הוא מבוסס.</p>
+<div class="cov-wrap">{coverage(s)}</div>
+{summary_box(s)}
+<h2 class="sec-h">מי אמר מה, פרט־פרט</h2>
+{field_cards(s)}
+{headlines(s)}
+<p class="legend">כל ערך מוצג רק אם הציטוט שמתחתיו מופיע מילה־במילה בכתבה
+וגם תומך בערך. לחצו על שם ערוץ כדי לראות את הציטוט וקישור לכתבה.</p>
 </article>"""
     desc = f"{s['title']} — {gap_text(s['gap_count'], len(s['items']))}. השוואת דיווחים עם ציטוט לכל ערך."
     return page(s["title"] + " | פערים", body, rel="../", description=desc)
@@ -147,9 +231,12 @@ def index_page(stories):
         chips = "".join(source_chip(it["source"]) for it in s["items"])
         gap = (f'<span class="gap-badge">{s["gap_count"]} פערים</span>'
                if s["gap_count"] else '<span class="agree-badge">כולם מסכימים</span>')
-        return (f'<a class="{cls}" href="s/{s["id"]}.html">'
+        return (f'<a class="{cls}" href="s/{s["id"]}.html" '
+                f'data-section="{e(s["section"])}" data-gaps="{s["gap_count"]}" '
+                f'data-title="{e(s["title"])}">'
                 f'<span class="sec">{e(s["section"])} · {when(s.get("latest", 0))}</span>'
                 f'<span class="t">{e(s["title"])}</span>{strip(s)}'
+                f'<span class="cov-wrap">{coverage(s)}</span>'
                 f'<span class="chips">{chips}</span>'
                 f'<span class="m">{gap} · {len(s["items"])} ערוצים</span></a>')
 
@@ -163,8 +250,33 @@ def index_page(stories):
     stats = (f'<div class="stats"><span><b>{len(stories)}</b> סיפורים</span>'
              f'<span><b>{total_gaps}</b> פערים בין דיווחים</span>'
              f'<span><b>{len(sources)}</b> ערוצים משני הצדדים</span></div>')
+    sections = sorted({s["section"] for s in stories})
+    filters = ('<div class="filters" role="group" aria-label="סינון סיפורים">'
+               '<button class="fbtn on" data-f="all">הכול</button>'
+               '<button class="fbtn" data-f="gaps">רק עם פערים ⚡</button>'
+               '<button class="fbtn" data-f="agree">כולם מסכימים ✅</button>'
+               + "".join(f'<button class="fbtn" data-f="sec:{e(sec)}">{e(sec)}</button>'
+                         for sec in sections)
+               + '<input id="q" type="search" placeholder="חיפוש סיפור…" '
+                 'aria-label="חיפוש סיפור"></div>')
+    script = """<script>
+const btns=document.querySelectorAll('.fbtn'),q=document.getElementById('q');
+let mode='all';
+function apply(){const term=(q.value||'').trim();
+ document.querySelectorAll('.grid .card').forEach(c=>{
+  let show=true;
+  if(mode==='gaps')show=+c.dataset.gaps>0;
+  else if(mode==='agree')show=+c.dataset.gaps===0;
+  else if(mode.startsWith('sec:'))show=c.dataset.section===mode.slice(4);
+  if(term&&!c.dataset.title.includes(term))show=false;
+  c.style.display=show?'':'none';});}
+btns.forEach(b=>b.onclick=()=>{btns.forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');mode=b.dataset.f;apply();});
+q.oninput=apply;
+</script>"""
     body = f"""{stats}
-<section class="lead-wrap"><h2 class="kicker">הסיפור עם הכי הרבה פערים</h2>{card(lead, "card lead")}</section>
+<section class="lead-wrap"><h2 class="kicker">⚡ הסיפור עם הכי הרבה פערים</h2>{card(lead, "card lead")}</section>
+{filters}
 <div class="cols"><section><h2>עוד סיפורים</h2><div class="grid">{cards}</div></section>
 <aside><h2>הכי שנויים במחלוקת</h2><ol>{top or '<li>כרגע כל הערוצים מסכימים.</li>'}</ol>
 <div class="how"><h3>איך קוראים את זה?</h3>
@@ -172,8 +284,10 @@ def index_page(stories):
 <span class="sw a"></span> מסכים עם הרוב, <span class="sw g"></span> חריג.
 בתוך הסיפור: טבלה עם הערך שכל ערוץ דיווח, והציטוט שעליו הוא מבוסס.</p>
 <p>התגיות צבועות לפי מיקום משוער: <span class="chip lean-r">ימין</span>
-<span class="chip lean-c">מרכז</span> <span class="chip lean-l">שמאל</span></p></div>
-</aside></div>"""
+<span class="chip lean-c">מרכז</span> <span class="chip lean-l">שמאל</span></p>
+<p>הסרגל הצבעוני בכל כרטיס מראה כמה ערוצים מכל צד סיקרו את הסיפור —
+ואם צד שלם חסר, זו נקודת העיוורון שלו.</p></div>
+</aside></div>{script}"""
     return page("פערים | מי אמר מה", body)
 
 
