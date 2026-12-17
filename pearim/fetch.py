@@ -7,6 +7,7 @@
   utm שונה לא תיספר פעמיים.
 - תאריך עתידי (שעון שרת שגוי בפיד) נחתך ל"עכשיו".
 """
+import gzip
 import hashlib
 import html
 import json
@@ -55,11 +56,16 @@ def item_id(url):
 
 
 def _get(url, timeout=20, max_bytes=MAX_FEED_BYTES):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(
+        url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         data = r.read(max_bytes + 1)
     if len(data) > max_bytes:
         raise ValueError(f"תגובה גדולה מדי מ-{url} (מעל {max_bytes} בתים)")
+    if data[:2] == b"\x1f\x8b":  # חלק מהפידים (למשל וואלה) חוזרים דחוסים
+        data = gzip.decompress(data)
+        if len(data) > max_bytes:
+            raise ValueError(f"תגובה גדולה מדי מ-{url} (מעל {max_bytes} בתים)")
     return data
 
 
