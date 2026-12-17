@@ -1,0 +1,60 @@
+:root{--ink:#0a0f2c;--gap:#ff4f7b;--gapbg:#ffe3ea;--gaptext:#a8123a;--agree:#1d3bff;--paper:#f1f2fa;--muted:#4b5170;--line:#e3e5f0}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Assistant',system-ui,sans-serif;color:var(--ink);background:#fff;font-size:16px;line-height:1.55}
+a{color:var(--ink);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--agree);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.hl{background:var(--gapbg);color:var(--gaptext);padding:1px 9px;border-radius:99px;white-space:nowrap}
+.b{font-weight:700}
+.bars{display:inline-flex;gap:5px;align-items:flex-start;margin-inline-start:10px}
+.bars i{display:block;width:7px;height:20px;transform:skewX(-12deg)}
+.bars i:first-child{background:var(--agree)}
+.bars i:last-child{background:var(--gap);margin-top:9px}
+.topbar{background:var(--ink);color:#c9cce0;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+header{border-bottom:4px solid var(--ink)}
+header .wrap{display:flex;align-items:baseline;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+header nav{margin-inline-start:auto;font-weight:600}
+.logo{font-family:'Secular One',sans-serif;font-size:44px;line-height:1;letter-spacing:-1px}
+.logo:hover{text-decoration:none}
+.tag{font-family:'Secular One',sans-serif;font-size:17px;color:var(--muted)}
+main{padding-top:24px;padding-bottom:40px}
+h1,h2{font-family:'Secular One',sans-serif}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:4px 0 16px}
+h2{font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0 0 14px}
+.cols{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.cols section{flex:999 1 600px;min-width:0}
+.cols aside{flex:1 1 260px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.card .sec{color:var(--agree);font-weight:700;font-size:14px}
+.card .t{font-family:'Secular One',sans-serif;font-size:19px;line-height:1.25}
+.card .m,.meta,.legend{color:var(--muted);font-size:14px}
+.strip{display:flex;gap:2px;height:8px}
+.strip span{flex:1}
+.strip .a{background:var(--agree)}
+.strip .g{background:var(--gap)}
+aside ol{margin:0;padding:0 22px 0 0}
+aside li{padding:8px 0;border-bottom:1px solid var(--line)}
+aside li a{font-family:'Secular One',sans-serif;display:block}
+aside li span{color:var(--muted);font-size:14px}
+.meta b{color:var(--agree);margin-inline-end:8px}
+.tablewrap{overflow-x:auto;border-top:2px solid var(--ink)}
+table{width:100%;border-collapse:collapse;min-width:680px;font-size:15px}
+caption{text-align:right;color:var(--muted);font-size:14px;padding:8px 0}
+th,td{text-align:right;vertical-align:top;padding:12px}
+th{font-weight:700;border-bottom:1px solid #b9c3d3}
+th.grp{background:var(--paper);border-bottom:0;padding-bottom:4px}
+tr.sub th{background:var(--paper);color:var(--muted);font-weight:600;font-size:14px;padding-top:4px}
+tbody tr{border-bottom:1px solid var(--line)}
+td.src,th.src{font-weight:700;white-space:nowrap}
+td.head{font-family:'Secular One',sans-serif;width:26%}
+td.none{color:#5a6a80}
+.quote{margin:6px 0 0;padding-inline-start:8px;border-inline-start:3px solid var(--line);color:var(--muted);font-size:13px;line-height:1.45}
+.inh{font-size:11px;font-weight:700;background:var(--ink);color:#fff;padding:1px 6px;border-radius:3px;white-space:nowrap}
+.empty{font-size:18px;color:var(--muted)}
+.about{max-width:760px}
+footer{border-top:4px solid var(--ink);font-size:14px;color:var(--muted)}
+footer .wrap{padding-top:16px;padding-bottom:16px}
+@media (max-width:640px){.logo{font-size:34px}.tag{display:none}th,td{padding:9px}}
