@@ -61,13 +61,23 @@ def gemini(prompt):
 
 def _openai_style(url, key_env, model_env):
     def call(prompt):
-        model = os.environ.get(model_env)
-        if not model:
+        # אפשר רשימת מודלים מופרדת בפסיקים: מודל שמוגבל קצב (429)
+        # או נכשל מעביר את הבקשה למודל הבא באותו ספק.
+        models = [m.strip() for m in os.environ.get(model_env, "").split(",")
+                  if m.strip()]
+        if not models:
             raise KeyError(model_env)
-        data = _post(url, {"model": model, "temperature": 0,
-                           "messages": [{"role": "user", "content": prompt}]},
-                     {"authorization": "Bearer " + os.environ[key_env]})
-        return data["choices"][0]["message"]["content"]
+        errors = []
+        for model in models:
+            try:
+                data = _post(url, {"model": model, "temperature": 0,
+                                   "messages": [{"role": "user",
+                                                 "content": prompt}]},
+                             {"authorization": "Bearer " + os.environ[key_env]})
+                return data["choices"][0]["message"]["content"]
+            except Exception as e:
+                errors.append(f"{model}: {e}")
+        raise RuntimeError(" | ".join(errors))
     return call
 
 
