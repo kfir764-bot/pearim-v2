@@ -47,13 +47,13 @@ jobs:
         env:
           # סדר הספקים: אם המכסה של אחד נגמרת, עוברים לבא.
           # ספק בלי מפתח, או בלי שם מודל כשנדרש, מדולג.
-          PEARIM_PROVIDERS: gemini,groq,openrouter
+          PEARIM_PROVIDERS: openrouter,groq,gemini
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-flash-latest
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GROQ_MODEL: ""        # למלא שם מודל מדויק כדי להפעיל את Groq
+          GROQ_MODEL: "openai/gpt-oss-120b"
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          OPENROUTER_MODEL: ""  # למלא שם מודל מדויק כדי להפעיל את OpenRouter
+          OPENROUTER_MODEL: "google/gemma-4-31b-it:free"
           # 1 = בדיקה שנייה בספק שונה מהמחלץ (דורש שני ספקים מוגדרים).
           PEARIM_DOUBLE_CHECK: "0"
           PEARIM_MIN_SOURCES: "2"
