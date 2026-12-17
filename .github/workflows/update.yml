@@ -1,0 +1,86 @@
+name: עדכון האתר
+on:
+  schedule:
+    # פעם בשעה. Cron ב-GitHub הוא ב-UTC: בחורף 06:00-23:00 שעון ישראל,
+    # בקיץ 07:00-00:00. שעות התצוגה באתר עצמן מחושבות עם ZoneInfo.
+    - cron: "0 4-21 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pearim
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: טסטים וריצת דמו
+        run: |
+          python -m unittest discover -s tests -v
+          python main.py --demo
+
+  build:
+    needs: test
+    # רק מתזמון או ידני: push של data/ מהריצה עצמה לא יפעיל ריצה נוספת.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # שמירת data/ חזרה לריפו
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: איסוף, השוואה ובניית האתר
+        env:
+          # סדר הספקים: אם המכסה של אחד נגמרת, עוברים לבא.
+          # ספק בלי מפתח, או בלי שם מודל כשנדרש, מדולג.
+          PEARIM_PROVIDERS: gemini,groq,openrouter
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-flash-latest
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ""        # למלא שם מודל מדויק כדי להפעיל את Groq
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ""  # למלא שם מודל מדויק כדי להפעיל את OpenRouter
+          # 1 = בדיקה שנייה בספק שונה מהמחלץ (דורש שני ספקים מוגדרים).
+          PEARIM_DOUBLE_CHECK: "0"
+          PEARIM_MIN_SOURCES: "2"
+          FETCH_FULL_TEXT: "0"  # 1 רק אחרי תשובה משפטית
+        run: python main.py
+      - name: שמירת הנתונים (כדי לא לשלם שוב על אותם סיפורים)
+        run: |
+          git config user.name "pearim-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "אין שינוי בנתונים"
+          else
+            git commit -m "עדכון נתונים"
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
