@@ -1,25 +1,7 @@
 {
- "6523bb26c8": {
-  "id": "6523bb26c8",
+ "01a58fbd34": {
+  "id": "01a58fbd34",
   "items": [
-   {
-    "id": "d4b11605820da2e8",
-    "source": "כיפה",
-    "title": "מכת\"זית בירושלים ו-15 עצורים בשלושה מוקדים: מחאת הימין נמשכת",
-    "summary": "הפגנות הימין נגד ממשלת איזנקוט בעשרות מוקדים: חמישה חשודים נעצרו בכניסה לירושלים, ועוד עשרה במוקדים נוספים. ח\"כ בן גביר נאם בהפגנה בבאר שבע: \"נעשה לכם קפלן על סטרואידים\"",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239148-0/",
-    "published": 1797532140.0,
-    "text": ""
-   },
-   {
-    "id": "ee39938facbe56ae",
-    "source": "ישראל היום",
-    "title": "ח\"כ סון הר מלך הופלה לכביש על ידי שוטר בהפגנה בירושלים | התיעודים מההפגנות",
-    "summary": "בתום נאומה של חברת הכנסת טליק גאוילי, שקראה להרחיב את המחאות, ספגה כתבת ynet בדרום אילנה קוריאל קריאות גנאי, יריקות ובעיטות • מעל עשרה שוטרים שנכחו במקום נאלצו לפנות אותה אל מחוץ להפגנה • איזנקוט ובכירי הממשלה הוצגו עם כאפיות • אלימות קשה בהפגנה ברעננה",
-    "url": "https://www.israelhayom.co.il/news/local/article/22092048",
-    "published": 1797537944.0,
-    "text": ""
-   },
    {
     "id": "9fa8a994b4082de2",
     "source": "סרוגים",
@@ -37,1153 +19,301 @@
     "url": "https://www.i24news.tv/he/news/news/local/police-officer-pushes-mk-limor-son-har-melech",
     "published": 1797544548.0,
     "text": ""
-   },
-   {
-    "id": "6a62604813cd3122",
-    "source": "ערוץ 7",
-    "title": "ח\"כ סון הר מלך בבית החולים: במאבק הזה אנחנו ננצח",
-    "summary": "[youtube:2182851]",
-    "url": "https://www.inn.co.il/flashes/1146457",
-    "published": 1797550830.0,
-    "text": ""
    }
   ],
-  "title": "Right-wing protests in Jerusalem: MK Son Har-Melech pushed by policeman",
+  "title": "שוטר דחף את ח\"כ לימור סון הר-מלך בהפגנה בירושלים",
   "section": "חדשות בארץ",
-  "latest": 1797550830.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "d4b11605820da2e8": {},
-   "ee39938facbe56ae": {},
-   "9fa8a994b4082de2": {},
-   "fe98ea90654501d8": {},
-   "6a62604813cd3122": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "d4b11605820da2e8": [],
-   "ee39938facbe56ae": [],
-   "9fa8a994b4082de2": [],
-   "fe98ea90654501d8": [],
-   "6a62604813cd3122": []
-  },
-  "in_headline": {
-   "d4b11605820da2e8": [],
-   "ee39938facbe56ae": [],
-   "9fa8a994b4082de2": [],
-   "fe98ea90654501d8": [],
-   "6a62604813cd3122": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "d4b11605820da2e8",
-    "field": "f3",
-    "value": "Jerusalem",
-    "quote": "מכת\"זית בירושלים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "d4b11605820da2e8",
-    "field": "f4",
-    "value": "Spoke at protest in Be'er Sheva",
-    "quote": "ח\"כ בן גביר נאם בהפגנה בבאר שבע: \"נעשה לכם קפלן על סטרואידים\"",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "ee39938facbe56ae",
-    "field": "f1",
-    "value": "MK Son Har-Melech",
-    "quote": "ח\"כ סון הר מלך הופלה לכביש על ידי שוטר בהפגנה בירושלים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "ee39938facbe56ae",
-    "field": "f2",
-    "value": "Pushed by policeman and fell to ground",
-    "quote": "הופלה לכביש על ידי שוטר",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "ee39938facbe56ae",
-    "field": "f3",
-    "value": "Jerusalem",
-    "quote": "בהפגנה בירושלים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "9fa8a994b4082de2",
-    "field": "f1",
-    "value": "Limor Son Har-Melech, Otzma Yehudit",
-    "quote": "ח״כ לימור סון הר מלך מעוצמה יהודית",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "9fa8a994b4082de2",
-    "field": "f2",
-    "value": "Pushed by policeman and fell",
-    "quote": "נדחפה הערב על ידי שוטר במהלך ההפגנה בירושלים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "9fa8a994b4082de2",
-    "field": "f3",
-    "value": "Jerusalem",
-    "quote": "במהלך ההפגנה בירושלים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fe98ea90654501d8",
-    "field": "f1",
-    "value": "Son Har-Melech",
-    "quote": "שוטר בהפגנת הימין דחף את ח\"כ סון הר-מלך",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fe98ea90654501d8",
-    "field": "f2",
-    "value": "Pushed by policeman and fell to ground",
-    "quote": "דחף את ח\"כ סון הר-מלך - והפיל אותה לכביש",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fe98ea90654501d8",
-    "field": "f3",
-    "value": "Jerusalem",
-    "quote": "ח\"כ בן גביר בדרכו לירושלים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fe98ea90654501d8",
-    "field": "f4",
-    "value": "Ben-Gvir on his way to Jerusalem",
-    "quote": "ח\"כ בן גביר בדרכו לירושלים \"כדי לראות שהמשטרה לא מאבדת את השליטה\"",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "6a62604813cd3122",
-    "field": "f1",
-    "value": "Son Har-Melech",
-    "quote": "ח\"כ סון הר מלך",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "5ceb220ebe": {
-  "id": "5ceb220ebe",
-  "items": [
-   {
-    "id": "d98ba16237e13632",
-    "source": "סרוגים",
-    "title": "בתום דיון: אלה הנחיות ליברמן נגד המתפרעים ביו\"ש",
-    "summary": "שר הביטחון אביגדור ליברמן קיים דיון על הפשיעה הלאומנית ביהודה ושומרון, כשנתן הנחיות נגד המתפרעים ודרש פיצויים מהם. במהלך הדיון, בכירי מערכת הביטחון ביקשו לגבש רשימה למעצרים מנהליים",
-    "url": "https://www.srugim.co.il/101019221-בתום-דיון-אלה-הנחיות-ליברמן-נגד-המתפרעים",
-    "published": 1797524920.0,
-    "text": ""
-   },
-   {
-    "id": "81b458813ec12b10",
-    "source": "i24NEWS",
-    "title": "שר הביטחון ליברמן הנחה לפנות מאחזים בלתי חוקיים בשטחי A ו-B",
-    "summary": "ההוראה הגיעה במהלך ישיבה שקיים בנושא הפשיעה הלאומנית ביו\"ש • הטיל על השב\"כ להציג את הרשימה של מחוללי הפשיעה הלאומנית שלגביהם ממליצה מערכת הביטחון להוציא צווי מעצר מינהליים",
-    "url": "https://www.i24news.tv/he/news/news/defense-news/liberman-orders-evacuation-illegal-outposts",
-    "published": 1797524946.0,
-    "text": ""
-   },
-   {
-    "id": "b42aaec09c05cfa1",
-    "source": "כיפה",
-    "title": "ליברמן הנחה את השב\"כ: הכינו רשימת שמות למעצרים מנהליים",
-    "summary": "בדיון ביטחוני בהשתתפות הרמטכ\"ל וראש השב\"כ דרשו הדרגים המקצועיים להחזיר את צווי המעצר המנהליים. שר הביטחון הורה גם לפנות מאחזים בשטחי A ו-B והזהיר: \"פגיעה קשה במעמדה של ישראל בעולם\"",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239138-0/",
-    "published": 1797525420.0,
-    "text": ""
-   },
-   {
-    "id": "e39e3eae718df7b2",
-    "source": "מעריב",
-    "title": "המצב המתוח: כולם ציפו שליברמן יבצע את המהלך - אך הוא דווקא מחכה",
-    "summary": "שר הביטחון קיים דיון על המצב המתוח ביהודה ושומרון. על אף הציפייה כי יפעל כך, טרם הוחלט על הוצאת צווי מעצר מנהליים. שר הביטחון עצמו, טען: \"פגיעה קשה במפעל ההתיישבות ובמעמדה של ישראל בעולם\"",
-    "url": "https://www.maariv.co.il/news/military/article-1399840",
-    "published": 1797526665.0,
-    "text": ""
-   },
-   {
-    "id": "c44556e41219f679",
-    "source": "ישראל היום",
-    "title": "ליברמן הורה: הציגו את רשימת המועמדים למעצר מנהלי ופנו מאחזים",
-    "summary": "שר הביטחון ליברמן הורה לשב\"כ להציג את רשימת החשודים שמערכת הביטחון ממליצה לעצור, והנחה לפנות את המאחזים הבלתי חוקיים בשטחי A ו-B • בשב\"כ יש רשימה של יותר מ-30 חשודים בהשתתפות קבועה בפרעות • ליברמן: \"קומץ פורעים הוא שמוציא את דיבתה של מדינת ישראל\"",
-    "url": "https://www.israelhayom.co.il/news/defense/article/22091557",
-    "published": 1797532436.0,
-    "text": ""
-   },
-   {
-    "id": "ecb4d50615475975",
-    "source": "גלובס",
-    "title": "ליברמן מעלה הילוך: המהלכים נגד הטרור היהודי ביו\"ש",
-    "summary": "שר הביטחון כינס את צמרת מערכת הביטחון והנחה את השב\"כ לגבש רשימת יעדים למעצרים מנהליים, לפנות מאחזים בלתי חוקיים ולפעול נגד ההסתה ברשתות • משכם ועד חברון, במשך חמש שנים: תשתית חמאס הקימה חוליות ונערכה ל\"יום הפקודה\" • איראן הרחיבה בימים האחרונים את מסע התקיפות שלה נגד כלי שיט מסחריים במצר הורמוז ובסביבתו • עדכונים שוטפים",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001567850",
-    "published": 1797540300.0,
-    "text": ""
-   }
-  ],
-  "title": "Liberman instructs Shin Bet to compile list for administrative arrests and orders evacuation of illegal outposts",
-  "section": "ביטחון",
-  "latest": 1797540300.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "d98ba16237e13632": {},
-   "81b458813ec12b10": {},
-   "b42aaec09c05cfa1": {},
-   "e39e3eae718df7b2": {},
-   "c44556e41219f679": {},
-   "ecb4d50615475975": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "d98ba16237e13632": [],
-   "81b458813ec12b10": [],
-   "b42aaec09c05cfa1": [],
-   "e39e3eae718df7b2": [],
-   "c44556e41219f679": [],
-   "ecb4d50615475975": []
-  },
-  "in_headline": {
-   "d98ba16237e13632": [],
-   "81b458813ec12b10": [],
-   "b42aaec09c05cfa1": [],
-   "e39e3eae718df7b2": [],
-   "c44556e41219f679": [],
-   "ecb4d50615475975": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "d98ba16237e13632",
-    "field": "f1",
-    "value": "Senior defense officials asked to compile list for administrative arrests",
-    "quote": "בכירי מערכת הביטחון ביקשו לגבש רשימה למעצרים מנהליים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "81b458813ec12b10",
-    "field": "f1",
-    "value": "Instructed Shin Bet to present list of nationalist crime perpetrators for administrative detention orders",
-    "quote": "הטיל על השב\"כ להציג את הרשימה של מחוללי הפשיעה הלאומנית שלגביהם ממליצה מערכת הביטחון להוציא צווי מעצר מינהליים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "81b458813ec12b10",
-    "field": "f2",
-    "value": "Ordered evacuation of illegal outposts in Areas A and B",
-    "quote": "שר הביטחון ליברמן הנחה לפנות מאחזים בלתי חוקיים בשטחי A ו-B",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "b42aaec09c05cfa1",
-    "field": "f1",
-    "value": "Professional echelons demanded return of administrative detention orders",
-    "quote": "דרשו הדרגים המקצועיים להחזיר את צווי המעצר המנהליים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "b42aaec09c05cfa1",
-    "field": "f2",
-    "value": "Ordered evacuation of outposts in Areas A and B",
-    "quote": "שר הביטחון הורה גם לפנות מאחזים בשטחי A ו-B",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "b42aaec09c05cfa1",
-    "field": "f3",
-    "value": "Liberman warned: severe damage to Israel's world standing",
-    "quote": "הזהיר: \"פגיעה קשה במעמדה של ישראל בעולם\"",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "e39e3eae718df7b2",
-    "field": "f1",
-    "value": "Not yet decided on administrative detention orders",
-    "quote": "טרם הוחלט על הוצאת צווי מעצר מנהליים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "e39e3eae718df7b2",
-    "field": "f3",
-    "value": "Liberman claimed: severe damage to settlement enterprise and Israel's world standing",
-    "quote": "טען: \"פגיעה קשה במפעל ההתיישבות ובמעמדה של ישראל בעולם\"",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "c44556e41219f679",
-    "field": "f1",
-    "value": "Ordered Shin Bet to present list of suspects recommended for arrest",
-    "quote": "הורה לשב\"כ להציג את רשימת החשודים שמערכת הביטחון ממליצה לעצור",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "c44556e41219f679",
-    "field": "f2",
-    "value": "Ordered evacuation of illegal outposts in Areas A and B",
-    "quote": "הנחה לפנות את המאחזים הבלתי חוקיים בשטחי A ו-B",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "c44556e41219f679",
-    "field": "f3",
-    "value": "Liberman: 'A handful of rioters is defaming Israel'",
-    "quote": "ליברמן: \"קומץ פורעים הוא שמוציא את דיבתה של מדינת ישראל\"",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "c44556e41219f679",
-    "field": "f4",
-    "value": "More than 30 suspects",
-    "quote": "בשב\"כ יש רשימה של יותר מ-30 חשודים בהשתתפות קבועה בפרעות",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "ecb4d50615475975",
-    "field": "f1",
-    "value": "Instructed Shin Bet to compile target list for administrative arrests",
-    "quote": "הנחה את השב\"כ לגבש רשימת יעדים למעצרים מנהליים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "ecb4d50615475975",
-    "field": "f2",
-    "value": "Instructed to evacuate illegal outposts",
-    "quote": "לפנות מאחזים בלתי חוקיים",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "c09fe9c2e5": {
-  "id": "c09fe9c2e5",
-  "items": [
-   {
-    "id": "f46779546f5c9f87",
-    "source": "i24NEWS",
-    "title": "גשם וחשש לשיטפונות: מזג האוויר החורפי נמשך - בסופ\"ש עדיין קר מהרגיל",
-    "summary": "גשמים ירדו לפרקים מהצפון ועד למרכז הנגב, מלווים בסופות רעמים יחידות, שיחלשו בהדרגה. צפויות הצפות מקומיות במישור החוף הדרומי והמרכזי וחשש קל לשיטפונות בנחלי מדבר יהודה וים המלח • בימים הקרובים תחול התחממות הדרגתית, אך הטמפ' עדיין יהיו נמוכות לעונה",
-    "url": "https://www.i24news.tv/he/news/weather/rain-flood-fears-colder-than-usual-weekend",
-    "published": 1797480000.0,
-    "text": ""
-   },
-   {
-    "id": "896b89baa9153743",
-    "source": "מעריב",
-    "title": "לא בצפון ולא בהרי ירושלים: זו העיר הגשומה בישראל מתחילת החורף",
-    "summary": "סקירת השירות המטאורולוגי בתום מערכת הגשם חושפת כי בישראל ירדו 140% מכמות המשקעים הממוצעת לתקופה וכ-45% מהכמות השנתית. מישור החוף הדרומי מוביל עם 200% מהממוצע לתקופה",
-    "url": "https://www.maariv.co.il/news/weather/article-1399815",
-    "published": 1797522166.0,
-    "text": ""
-   },
-   {
-    "id": "756a9153188c6d42",
-    "source": "סרוגים",
-    "title": "מהפך קיצוני; גשם, וטמפ' שלא נראו הרבה זמן: תחזית מזג אוויר",
-    "summary": "אחרי שבוע גשום וסוער, מזג אוויר רושם מהפך חד: תחול עלייה בטמפ' ויהיה חם ויבש מהרגיל לעונה. תחזית מזג אוויר",
-    "url": "https://www.srugim.co.il/101019222-מהפך-קיצוני-גשם-וטמפ-שלא-נראו-הרבה-זמן",
-    "published": 1797526158.0,
-    "text": ""
-   },
-   {
-    "id": "8fd68fbe06aadaca",
-    "source": "כיפה",
-    "title": "רגע לפני ההתחממות: לילה קפוא בהרים | תחזית מזג האוויר",
-    "summary": "לאחר מערכת הגשם, הלילה יהיה בהיר עד מעונן חלקית וקר מהרגיל. מחר תחול עלייה בטמפרטורות, ומגמת ההתחממות הקלה תימשך בימים הקרובים עד שהטמפרטורות ישובו לממוצע העונתי",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%9E%D7%96%D7%92-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8/1239140-0/",
-    "published": 1797527160.0,
-    "text": ""
-   },
-   {
-    "id": "e55df711147b3e95",
-    "source": "ישראל היום",
-    "title": "אחרי שלושה שבועות של גשם: השינוי הקיצוני שמחכה בשבוע הקרוב",
-    "summary": "החל מיום שישי צפויה הפוגה בגשמים שתימשך בין שבוע לעשרה ימים • הטמפרטורות יעלו בהדרגה, ובאמצע השבוע הבא עשוי להתפתח גל חום חריג לעונה • באשדוד כבר ירדו 85% מכמות המשקעים השנתית הממוצעת",
-    "url": "https://www.israelhayom.co.il/weather/article/22092532",
-    "published": 1797548989.0,
-    "text": ""
-   }
-  ],
-  "title": "Heavy rainfall across Israel; warming trend expected with possible heat wave",
-  "section": "חדשות בארץ",
-  "latest": 1797548989.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "f46779546f5c9f87": {},
-   "896b89baa9153743": {},
-   "756a9153188c6d42": {},
-   "8fd68fbe06aadaca": {},
-   "e55df711147b3e95": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "f46779546f5c9f87": [],
-   "896b89baa9153743": [],
-   "756a9153188c6d42": [],
-   "8fd68fbe06aadaca": [],
-   "e55df711147b3e95": []
-  },
-  "in_headline": {
-   "f46779546f5c9f87": [],
-   "896b89baa9153743": [],
-   "756a9153188c6d42": [],
-   "8fd68fbe06aadaca": [],
-   "e55df711147b3e95": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "f46779546f5c9f87",
-    "field": "f3",
-    "value": "Gradual warming but temperatures still below seasonal",
-    "quote": "בימים הקרובים תחול התחממות הדרגתית, אך הטמפ' עדיין יהיו נמוכות לעונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "896b89baa9153743",
-    "field": "f1",
-    "value": "140% of multi-year average for period",
-    "quote": "בישראל ירדו 140% מכמות המשקעים הממוצעת לתקופה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "896b89baa9153743",
-    "field": "f2",
-    "value": "Southern coastal plain 200% of average for period",
-    "quote": "מישור החוף הדרומי מוביל עם 200% מהממוצע לתקופה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "756a9153188c6d42",
-    "field": "f3",
-    "value": "Temperatures will rise, hotter and drier than usual",
-    "quote": "תחול עלייה בטמפ' ויהיה חם ויבש מהרגיל לעונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "8fd68fbe06aadaca",
-    "field": "f3",
-    "value": "Temperatures rise tomorrow, gradual warming continues until seasonal average",
-    "quote": "מחר תחול עלייה בטמפרטורות, ומגמת ההתחממות הקלה תימשך בימים הקרובים עד שהטמפרטורות ישובו לממוצע העונתי",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "e55df711147b3e95",
-    "field": "f2",
-    "value": "Ashdod 85% of average annual rainfall",
-    "quote": "באשדוד כבר ירדו 85% מכמות המשקעים השנתית הממוצעת",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "e55df711147b3e95",
-    "field": "f3",
-    "value": "Temperatures rise gradually, possible heat wave mid next week",
-    "quote": "הטמפרטורות יעלו בהדרגה, ובאמצע השבוע הבא עשוי להתפתח גל חום חריג לעונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "e55df711147b3e95",
-    "field": "f4",
-    "value": "Rain pause from Friday lasting week to ten days",
-    "quote": "החל מיום שישי צפויה הפוגה בגשמים שתימשך בין שבוע לעשרה ימים",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "c7a25a1960": {
-  "id": "c7a25a1960",
-  "items": [
-   {
-    "id": "00bc5077e467f7d5",
-    "source": "סרוגים",
-    "title": "פי כמה מישראל: ראש הממשלה הבריטי הודיע על הפיכה משטרית היסטורית",
-    "summary": "ראש הממשלה הבריטי אנדי ברנהאם מכריז על שינוי משטרי חסר תקדים בבריטניה, והודיע על ביטולו של הבית השני במערכת החוקתית הבריטית, בית הלורדים",
-    "url": "https://www.srugim.co.il/101019210-פי-כמה-מישראל-ראש-הממשלה-הבריטי-הודיע-על",
-    "published": 1797515495.0,
-    "text": ""
-   },
-   {
-    "id": "3a65c8773137b5d9",
-    "source": "i24NEWS",
-    "title": "סוף למוסד בן 700 שנה? ר\"מ בריטניה מעוניין בשינוי דרמטי בממשל",
-    "summary": "אנדי ברנהאם הכריז על רפורמה היסטורית לביטול בית הלורדים הבלתי-נבחר • הסוגייה נידונה כבר עשרות שנים, אך מעולם לא בוצעה כך שהסיכוי שהמהלך ייצא לפועל - אינו גבוה",
-    "url": "https://www.i24news.tv/he/news/international/europe/uk-pm-seeks-dramatic-government-reform",
-    "published": 1797517960.0,
-    "text": ""
-   },
-   {
-    "id": "1ce77173c3865693",
-    "source": "גלובס",
-    "title": "\"ונדליזם חוקתי\": ראש ממשלת בריטניה מתכנן לבטל את בית הלורדים",
-    "summary": "אנדי ברנהאם מתכנן להחליף את הבית העליון של הפרלמנט הבריטי, שמונה כיום כמעט 800 חברים ומתבסס על מינויים לכל החיים, בסנאט נבחר שייצג את אזורי הממלכה • המתנגדים מזהירים כי המעבר לבית נבחר עלול להפוך את המוסד למפלגתי וליצור מאבקי כוח שיקשו על חקיקת חוקים",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001568090",
-    "published": 1797531000.0,
-    "text": ""
-   },
-   {
-    "id": "781012e62bd9e8e7",
-    "source": "וואלה",
-    "title": "סוף עידן האצולה: בריטניה בדרך למחוק מסורת בת 700 שנים",
-    "summary": "אחרי כ-700 שנות היסטוריה, ראש ממשלת בריטניה אנדי ברנהאם מתכנן להחליף את אחד המוסדות המזוהים ביותר עם הממלכה בסנאט נבחר. המהלך הוא חלק מתוכנית רחבת היקף לשינוי שיטת הממשל הבריטית",
-    "url": "https://www.walla.co.il/news/world/383966514",
-    "published": 1797535380.0,
-    "text": ""
-   },
-   {
-    "id": "8ae0822d78a314f6",
-    "source": "ישראל היום",
-    "title": "המלך לא התחבר: ארמון המלוכה הבריטי הגיב על הרפורמה שמתכנן ראש הממשלה",
-    "summary": "בדוברות הארמון נמנעו מלהביע התנגדות מפורשת לתוכנית, אך ציינו כי הם דנים עם הממשלה בהיבטים המעשיים של המהלך וביחסים העתידיים בין שני הבתים • מנהיגת האופוזיציה קמי באדנוק טענה כי מדובר בניסיון להסיט את תשומת הלב מהשבוע הקשה של ראש הממשלה",
-    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22092441",
-    "published": 1797543845.0,
-    "text": ""
-   }
-  ],
-  "title": "UK Prime Minister Andy Burnham announces plan to abolish House of Lords",
-  "section": "עולם",
-  "latest": 1797543845.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "00bc5077e467f7d5": {},
-   "3a65c8773137b5d9": {},
-   "1ce77173c3865693": {},
-   "781012e62bd9e8e7": {},
-   "8ae0822d78a314f6": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "00bc5077e467f7d5": [],
-   "3a65c8773137b5d9": [],
-   "1ce77173c3865693": [],
-   "781012e62bd9e8e7": [],
-   "8ae0822d78a314f6": []
-  },
-  "in_headline": {
-   "00bc5077e467f7d5": [],
-   "3a65c8773137b5d9": [],
-   "1ce77173c3865693": [],
-   "781012e62bd9e8e7": [],
-   "8ae0822d78a314f6": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "00bc5077e467f7d5",
-    "field": "f1",
-    "value": "Andy Burnham",
-    "quote": "ראש הממשלה הבריטי אנדי ברנהאם",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "00bc5077e467f7d5",
-    "field": "f2",
-    "value": "Announces abolition of House of Lords",
-    "quote": "הודיע על ביטולו של הבית השני במערכת החוקתית הבריטית, בית הלורדים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "3a65c8773137b5d9",
-    "field": "f1",
-    "value": "Andy Burnham",
-    "quote": "אנדי ברנהאם",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "3a65c8773137b5d9",
-    "field": "f2",
-    "value": "Declared historic reform to abolish unelected House of Lords",
-    "quote": "הכריז על רפורמה היסטורית לביטול בית הלורדים הבלתי-נבחר",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "3a65c8773137b5d9",
-    "field": "f3",
-    "value": "Issue debated for decades, never implemented, low chance of success",
-    "quote": "הסוגייה נידונה כבר עשרות שנים, אך מעולם לא בוצעה כך שהסיכוי שהמהלך ייצא לפועל - אינו גבוה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "1ce77173c3865693",
-    "field": "f1",
-    "value": "Andy Burnham",
-    "quote": "אנדי ברנהאם",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "1ce77173c3865693",
-    "field": "f2",
-    "value": "Plans to replace House of Lords (nearly 800 members, life appointments) with elected senate",
-    "quote": "מתכנן להחליף את הבית העליון של הפרלמנט הבריטי, שמונה כיום כמעט 800 חברים ומתבסס על מינויים לכל החיים, בסנאט נבחר שייצג את אזורי הממלכה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "1ce77173c3865693",
-    "field": "f3",
-    "value": "House of Lords nearly 800 members, life appointments",
-    "quote": "שמונה כיום כמעט 800 חברים ומתבסס על מינויים לכל החיים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "781012e62bd9e8e7",
-    "field": "f1",
-    "value": "Andy Burnham",
-    "quote": "ראש ממשלת בריטניה אנדי ברנהאם",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "781012e62bd9e8e7",
-    "field": "f2",
-    "value": "Plans to replace institution with elected senate",
-    "quote": "מתכנן להחליף את אחד המוסדות המזוהים ביותר עם הממלכה בסנאט נבחר",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "781012e62bd9e8e7",
-    "field": "f3",
-    "value": "~700 years of history",
-    "quote": "אחרי כ-700 שנות היסטוריה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "8ae0822d78a314f6",
-    "field": "f4",
-    "value": "Palace avoided explicit opposition, discussing practical aspects and future relations",
-    "quote": "בדוברות הארמון נמנעו מלהביע התנגדות מפורשת לתוכנית, אך ציינו כי הם דנים עם הממשלה בהיבטים המעשיים של המהלך וביחסים העתידיים בין שני הבתים",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "89532d2b19": {
-  "id": "89532d2b19",
-  "items": [
-   {
-    "id": "fee0c6619aabd528",
-    "source": "i24NEWS",
-    "title": "ביקור מדיני ראשון: לפיד נועד עם שר החוץ של איחוד האמירויות באבו דאבי",
-    "summary": "השניים סיכמו לפעול לחידוש פורום הנגב, חידוש הפורום הכלכלי-אסטרטגי I2U2 וכן דנו בהרחבה בהעמקה של ההסכמים בין המדינות",
-    "url": "https://www.i24news.tv/he/news/news/diplomacy/lapid-meets-uae-foreign-minister-abu-dhabi",
-    "published": 1797526661.0,
-    "text": ""
-   },
-   {
-    "id": "190a5f514fc521da",
-    "source": "כיפה",
-    "title": "ביקור מדיני ראשון: שר החוץ יאיר לפיד שב מאיחוד האמירויות",
-    "summary": "יאיר לפיד סיים את ביקורו המדיני באיחוד האמירויות. בביקור נפגש לפיד עם מקבילו האמירותי עבדאללה בן זאיד באבו דאבי, והשניים דנו בהרחבה בהעמקת ההסכמים בין המדינות",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239145-0/",
-    "published": 1797530280.0,
-    "text": ""
-   }
-  ],
-  "title": "Foreign Minister Lapid visits UAE, meets counterpart Abdullah bin Zayed",
-  "section": "פוליטיקה",
-  "latest": 1797530280.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "fee0c6619aabd528": {},
-   "190a5f514fc521da": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "fee0c6619aabd528": [],
-   "190a5f514fc521da": []
-  },
-  "in_headline": {
-   "fee0c6619aabd528": [],
-   "190a5f514fc521da": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "fee0c6619aabd528",
-    "field": "f1",
-    "value": "First diplomatic visit",
-    "quote": "ביקור מדיני ראשון: לפיד נועד עם שר החוץ של איחוד האמירויות באבו דאבי",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fee0c6619aabd528",
-    "field": "f2",
-    "value": "Met with UAE Foreign Minister in Abu Dhabi",
-    "quote": "לפיד נועד עם שר החוץ של איחוד האמירויות באבו דאבי",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fee0c6619aabd528",
-    "field": "f3",
-    "value": "Agreed to renew Negev Forum and I2U2 forum",
-    "quote": "סיכמו לפעול לחידוש פורום הנגב, חידוש הפורום הכלכלי-אסטרטגי I2U2",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fee0c6619aabd528",
-    "field": "f4",
-    "value": "Discussed deepening agreements",
-    "quote": "דנו בהרחבה בהעמקה של ההסכמים בין המדינות",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "190a5f514fc521da",
-    "field": "f1",
-    "value": "Finished diplomatic visit to UAE",
-    "quote": "יאיר לפיד סיים את ביקורו המדיני באיחוד האמירויות",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "190a5f514fc521da",
-    "field": "f2",
-    "value": "Met with Emirati counterpart Abdullah bin Zayed in Abu Dhabi",
-    "quote": "נפגש לפיד עם מקבילו האמירותי עבדאללה בן זאיד באבו דאבי",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "190a5f514fc521da",
-    "field": "f4",
-    "value": "Discussed deepening agreements",
-    "quote": "דנו בהרחבה בהעמקת ההסכמים בין המדינות",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "315ef7942d": {
-  "id": "315ef7942d",
-  "items": [
-   {
-    "id": "fe7ecaa854262f30",
-    "source": "סרוגים",
-    "title": "עמית על ועדת החקירה: \"לא יסיטו אותי מן המלאכה\"",
-    "summary": "נשיא בית המשפט העליון יצחק עמית התייחס בכנס להקמת ועדת החקירה ואמר כי הוא מתכוון לבחור את הרכבה בהקדם • על שר המשפטים החדש אמר: \"מאמין שזוהי תחילתה של דרך חדשה\"",
-    "url": "https://www.srugim.co.il/101019226-עמית-על-ועדת-החקירה-לא-יסיטו-אותי-מן",
-    "published": 1797528709.0,
-    "text": ""
-   },
-   {
-    "id": "7b1b0eefcb538f87",
-    "source": "מעריב",
-    "title": "מול הדברים הקשים: יצחק עמית חשף כיצד יקבע את הרכב ועדת החקירה הממלכתית",
-    "summary": "נשיא בית המשפט העליון, השופט יצחק עמית, בכנס העמותה למשפט ציבורי בחיפה מתייחס בקולו להקמת וועדת החקירה הממלכתית: אני קשוב לקולות השונים הנשמעים בציבור, לרחשי הלב, לעמדות ולחששות המובעים במסגרתו\"",
-    "url": "https://www.maariv.co.il/news/law/article-1399868",
-    "published": 1797530477.0,
-    "text": ""
-   },
-   {
-    "id": "39a81aef557e4092",
-    "source": "ישראל היום",
-    "title": "נשיא העליון יצחק עמית על ועדת החקירה: \"השמועות לא יסיטו אותי מהמלאכה\"",
-    "summary": "לקראת גיבוש הרכב ועדת החקירה הממלכתית לטבח 7 באוקטובר מקיים נשיא העליון התייעצויות עם נשיא המדינה יצחק הרצוג, יו\"ר הכנסת מתן כהנא, המשנה לנשיא נעם סולברג ומבקר המדינה יוסף אלרון • במקביל הבהיר כי הפרסומים והספקולציות בתקשורת \"לא יסיטו אותו מביצוע המשימה באחריות ובממלכתיות\" - התייחס גם לכניסתו של עודד פורר לתפקיד שר המשפטים",
-    "url": "https://www.israelhayom.co.il/news/law/article/22091351",
-    "published": 1797530898.0,
-    "text": ""
-   }
-  ],
-  "title": "Supreme Court President Isaac Amit addresses state inquiry committee composition",
-  "section": "פוליטיקה",
-  "latest": 1797530898.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "fe7ecaa854262f30": {},
-   "7b1b0eefcb538f87": {},
-   "39a81aef557e4092": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "fe7ecaa854262f30": [],
-   "7b1b0eefcb538f87": [],
-   "39a81aef557e4092": []
-  },
-  "in_headline": {
-   "fe7ecaa854262f30": [],
-   "7b1b0eefcb538f87": [],
-   "39a81aef557e4092": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "fe7ecaa854262f30",
-    "field": "f2",
-    "value": "Intends to choose composition soon",
-    "quote": "אמר כי הוא מתכוון לבחור את הרכבה בהקדם",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fe7ecaa854262f30",
-    "field": "f3",
-    "value": "On new Justice Minister: 'Believe this is start of new way'",
-    "quote": "מאמין שזוהי תחילתה של דרך חדשה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fe7ecaa854262f30",
-    "field": "f4",
-    "value": "Conference on establishing inquiry committee",
-    "quote": "בכנס להקמת ועדת החקירה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "7b1b0eefcb538f87",
-    "field": "f1",
-    "value": "Listening to public voices, concerns",
-    "quote": "אני קשוב לקולות השונים הנשמעים בציבור, לרחשי הלב, לעמדות ולחששות המובעים במסגרתו",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "7b1b0eefcb538f87",
-    "field": "f4",
-    "value": "Public Law Association conference in Haifa",
-    "quote": "בכנס העמותה למשפט ציבורי בחיפה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "39a81aef557e4092",
-    "field": "f1",
-    "value": "Publications and speculations won't deter him from performing task responsibly",
-    "quote": "הפרסומים והספקולציות בתקשורת \"לא יסיטו אותו מביצוע המשימה באחריות ובממלכתיות\"",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "39a81aef557e4092",
-    "field": "f2",
-    "value": "Consulting with President Herzog, Knesset Speaker Matan Kahana, Deputy President Noam Solberg, State Comptroller Yosef Elron",
-    "quote": "מקיים נשיא העליון התייעצויות עם נשיא המדינה יצחק הרצוג, יו\"ר הכנסת מתן כהנא, המשנה לנשיא נעם סולברג ומבקר המדינה יוסף אלרון",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "39a81aef557e4092",
-    "field": "f3",
-    "value": "Addressed entry of Oded Forer as Justice Minister",
-    "quote": "התייחס גם לכניסתו של עודד פורר לתפקיד שר המשפטים",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "d71ca8e1d5": {
-  "id": "d71ca8e1d5",
-  "items": [
-   {
-    "id": "a943f71a6b8958df",
-    "source": "ישראל היום",
-    "title": "נתניהו ואיזנקוט מתכוננים לקרב: האתגר שיעמיד את הממשלה במבחן",
-    "summary": "בשני הצדדים מבינים שעתיד הממשלה תלוי בחרדים - וכבר נערכים לקרב על כל קול • בלשכת איזנקוט יודעים שפגיעה בערוץ 14 תדליק את הימין - השאלה היא אם השותפים מהדמוקרטים יתאפקו • ולקראת צאתו לארה\"ב, ראש הממשלה הטרי עלול לגלות שלחיבוק מהמפלגה הדמוקרטית יש מחיר אצל הג'ינג'י מהבית הלבן",
-    "url": "https://www.israelhayom.co.il/magazine/hashavua/article/22089282",
-    "published": 1797519730.0,
-    "text": ""
-   },
-   {
-    "id": "3b0eb5b6108afbcd",
-    "source": "סרוגים",
-    "title": "יום אחרי השיחה עם מקרון: צרפת מגנה את ממשלת איזנקוט",
-    "summary": "משרד החוץ הצרפתי גינה את החלטת הממשלה להעניק אישורי בנייה לאלפי יחידות דיור ביהודה ושומרון, כשהבהירו לממשל איזנקוט כי הם \"מצפים לשינוי כיוון, ואנחנו נשפוט לפי המעשים\"",
-    "url": "https://www.srugim.co.il/101019216-יום-אחרי-השיחה-עם-מקרון-צרפת-מגנה-את",
-    "published": 1797520849.0,
-    "text": ""
-   },
-   {
-    "id": "2c128617fa9be6b7",
-    "source": "כיפה",
-    "title": "עמית סגל מטיל פצצה: נתניהו ינסה להפיל את ממשלת איזנקוט בעוד חודש",
-    "summary": "פרשן חדשות 12 חושף כי בקואליציה ובאופוזיציה נערכים לקרב על המפלגות החרדיות בעוד כחודש, מתוך הבנה כי פרישת יהדות התורה עלולה להוביל להתפרקות הממשלה",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239154-0/",
-    "published": 1797537720.0,
-    "text": ""
-   },
-   {
-    "id": "9f2e9a167b42687c",
-    "source": "ערוץ 7",
-    "title": "עמית סגל: הנקודה בה נתניהו ידע שהשלטון אבוד",
-    "summary": "הפרשן עמית סגל הסביר כיצד תוצאות הבחירות יצרו מצב ייחודי שאפשר לגדי איזנקוט להפר את הבטחותיו לבוחרים וגם לנמק את הצעד שלו.",
-    "url": "https://www.inn.co.il/flashes/1146447",
-    "published": 1797545136.0,
-    "text": ""
-   }
-  ],
-  "title": "דיווחים על מאמצי נתניהו להפיל את ממשלת איזנקוט וגינוי צרפתי לבנייה ביו\"ש",
-  "section": "פוליטיקה",
-  "latest": 1797545136.0,
+  "latest": 1797544548.0,
   "provider": "openrouter",
   "fields": [
    {
     "key": "f1",
-    "label": "ראש הממשלה"
+    "label": "זהות חברת הכנסת"
+   },
+   {
+    "key": "f2",
+    "label": "פעולת השוטר ותוצאה"
    },
    {
     "key": "f3",
-    "label": "תפקיד המפלגות החרדיות"
+    "label": "מיקום ואופי האירוע"
+   },
+   {
+    "key": "f4",
+    "label": "תגובת המשטרה"
    }
   ],
   "table": {
-   "a943f71a6b8958df": {
+   "9fa8a994b4082de2": {
+    "f1": {
+     "item_id": "9fa8a994b4082de2",
+     "field": "f1",
+     "value": "ח״כ לימור סון הר מלך מעוצמה יהודית",
+     "quote": "ח״כ לימור סון הר מלך מעוצמה יהודית נדחפה הערב על ידי שוטר במהלך ההפגנה בירושלים",
+     "same": "ח\"כ לימור סון הר-מלך"
+    },
+    "f2": {
+     "item_id": "9fa8a994b4082de2",
+     "field": "f2",
+     "value": "נדחפה הערב על ידי שוטר",
+     "quote": "ח״כ לימור סון הר מלך מעוצמה יהודית נדחפה הערב על ידי שוטר במהלך ההפגנה בירושלים",
+     "same": "נדחפה על ידי שוטר"
+    },
     "f3": {
-     "item_id": "a943f71a6b8958df",
+     "item_id": "9fa8a994b4082de2",
      "field": "f3",
-     "value": "עתיד הממשלה תלוי בחרדים",
-     "quote": "עתיד הממשלה תלוי בחרדים"
+     "value": "במהלך ההפגנה בירושלים",
+     "quote": "ח״כ לימור סון הר מלך מעוצמה יהודית נדחפה הערב על ידי שוטר במהלך ההפגנה בירושלים",
+     "same": "הפגנה בירושלים"
     }
    },
-   "3b0eb5b6108afbcd": {},
-   "2c128617fa9be6b7": {},
-   "9f2e9a167b42687c": {
+   "fe98ea90654501d8": {
     "f1": {
-     "item_id": "9f2e9a167b42687c",
+     "item_id": "fe98ea90654501d8",
      "field": "f1",
-     "value": "גדי איזנקוט",
-     "quote": "גדי איזנקוט"
+     "value": "ח\"כ סון הר-מלך",
+     "quote": "שוטר בהפגנת הימין דחף את ח\"כ סון הר-מלך - והפיל אותה לכביש",
+     "same": "ח\"כ לימור סון הר-מלך"
+    },
+    "f2": {
+     "item_id": "fe98ea90654501d8",
+     "field": "f2",
+     "value": "דחף את ח\"כ סון הר-מלך - והפיל אותה לכביש",
+     "quote": "שוטר בהפגנת הימין דחף את ח\"כ סון הר-מלך - והפיל אותה לכביש",
+     "same": "נדחפה על ידי שוטר ונפלה"
+    },
+    "f3": {
+     "item_id": "fe98ea90654501d8",
+     "field": "f3",
+     "value": "בהפגנת הימין",
+     "quote": "שוטר בהפגנת הימין דחף את ח\"כ סון הר-מלך - והפיל אותה לכביש",
+     "same": "הפגנה בירושלים"
+    },
+    "f4": {
+     "item_id": "fe98ea90654501d8",
+     "field": "f4",
+     "value": "השוטר השתמש בכוח סביר",
+     "quote": "המשטרה: \"השוטר השתמש בכוח סביר\"",
+     "same": "השוטר השתמש בכוח סביר"
     }
    }
   },
   "gaps": {
    "f1": false,
-   "f3": false
-  },
-  "outliers": {
-   "a943f71a6b8958df": [],
-   "3b0eb5b6108afbcd": [],
-   "2c128617fa9be6b7": [],
-   "9f2e9a167b42687c": []
-  },
-  "in_headline": {
-   "a943f71a6b8958df": [],
-   "3b0eb5b6108afbcd": [],
-   "2c128617fa9be6b7": [],
-   "9f2e9a167b42687c": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "a943f71a6b8958df",
-    "field": "f1",
-    "value": "גדי איזנקוט",
-    "quote": "ראש הממשלה הטרי",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "a943f71a6b8958df",
-    "field": "f2",
-    "value": "נערך לקרב על עתיד הממשלה",
-    "quote": "נתניהו ואיזנקוט מתכוננים לקרב",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "3b0eb5b6108afbcd",
-    "field": "f1",
-    "value": "גדי איזנקוט",
-    "quote": "ממשל איזנקוט",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "3b0eb5b6108afbcd",
-    "field": "f4",
-    "value": "צרפת מגנה אישורי בנייה ביו\"ש",
-    "quote": "משרד החוץ הצרפתי גינה את החלטת הממשלה להעניק אישורי בנייה לאלפי יחידות דיור ביהודה ושומרון",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "2c128617fa9be6b7",
-    "field": "f1",
-    "value": "גדי איזנקוט",
-    "quote": "ממשלת איזנקוט",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "2c128617fa9be6b7",
-    "field": "f2",
-    "value": "ינסה להפיל את הממשלה בעוד חודש",
-    "quote": "נתניהו ינסה להפיל את ממשלת איזנקוט בעוד חודש",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "2c128617fa9be6b7",
-    "field": "f3",
-    "value": "פרישת יהדות התורה עלולה לפרק הממשלה",
-    "quote": "פרישת יהדות התורה עלולה להוביל להתפרקות הממשלה",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "900c36c029": {
-  "id": "900c36c029",
-  "items": [
-   {
-    "id": "131af93295e81006",
-    "source": "ישראל היום",
-    "title": "הפגז סטה ממסלולו, חלף מעל הרכס ופגע במוצב האו\"ם: תחקיר ראשוני על האירוע הקשה בסוריה",
-    "summary": "האירוע התרחש לאחר שסוללת תותחנים במילואים ירתה פגז אחד לעבר אזור שבו זוהתה אפשרות לתנועת אויב • לאחר שלא זוהתה פגיעה במטרה, הירי הופסק • סטייה בגובה ומסלול בליסטי חריג הובילו לפגיעה במוצב האו\"ם • בצה\"ל בוחנים את נסיבות התקלה ואת הצעדים למניעת הישנותה",
-    "url": "https://www.israelhayom.co.il/news/defense/article/22091149",
-    "published": 1797528915.0,
-    "text": ""
-   },
-   {
-    "id": "fefa2c8f7b1d96e4",
-    "source": "סרוגים",
-    "title": "תחקיר צה\"ל: הפגז חצה את הרכס ונחת במוצב האו\"ם",
-    "summary": "יממה אחרי הטרגדיה בחרמון, צה\"ל מפרסם את עיקרי התחקיר: הפגז נורה לעבר רכס סמוך לגבול • טעות בהזנת נתונים והטופוגרפיה הובילו לפגיעה במוצב האו\"ם שהיה מאחוריו| צה״ל יבחן שינוי נהלים",
-    "url": "https://www.srugim.co.il/101019230-תחקיר-צהל-הפגז-חצה-את-הרכס-ונחת-במוצב",
-    "published": 1797530317.0,
-    "text": ""
-   },
-   {
-    "id": "95bece5a7f3ecdad",
-    "source": "מעריב",
-    "title": "לא רק טעות אנוש: הגורם שהוביל לאסון הכבד בדרום סוריה",
-    "summary": "טעות אונש הובילה למהירות לא מתוכננת של ירי הפגז, שהוביל לאסון של אנשי האו\"ם בדרום סוריה. כך מתחילים להבין בצה\"ל, מעט יותר מיממה לאחר התקרית הקשה",
-    "url": "https://www.maariv.co.il/news/military/article-1399869",
-    "published": 1797531860.0,
-    "text": ""
-   },
-   {
-    "id": "fe7c40b7dd9e6098",
-    "source": "כיפה",
-    "title": "טעות אנוש: פרטים חדשים על התקרית הקשה במוצב האו\"ם בסוריה",
-    "summary": "פגז צה\"לי שנורה בשוגג סטה ממסלולו ופגע במוצב האו\"ם בדרום סוריה, שבו נהרגו ארבעה חיילים נפאלים ונוספים נפצעו. על פי ממצאי התחקיר, הוזן בטעות נתון שגוי של מהירות הלוע",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239158-0/",
-    "published": 1797541080.0,
-    "text": ""
-   }
-  ],
-  "title": "תחקירי צה\"ל: פגז תועה פגע במוצב או\"ם בדרום סוריה, ארבעה חיילים נפאלים נהרגו",
-  "section": "ביטחון",
-  "latest": 1797541080.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f2",
-    "label": "סיבת הפגיעה"
-   },
-   {
-    "key": "f3",
-    "label": "נפגעים"
-   },
-   {
-    "key": "f4",
-    "label": "צעדים בעקבות התחקיר"
-   }
-  ],
-  "table": {
-   "131af93295e81006": {
-    "f2": {
-     "item_id": "131af93295e81006",
-     "field": "f2",
-     "value": "סטייה בגובה ומסלול בליסטי חריג",
-     "quote": "סטייה בגובה ומסלול בליסטי חריג הובילו לפגיעה במוצב האו\"ם"
-    }
-   },
-   "fefa2c8f7b1d96e4": {
-    "f2": {
-     "item_id": "fefa2c8f7b1d96e4",
-     "field": "f2",
-     "value": "טעות בהזנת נתונים והטופוגרפיה",
-     "quote": "טעות בהזנת נתונים והטופוגרפיה הובילו לפגיעה במוצב האו\"ם שהיה מאחוריו"
-    },
-    "f4": {
-     "item_id": "fefa2c8f7b1d96e4",
-     "field": "f4",
-     "value": "צה\"ל יבחן שינוי נהלים",
-     "quote": "צה״ל יבחן שינוי נהלים"
-    }
-   },
-   "95bece5a7f3ecdad": {},
-   "fe7c40b7dd9e6098": {
-    "f2": {
-     "item_id": "fe7c40b7dd9e6098",
-     "field": "f2",
-     "value": "הוזן בטעות נתון שגוי של מהירות הלוע",
-     "quote": "הוזן בטעות נתון שגוי של מהירות הלוע"
-    },
-    "f3": {
-     "item_id": "fe7c40b7dd9e6098",
-     "field": "f3",
-     "value": "ארבעה חיילים נפאלים נהרגו ונוספים נפצעו",
-     "quote": "נהרגו ארבעה חיילים נפאלים ונוספים נפצעו"
-    }
-   }
-  },
-  "gaps": {
    "f2": true,
    "f3": false,
    "f4": false
   },
   "outliers": {
-   "131af93295e81006": [
-    "f2"
-   ],
-   "fefa2c8f7b1d96e4": [
-    "f2"
-   ],
-   "95bece5a7f3ecdad": [],
-   "fe7c40b7dd9e6098": [
-    "f2"
-   ]
+   "9fa8a994b4082de2": [],
+   "fe98ea90654501d8": []
   },
   "in_headline": {
-   "131af93295e81006": [],
-   "fefa2c8f7b1d96e4": [],
-   "95bece5a7f3ecdad": [],
-   "fe7c40b7dd9e6098": []
+   "9fa8a994b4082de2": [],
+   "fe98ea90654501d8": [
+    "f1",
+    "f2",
+    "f3"
+   ]
   },
   "gap_count": 1,
-  "dropped": [
-   {
-    "item_id": "131af93295e81006",
-    "field": "f1",
-    "value": "מוצב או\"ם",
-    "quote": "פגע במוצב האו\"ם",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "131af93295e81006",
-    "field": "f4",
-    "value": "צה\"ל בוחן נסיבות וצעדי מניעה",
-    "quote": "בצה\"ל בוחנים את נסיבות התקלה ואת הצעדים למניעת הישנותה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fefa2c8f7b1d96e4",
-    "field": "f1",
-    "value": "מוצב או\"ם בחרמון",
-    "quote": "פגיעה במוצב האו\"ם שהיה מאחוריו",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "95bece5a7f3ecdad",
-    "field": "f1",
-    "value": "מוצב או\"ם בדרום סוריה",
-    "quote": "אסון של אנשי האו\"ם בדרום סוריה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "95bece5a7f3ecdad",
-    "field": "f2",
-    "value": "טעות אנוש שגרמה למהירות לא מתוכננת",
-    "quote": "טעות אונש הובילה למהירות לא מתוכננת של ירי הפגז",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "fe7c40b7dd9e6098",
-    "field": "f1",
-    "value": "מוצב או\"ם בדרום סוריה",
-    "quote": "פגע במוצב האו\"ם בדרום סוריה",
-    "reason": "value_not_supported"
-   }
-  ],
+  "dropped": [],
   "check_status": "off"
  },
- "7af332f32b": {
-  "id": "7af332f32b",
+ "fba6309bc8": {
+  "id": "fba6309bc8",
+  "items": [
+   {
+    "id": "acb64f6d07f138b0",
+    "source": "מעריב",
+    "title": "ברוב מוחץ של 415 - בית הנבחרים במסר חד לנשיא ארה\"ב",
+    "summary": "בית הנבחרים האמריקאי עקף את הווטו של הנשיא דונלד טראמפ והחוק \"חוק שקיפות מסמכי אפשטיין 2\" עבר להכרעת הסנאט. החוק החדש אושר החודש ברוב של 419 מול 4 בבית הנבחרים",
+    "url": "https://www.maariv.co.il/news/world/article-1399841",
+    "published": 1797526830.0,
+    "text": ""
+   },
+   {
+    "id": "34926bb0593dbaa9",
+    "source": "הארץ",
+    "title": "בית הנבחרים והסנאט ביטלו את הווטו של טראמפ על חשיפת מסמכי אפשטיין",
+    "summary": "בית הנבחרים והסנאט ביטלו את הווטו של טראמפ על חשיפת מסמכי אפשטיין הארץ",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFKV1o2N19pOU14NnMtM2hnb09nVkhGUTZhWXFuN3hfc0IweDdnZ3hoVndLQWNZRF9ad1pZaHR5N1VxSHBkUGpJeF9od3lUbzV6WDhwTVJ2SVd6Rk5tZWJhUklTbHc3OUViTWswamptX1c3Y29nTUNNZ1phWUEzMmZuT1k2ZG5vTzluSDY3eXFJeVdXb2toQU9adkQtTk1nRWFTTmlYYms1bHdNVkpwdU9n?oc=5",
+    "published": 1797527040.0,
+    "text": ""
+   },
+   {
+    "id": "7fa6c5e940dc02ae",
+    "source": "i24NEWS",
+    "title": "ברוב מוחץ: הסנאט עקף את הווטו של טראמפ על שחרור מסמכי אפשטיין",
+    "summary": "הנשיא בלם את המהלך - דקות לפני ההדליין - למרות תמיכה גורפת בשני בתי הקונגרס, והותקף משני צדי המתרס • בהמשך, בית הנבחרים והסנאט הפכו את ההחלטה ברוב מוחץ",
+    "url": "https://www.i24news.tv/he/news/international/usa-canada/trump-vetoes-epstein-files-bill",
+    "published": 1797536287.0,
+    "text": ""
+   },
+   {
+    "id": "e79f35778943ee98",
+    "source": "ערוץ 14",
+    "title": "מבוכה לטראמפ: הקונגרס ביטל את הווטו על חוק מסמכי אפשטיין",
+    "summary": "מבוכה לטראמפ: הקונגרס ביטל את הווטו על חוק מסמכי אפשטיין C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fT1BSbGZmRzRDZy1tZXF0SlFYREZiekVuV1FtTHl5QVktUHhmRFdjaGtSMUhqV2pfMnZ1NlNSaHVYX2FucWFpMWxLMk5rQQ?oc=5",
+    "published": 1797538890.0,
+    "text": ""
+   },
+   {
+    "id": "aa71ca5c3e047047",
+    "source": "ישראל היום",
+    "title": "לאחר המפלה של טראמפ בקונגרס: הקלף שעוד נותר לו בפרשת אפשטיין",
+    "summary": "הרפובליקנים חברו לדמוקרטים והתגברו על הווטו הנשיאותי שהוטל על החוק לחשיפת מסמכים נוספים בפרשה • כעת מתכנן משרד המשפטים להעביר את המאבק לבתי המשפט • מומחים מעריכים כי גם אם הממשל יפסיד, חשיפת המסמכים עלולה להתעכב לזמן בלתי מוגבל",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22092584",
+    "published": 1797552403.0,
+    "text": ""
+   }
+  ],
+  "title": "בית הנבחרים והסנאט עקפו את הווטו של טראמפ על חוק מסמכי אפשטיין",
+  "section": "עולם",
+  "latest": 1797552403.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תוצאת ההצבעה בבית הנבחרים"
+   },
+   {
+    "key": "f2",
+    "label": "פעולת הסנאט"
+   },
+   {
+    "key": "f3",
+    "label": "שם החוק ותוכנו"
+   },
+   {
+    "key": "f4",
+    "label": "צעדים משפטיים צפויים"
+   }
+  ],
+  "table": {
+   "acb64f6d07f138b0": {
+    "f1": {
+     "item_id": "acb64f6d07f138b0",
+     "field": "f1",
+     "value": "419 מול 4",
+     "quote": "החוק החדש אושר החודש ברוב של 419 מול 4 בבית הנבחרים",
+     "same": "419-4"
+    },
+    "f2": {
+     "item_id": "acb64f6d07f138b0",
+     "field": "f2",
+     "value": "עבר להכרעת הסנאט",
+     "quote": "בית הנבחרים האמריקאי עקף את הווטו של הנשיא דונלד טראמפ והחוק \"חוק שקיפות מסמכי אפשטיין 2\" עבר להכרעת הסנאט",
+     "same": "עבר לסנאט"
+    },
+    "f3": {
+     "item_id": "acb64f6d07f138b0",
+     "field": "f3",
+     "value": "חוק שקיפות מסמכי אפשטיין 2",
+     "quote": "בית הנבחרים האמריקאי עקף את הווטו של הנשיא דונלד טראמפ והחוק \"חוק שקיפות מסמכי אפשטיין 2\" עבר להכרעת הסנאט",
+     "same": "חוק שקיפות מסמכי אפשטיין"
+    }
+   },
+   "34926bb0593dbaa9": {
+    "f2": {
+     "item_id": "34926bb0593dbaa9",
+     "field": "f2",
+     "value": "בית הנבחרים והסנאט ביטלו את הווטו",
+     "quote": "בית הנבחרים והסנאט ביטלו את הווטו של טראמפ על חשיפת מסמכי אפשטיין",
+     "same": "ביטלו את הווטו"
+    },
+    "f3": {
+     "item_id": "34926bb0593dbaa9",
+     "field": "f3",
+     "value": "חשיפת מסמכי אפשטיין",
+     "quote": "בית הנבחרים והסנאט ביטלו את הווטו של טראמפ על חשיפת מסמכי אפשטיין",
+     "same": "חוק שקיפות מסמכי אפשטיין"
+    }
+   },
+   "7fa6c5e940dc02ae": {
+    "f2": {
+     "item_id": "7fa6c5e940dc02ae",
+     "field": "f2",
+     "value": "הפכו את ההחלטה ברוב מוחץ",
+     "quote": "בית הנבחרים והסנאט הפכו את ההחלטה ברוב מוחץ",
+     "same": "ביטלו את הווטו"
+    }
+   },
+   "e79f35778943ee98": {
+    "f2": {
+     "item_id": "e79f35778943ee98",
+     "field": "f2",
+     "value": "ביטל את הווטו",
+     "quote": "הקונגרס ביטל את הווטו על חוק מסמכי אפשטיין",
+     "same": "ביטלו את הווטו"
+    },
+    "f3": {
+     "item_id": "e79f35778943ee98",
+     "field": "f3",
+     "value": "חוק מסמכי אפשטיין",
+     "quote": "הקונגרס ביטל את הווטו על חוק מסמכי אפשטיין",
+     "same": "חוק שקיפות מסמכי אפשטיין"
+    }
+   },
+   "aa71ca5c3e047047": {
+    "f2": {
+     "item_id": "aa71ca5c3e047047",
+     "field": "f2",
+     "value": "התגברו על הווטו הנשיאותי",
+     "quote": "הרפובליקנים חברו לדמוקרטים והתגברו על הווטו הנשיאותי שהוטל על החוק לחשיפת מסמכים נוספים בפרשה",
+     "same": "ביטלו את הווטו"
+    },
+    "f3": {
+     "item_id": "aa71ca5c3e047047",
+     "field": "f3",
+     "value": "החוק לחשיפת מסמכים נוספים בפרשה",
+     "quote": "הרפובליקנים חברו לדמוקרטים והתגברו על הווטו הנשיאותי שהוטל על החוק לחשיפת מסמכים נוספים בפרשה",
+     "same": "חוק שקיפות מסמכי אפשטיין"
+    },
+    "f4": {
+     "item_id": "aa71ca5c3e047047",
+     "field": "f4",
+     "value": "מתכנן משרד המשפטים להעביר את המאבק לבתי המשפט",
+     "quote": "כעת מתכנן משרד המשפטים להעביר את המאבק לבתי המשפט • מומחים מעריכים כי גם אם הממשל יפסיד, חשיפת המסמכים עלולה להתעכב לזמן בלתי מוגבל",
+     "same": "מאבק משפטי צפוי"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": true,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "acb64f6d07f138b0": [
+    "f2"
+   ],
+   "34926bb0593dbaa9": [],
+   "7fa6c5e940dc02ae": [],
+   "e79f35778943ee98": [],
+   "aa71ca5c3e047047": []
+  },
+  "in_headline": {
+   "acb64f6d07f138b0": [],
+   "34926bb0593dbaa9": [
+    "f2",
+    "f3"
+   ],
+   "7fa6c5e940dc02ae": [],
+   "e79f35778943ee98": [
+    "f2",
+    "f3"
+   ],
+   "aa71ca5c3e047047": []
+  },
+  "gap_count": 1,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "13566124b1": {
+  "id": "13566124b1",
   "items": [
    {
     "id": "b15565ae21aac515",
@@ -1223,7 +353,7 @@
    }
   ],
   "title": "נוי בר עוזבת את ערוץ 14 ומצטרפת ל-i24NEWS להגשה לצד אייל ברקוביץ'",
-  "section": "חדשות בארץ",
+  "section": "חדשות",
   "latest": 1797540090.0,
   "provider": "openrouter",
   "fields": [
@@ -1237,11 +367,11 @@
    },
    {
     "key": "f3",
-    "label": "הגשה לצד אייל ברקוביץ'"
+    "label": "הגשת פריים טיים עם אייל ברקוביץ'"
    },
    {
     "key": "f4",
-    "label": "מועד עלייה לשידור"
+    "label": "מסר פרידה"
    }
   ],
   "table": {
@@ -1250,19 +380,22 @@
      "item_id": "b15565ae21aac515",
      "field": "f1",
      "value": "עזבה את ערוץ 14",
-     "quote": "אחרי שעזבה את ערוץ 14"
+     "quote": "אחרי שעזבה את ערוץ 14",
+     "same": "עזבה את ערוץ 14"
     },
     "f2": {
      "item_id": "b15565ae21aac515",
      "field": "f2",
-     "value": "תגיש תכנית חדשה ב-i24NEWS",
-     "quote": "תגיש תכנית חדשה בערוץ i24News"
+     "value": "תגיש תכנית חדשה בערוץ i24News",
+     "quote": "נוי בר תגיש תכנית חדשה בערוץ i24News",
+     "same": "מצטרפת ל-i24NEWS"
     },
     "f3": {
      "item_id": "b15565ae21aac515",
      "field": "f3",
      "value": "לצד אייל ברקוביץ'",
-     "quote": "לצד אייל ברקוביץ'"
+     "quote": "לצד אייל ברקוביץ'",
+     "same": "הגשה עם אייל ברקוביץ'"
     }
    },
    "31a87820e79f9f77": {
@@ -1270,58 +403,80 @@
      "item_id": "31a87820e79f9f77",
      "field": "f1",
      "value": "הייתה בעבר בצוות המגישים של ערוץ 14",
-     "quote": "הייתה בעבר בצוות המגישים של ערוץ 14"
+     "quote": "בר הייתה בעבר בצוות המגישים של ערוץ 14",
+     "same": "עזבה את ערוץ 14"
+    },
+    "f2": {
+     "item_id": "31a87820e79f9f77",
+     "field": "f2",
+     "value": "מצטרפת ל-i24NEWS",
+     "quote": "נוי בר מצטרפת ל-i24NEWS",
+     "same": "מצטרפת ל-i24NEWS"
+    },
+    "f3": {
+     "item_id": "31a87820e79f9f77",
+     "field": "f3",
+     "value": "תגיש לצד איל ברקוביץ'",
+     "quote": "ותגיש לצד איל ברקוביץ'",
+     "same": "הגשה עם אייל ברקוביץ'"
     }
    },
    "b89924dbfdd84a95": {
     "f1": {
      "item_id": "b89924dbfdd84a95",
      "field": "f1",
-     "value": "הודיעה על סיום דרכה בערוץ 14",
-     "quote": "הודיעה על סיום דרכה בערוץ 14"
+     "value": "סיום דרכה בערוץ 14",
+     "quote": "נוי בר הודיעה על סיום דרכה בערוץ 14",
+     "same": "עזבה את ערוץ 14"
     },
     "f2": {
      "item_id": "b89924dbfdd84a95",
      "field": "f2",
      "value": "הצטרפותה ל-i24NEWS",
-     "quote": "על הצטרפותה ל-i24NEWS"
+     "quote": "על הצטרפותה ל-i24NEWS",
+     "same": "מצטרפת ל-i24NEWS"
     },
     "f3": {
      "item_id": "b89924dbfdd84a95",
      "field": "f3",
      "value": "תוביל את רצועת הפריים טיים לצד אייל ברקוביץ'",
-     "quote": "תוביל את רצועת הפריים טיים לצד אייל ברקוביץ'"
+     "quote": "שם תוביל את רצועת הפריים טיים לצד אייל ברקוביץ'",
+     "same": "הגשה עם אייל ברקוביץ'"
+    },
+    "f4": {
+     "item_id": "b89924dbfdd84a95",
+     "field": "f4",
+     "value": "לנצח אהיה אסירת תודה",
+     "quote": "\"לנצח אהיה אסירת תודה\"",
+     "same": "מסר פרידה"
     }
    },
    "2ee4d2ab41dd8750": {
     "f1": {
      "item_id": "2ee4d2ab41dd8750",
      "field": "f1",
-     "value": "פאנליסטית \"הפטריוטים\" נפרדת",
-     "quote": "פאנליסטית \"הפטריוטים\" נפרדת"
+     "value": "נפרדת",
+     "quote": "פאנליסטית \"הפטריוטים\" נפרדת",
+     "same": "עזבה את ערוץ 14"
     },
     "f2": {
      "item_id": "2ee4d2ab41dd8750",
      "field": "f2",
      "value": "תצטרף ל-i24NEWS ותגיש לצד אייל ברקוביץ'",
-     "quote": "תצטרף ל-i24NEWS ותגיש לצד אייל ברקוביץ'"
-    },
-    "f3": {
-     "item_id": "2ee4d2ab41dd8750",
-     "field": "f3",
-     "value": "תגיש לצד אייל ברקוביץ'",
-     "quote": "תגיש לצד אייל ברקוביץ'"
+     "quote": "תצטרף ל-i24NEWS ותגיש לצד אייל ברקוביץ'",
+     "same": "מצטרפת ל-i24NEWS"
     },
     "f4": {
      "item_id": "2ee4d2ab41dd8750",
      "field": "f4",
-     "value": "כמה שעות אחרי שנחשף",
-     "quote": "כמה שעות אחרי שנחשף כי תצטרף ל-i24NEWS"
+     "value": "מסר פרידה",
+     "quote": "פרסמה מסר פרידה לצופי ערוץ 14 • היא לא חסכה במילים חמות כלפי הצופים",
+     "same": "מסר פרידה"
     }
    }
   },
   "gaps": {
-   "f1": true,
+   "f1": false,
    "f2": false,
    "f3": false,
    "f4": false
@@ -1330,28 +485,715 @@
    "b15565ae21aac515": [],
    "31a87820e79f9f77": [],
    "b89924dbfdd84a95": [],
-   "2ee4d2ab41dd8750": [
-    "f1"
-   ]
+   "2ee4d2ab41dd8750": []
   },
   "in_headline": {
    "b15565ae21aac515": [],
-   "31a87820e79f9f77": [],
-   "b89924dbfdd84a95": [],
+   "31a87820e79f9f77": [
+    "f2",
+    "f3"
+   ],
+   "b89924dbfdd84a95": [
+    "f4"
+   ],
    "2ee4d2ab41dd8750": [
     "f1"
    ]
   },
-  "gap_count": 1,
-  "dropped": [
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "8be4635ec9": {
+  "id": "8be4635ec9",
+  "items": [
    {
-    "item_id": "b15565ae21aac515",
-    "field": "f4",
-    "value": "תעלה בקרוב כחלק מלוח שידורים חדש",
-    "quote": "שתעלה בקרוב כחלק מלוח השידורים החדש",
-    "reason": "value_not_supported"
+    "id": "fa8028ac81ffe550",
+    "source": "וואלה",
+    "title": "דרינק חשוד והתרעה ל-CIA: ה\"מרגלת\" הישראלית ועוזר טראמפ",
+    "summary": "ב״ניו יורק פוסט״ דווח כי גורם בשגרירות ארה״ב התריע לאחר שראה את השניים יחד בביקור שעסק בעזה. בממשל אישרו פנייה של אישה המוכרת כפועלת עבור מודיעין זר. העוזר הכחיש",
+    "url": "https://www.walla.co.il/news/world/383966588",
+    "published": 1797539520.0,
+    "text": ""
+   },
+   {
+    "id": "d0682e2b8d52d4c0",
+    "source": "ישראל היום",
+    "title": "דיווח: \"ישראלית החשודה כמרגלת ניסתה לפתות עוזר בממשל טראמפ\"",
+    "summary": "דיווח: \"ישראלית החשודה כמרגלת ניסתה לפתות עוזר בממשל טראמפ\" היום",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNF9KZlhQdVBFVVRwXy1yOTB2Wk1DbC1nSVBQT2VYVmh4dXppSDJiaFgxWXRkZmlGZDd3eHFEMC0tWmEzaUFXemdIY0RaNFc0Zmp6MTdTMXNmaFV6NV9JMUkzcWtkTU5Wc2VtbFFXS0F0VlRX?oc=5",
+    "published": 1797540357.0,
+    "text": ""
+   },
+   {
+    "id": "f10cbb54f64acba4",
+    "source": "i24NEWS",
+    "title": "היפיפיה הישראלית המסתורית שגרמה לבהלה בסוכנויות המודיעין בארצות הברית",
+    "summary": "על פי הניו יורק פוסט, עוזר בבית הלבן נצפה בשנה שעברה שותה עם אישה המוכרת כנכס מודיעיני במהלך ביקור רשמי בישראל • גורמים בממשל אמרו כי העוזר לא מסר סודות מדינה ולא פגע ביחסי שתי המדינות",
+    "url": "https://www.i24news.tv/he/news/international/usa-canada/mysterious-israeli-beauty-alarms-us-intelligence",
+    "published": 1797541448.0,
+    "text": ""
    }
   ],
+  "title": "דיווח: ישראלית החשודה כמרגלת ניסתה לפתות עוזר בממשל טראמפ",
+  "section": "עולם",
+  "latest": 1797541448.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות האישה החשודה"
+   },
+   {
+    "key": "f2",
+    "label": "זהות היעד"
+   },
+   {
+    "key": "f3",
+    "label": "נסיבות המפגש"
+   },
+   {
+    "key": "f4",
+    "label": "תוצאות האירוע"
+   }
+  ],
+  "table": {
+   "fa8028ac81ffe550": {
+    "f1": {
+     "item_id": "fa8028ac81ffe550",
+     "field": "f1",
+     "value": "אישה המוכרת כפועלת עבור מודיעין זר",
+     "quote": "בממשל אישרו פנייה של אישה המוכרת כפועלת עבור מודיעין זר",
+     "same": "ישראלית החשודה כמרגלת"
+    },
+    "f2": {
+     "item_id": "fa8028ac81ffe550",
+     "field": "f2",
+     "value": "עוזר טראמפ",
+     "quote": "ה\"מרגלת\" הישראלית ועוזר טראמפ",
+     "same": "עוזר בממשל טראמפ"
+    },
+    "f3": {
+     "item_id": "fa8028ac81ffe550",
+     "field": "f3",
+     "value": "ראה את השניים יחד בביקור שעסק בעזה",
+     "quote": "גורם בשגרירות ארה״ב התריע לאחר שראה את השניים יחד בביקור שעסק בעזה",
+     "same": "מפגש במהלך ביקור רשמי בישראל"
+    },
+    "f4": {
+     "item_id": "fa8028ac81ffe550",
+     "field": "f4",
+     "value": "העוזר הכחיש",
+     "quote": "העוזר הכחיש",
+     "same": "הכחשה"
+    }
+   },
+   "d0682e2b8d52d4c0": {
+    "f1": {
+     "item_id": "d0682e2b8d52d4c0",
+     "field": "f1",
+     "value": "ישראלית החשודה כמרגלת",
+     "quote": "דיווח: \"ישראלית החשודה כמרגלת ניסתה לפתות עוזר בממשל טראמפ\"",
+     "same": "ישראלית החשודה כמרגלת"
+    },
+    "f2": {
+     "item_id": "d0682e2b8d52d4c0",
+     "field": "f2",
+     "value": "עוזר בממשל טראמפ",
+     "quote": "דיווח: \"ישראלית החשודה כמרגלת ניסתה לפתות עוזר בממשל טראמפ\"",
+     "same": "עוזר בממשל טראמפ"
+    }
+   },
+   "f10cbb54f64acba4": {
+    "f1": {
+     "item_id": "f10cbb54f64acba4",
+     "field": "f1",
+     "value": "אישה המוכרת כנכס מודיעיני",
+     "quote": "אישה המוכרת כנכס מודיעיני",
+     "same": "ישראלית החשודה כמרגלת"
+    },
+    "f2": {
+     "item_id": "f10cbb54f64acba4",
+     "field": "f2",
+     "value": "עוזר בבית הלבן",
+     "quote": "עוזר בבית הלבן",
+     "same": "עוזר בממשל טראמפ"
+    },
+    "f3": {
+     "item_id": "f10cbb54f64acba4",
+     "field": "f3",
+     "value": "שותה עם אישה המוכרת כנכס מודיעיני במהלך ביקור רשמי בישראל",
+     "quote": "עוזר בבית הלבן נצפה בשנה שעברה שותה עם אישה המוכרת כנכס מודיעיני במהלך ביקור רשמי בישראל",
+     "same": "מפגש במהלך ביקור רשמי בישראל"
+    },
+    "f4": {
+     "item_id": "f10cbb54f64acba4",
+     "field": "f4",
+     "value": "העוזר לא מסר סודות מדינה ולא פגע ביחסי שתי המדינות",
+     "quote": "גורמים בממשל אמרו כי העוזר לא מסר סודות מדינה ולא פגע ביחסי שתי המדינות",
+     "same": "אין נזק ביטחוני"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "fa8028ac81ffe550": [],
+   "d0682e2b8d52d4c0": [],
+   "f10cbb54f64acba4": []
+  },
+  "in_headline": {
+   "fa8028ac81ffe550": [
+    "f2"
+   ],
+   "d0682e2b8d52d4c0": [
+    "f1",
+    "f2"
+   ],
+   "f10cbb54f64acba4": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "1bc1137f0c": {
+  "id": "1bc1137f0c",
+  "items": [
+   {
+    "id": "40d8051aa1278376",
+    "source": "וואלה",
+    "title": "תשלמו יותר לביטוח הלאומי - גם בשנה הבאה. זו הסיבה",
+    "summary": "שרת האוצר פרסמה להערות הציבור צו להארכת הוראת השעה עד סוף 2027, שצפוי להניב לקופת המדינה כשישה מיליארד שקלים. המהלך נועד לסייע בעמידה ביעדי הגירעון ובמימון הוצאות הביטחון והשיקום.",
+    "url": "https://finance.walla.co.il/item/3879862",
+    "published": 1797527760.0,
+    "text": ""
+   },
+   {
+    "id": "940650d51a4145bf",
+    "source": "i24NEWS",
+    "title": "לקראת תקציב 2027: ההחלטה של שרת האוצר לגבי דמי הביטוח הלאומי",
+    "summary": "משרד האוצר פרסם להערות הציבור צו להארכת הוראת שעה המותירה את דמי הביטוח הלאומי במדרגת השכר המופחתת על כנה לעוד שנה לפחות • המהלך יכניס לקופת המדינה 6 מיליארד שקלים",
+    "url": "https://www.i24news.tv/he/news/economic/finance-minister-national-insurance-2027-budget",
+    "published": 1797529191.0,
+    "text": ""
+   },
+   {
+    "id": "1d71bbf88de64731",
+    "source": "דבר",
+    "title": "משרד האוצר הוציא צו להארכת ההעלאה הזמנית של דמי הביטוח הלאומי",
+    "summary": "משרד האוצר הוציא צו להארכת ההעלאה הזמנית של דמי הביטוח הלאומי אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UT2J6X2dTYm9rVGlNX24tSy1SX2phNzZhLXJ3NENUM1RxQkVtdkl5ZUhjRVBIangwVlNRd2lUN3NuaXBuYUtr?oc=5",
+    "published": 1797529560.0,
+    "text": ""
+   },
+   {
+    "id": "2ff700e5bb3014e1",
+    "source": "גלובס",
+    "title": "האוצר מבקש להשאיר את דמי הביטוח הלאומי גבוהים גם ב-2027",
+    "summary": "האוצר מבקש להשאיר את דמי הביטוח הלאומי ברמתם המוגדלת גם ב-2027, במקום להחזירם לתעריף הקודם • המהלך צפוי להכניס לקופת המדינה כ-6 מיליארד שקל",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001568095",
+    "published": 1797533100.0,
+    "text": ""
+   }
+  ],
+  "title": "משרד האוצר מבקש להאריך את העלאת דמי הביטוח הלאומי עד 2027",
+  "section": "כלכלה",
+  "latest": 1797533100.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "פעולת משרד האוצר"
+   },
+   {
+    "key": "f2",
+    "label": "מועד סיום ההארכה"
+   },
+   {
+    "key": "f3",
+    "label": "הכנסה צפויה"
+   },
+   {
+    "key": "f4",
+    "label": "סיבת המהלך"
+   }
+  ],
+  "table": {
+   "40d8051aa1278376": {
+    "f1": {
+     "item_id": "40d8051aa1278376",
+     "field": "f1",
+     "value": "פרסמה להערות הציבור צו להארכת הוראת השעה",
+     "quote": "שרת האוצר פרסמה להערות הציבור צו להארכת הוראת השעה",
+     "same": "פרסום צו להארכה"
+    },
+    "f2": {
+     "item_id": "40d8051aa1278376",
+     "field": "f2",
+     "value": "עד סוף 2027",
+     "quote": "עד סוף 2027",
+     "same": "עד סוף 2027"
+    },
+    "f3": {
+     "item_id": "40d8051aa1278376",
+     "field": "f3",
+     "value": "כשישה מיליארד שקלים",
+     "quote": "צפוי להניב לקופת המדינה כשישה מיליארד שקלים",
+     "same": "6 מיליארד שקל"
+    },
+    "f4": {
+     "item_id": "40d8051aa1278376",
+     "field": "f4",
+     "value": "לסייע בעמידה ביעדי הגירעון ובמימון הוצאות הביטחון והשיקום",
+     "quote": "המהלך נועד לסייע בעמידה ביעדי הגירעון ובמימון הוצאות הביטחון והשיקום",
+     "same": "יעדי גירעון ומימון ביטחון"
+    }
+   },
+   "940650d51a4145bf": {
+    "f1": {
+     "item_id": "940650d51a4145bf",
+     "field": "f1",
+     "value": "פרסם להערות הציבור צו להארכת הוראת שעה",
+     "quote": "משרד האוצר פרסם להערות הציבור צו להארכת הוראת שעה",
+     "same": "פרסום צו להארכה"
+    },
+    "f2": {
+     "item_id": "940650d51a4145bf",
+     "field": "f2",
+     "value": "לעוד שנה לפחות",
+     "quote": "המותירה את דמי הביטוח הלאומי במדרגת השכר המופחתת על כנה לעוד שנה לפחות",
+     "same": "עד סוף 2027"
+    },
+    "f3": {
+     "item_id": "940650d51a4145bf",
+     "field": "f3",
+     "value": "6 מיליארד שקלים",
+     "quote": "המהלך יכניס לקופת המדינה 6 מיליארד שקלים",
+     "same": "6 מיליארד שקל"
+    }
+   },
+   "1d71bbf88de64731": {
+    "f1": {
+     "item_id": "1d71bbf88de64731",
+     "field": "f1",
+     "value": "הוציא צו להארכת ההעלאה הזמנית",
+     "quote": "משרד האוצר הוציא צו להארכת ההעלאה הזמנית של דמי הביטוח הלאומי",
+     "same": "פרסום צו להארכה"
+    }
+   },
+   "2ff700e5bb3014e1": {
+    "f1": {
+     "item_id": "2ff700e5bb3014e1",
+     "field": "f1",
+     "value": "מבקש להשאיר את דמי הביטוח הלאומי ברמתם המוגדלת גם ב-2027",
+     "quote": "האוצר מבקש להשאיר את דמי הביטוח הלאומי ברמתם המוגדלת גם ב-2027",
+     "same": "פרסום צו להארכה"
+    },
+    "f2": {
+     "item_id": "2ff700e5bb3014e1",
+     "field": "f2",
+     "value": "גם ב-2027",
+     "quote": "גם ב-2027",
+     "same": "עד סוף 2027"
+    },
+    "f3": {
+     "item_id": "2ff700e5bb3014e1",
+     "field": "f3",
+     "value": "כ-6 מיליארד שקל",
+     "quote": "המהלך צפוי להכניס לקופת המדינה כ-6 מיליארד שקל",
+     "same": "6 מיליארד שקל"
+    },
+    "f4": {
+     "item_id": "2ff700e5bb3014e1",
+     "field": "f4",
+     "value": "במקום להחזירם לתעריף הקודם",
+     "quote": "במקום להחזירם לתעריף הקודם",
+     "same": "מניעת הורדת תעריף"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": true
+  },
+  "outliers": {
+   "40d8051aa1278376": [],
+   "940650d51a4145bf": [],
+   "1d71bbf88de64731": [],
+   "2ff700e5bb3014e1": []
+  },
+  "in_headline": {
+   "40d8051aa1278376": [],
+   "940650d51a4145bf": [],
+   "1d71bbf88de64731": [
+    "f1"
+   ],
+   "2ff700e5bb3014e1": [
+    "f2"
+   ]
+  },
+  "gap_count": 1,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "c8ba8b8c43": {
+  "id": "c8ba8b8c43",
+  "items": [
+   {
+    "id": "fe1afbcd8a9cc395",
+    "source": "מעריב",
+    "title": "לעיני המצלמה: הפעוט נפל מהקומה השנייה - האב תפס אותו באוויר",
+    "summary": "שיחה שגרתית עם עוברי אורח בנפאל הפכה בתוך שניות לרגע דרמטי של הצלת חיים. מצלמת אבטחה סמוכה תיעדה את תגובתו המהירה של האב, שזכה לשבחים רבים ברשת. הפעוט יצא ללא פגע",
+    "url": "https://www.maariv.co.il/news/viral/article-1399785",
+    "published": 1797516309.0,
+    "text": ""
+   },
+   {
+    "id": "ac56cd98f4dde1d8",
+    "source": "וואלה",
+    "title": "הפעוט נפל מהקומה השנייה, אבא שלו תפס אותו באוויר | צפו",
+    "summary": "מצלמת אבטחה בנפאל תיעדה את השניות שבהן אב זינק מהרחוב ותפס את בנו בן 13 החודשים רגע לפני שפגע בקרקע. ברשת כבר קוראים לו \"אבא של השנה\"",
+    "url": "https://www.walla.co.il/news/donotmiss/383966503",
+    "published": 1797532980.0,
+    "text": ""
+   }
+  ],
+  "title": "פעוט נפל מקומה שנייה בנפאל ואביו תפס אותו באוויר",
+  "section": "עולם",
+  "latest": 1797532980.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מיקום האירוע"
+   },
+   {
+    "key": "f2",
+    "label": "האב תפס את הפעוט"
+   },
+   {
+    "key": "f3",
+    "label": "הפעוט לא נפגע"
+   },
+   {
+    "key": "f4",
+    "label": "תיעוד במצלמת אבטחה"
+   }
+  ],
+  "table": {
+   "fe1afbcd8a9cc395": {
+    "f1": {
+     "item_id": "fe1afbcd8a9cc395",
+     "field": "f1",
+     "value": "בנפאל",
+     "quote": "שיחה שגרתית עם עוברי אורח בנפאל הפכה בתוך שניות לרגע דרמטי של הצלת חיים.",
+     "same": "נפאל"
+    },
+    "f2": {
+     "item_id": "fe1afbcd8a9cc395",
+     "field": "f2",
+     "value": "האב תפס אותו באוויר",
+     "quote": "האב תפס אותו באוויר",
+     "same": "אב תפס באוויר"
+    },
+    "f3": {
+     "item_id": "fe1afbcd8a9cc395",
+     "field": "f3",
+     "value": "יצא ללא פגע",
+     "quote": "הפעוט יצא ללא פגע",
+     "same": "ללא פגע"
+    },
+    "f4": {
+     "item_id": "fe1afbcd8a9cc395",
+     "field": "f4",
+     "value": "מצלמת אבטחה סמוכה תיעדה",
+     "quote": "מצלמת אבטחה סמוכה תיעדה את תגובתו המהירה של האב, שזכה לשבחים רבים ברשת.",
+     "same": "מצלמת אבטחה"
+    }
+   },
+   "ac56cd98f4dde1d8": {
+    "f1": {
+     "item_id": "ac56cd98f4dde1d8",
+     "field": "f1",
+     "value": "בנפאל",
+     "quote": "מצלמת אבטחה בנפאל תיעדה את השניות שבהן אב זינק מהרחוב ותפס את בנו בן 13 החודשים רגע לפני שפגע בקרקע.",
+     "same": "נפאל"
+    },
+    "f2": {
+     "item_id": "ac56cd98f4dde1d8",
+     "field": "f2",
+     "value": "אב זינק מהרחוב ותפס את בנו",
+     "quote": "אב זינק מהרחוב ותפס את בנו",
+     "same": "אב תפס באוויר"
+    },
+    "f3": {
+     "item_id": "ac56cd98f4dde1d8",
+     "field": "f3",
+     "value": "רגע לפני שפגע בקרקע",
+     "quote": "רגע לפני שפגע בקרקע",
+     "same": "ללא פגע"
+    },
+    "f4": {
+     "item_id": "ac56cd98f4dde1d8",
+     "field": "f4",
+     "value": "מצלמת אבטחה בנפאל תיעדה",
+     "quote": "מצלמת אבטחה בנפאל תיעדה",
+     "same": "מצלמת אבטחה"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "fe1afbcd8a9cc395": [],
+   "ac56cd98f4dde1d8": []
+  },
+  "in_headline": {
+   "fe1afbcd8a9cc395": [
+    "f2"
+   ],
+   "ac56cd98f4dde1d8": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "92ed820c8b": {
+  "id": "92ed820c8b",
+  "items": [
+   {
+    "id": "d6ff29816c3b5375",
+    "source": "i24NEWS",
+    "title": "לאחר שהוסגר לישראל: כתב אישום הוגש נגד ראש ארגון הפשע ערן חייא",
+    "summary": "חייא מואשם בשני ניסיונות לרצוח את אלי מוסלי באמצעות מטען חבלה מתחת לרכבו • בבקשת המעצר כתבה הפרקליטות כי הוא \"עומד בראש חבורה רצחנית מאורגנת, שפעילותה הפלילית חסרת גבולות\"",
+    "url": "https://www.i24news.tv/he/news/news/criminal/eran-haya-indictment-eli-musli",
+    "published": 1797499531.0,
+    "text": ""
+   },
+   {
+    "id": "62954928ef415d59",
+    "source": "הארץ",
+    "title": "ראש ארגון הפשע ערן חייא מואשם בניסיון רצח של אלי מוסלי",
+    "summary": "ראש ארגון הפשע ערן חייא מואשם בניסיון רצח של אלי מוסלי הארץ",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY2xzZHBaLXZwakM0M1ZDRWU5WVp4U3ZybURacXNzbWI5d1lweGNxa3dxa1ctRFpkYWNuSzAycGV5SkoyeDBKUWlDYWpQVmpLaGJ6Z1phZmkwRFVQdmZhSE5RSVRBellDeTFHUkU0Ni0zcXhMcER0MXJubVVrR05SQUR4djd2YmZIdzRlbjhEMi05aUpRbnY0dg?oc=5",
+    "published": 1797508500.0,
+    "text": ""
+   }
+  ],
+  "title": "כתב אישום נגד ערן חייא בגין ניסיון רצח של אלי מוסלי",
+  "section": "חדשות בארץ",
+  "latest": 1797508500.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "הנאשם"
+   },
+   {
+    "key": "f2",
+    "label": "האישום"
+   },
+   {
+    "key": "f3",
+    "label": "שיטת הניסיון"
+   },
+   {
+    "key": "f4",
+    "label": "תיאור הפרקליטות"
+   }
+  ],
+  "table": {
+   "d6ff29816c3b5375": {
+    "f1": {
+     "item_id": "d6ff29816c3b5375",
+     "field": "f1",
+     "value": "ערן חייא",
+     "quote": "ערן חייא",
+     "same": "ערן חייא"
+    },
+    "f2": {
+     "item_id": "d6ff29816c3b5375",
+     "field": "f2",
+     "value": "מואשם בשני ניסיונות לרצוח את אלי מוסלי",
+     "quote": "חייא מואשם בשני ניסיונות לרצוח את אלי מוסלי",
+     "same": "ניסיון רצח של אלי מוסלי"
+    },
+    "f3": {
+     "item_id": "d6ff29816c3b5375",
+     "field": "f3",
+     "value": "באמצעות מטען חבלה מתחת לרכבו",
+     "quote": "באמצעות מטען חבלה מתחת לרכבו",
+     "same": "מטען חבלה מתחת לרכב"
+    },
+    "f4": {
+     "item_id": "d6ff29816c3b5375",
+     "field": "f4",
+     "value": "עומד בראש חבורה רצחנית מאורגנת, שפעילותה הפלילית חסרת גבולות",
+     "quote": "עומד בראש חבורה רצחנית מאורגנת, שפעילותה הפלילית חסרת גבולות",
+     "same": "עומד בראש חבורה רצחנית"
+    }
+   },
+   "62954928ef415d59": {
+    "f1": {
+     "item_id": "62954928ef415d59",
+     "field": "f1",
+     "value": "ערן חייא",
+     "quote": "ערן חייא",
+     "same": "ערן חייא"
+    },
+    "f2": {
+     "item_id": "62954928ef415d59",
+     "field": "f2",
+     "value": "מואשם בניסיון רצח של אלי מוסלי",
+     "quote": "מואשם בניסיון רצח של אלי מוסלי",
+     "same": "ניסיון רצח של אלי מוסלי"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "d6ff29816c3b5375": [],
+   "62954928ef415d59": []
+  },
+  "in_headline": {
+   "d6ff29816c3b5375": [
+    "f1"
+   ],
+   "62954928ef415d59": [
+    "f1",
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "efc52ca3cf": {
+  "id": "efc52ca3cf",
+  "items": [
+   {
+    "id": "42411254d23304a2",
+    "source": "הארץ",
+    "title": "\"ריי גאן\" הוא סרט שיאפשר למבוגרים להתרגש כמו ילדים",
+    "summary": "\"ריי גאן\" הוא סרט שיאפשר למבוגרים להתרגש כמו ילדים הארץ",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdHRBOUs1OEthUTVyeFRDSEtwd1B2ZkxOUm5ybUtYYXdIMGVpcEJ3X09CYUs3amM5a2NfbWMwai1rUzdGOWFyMENDZm94T3paMGdhaWJoQ2NtSk9KbExkWEpwaWpXY0RuQWFNbGhHR0E5SzFZOXA4ZWpJTndHMHN3M3lfcWpsRjdhZEdlRHhTUGVxa2J1bDFBOXlEYWVKUXYtS0hBRFJCbU9XeldOLTM2by1nMVVJVTI5WjBEY1ZhQThxMEtxb2RIQw?oc=5",
+    "published": 1797507180.0,
+    "text": ""
+   },
+   {
+    "id": "20dcc6e0f3fb63d0",
+    "source": "ישראל היום",
+    "title": "במאי \"משפחת סופר-על\" ו\"רטטוי\" חוזר בסרט חדש בנטפליקס",
+    "summary": "\"ריי גאן\", סרטו החדש של בראד בירד, מגיע לנטפליקס עם סאם רוקוול, סקרלט ג'והנסון וטום ווייטס בסיפור בלשי עתידני על שוטר לשעבר שמסתבך ברצח • סת' מקפרלן מחזיר את הדובי הגס \"טד\" בקומדיית אנימציה חדשה עם מארק וולברג ואמנדה סייפריד • יוצר \"אחוות השלג\" חוזר אל ניצולי אסון המטוס בהרי האנדים, ועוד תכנים שעולים היום (שישי) בטלוויזיה בישראל",
+    "url": "https://www.israelhayom.co.il/culture/tv/article/22088326",
+    "published": 1797555600.0,
+    "text": ""
+   }
+  ],
+  "title": "הסרט \"ריי גאן\" של בראד בירד מגיע לנטפליקס",
+  "section": "אחר",
+  "latest": 1797555600.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "שם הסרט"
+   },
+   {
+    "key": "f2",
+    "label": "במאי"
+   },
+   {
+    "key": "f3",
+    "label": "פלטפורמה"
+   },
+   {
+    "key": "f4",
+    "label": "תיאור הסרט"
+   }
+  ],
+  "table": {
+   "42411254d23304a2": {
+    "f1": {
+     "item_id": "42411254d23304a2",
+     "field": "f1",
+     "value": "\"ריי גאן\"",
+     "quote": "\"ריי גאן\"",
+     "same": "ריי גאן"
+    },
+    "f4": {
+     "item_id": "42411254d23304a2",
+     "field": "f4",
+     "value": "סרט שיאפשר למבוגרים להתרגש כמו ילדים",
+     "quote": "סרט שיאפשר למבוגרים להתרגש כמו ילדים",
+     "same": "מאפשר למבוגרים להתרגש כמו ילדים"
+    }
+   },
+   "20dcc6e0f3fb63d0": {
+    "f1": {
+     "item_id": "20dcc6e0f3fb63d0",
+     "field": "f1",
+     "value": "\"ריי גאן\"",
+     "quote": "\"ריי גאן\"",
+     "same": "ריי גאן"
+    },
+    "f2": {
+     "item_id": "20dcc6e0f3fb63d0",
+     "field": "f2",
+     "value": "בראד בירד",
+     "quote": "בראד בירד",
+     "same": "בראד בירד"
+    },
+    "f3": {
+     "item_id": "20dcc6e0f3fb63d0",
+     "field": "f3",
+     "value": "מגיע לנטפליקס",
+     "quote": "מגיע לנטפליקס",
+     "same": "נטפליקס"
+    },
+    "f4": {
+     "item_id": "20dcc6e0f3fb63d0",
+     "field": "f4",
+     "value": "סיפור בלשי עתידני על שוטר לשעבר שמסתבך ברצח",
+     "quote": "סיפור בלשי עתידני על שוטר לשעבר שמסתבך ברצח",
+     "same": "סיפור בלשי עתידני על שוטר לשעבר שמסתבך ברצח"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": true
+  },
+  "outliers": {
+   "42411254d23304a2": [],
+   "20dcc6e0f3fb63d0": []
+  },
+  "in_headline": {
+   "42411254d23304a2": [
+    "f1",
+    "f4"
+   ],
+   "20dcc6e0f3fb63d0": []
+  },
+  "gap_count": 1,
+  "dropped": [],
   "check_status": "off"
  }
 }
