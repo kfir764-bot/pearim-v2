@@ -68,7 +68,10 @@ jobs:
             echo "אין שינוי בנתונים"
           else
             git commit -m "עדכון נתונים"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 5
+            done
           fi
       - uses: actions/upload-pages-artifact@v3
         with:
