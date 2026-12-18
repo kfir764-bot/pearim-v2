@@ -21,7 +21,9 @@ STOP = set("""של את על עם זה זו גם לא כי אם או אך הוא
 אמר אמרה אומר לפי בעקבות לאחר במהלך כאשר אולם למרות אצל מן זו זהו זאת""".split())
 
 MIN_SHARED = 3        # לפחות 3 מילים משותפות
-MIN_OVERLAP = 0.3     # ולפחות 30% מהמילים של הכתבה הקצרה
+MIN_OVERLAP = 0.22    # ולפחות 22% מהמילים של הכתבה הקצרה
+TITLE_SHARED = 2      # או 2 מילים משותפות בכותרות עצמן
+TITLE_OVERLAP = 0.25  # שהן לפחות רבע מהכותרת הקצרה
 MAX_HOURS = 18        # כתבות בהפרש של עד 18 שעות
 COMMON_RATIO = 0.6    # מילה שמופיעה ביותר מ-60% מהכתבות לא מעידה על דמיון
 
@@ -50,7 +52,8 @@ def fingerprint(item):
 
 def group(items, min_sources=2):
     """מקבץ כתבות לסיפורים. מחזיר רשימת סיפורים ממוינת מהעדכני לישן."""
-    toks = [tokens(it["title"] + " " + it.get("summary", "")[:250]) for it in items]
+    toks = [tokens(it["title"] + " " + it.get("summary", "")[:600]) for it in items]
+    title_toks = [tokens(it["title"]) for it in items]
     if len(items) >= 8:
         df = Counter()
         for t in toks:
@@ -76,7 +79,11 @@ def group(items, min_sources=2):
                 continue
             shared = len(toks[i] & toks[j])
             small = min(len(toks[i]), len(toks[j])) or 1
-            if shared >= MIN_SHARED and shared / small >= MIN_OVERLAP:
+            t_shared = len(title_toks[i] & title_toks[j])
+            t_small = min(len(title_toks[i]), len(title_toks[j])) or 1
+            if (shared >= MIN_SHARED and shared / small >= MIN_OVERLAP) or \
+               (t_shared >= TITLE_SHARED and t_shared / t_small >= TITLE_OVERLAP
+                    and shared >= MIN_SHARED):
                 parent[find(i)] = find(j)
 
     groups = {}
@@ -91,7 +98,8 @@ def group(items, min_sources=2):
         if len(per_source) < min_sources:
             continue
         members = sorted(per_source.values(), key=lambda x: x["published"])
-        sid_src = "|".join(sorted(f"{i['id']}:{fingerprint(i)}" for i in members))
+        # v3: שינוי בהנחיית החילוץ ובזיהוי פערים מהותיים — חילוץ מחדש.
+        sid_src = "v3|" + "|".join(sorted(f"{i['id']}:{fingerprint(i)}" for i in members))
         sid = hashlib.sha1(sid_src.encode("utf-8")).hexdigest()[:10]
         stories.append({
             "id": sid,
