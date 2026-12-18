@@ -151,3 +151,34 @@ footer .wrap{padding-top:16px;padding-bottom:18px}
   border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-width:190px}
 .card .cov{height:8px}
 @media (prefers-reduced-motion:reduce){.card,.fbtn{transition:none}.card:hover{transform:none}}
+
+/* --- עיצוב אתר חדשות: בהשראת ynet, N12, הארץ ו-Ground News --- */
+:root{--paper:#f4f4f6;--line:#dddde3;--navy:#0b1530;--red:#e4002b}
+@media (prefers-color-scheme:dark){:root{--paper:#0e1016;--navy:#05080f}}
+body{font-size:16.5px}
+.topbar{background:var(--red);color:#fff;font-weight:700}
+header{background:var(--navy);color:#fff;border-bottom:0}
+.masthead{display:flex;align-items:center;gap:22px;text-align:start;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.logo{color:#fff;font-size:52px}
+.tag{color:#c9d2ea;font-size:17px;margin-top:0}
+.mast-nav{position:static;margin-inline-start:auto}
+.mast-nav a{color:#fff;border:1.5px solid #ffffff66;padding:6px 16px;border-radius:99px}
+.mast-nav a:hover{background:#fff;color:var(--navy);text-decoration:none}
+.spectrum{justify-content:flex-start;margin:0 0 14px}
+.stats{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.card{border-radius:8px;border-top:4px solid var(--navy)}
+.card:hover{box-shadow:0 12px 28px rgba(11,21,48,.16)}
+.card .sec{color:var(--red);text-transform:none;font-size:14px}
+.card .t:hover{color:var(--red)}
+.card.lead{border-top:6px solid var(--red);padding:34px}
+h2{border-bottom:3px solid var(--red);display:inline-block;padding-inline-end:14px}
+.kicker{color:#fff;background:var(--red);display:inline-block;padding:4px 14px;border-radius:4px}
+aside ol{counter-reset:top;list-style:none;padding:0}
+aside li{counter-increment:top;display:flex;gap:12px;align-items:flex-start}
+aside li::before{content:counter(top);font-family:'Frank Ruhl Libre',serif;font-weight:900;
+  font-size:30px;line-height:1;color:var(--red);min-width:26px}
+.brief{border-radius:8px;border-inline-start:6px solid var(--red)}
+.field-card{border-radius:8px}
+footer{background:var(--navy);color:#c9d2ea;border-top:0}
+footer a{color:#fff;font-weight:700}
+@media (max-width:640px){.logo{font-size:40px}.masthead{gap:10px}.card.lead{padding:22px}}
