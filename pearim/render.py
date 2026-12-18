@@ -10,6 +10,8 @@ import shutil
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+from . import build
+
 IL = ZoneInfo("Asia/Jerusalem")
 e = html.escape
 DAYS = ["שני", "שלישי", "רביעי", "חמישי", "שישי", "שבת", "ראשון"]
@@ -121,13 +123,31 @@ def coverage(s):
 
 
 def _field_values(s, field):
-    """[(ערך, [(כתבה, ציטוט), ...]), ...] מקובץ לפי ערך זהה."""
-    groups = {}
+    """[(ערך להצגה, [(כתבה, ציטוט), ...]), ...] מקובץ לפי אותה עובדה.
+
+    ערוצים שדיווחו אותה עובדה בניסוח שונה מקובצים יחד, אבל הערך המוצג
+    מורכב רק מהמילים שהערוצים עצמם כתבו ("נהרגו שלושה / 3 הרוגים"),
+    כדי שלא נייחס לאף ערוץ ניסוח שלא שלו.
+    """
+    groups = []
     for it in sorted(s["items"], key=lambda x: x["published"]):
         c = s["table"].get(it["id"], {}).get(field["key"])
-        if c:
-            groups.setdefault(c["value"], []).append((it, c))
-    return sorted(groups.items(), key=lambda kv: -len(kv[1]))
+        if not c:
+            continue
+        for g in groups:
+            if all(build.claims_agree(c, other) for _it, other in g):
+                g.append((it, c))
+                break
+        else:
+            groups.append([(it, c)])
+    out = []
+    for g in groups:
+        shown = []
+        for _it, c in g:
+            if c["value"] not in shown:
+                shown.append(c["value"])
+        out.append((" / ".join(shown), g))
+    return sorted(out, key=lambda kv: -len(kv[1]))
 
 
 def summary_box(s):
@@ -140,9 +160,14 @@ def summary_box(s):
             continue
         if s["gaps"].get(f["key"]):
             parts = []
-            for value, members in vals:
-                who = ", ".join(it["source"] for it, _c in members)
-                parts.append(f"{who} דיווחו «{value}»")
+            for _shown, members in vals:
+                # כל ערוץ עם המילים שלו בלבד, גם בתוך קבוצה מאוחדת.
+                by_value = {}
+                for it, c in members:
+                    by_value.setdefault(c["value"], []).append(it["source"])
+                for value, sources in by_value.items():
+                    verb = "דיווח" if len(sources) == 1 else "דיווחו"
+                    parts.append(f"{', '.join(sources)} {verb} «{value}»")
             gaps.append(f"<b>{e(f['label'])}:</b> " + "; ".join(e(p) for p in parts))
         else:
             agreed.append(f"<b>{e(f['label'])}:</b> {e(vals[0][0])}")
