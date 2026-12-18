@@ -47,7 +47,7 @@ jobs:
         env:
           # סדר הספקים: אם המכסה של אחד נגמרת, עוברים לבא.
           # ספק בלי מפתח, או בלי שם מודל כשנדרש, מדולג.
-          PEARIM_PROVIDERS: openrouter,groq,gemini
+          PEARIM_PROVIDERS: gemini,groq,openrouter
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-flash-latest
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
