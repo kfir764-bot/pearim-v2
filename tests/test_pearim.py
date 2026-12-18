@@ -120,6 +120,29 @@ class ValueTests(unittest.TestCase):
         self.assertFalse(build.values_compatible("100 אלף", "150 אלף"))
 
 
+class NumberBoundaryTests(unittest.TestCase):
+    """באג שנמצא בסקירה: "3" נחשב מוכל בתוך "13"."""
+
+    def test_value_not_supported_by_longer_number(self):
+        self.assertFalse(build.value_supported("3 הרוגים", "נמסר על 13 הרוגים בפיגוע"))
+        self.assertFalse(build.value_supported("2", "נפצעו 25 בני אדם"))
+        self.assertFalse(build.value_supported("1.5", "11.5 מיליון"))
+
+    def test_value_still_supported_when_exact(self):
+        self.assertTrue(build.value_supported("13 הרוגים", "נמסר על 13 הרוגים בפיגוע"))
+        self.assertTrue(build.value_supported("כ-100 אלף", "כ-100 אלף בתים בחושך"))
+        self.assertTrue(build.value_supported("הרוגים", "וההרוגים פונו"))
+
+    def test_different_numbers_are_a_gap(self):
+        self.assertFalse(build.values_compatible("3 הרוגים", "13 הרוגים"))
+        self.assertFalse(build.values_compatible("100 אלף", "1100 אלף"))
+        self.assertFalse(build.values_compatible("5", "50"))
+
+    def test_same_fact_still_compatible(self):
+        self.assertTrue(build.values_compatible("תקלה", "תקלה בתחנת משנה"))
+        self.assertTrue(build.values_compatible("120 אלף", "120 אלף בתים"))
+
+
 class BuildTests(unittest.TestCase):
     def story(self):
         return {"id": "s1", "title": "כותרת", "section": "חדשות", "items": [
