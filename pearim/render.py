@@ -86,7 +86,7 @@ def page(title, body, rel="", description="פערים: מי אמר מה, ואי�
 
 
 def strip(story):
-    """רצועת מקורות: ורוד רק למקור שחריג מהרוב, לא לכולם."""
+    """רצועת מקורות: ורוד רק למקור שמסר גרסה שונה מהרוב. בלי המילה "חריג", לפי חוות הדעת המשפטית."""
     outliers = story.get("outliers", {})
     cells = []
     for it in story["items"]:
@@ -281,7 +281,7 @@ q.oninput=apply;
 <aside><h2>הכי שנויים במחלוקת</h2><ol>{top or '<li>כרגע כל הערוצים מסכימים.</li>'}</ol>
 <div class="how"><h3>איך קוראים את זה?</h3>
 <p>כל כרטיס הוא אירוע אחד שדווח בכמה ערוצים. הרצועה מראה את הערוצים:
-<span class="sw a"></span> מסכים עם הרוב, <span class="sw g"></span> חריג.
+<span class="sw a"></span> דיווח כמו רוב הערוצים, <span class="sw g"></span> גרסה שונה.
 בתוך הסיפור: טבלה עם הערך שכל ערוץ דיווח, והציטוט שעליו הוא מבוסס.</p>
 <p>התגיות צבועות לפי מיקום משוער: <span class="chip lean-r">ימין</span>
 <span class="chip lean-c">מרכז</span> <span class="chip lean-l">שמאל</span></p>
