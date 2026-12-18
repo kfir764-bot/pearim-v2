@@ -19,12 +19,15 @@ EXTRACT_PROMPT = """לפניך כמה סיפורי חדשות. בכל סיפור
 לכל סיפור:
 1. כתוב כותרת קצרה, עובדתית וניטרלית, בלי שיפוט ובלי מילים טעונות, ובחר מדור. אל תשתמש במילים "טעה", "טעות", "שקר", "סתירה", "תיקן" או "תיקון". כשערוצים מדווחים אחרת, כתוב "גרסה שונה" או "עודכן ב-".
 2. בחר עד 4 עובדות מהותיות שאפשר להשוות בין הכתבות: מספרים, זהות המעורבים, מקום, סיבה, מי אחראי, תוצאה ומה יקרה הלאה. אל תבחר עובדות טכניות כמו ניסוח הייחוס למקור ("לפי X דווח" מול "ב-X דווח"), שעת פרסום או הבדלי ניסוח בלבד — פער מעניין אותנו רק כשהעובדה עצמה שונה.
-3. לכל כתבה ולכל עובדה שהכתבה מציינת: ערך קצר ומנורמל, וציטוט מהכתבה שהועתק אות באות, בלי לשנות, להוסיף או להשמיט אף אות. הערך חייב להופיע בציטוט עצמו. חשוב: אם שני ערוצים מדווחים את אותה עובדה בניסוח שונה, כתוב להם בדיוק את אותו ערך, כדי שההשוואה תהיה על העובדה ולא על המילים.
+3. לכל כתבה ולכל עובדה שהכתבה מציינת:
+   - "quote": ציטוט מהכתבה שהועתק אות באות, בלי לשנות, להוסיף או להשמיט אף אות.
+   - "value": המילים הקצרות מתוך הציטוט שאומרות את העובדה, מועתקות אות באות מהציטוט (למשל "3 הרוגים" או "נהרגו שלושה"). אל תנסח מחדש, אל תתרגם מספרים ואל תאחד ניסוחים בשדה הזה.
+   - "same": תווית קצרה ומנורמלת לעובדה. אם שני ערוצים מדווחים את אותה עובדה בניסוח שונה, תן להם בדיוק את אותה תווית (למשל "3 הרוגים" לשניהם). אם העובדה שונה, תן תווית שונה.
 4. אם כתבה לא מציינת עובדה, אל תחזיר עבורה כלום. אסור לנחש ואסור להשלים.
 אם כתבה מסוימת עוסקת באירוע אחר, השמט אותה ("exclude").
 
 החזר JSON בלבד:
-{{"stories":[{{"story_id":"...","title":"...","section":"פוליטיקה|ביטחון|כלכלה|חדשות בארץ|עולם|אחר","exclude":["item_id"],"fields":[{{"key":"f1","label":"..."}}],"claims":[{{"item_id":"...","field":"f1","value":"...","quote":"..."}}]}}]}}
+{{"stories":[{{"story_id":"...","title":"...","section":"פוליטיקה|ביטחון|כלכלה|חדשות בארץ|עולם|אחר","exclude":["item_id"],"fields":[{{"key":"f1","label":"..."}}],"claims":[{{"item_id":"...","field":"f1","value":"...","same":"...","quote":"..."}}]}}]}}
 
 הסיפורים:
 {stories}"""
@@ -180,6 +183,25 @@ def values_compatible(a, b):
     return False
 
 
+def claims_agree(a, b):
+    """האם שתי טענות (מילונים עם value ואולי same) מדווחות את אותה עובדה.
+
+    הקוד משווה את הערכים המקוריים. התווית same של המודל יכולה רק לאחד
+    ניסוחים שונים לאותה עובדה ("נהרגו שלושה" / "3 הרוגים"), ולעולם לא
+    ליצור פער. וגם כשהתווית זהה, אם בשני הערכים יש מספרים שונים, זה פער.
+    """
+    if values_compatible(a["value"], b["value"]):
+        return True
+    sa, sb = norm(a.get("same", "")), norm(b.get("same", ""))
+    if not sa or sa != sb:
+        return False
+    na = sorted(n for n, _ in numbers_in(norm(a["value"])))
+    nb = sorted(n for n, _ in numbers_in(norm(b["value"])))
+    if na and nb and na != nb:
+        return False
+    return True
+
+
 def item_text(it):
     return norm(" ".join([it.get("title", ""), it.get("summary", ""), it.get("text", "")]))
 
@@ -220,7 +242,10 @@ def _valid_claims(raw):
             continue
         if all(isinstance(c.get(k), str) and c[k].strip()
                for k in ("item_id", "field", "value", "quote")):
-            claims.append({k: c[k].strip() for k in ("item_id", "field", "value", "quote")})
+            claim = {k: c[k].strip() for k in ("item_id", "field", "value", "quote")}
+            if isinstance(c.get("same"), str) and c["same"].strip():
+                claim["same"] = c["same"].strip()
+            claims.append(claim)
     return claims
 
 
@@ -344,17 +369,17 @@ def verify(story, fields, claims, llm=None, double_check=False, provider=None):
 
     gaps, outliers = {}, {it["id"]: [] for it in items}
     for f in fields:
-        entries = [(i, table[i][f["key"]]["value"])
+        entries = [(i, table[i][f["key"]])
                    for i in table if f["key"] in table[i]]
         gaps[f["key"]] = any(
-            not values_compatible(a[1], b[1])
+            not claims_agree(a[1], b[1])
             for x, a in enumerate(entries) for b in entries[x + 1:])
         if gaps[f["key"]] and len(entries) > 2:
             # החריגים: מי שלא תואם את רוב האחרים. בשני מקורות אין "רוב".
             for item_id, value in entries:
                 agree = sum(1 for other_id, other in entries
                             if other_id != item_id
-                            and values_compatible(value, other))
+                            and claims_agree(value, other))
                 if agree < (len(entries) - 1) / 2:
                     outliers[item_id].append(f["key"])
 
