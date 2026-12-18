@@ -50,6 +50,27 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _safe_in(needle, hay):
+    """הכלה של טקסט בטקסט, בלי לחתוך מספרים: "3" לא נמצא בתוך "13" או "30".
+
+    אותיות בקצוות מותרות (תחיליות עבריות כמו "וה"), אבל ספרה בקצה של
+    המחרוזת המחופשת לא יכולה להיות צמודה לספרה נוספת בטקסט.
+    """
+    if not needle:
+        return False
+    start = 0
+    while True:
+        i = hay.find(needle, start)
+        if i < 0:
+            return False
+        j = i + len(needle)
+        before_ok = not (needle[0].isdigit() and i > 0 and (hay[i - 1].isdigit() or hay[i - 1] in ".,"))
+        after_ok = not (needle[-1].isdigit() and j < len(hay) and (hay[j].isdigit() or (hay[j] in ".," and j + 1 < len(hay) and hay[j + 1].isdigit())))
+        if before_ok and after_ok:
+            return True
+        start = i + 1
+
+
 def _tokens(text):
     return [w.lower() for w in WORD.findall(norm(text))]
 
@@ -99,7 +120,7 @@ def value_supported(value, quote):
     v, q = norm(value), norm(quote)
     if not v or not q:
         return False
-    if v in q:
+    if _safe_in(v, q):
         return True
     v_nums, q_nums = numbers_in(v), numbers_in(q)
     if v_nums:
@@ -130,8 +151,8 @@ def values_compatible(a, b):
     na, nb = norm(a), norm(b)
     if not na or not nb:
         return True
-    if na == nb or na in nb or nb in na:
-        return True  # אחד מוכל בשני: "תקלה" מול "תקלה בתחנת משנה"
+    if na == nb or _safe_in(na, nb) or _safe_in(nb, na):
+        return True  # אחד מוכל בשני: "תקלה" מול "תקלה בתחנת משנה" (לא "3" בתוך "13")
     a_nums = [n for n, _ in numbers_in(na)]
     b_nums = [n for n, _ in numbers_in(nb)]
     if a_nums and b_nums:
