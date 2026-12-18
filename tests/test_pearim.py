@@ -143,6 +143,50 @@ class NumberBoundaryTests(unittest.TestCase):
         self.assertTrue(build.values_compatible("120 אלף", "120 אלף בתים"))
 
 
+class SameLabelTests(unittest.TestCase):
+    """הערך מועתק מהכתבה; התווית same יכולה רק לאחד, לא ליצור פער."""
+
+    def c(self, value, same=None):
+        d = {"value": value}
+        if same:
+            d["same"] = same
+        return d
+
+    def test_same_label_merges_different_wording(self):
+        self.assertTrue(build.claims_agree(self.c("נהרגו שלושה", "3 הרוגים"),
+                                           self.c("3 הרוגים", "3 הרוגים")))
+
+    def test_without_label_different_wording_is_gap(self):
+        self.assertFalse(build.claims_agree(self.c("נהרגו שלושה"),
+                                            self.c("3 הרוגים")))
+
+    def test_label_cannot_hide_different_numbers(self):
+        self.assertFalse(build.claims_agree(self.c("3 הרוגים", "הרוגים"),
+                                            self.c("13 הרוגים", "הרוגים")))
+
+    def test_label_cannot_create_gap(self):
+        self.assertTrue(build.claims_agree(self.c("100 אלף", "א"),
+                                           self.c("100 אלף", "ב")))
+
+    def test_verbatim_value_passes_and_render_keeps_own_words(self):
+        story = {"id": "s1", "title": "כותרת", "section": "חדשות", "items": [
+            item("a", "ערוץ א", "תאונה", "בתאונה נהרגו שלושה אנשים", 1000),
+            item("b", "ערוץ ב", "תאונה", "3 הרוגים בתאונה הקשה", 1001),
+        ]}
+        claims = [
+            {"item_id": "a", "field": "dead", "value": "נהרגו שלושה",
+             "same": "3 הרוגים", "quote": "בתאונה נהרגו שלושה אנשים"},
+            {"item_id": "b", "field": "dead", "value": "3 הרוגים",
+             "same": "3 הרוגים", "quote": "3 הרוגים בתאונה הקשה"},
+        ]
+        s = build.verify(story, [{"key": "dead", "label": "הרוגים"}], claims)
+        self.assertEqual(s["dropped"], [])
+        self.assertFalse(s["gaps"]["dead"])
+        vals = render._field_values(s, s["fields"][0])
+        self.assertEqual(len(vals), 1)
+        self.assertEqual(vals[0][0], "נהרגו שלושה / 3 הרוגים")
+
+
 class BuildTests(unittest.TestCase):
     def story(self):
         return {"id": "s1", "title": "כותרת", "section": "חדשות", "items": [
