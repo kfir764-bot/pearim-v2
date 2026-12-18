@@ -108,7 +108,7 @@ def main(demo=False, base_dir=HERE, data_dir=None, site_dir=None):
     todo = [s for s in groups if s["id"] not in cache]
     # תקרה לריצה אחת: עם הרבה ערוצים מספר הסיפורים גדל, והמכסה
     # החינמית של ספקי ה-LLM מוגבלת. קודם הסיפורים עם הכי הרבה ערוצים.
-    max_stories = int(os.environ.get("PEARIM_MAX_STORIES", "24"))
+    max_stories = int(os.environ.get("PEARIM_MAX_STORIES", "12"))
     todo.sort(key=lambda s: (-len(s["items"]), -s["latest"]))
     todo = todo[:max_stories]
     double_check = demo or os.environ.get("PEARIM_DOUBLE_CHECK") == "1"
