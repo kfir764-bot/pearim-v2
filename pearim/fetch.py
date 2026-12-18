@@ -131,6 +131,10 @@ def parse_feed(xml_bytes, source, now=None):
         if kind not in ("item", "entry"):
             continue
         title = clean(_child_text(elem, {"title"}))
+        # פיד Google News מוסיף " - שם המקור" בסוף הכותרת.
+        if " - " in title and _child_text(elem, {"link"}).startswith(
+                "https://news.google.com/"):
+            title = title.rsplit(" - ", 1)[0].strip()
         if kind == "item":
             link = _child_text(elem, {"link", "guid"})
             summary = clean(_child_text(elem, {"description", "summary", "encoded"}))
