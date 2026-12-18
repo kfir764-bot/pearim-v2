@@ -19,7 +19,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-UA = "PearimBot/0.2 (+https://pearim.co.il/about)"
+UA = "Mozilla/5.0 (compatible; PearimBot/0.2; +https://pearim.co.il/about)"
 TAG_RE = re.compile(r"<[^>]+>")
 MAX_FEED_BYTES = 2_000_000
 MAX_PAGE_BYTES = 1_000_000
