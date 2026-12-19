@@ -1,221 +1,5 @@
 [
  {
-  "id": "2c56fcd34cd3a122",
-  "source": "וואלה",
-  "title": "ממשגב עם לחרמון הסורי: הלקחים על הנייר, והמחיר הוא בחיי אדם",
-  "summary": "פחות מתשעה חודשים מפרידים בין שני אירועי הירי הארטילרי הקטלניים בצפון. הדמיון בין המקרים, היעדר ההדחות בעקבות האסון במשגב עם ושחיקת המילואימניקים מעלים שאלות קשות על תפקוד הפיקוד הבכיר בצה\"ל",
-  "url": "https://www.walla.co.il/news/military/383966651",
-  "published": 1797603581.0,
-  "text": ""
- },
- {
-  "id": "ddee716e96d7d1cf",
-  "source": "הארץ",
-  "title": "- הארץ",
-  "summary": "הארץ",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpkUmo4alpVVzdUaGJKXzBZZmU4S1ZReUlDdWkzMks5OGJrSWtvSjYwR0J1QlRySmhwdkVuVlVpZnpaM3RhX0RkdGFNakQtTXU3NXBRNlJsZ2pGejlORmlpTFVWRmNKM25raHBDa1lDVzk0eWp3VnhEbGRwTWJIRFVvUnI3c1pGVDJ6aEZGQXVDN0NMOUxCcFNDeUtkc3dwYVFmR3pObzVTWWRaalVxVENycVdlWEFrVm9WSTJSbng3cmZEWWNRNElIQ2FJSGpaTlRvTk9lYzM4c2YtUlpOZEZPYXl2d2xXRnoyOVAtR1I?oc=5",
-  "published": 1797604141.0,
-  "text": ""
- },
- {
-  "id": "fdc83f8c3718c25c",
-  "source": "דבר",
-  "title": "ההורים משלמים אלפי שקלים, המחנכות עוזבות: המבחן של שרת החינוך מתחיל בגיל הרך",
-  "summary": "ההורים משלמים אלפי שקלים, המחנכות עוזבות: המבחן של שרת החינוך מתחיל בגיל הרך אתר החדשות דבר",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yWmxVZ09jR1BfOG5HMzNCaldQN0VWS1JGc290X01OWEhUYjkzd3JwUWtYXzBmZGNTWmVfbDRKRElDVThIQjlR?oc=5",
-  "published": 1797604200.0,
-  "text": ""
- },
- {
-  "id": "015345aaf03e5ab4",
-  "source": "וואלה",
-  "title": "מפתיע: מי מסייע לקדם את תוכנית טראמפ בעזה?",
-  "summary": "לפי CNN, קלינטון נפגשה במשך כמה שעות עם בכירים שעובדים עם המועצה, עוד לפני שקראה בפומבי לתמוך במתווה של טראמפ. מאז שוחח נציג המועצה ניקולאי מלאדנוב עם יותר מתריסר מחוקקים דמוקרטים",
-  "url": "https://www.walla.co.il/news/world/383966652",
-  "published": 1797604260.0,
-  "text": ""
- },
- {
-  "id": "5a0e0e8b92b90ebf",
-  "source": "זמן ישראל",
-  "title": "נעצר חשוד בהשלכת רימון לעבר בית משפחה ערבית בחדרה – הרקע כנראה אינו לאומני",
-  "summary": "נעצר חשוד בהשלכת רימון לעבר בית משפחה ערבית בחדרה – הרקע כנראה אינו לאומני זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyWVRRWklwb1BsakktY290djRPbG1zMjg1WHlCcVltYUM5c0FlQ3ZORkFnTU0xOTllOHZGWnB0ckRIV0VaMkFwWWZMTQ?oc=5",
-  "published": 1797604534.0,
-  "text": ""
- },
- {
-  "id": "13be8ba5752f7fdd",
-  "source": "ישראל היום",
-  "title": "רז רהב על החלום שלו: \"לא יקרה\"",
-  "summary": "בשיחה גלויה בפודקאסט עם עומר שדמי ודניאל צור ממסעדת אלנה, מודה רז רהב כי העומס כבעלים משאיר אותו רחוק מהיצירה ב-OCD • בנוסף הוא מתאר את מחיר העצמאות וחושף את חלומו הסמוי",
-  "url": "https://www.israelhayom.co.il/food/food-news/article/22094719",
-  "published": 1797604599.0,
-  "text": ""
- },
- {
-  "id": "ab2908c3c014a812",
-  "source": "ישראל היום",
-  "title": "רז רהב על החלום שלו: \"לא יקרה\"",
-  "summary": "רז רהב על החלום שלו: \"לא יקרה\" היום",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PWF8xMkc3cERBMloxRkw5VE0yVk1ZSTJ1WF9WekJBbTN2X3JhTWhBSV9KbjFfNWx0VlVWVkRqX1B0M216UzIxOHUtWjhFZklXbkZPaWF2S0tuRjdpV0RuSGZQakNQOE9kTmJ5c2hn?oc=5",
-  "published": 1797604612.0,
-  "text": ""
- },
- {
-  "id": "06b5bce4f95216b8",
-  "source": "ישראל היום",
-  "title": "כוכבת \"האנטומיה של גריי\" לוהקה לתפקיד מפתיע",
-  "summary": "אלן פומפאו חוזרת לעונה השנייה של \"משפחה אמריקנית טובה\" בתפקיד לא צפוי • וגם: ספרטקוס שבה מן המתים, המותחן המצליח של אפל יזכה להמשך וקומדיית הספורט \"צ'אד פאוורס\" מגיעה לקיצה • חדשות הטלוויזיה",
-  "url": "https://www.israelhayom.co.il/culture/tv/article/22094755",
-  "published": 1797605011.0,
-  "text": ""
- },
- {
-  "id": "97320a51d67947d3",
-  "source": "ישראל היום",
-  "title": "כוכבת \"האנטומיה של גריי\" לוהקה לתפקיד מפתיע",
-  "summary": "כוכבת \"האנטומיה של גריי\" לוהקה לתפקיד מפתיע היום",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLVmFRZExHU3p6aDBQbzZ0VkpfX3F5cUNIc0JVdU5yM2hOU1phWThaNFZNUktfRFhycUxSY1E1YTZ4X2xDNFgxNHJNczBRWDBoRlhHMS1DakgtVWI5N0hBSUJiZnp3X0dr?oc=5",
-  "published": 1797605021.0,
-  "text": ""
- },
- {
-  "id": "eee6bbbb821c0696",
-  "source": "גלובס",
-  "title": "8 מיליארד שקל מעודפי בגבייה יעברו לקרן הפיצויים",
-  "summary": "שרת האוצר פירסמה תזכיר חוק, שיובא לאישור ועדת השרים לחקיקה ביום ראשון, להגדלת ההפרשה הכספית לקרן הפיצויים לשעת חירום • תקציבה של הקרן ממומן מגביית מס רכישה המוטל על עסקאות נדל\"ן כש־25% מהם מופרשים מהממשלה לקרן",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001568111",
-  "published": 1797605040.0,
-  "text": ""
- },
- {
-  "id": "dea7f0a3baa2f7bc",
-  "source": "מעריב",
-  "title": "הסנאטור האמריקאי נגד ישראל: \"ארה\"ב שולחת נשק למדינה שמבצעת פשעי מלחמה\"",
-  "summary": "לדבריו, מדיניות ארה\"ב כלפי ישראל היא \"ההפרה הבוטה ביותר של העקרונות הרחבים שלנו\", שכן וושינגטון שולחת כספים ללא תנאי לרכישת נשק עבור מדינה ש\"במינימום מבצעת פשעי מלחמה\"",
-  "url": "https://www.maariv.co.il/news/world/article-1400079",
-  "published": 1797605309.0,
-  "text": ""
- },
- {
-  "id": "3277b91469230edf",
-  "source": "i24NEWS",
-  "title": "מסגידה, להתמכרות לשיזוף - למודעות זהירה: הרומן של האנושות עם השמש, והקשר לקוקו שאנל",
-  "summary": "היחס שלנו לשמש לאורך ההיסטוריה נע בין סגידה דתית להימנעות מחשש לבריאות • לצד השינוי בתפיסה האסתטית של המראה השזוף, היום המדע מספיק מפותח כדי לדעת כמה שמש באמת צריך כדי לשמור על הגוף והנפש בלי להסתכן",
-  "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-2a165cc9",
-  "published": 1797605514.0,
-  "text": ""
- },
- {
-  "id": "1f960a6c245e1df8",
-  "source": "דבר",
-  "title": "מאוכזבי ברית המשרתים, ברוכים הבאים לפוליטיקה הישראלית - אתר החדשות דבר",
-  "summary": "מאוכזבי ברית המשרתים, ברוכים הבאים לפוליטיקה הישראלית - אתר החדשות דבר אתר החדשות דבר",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1mWmkwVVo2MmstWVl6Q0Z5b3lzbjY1NElzRjIzVmFYekgyTXhNWWlqd1FoNFNFQ3NVak81RU5VbjlTNHhaQ1Jn?oc=5",
-  "published": 1797605580.0,
-  "text": ""
- },
- {
-  "id": "de33f7ce44b1b7ad",
-  "source": "זמן ישראל",
-  "title": "דיווח: בריטניה לוחצת על איזנקוט לפתוח מחדש את הקונסוליה במזרח ירושלים",
-  "summary": "דיווח: בריטניה לוחצת על איזנקוט לפתוח מחדש את הקונסוליה במזרח ירושלים זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OWjZaQ1NUTFRZUWozMms4RTBTOW5Ed3JEWTZXLWRSb3p3RGFKNjJRSDB0dF9BTzF6X1FrbDRKMlUxeGs2cVVzT3RIYw?oc=5",
-  "published": 1797605616.0,
-  "text": ""
- },
- {
-  "id": "673169d85d769ca5",
-  "source": "גלובס",
-  "title": "החדש של טויוטה השתפר כמעט בכל פרמטר. עכשיו נותרה שאלת המחיר",
-  "summary": "עיצוב חדש, תא נוסעים של רכב פנאי ושיפור ברור על הכביש: טויוטה HILUX, הדור החדש של ההיילקס, שומר על השרידות ויכולת השטח אבל כבר לא מרגיש כמו כלי חקלאי • השאלה היא אם הוא מצדיק כ־360 אלף שקל",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001568005",
-  "published": 1797606000.0,
-  "text": ""
- },
- {
-  "id": "0dea35e018cdc691",
-  "source": "ישראל היום",
-  "title": "דיווחים פלסטיניים: הרוג ופצועים בתקיפה בעיר עזה",
-  "summary": "דיווחים פלסטיניים: הרוג ופצועים בתקיפה בעיר עזה היום",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iTkRYX3pQRHZ4QUp2N2g2bG9iUzVWbklqbjdHWjRvd1RNcWhXTjhBSGRXOVVYMWlRMGoweVRBSlBUNUtTeHctdF9GT3hfbFMxMHRjbG5EYXNXUE5jN01NZ0dqNUlZX1k?oc=5",
-  "published": 1797606264.0,
-  "text": ""
- },
- {
-  "id": "db6a3b3561192c90",
-  "source": "דבר",
-  "title": "איזנקוט על האלימות במחאות: \"ממשלת ישראל לא תעמוד חסרת מעשה\"",
-  "summary": "איזנקוט על האלימות במחאות: \"ממשלת ישראל לא תעמוד חסרת מעשה\" אתר החדשות דבר",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0NHg4QnQ0amdPQmIwVjlQNlZ2eUFGMHNmc3V2QTAybDh0czZRaW83OFBkU0JnSWRJamdXcXo3b0dRRUdsbGxR?oc=5",
-  "published": 1797606420.0,
-  "text": ""
- },
- {
-  "id": "dea24eff83930ee3",
-  "source": "העין השביעית",
-  "title": "עין בינלאומית",
-  "summary": "עין בינלאומית העין השביעית",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEYwejk0Zk1hcnZueHBMREMxTEk0aS1sOG1rMkNORUs3UTNORXQwYzZjZ3IxX2NLVG5nWEJrV1dEckY2N3cycWptWnhXdzFPWDJ6aUs2QmNreDgtckZZZHZHVnA2b3BJcFRMakV0N1ZRQmkxUXMyLTJ2a1I1bnNCdm1RRkE0dGw2TlowaHAyd1I1OUpValdJRDBwOGltc1FORUFuU2lQUExDNmExc2RWRTZKWVpXa2M?oc=5",
-  "published": 1797606632.0,
-  "text": ""
- },
- {
-  "id": "4464ebe5299bcfd6",
-  "source": "ישראל היום",
-  "title": "המגעים עם הממשלה נכשלו: הרשויות ביהודה ושומרון יושבתו",
-  "summary": "לאחר שהמגעים עם הממשלה על תקציבי הביטחון נכשלו, יעלו ראשי הרשויות להפגנת חירום בירושלים למרות צום עשרה בטבת • \"סגירת מוקדי החירום תעוור את מערכת הביטחון\", הם מזהירים • המועד האחרון להגשת הפנייה התקציבית הוא יום שני - ימים אחרי התרגיל שערכו המוקדים",
-  "url": "https://www.israelhayom.co.il/news/defense/article/22094836",
-  "published": 1797606843.0,
-  "text": ""
- },
- {
-  "id": "04df2eb6496a4425",
-  "source": "ישראל היום",
-  "title": "המגעים עם הממשלה נכשלו: הרשויות ביהודה ושומרון יושבתו",
-  "summary": "המגעים עם הממשלה נכשלו: הרשויות ביהודה ושומרון יושבתו היום",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2eC1jNzNpZlAxcnBpazgyRVJVX29CWkdvcTE1ZExkb25PX3lrcGlFTGNxR0ZqZXBYenpvTWFYeXRrbV9OYVRXVWt2WFNOREgtaDlhdDR6dE1GaTRxZ3NSMTRrQ2R4cUVTUWk0?oc=5",
-  "published": 1797606858.0,
-  "text": ""
- },
- {
-  "id": "49ae5c4ae1d958cb",
-  "source": "ערוץ 14",
-  "title": "מכבי פתח תקווה נגד בני סכנין - סטטיסטיקות המשחק",
-  "summary": "מכבי פתח תקווה נגד בני סכנין - סטטיסטיקות המשחק C14",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10UjhtZnVYNTg2SWZWV0lSUTVEX2JXR0tOeTA5Y1NMbWdabUtETWNRV0llT1U2Z2Y1VWlRX21DSXpTYndVUms4b3pQSU5EN1d4bTBYbjBUb3VHYkd4UERDTzNR?oc=5",
-  "published": 1797606914.0,
-  "text": ""
- },
- {
-  "id": "3b1e1ee6a499de6a",
-  "source": "ישראל היום",
-  "title": "בבית הלבן שוקלים להיעזר בקלינטון לקידום ההסכם בעזה",
-  "summary": "בבית הלבן שוקלים להיעזר בקלינטון לקידום ההסכם בעזה היום",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83d3ppSVk3Tnk3TDVqbEV2blBVSEItWWRXX1lKVkpBZFRxNG9rRDBtc2NndGdWOU11SWE5bExNZTBnWmhfWXlGVkpyREktZVZKVHVGaUxXMTYxMlFyczE1ejBYNm5HR1E?oc=5",
-  "published": 1797607032.0,
-  "text": ""
- },
- {
-  "id": "5af2b50b307a4b76",
-  "source": "ישראל היום",
-  "title": "ילד בן 11 נפצע בינוני במהלך רכיבה על אופניים בטבריה",
-  "summary": "ילד בן 11 נפצע בינוני במהלך רכיבה על אופניים בטבריה היום",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14RGpBZzVIcHNGMmQyMTJZZHoxV0RmRnBmS1hjenM3UEVpQ0g4REE3LW1FMkMxTC1abkpvenh0ZWs5bDF2N2k5M25FbWNGTGEwVzZwbmNtRzFKdjVsVmVZR2VXc0tURE0?oc=5",
-  "published": 1797607174.0,
-  "text": ""
- },
- {
-  "id": "ba66c5577fe6a941",
-  "source": "וואלה",
-  "title": "\"היו למכבי תל אביב שני משחקים בלעדיו, וזו קטסטרופה!\"",
-  "summary": "חברי \"ציון 3\" עסקו בחסרונו המשמעותי של הליו וארלה: \"הוא כל כך דומיננטי, אגרסיבי ודינמי, שהוא מקבל שמירה של שלושה שחקנים\"",
-  "url": "https://sports.walla.co.il/item/3879628",
-  "published": 1797607200.0,
-  "text": ""
- },
- {
   "id": "3877226de7db43df",
   "source": "ערוץ 14",
   "title": "משה טור פז",
@@ -2574,15 +2358,6 @@
   "text": ""
  },
  {
-  "id": "96c19456b710b94c",
-  "source": "i24NEWS",
-  "title": "בתום הערכת מצב: צומצמה ההתרעה למרחב מתוחם ביו\"ש, פעילות הכוחות נמשכת",
-  "summary": "כוחות צה\"ל פרוסים באזור, כולל בתוך יישובים, על רקע התרעה שהתקבלה לפיגוע בסדר גודל משמעותי • כבר במהלך הלילה הוזעקו יחידות מיוחדות, לרבות לוחמים שהיו בחופשה",
-  "url": "https://www.i24news.tv/he/news/news/defense-news/unusual-alert-west-bank-residents-told-stay-home",
-  "published": 1797657218.0,
-  "text": ""
- },
- {
   "id": "1af440b97fce96b9",
   "source": "דבר",
   "title": "התרעה על פיגוע ביו\"ש: צה\"ל החזיר את רוב היישובים לשגרה",
@@ -3465,15 +3240,6 @@
   "text": ""
  },
  {
-  "id": "f62ec949bbb438d9",
-  "source": "הארץ",
-  "title": "מהדורה מודפסת - הארץ",
-  "summary": "מהדורה מודפסת - הארץ הארץ",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFci1wb0JVRlhMYzJTNXY1SDM4WFd1UzVOTTJGLXZrQWZRYUZhLThDZ3U5NFVNY1QyOERCaDJBRkhKM1Q2OWtkbWdDN2NBREpRVm1DczZDNlZReDFSSEs1TXpvQ0hsNUFwdlZOZ01LQkhadWJTN2Nkd21vMA?oc=5",
-  "published": 1797673430.0,
-  "text": ""
- },
- {
   "id": "15ad5895d7524701",
   "source": "הארץ",
   "title": "מקורות ל־CNN: בכירים בצבא ארה\"ב קיימו דיון על מבצע אפשרי בקובה",
@@ -3953,19 +3719,10 @@
  {
   "id": "6f7cc25903b3c177",
   "source": "גלובס",
-  "title": "התחזית של המשקיע הישראלי-אמריקאי והתגובה של אילון מאסק",
+  "title": "19 מיליון צפיות: המשקיע אלעד גיל פרסם תחזית שכולם מדברים עליה",
   "summary": "בפוסט שצבר יותר מ-19 מיליון צפיות ב-X והתייחסויות מבכירים כמו אילון מאסק ואריק שמידט, פורס אלעד גיל תחזית רחבה תחת הכותרת \"פי עשרה ב-AI ב-2027\" • מפערי האימוץ והמעבר ל\"מחלקות וירטואליות\" של סוכנים, דרך האצה צפויה במדעים, בתכנון ובסייבר ועד אזהרה משווי מנופח לחברות בצמיחה רגילה",
   "url": "https://www.globes.co.il/news/article.aspx?did=1001568121",
   "published": 1797682200.0,
-  "text": ""
- },
- {
-  "id": "19556a9648df0cdb",
-  "source": "גלובס",
-  "title": "ההתרעה החריגה ביו\"ש: אחרי שעות - במערכת הביטחון החליטו לחזור לשגרה בחלק מהיישובים",
-  "summary": "כוחות רבים הוקפצו לגזרות השונות, הפלסטינים דיווחו על סגר בכמה יישובים, על הצבת מחסומים צבאיים וחסימת צירי תנועה • בין האזורים שבהם דווח על פעילות צה\"ל: עוטף ירושלים, שכם, קלקיליה וסלפית • צה\"ל הודיע: \"הועלתה רמת הכוננות, אין הנחיות לעורף\"; ובהמשך הוכרזה חזרה לשגרה בחלק מיישובי יו\"ש וקו התפר • עדכונים שוטפים",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001568117",
-  "published": 1797682260.0,
   "text": ""
  },
  {
@@ -3983,6 +3740,24 @@
   "title": "- הארץ",
   "summary": "הארץ",
   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOcHNUNXFtazNJV3F2SFJESWtzMi1qQlNqN0JfUXZTZFlHQXh1bUdJMTZLSUpnUHZFc0pCZHZVREJHc0JNLVZKTEpSYlhkLXRVTjZnMnBfSHZ0Vm54d0xqYmRYN1NTLXREZlEyRXRoVHk0ME0wQTZMaDhGMjNpMFdVbl9nZlk0SXE3eXBYVjZoN3JLMHZ2YnNXQktDVmk0Y09FLUVXeW9saDN6eFpYUUR4T1pfdE1IR1dDeHdDRm8xNGlKS2NnUlFJUUxwa1ZyUU1lSUx4VXhVcUFsdTE5TmQtWVd0dmpFSU41Nmg2eloya1ZPeTFiRktKNmFhZTR2SVQ2Y0g0VS1ES25ZQUI1aFNDek9RVjZhM2NNRjB3d3VjdmZVRm9OMDcyMkhlRS1jUzZ6d2d5STliMHpVcFJObVhVbVpSdU8yY1dNSkYyRWtJcUR1UVlDeTc0Q3VfSy1fTWwwUGVTeFNlVFM?oc=5",
+  "published": 1797682756.0,
+  "text": ""
+ },
+ {
+  "id": "304caa2c2c2d3568",
+  "source": "הארץ",
+  "title": "- הארץ",
+  "summary": "הארץ",
+  "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxONUMtSDNxZWtTY0pxYUN4THFBdFBScjNMeXRYTDN1RGtvdzVBM3FjWVBnM0d1NE5KM05ORVBwWEl0Q2dRVFFrMGlqNjNfVURJMWVNZWlJWjYzX282YXBaa3pBU0wtZjBlUEVfYWJtWHNqaktoa1pFOU5Ra3hHeHlUbkt6RlM2N2tqSmp0TzlucUVyNzV2N2ZuVkRWMV9XWDdFMFVxMkFUWmFnOURDSjJLMFB2cktaT1RXaGV2dEhiSXN5T1VMdkhrY0NDelNxWmJySmJsZmlrSzJpWVBNRzFQQS00TE5GNDQxY19VR1NIQ2JqYzJmdTkteVpKY0V2OEFpb0g2Z3M1UlFGb0huZ1ZDNWg1NzdtVXlIWG12cnBsLUJFNUdKUEFBY1lFY2F0eHluV0xWMDZWcTdIZk1BTnc?oc=5",
+  "published": 1797682756.0,
+  "text": ""
+ },
+ {
+  "id": "61cc14afe969b6f2",
+  "source": "הארץ",
+  "title": "- הארץ",
+  "summary": "הארץ",
+  "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOWGRXdjVycmVjUFFHWGEzQUFNdnYzMTRUb2poNk4xLXpOWnBBblZMTGhMbHVGaURhN0t1RkdLSF9GRTVxR2FyMlYyYXB4d1o2cGxKMEZDN2ktb1hlbDVUX3MzSkRlTmRWQ1hTc0hTRFBGTlZLMXJabTBHbm5LQno2UFZkWkdMbC04TUowUEVpODRnRVd0YjFtMFpaRjdjRnl4RENTUkxCRnZEbkpNSVNHUXZKbDhWaExBeEFqNW8zSWhYOUU3czlWVVdJVXNXU0dkTFBSLWpBUjQxWWhBc1dFbFhxVjF2blFMUkV5SVo1NDNTaU5sWjhMZjBsYUNvbE1uM3pudGctTGlLRUpEeVRpcGlHYXZScUpZRUhUdGpjZzVUZC0yeFctdFFNUDl1emMzeVNEeEoxVFFnT3hKZUYzTVAyRjFTaFhOYk1EYW1fOVNLNEpxcmFWQzZXZ2l4LXJfUGYybUNXRkMxcjFDaVp0TDdJVVhxa013b3NnTXdRNjlLSlFnckFUU0cxVWJzTnplbmZPeHhlbm9hekUtYi15S2JNUFBKeWM?oc=5",
   "published": 1797682756.0,
   "text": ""
  },
@@ -4050,6 +3825,15 @@
   "text": ""
  },
  {
+  "id": "102a34aee1dc143c",
+  "source": "זמן ישראל",
+  "title": "- זמן ישראל",
+  "summary": "זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHZW50czZIQmdMVllpLWd2bnhqdTRqaF9CWFF4Q2dfbG9kblU0d19zeGRCR0dlUEJUSmRoU3FDVnZWWTZrc0tiUUhIT3Q0aElXWjBKSXhMOXQzY0pIY2pKUDJxazVRUnRCdXBEX1RDYUhuUQ?oc=5",
+  "published": 1797683725.0,
+  "text": ""
+ },
+ {
   "id": "869ddaa87a8b99b4",
   "source": "ישראל היום",
   "title": "החות'ים טוענים: תקפנו שלוש תחנות כוח בסעודיה",
@@ -4083,6 +3867,15 @@
   "summary": "פרטי האשראי בסכנה: תשנו את ההגדרות בטלפון שלכם - מיד היום",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PZ0VyTHZyb2RSTXBoRUpPMy1ORlRHOUNnM0dvbDJieDNLVDd3SXZyNFdpb0ZxM2ZERFNHS0Z2LTExM1kxVGh2c0ZielNTekFWeC1VQzVLMFFaOUpNNG43Y1lzMjZDaHZTWmc?oc=5",
   "published": 1797684285.0,
+  "text": ""
+ },
+ {
+  "id": "f62ec949bbb438d9",
+  "source": "הארץ",
+  "title": "מהדורה מודפסת - הארץ",
+  "summary": "מהדורה מודפסת - הארץ הארץ",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFci1wb0JVRlhMYzJTNXY1SDM4WFd1UzVOTTJGLXZrQWZRYUZhLThDZ3U5NFVNY1QyOERCaDJBRkhKM1Q2OWtkbWdDN2NBREpRVm1DczZDNlZReDFSSEs1TXpvQ0hsNUFwdlZOZ01LQkhadWJTN2Nkd21vMA?oc=5",
+  "published": 1797684443.0,
   "text": ""
  },
  {
@@ -4203,6 +3996,15 @@
   "text": ""
  },
  {
+  "id": "dff1f17a73f1c975",
+  "source": "הארץ",
+  "title": "- הארץ",
+  "summary": "הארץ",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDEtZGNxNGpzeHBJWlBsa21XQkJNZzRGNEsyZjVoYXZ2X2JiVGNmd296bGhvZVdJNHNZU2VYakhNaDBmRXB6cE14QUZ1WnlfSE9uYUJ5NExsUUE5Y3M1R3VxZFZOUnFrR1ZEejBRRkpaQlc5T1lBSk56LWVBU0lJYTM2TGdsMXFvaTgySFVZZ0hqRUdjdk82cUJaeXpycUhpRUF0OUl1eGJSSy1VVzZ0Wld2UQ?oc=5",
+  "published": 1797686057.0,
+  "text": ""
+ },
+ {
   "id": "a9c3201ebce930ed",
   "source": "ישראל היום",
   "title": "דרמה בפרשת אנבידיה: שר המסחר מתנער מאחריות - ומפנה אצבע מאשימה",
@@ -4212,12 +4014,30 @@
   "text": ""
  },
  {
+  "id": "0f7f974d2f75fe70",
+  "source": "ישראל היום",
+  "title": "דרמה בפרשת אנבידיה: שר המסחר מתנער מאחריות - ומפנה אצבע מאשימה",
+  "summary": "דרמה בפרשת אנבידיה: שר המסחר מתנער מאחריות - ומפנה אצבע מאשימה היום",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UOHJMQkFOTU1abkVzU0FhZmNNQTVVWm5oU0lIVkQ0Mlpfd2g4ZjY5NzhkeG1oeGZKY2VudGRRZkFsd1diSlFfcEZfb0Z5TXpfLWZXMUtxa2VieFB3ek9nTlRNZlNoYWwtVm9fOGZ3?oc=5",
+  "published": 1797686103.0,
+  "text": ""
+ },
+ {
   "id": "caa8d688c1c7aa16",
   "source": "הארץ",
   "title": "ליברפול ויתרה עליו בקיץ. הערב הוא יכול לעשות היסטוריה דווקא באנפילד",
   "summary": "ליברפול ויתרה עליו בקיץ. הערב הוא יכול לעשות היסטוריה דווקא באנפילד הארץ",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWtwMWRwRVZZQ2xuVnFZeUN2QnRxUUhLVXlidVpuS1p6aUJvNDFEaEdSd0M1Y3ZvTzR0ZzZiaVhueVJQNTlKaDZmZk95Tll0dVB1cHN5M3BMQWlZblhkYXkyTVZFWElZVUc4bzZvdHJ1VFlCNDRiS25CLXNBdkFfM2tITGZwajV6RDJUOXEtMXlDU0dpRGZFN1ZCZU1WVmY5WkpraWJIb0hBSktUb19rQ0NYMGNOMEhIMXZzOWZB?oc=5",
   "published": 1797686580.0,
+  "text": ""
+ },
+ {
+  "id": "754ac1a166cb600c",
+  "source": "הארץ",
+  "title": "- הארץ",
+  "summary": "הארץ",
+  "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNR2RFNnNlWDJfc1pZVXYwSDBJVVBxRGFlbDl2M2JuWFU2TEVreS1UczB4YUJBb2JvMlVXSU94bXhTOU5hX3FhejRPLUtkeTRUUThORkZMTWoxeFlIbjZ4WVh5dnlJV1pZa28yWk9wN2YwNEQxLXJvSmhXT2diRV9ySnlqMER3aDlCdzhMUDNSWWxPeHpCY2lzbm9iRnZZQUpqM21zQUs2bEFhT2NXOFJrNWR0MkhBRkI2NkRUNGF0Mm5DLXRDV0pYS3hORUQ1eVJRdEdhYlgwRFBGWEtnWmNFbUhIOV8zdTYzTkJPLVphYkZQdjZUMElLY1pzcC1lR1FNYWRPcWZCZmRaZG1uXzRTTXJzVEo5Nk9nMGdHbUNQellLQU1RSmY1SHlSTEUtMDFDYngydzBMTmdUbTBRRnUzb0JGNGVlWTRLRTczOVdJT1BXdEFHb2t2bHZmRVE0elhKT0d4a3FCcXR6QWlYX19sM2lVNENKSlFnejNad3FjRGhTVks5RVkyWTNPaVRzVlBianlRUDdn?oc=5",
+  "published": 1797686779.0,
   "text": ""
  },
  {
@@ -4233,7 +4053,7 @@
   "id": "2f2c479ee04ea5aa",
   "source": "ישראל היום",
   "title": "מנור סולומון נפצע והוחלף: \"זה לא נראה טוב\"",
-  "summary": "שחקן הכנף של ווסטהאם ירד בדקה ה-40 נגד בירמינגהאם בשל פגיעה קרסול, למרות ניסיון להמשיך • תסכול באנגליה: \"עד שהוא התחיל להיראות כמו השחקן שקיווינו לו, הוא נפצע\"",
+  "summary": "שחקן הכנף של ווסטהאם ירד בדקה ה-40 נגד בירמינגהאם בשל פגיעה קרסול, למרות ניסיון להמשיך • תסכול באנגליה: \"עד שהוא התחיל להיראות כמו השחקן שקיווינו לו, הוא נפצע\" • הפטישים ניצחו 0:2 בבירמינגהאם",
   "url": "https://www.israelhayom.co.il/sport/world-soccer/article/22096442",
   "published": 1797687092.0,
   "text": ""
@@ -4250,7 +4070,7 @@
  {
   "id": "0844efeb1e9b90d6",
   "source": "וואלה",
-  "title": "תצא מהמשבר? הפועל ת\"א מארחת את הפועל חיפה",
+  "title": "הדעיכה נמשכת: הפועל ת\"א שוב פישלה, וגם בלומפילד לא עזר",
   "summary": "משחק מנומנם בבלומפילד: האדומים מנסים לשמור על מאזן ביתי מושלם, אבל חסרים ארבעה שחקני הרכב ומתקשים להגיע למצבים. קורין פתח לראשונה העונה ונעצר אצל ג'רפי (26)",
   "url": "https://sports.walla.co.il/item/3879947",
   "published": 1797687120.0,
@@ -4263,6 +4083,24 @@
   "summary": "הזכות להפגין היא מאבני היסוד של הדמוקרטיה, אך אסור להשלים עם רדיפת אזרחים ערבים בשל זהותם • מנהיגי הימין חייבים להבין: למילים יש כוח, ולשתיקה שלהם עלול להיות מחיר כבד",
   "url": "https://www.israelhayom.co.il/news/politics/article/22096345",
   "published": 1797687130.0,
+  "text": ""
+ },
+ {
+  "id": "01bdca7d0a17492f",
+  "source": "ישראל היום",
+  "title": "נתניהו, גינוי כללי של האלימות כבר לא מספיק",
+  "summary": "נתניהו, גינוי כללי של האלימות כבר לא מספיק היום",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdExPdldkcC1wbjdLalJqc1JWWHlMVUM1TU9IZzVLdU1iSnQ0dVNLNzVsMzFBTUtRVFFzQ2Vxa25KN2VUalRDR2VWZ2liSW0wbVZ0Zy1iaVF3bERXdm55bF9sUnlLcThGd0lDWg?oc=5",
+  "published": 1797687146.0,
+  "text": ""
+ },
+ {
+  "id": "32f41eecf19cb9e7",
+  "source": "הארץ",
+  "title": "- הארץ",
+  "summary": "הארץ",
+  "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNSFBieEIyUGhUcE9xdGNmWmJ0WkhtZXowYWxyWjMxaG5aMHlIU0NoTy1vVXk0UTR6SjZUbXAwSHptd0ZfYVlXMjNFLTNVYXRqeU1tc01wUWdVcUpmRGowNEQ2YVdwcmw4Skl0REd6bW05dG0ySEhYYVJGYU1wX0pXTmhZcEotbjNhb2tSd3JKTnhuR3pnREpUSFczNzNFXzJ6WUVhWFJGOW9RejBEUXZNY2piM0hzTngtaTJZOTl4bXd1eVBybXZSYnpDYW83dDdyWnZLX01zclIwcGlzZmJ0R3lKbF9mc0F4cV9EVlhkaU9nWExwX1RzbEpNRDFpTW4zQlJuSjFuX1lVdWZFa1lrXzhQVmlEOVk1UzJBVFVOWjNtMWhPemNPTEN4SUlJZWpCZFJrQzJhWGxkU1FzSDZUejAtOXVfbHJldzQ4c0JuU2RWSk1VTEE?oc=5",
+  "published": 1797687260.0,
   "text": ""
  },
  {
@@ -4293,6 +4131,15 @@
   "text": ""
  },
  {
+  "id": "646db233af9831a9",
+  "source": "ישראל היום",
+  "title": "אנחנו מוציאים לכם צו 8: אל תפקירו את ברית המשרתים",
+  "summary": "אנחנו מוציאים לכם צו 8: אל תפקירו את ברית המשרתים היום",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZVB6WUVBVFlQT1lQYkprd01oanJac3daeWc3dE9pN0NqTGtXZGt3elRCbGxDbHZzaUFocFNiWDVfQWRyLXNMa0wyb0tNLXJjRV85X3BTNzJSSDliM09CcGJDWDhFNTQwMGdDWA?oc=5",
+  "published": 1797687558.0,
+  "text": ""
+ },
+ {
   "id": "2089a4440cb9241b",
   "source": "ישראל היום",
   "title": "אסון המכרה בהודו: מניין ההרוגים עלה ל-50",
@@ -4311,6 +4158,15 @@
   "text": ""
  },
  {
+  "id": "ed873f30776c1ce6",
+  "source": "ישראל היום",
+  "title": "החות'ים טוענים: חשפנו רשת ריגול שפעלה עבור סעודיה",
+  "summary": "החות'ים טוענים: חשפנו רשת ריגול שפעלה עבור סעודיה היום",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10XzZlOXBTTzJEaUZzbWRWaVRHaEthV040dU9xa0NWc3p5YlVSWVZURHo1eUoxZVF5TnJvUmRUaFF1M1lyYU85Q1ZpbWI0cEIyWUhfcnJqc1gyaFowZW1CSm41S29udGM?oc=5",
+  "published": 1797687919.0,
+  "text": ""
+ },
+ {
   "id": "ae7a9ad9843e55ce",
   "source": "ישראל היום",
   "title": "90 דקות לדור תורג'מן, ניו אינגלנד הפסידה בגמר ה-MLS",
@@ -4326,6 +4182,15 @@
   "summary": "בזמן שבעלה צפה בטלוויזיה בסלון, היא התיישבה עם קפה ועוגת שבת וכתבה לנשים שעוקבות אחריה • במרכז הפוסט: תחושה שמסתתרת מאחורי בית מתוקתק ושגרה עמוסה • באומן גם סיפרה מה למדה עם השנים, ומאיפה לדעתה מתחיל השינוי",
   "url": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22096543",
   "published": 1797688063.0,
+  "text": ""
+ },
+ {
+  "id": "34db273854d9bd5b",
+  "source": "ישראל היום",
+  "title": "יהודית באומן קיבלה החלטה: ''נקודה קצת רגישה''",
+  "summary": "יהודית באומן קיבלה החלטה: ''נקודה קצת רגישה'' היום",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcU5ZVkVSX19ucS1Wak1iWHFGVTZaYjhlSkltdG50TlBReGNaOUhCT0l1SkZrM2ljS3JLZU1TWW1nTW9KbkRzVjh0dWhlZnNtMW1ESVlNVmRweEdhdmJ0RjRhdVVrSVRWZUxSMzZ0Q2ZkOEMyWkk4UHRxMEpsR2RrYXhB?oc=5",
+  "published": 1797688072.0,
   "text": ""
  },
  {
@@ -4349,10 +4214,19 @@
  {
   "id": "76ef15f1fd8fd5cd",
   "source": "גלובס",
-  "title": "איך הפך השקל לאחד המטבעות שהכי נחלשו – ועוד 4 כתבות על המצב בשווקים",
+  "title": "הנתון המדאיג שלא ראו בשווקים מאז מלחמת העולם השנייה – ועוד 4 כתבות על המצב בשווקים",
   "summary": "השקל הפך לאחד המטבעות שנחלשו בשיעור החד ביותר בעולם • כך יתעדכנו תקרות ההפקדה לפנסיה ולגמל להשקעה בשנת 2027 • נתון חריג בשווקים שלא נרשם מאז מלחמת העולם השנייה • ותחזית מידרוג לענפי הנדל\"ן, הבנקאות והתעשיות הביטחוניות",
   "url": "https://www.globes.co.il/news/article.aspx?did=1001567928",
   "published": 1797688320.0,
+  "text": ""
+ },
+ {
+  "id": "457611043fd6e964",
+  "source": "הארץ",
+  "title": "- הארץ",
+  "summary": "הארץ",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTGVzbUFLZ3RXeXJTNFR5azR2ZkpBZG5qT19VS3plVmFjRFQxQ1BMU1lkVThpTWJxYWp6UG9qOHVKS09QaklVeEJ6TEh0SllPMHBaRFNCSUNyMFZyMzBwVTNsZkMzTXh3TE1ZaDgyMmR4OC1pNElVdzluNXdGcVFueDMxNzNFb09wTFZLajZEX0VGUDdTQlRmUk1TVGw1aGR3R3U5OTlVVld3d1VLQlZfbU1FTVNZUmgxT1ptbjd6V2Fmb3F1TnRvNWlCZWpBZF80NVlFcU94SUQ5YU1QTmZiM2JJeGVGY1hnQ2FqU09Pbw?oc=5",
+  "published": 1797688345.0,
   "text": ""
  },
  {
@@ -4362,6 +4236,15 @@
   "summary": "ימים אחרי מותה של לירית בלבן ז\"ל, חברתה הקרובה ליטל שוורץ חוזרת לרגעים הקטנים שלהן ולצילומי \"חברות\" • היא מספרת על הרגל אחד שלא התאים לה בכלל, על מה שקרה בכל פעם שהמצלמה נדלקה ועל התואר שהעניקה לחברתה לתמיד",
   "url": "https://www.israelhayom.co.il/culture/internet-culture/article/22096604",
   "published": 1797688631.0,
+  "text": ""
+ },
+ {
+  "id": "0c0480e2cf9571a8",
+  "source": "ישראל היום",
+  "title": "ליטל שוורץ על לירית בלבן: \"הרגשתי שהפרידה אולי מתקרבת\"",
+  "summary": "ליטל שוורץ על לירית בלבן: \"הרגשתי שהפרידה אולי מתקרבת\" היום",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oenVkcUhxZmM2WU5ZLUw1ZmJzd3hUMDAtS2VJMVduaHA1cVpUTXNKRXF5RzFrTTBFc1Faem40R3FkbmRRamZDWVVER0VQbDhOYVhFamFHOFMwRjhJb1FIY0tFQUNEdzF0UXpuMEN5TDNnMkFnclZ5MG5DTQ?oc=5",
+  "published": 1797688640.0,
   "text": ""
  },
  {
@@ -4394,7 +4277,7 @@
  {
   "id": "8e80ee77d644bd98",
   "source": "וואלה",
-  "title": "שבוע של שינוי: העולם מעניק לישראל הזדמנות שנייה?",
+  "title": "העולם מעניק לישראל הזדמנות שנייה?",
   "summary": "סיום עידן נתניהו משקם את מעמד ישראל, כשיש מגעים להסרת הסנקציות וחידוש הסכמים ביטחוניים. אך לא הכול נוצץ: אלו המחירים שנדרשת הממשלה החדשה לשלם",
   "url": "https://www.walla.co.il/news/world/383966677",
   "published": 1797689280.0,
@@ -4403,7 +4286,7 @@
  {
   "id": "1b1b99d401cf48f6",
   "source": "וואלה",
-  "title": "\"אתה לוחץ על כפתור, ותוך 12 דקות הוא מתפוצץ",
+  "title": "\"אתה לוחץ על כפתור, ותוך 12 דקות הוא מתפוצץ\"",
   "summary": "עסקת המיליארדים של אלביט להקמת חיל טילים גרמני רומזת כמה יעלה חיל הטילים שמתכנן שר הביטחון. למה צריך אותו גם כשחיל האוויר פועל באיראן, איך נערכות החברות הביטחוניות ומה הקשר לאמברגו על מכירת נשק לישראל",
   "url": "https://finance.walla.co.il/item/3879931",
   "published": 1797689400.0,
@@ -4425,6 +4308,375 @@
   "summary": "הפורוורד היהודי של ברוקלין נטס קלע רק שלשה אחת משבעה ניסיונות וירד ל-48% עונתי מחוץ לקשת - מה שהוריד אותו מהמקום הראשון ב-NBA • זה האיש שעבר אותו",
   "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22096620",
   "published": 1797689530.0,
+  "text": ""
+ },
+ {
+  "id": "945ea51f8f106e1e",
+  "source": "ישראל היום",
+  "title": "אחרי כשבועיים: דני וולף נפרד מהתואר היוקרתי",
+  "summary": "אחרי כשבועיים: דני וולף נפרד מהתואר היוקרתי היום",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRanFVZDBWWHZiZlNKcnNQUnJLZlUtRWllUkxlaFl5dnhMby02X3ZkSHhfaTRtOVhCTjNBY1UxNU9lWGFWQVQxcG9MamVYbmxacWNRSTR4LXFNUURlU1QxSjZCTkxoWktWVHBsZ24yZnR5Y1FiMi0wWg?oc=5",
+  "published": 1797689540.0,
+  "text": ""
+ },
+ {
+  "id": "facb093f3a92aa03",
+  "source": "ישראל היום",
+  "title": "מערכת המשפט בצומת דרכים: מה שחשף לוין ומה שפורר חייב לתקן",
+  "summary": "מערכת המשפט שרדה את המאבק ברפורמה המשפטית, אך בדרך איבדה עקרונות יסוד שעליהם היא מושתתת • בפני שר המשפטים עומדת הזדמנות לשקם את אמון הציבור ולהשיב למערכת את ערכי הצדק והשוויון",
+  "url": "https://www.israelhayom.co.il/news/law/article/22096532",
+  "published": 1797689738.0,
+  "text": ""
+ },
+ {
+  "id": "b83be20b862c9d76",
+  "source": "ישראל היום",
+  "title": "\"אתה מזמין אותי לארוחה?\": ההצעה שהפתיעה את רוסלנה רודינה",
+  "summary": "בת זוגו לשעבר של אייל גולן ואם בנו יאן חשפה התכתבות לא שיגרתית, עם הזמנה אישית ומיוחדת שקיבלה: \"אין אותי\"",
+  "url": "https://www.israelhayom.co.il/forreal/localy/article/22096587",
+  "published": 1797689860.0,
+  "text": ""
+ },
+ {
+  "id": "69c2bcfdf174d244",
+  "source": "ישראל היום",
+  "title": "\"אתה מזמין אותי לארוחה?\": ההצעה שהפתיעה את רוסלנה רודינה",
+  "summary": "\"אתה מזמין אותי לארוחה?\": ההצעה שהפתיעה את רוסלנה רודינה היום",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yUGtQNTRoS0RQYmctdThIZHJVYmlsMWVFemtzaVNjY3V6ZmgtTW5ybk05a2s3cnB5dXNjMHlBOEVHOG5UMVN5cmZyZEU4WmZyVGthOXYwUmlzWWRfc3BJN2dnVVdvVlVQVlRSVlFB?oc=5",
+  "published": 1797689870.0,
+  "text": ""
+ },
+ {
+  "id": "d43a7e829852e977",
+  "source": "גלובס",
+  "title": "שר ההגנה האיטלקי לשעבר: \"העליונות הצבאית של ישראל וארה\"ב מול איראן לא תורגמה להישג מדיני\"",
+  "summary": "ג'אמפאולו די פאולה, לשעבר שר ההגנה של איטליה וראש הוועדה הצבאית של נאט\"ו, משבח את צה\"ל ואת תעשיית הביטחון הישראלית, אבל לא חוסך ביקורת מההחלטה לצאת למלחמה באיראן • \"אירופה לא תצטרף למלחמה שיזמתם\", הוא מבהיר בראיון לגלובס, ומסביר מדוע חברותה של טורקיה בנאט\"ו דווקא מרסנת אותה ומה עשוי לשפר את היחסים בין ישראל ליבשת",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001567968",
+  "published": 1797690120.0,
+  "text": ""
+ },
+ {
+  "id": "e5fc450c85c6b3a5",
+  "source": "ישראל היום",
+  "title": "יקי רייסנר: \"ההשקעה הכי כושלת? הגירושין שלי\"",
+  "summary": "לקראת עליית העונה החדשה של \"הכרישים\" ביום ראשון, פגשנו את הפאנל בהשקה החגיגית. הכרישים דיברו על המיזמים של רותם סלע, בר רפאלי, קים אור אזולאי ועומר אדם - והסבירו למה \"לא מספיק להיות סלב\"",
+  "url": "https://www.israelhayom.co.il/forreal/localy/article/22090488",
+  "published": 1797690480.0,
+  "text": ""
+ },
+ {
+  "id": "8f91fdbcd2da18fd",
+  "source": "ישראל היום",
+  "title": "יקי רייסנר: \"ההשקעה הכי כושלת? הגירושין שלי\"",
+  "summary": "יקי רייסנר: \"ההשקעה הכי כושלת? הגירושין שלי\" היום",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rQkFsd2Y4THE1VW5PVk5XVklHd1ZIT2k3Z3duUy12Rm9RWll1RUFhbXozTXNSd1pxem1jZW5GNkdWbVJPbzA0am1kNDJsV3JDQ2NhX25fLUJpeGZoWXI2NnZfN0RocFdIZHFpTTZB?oc=5",
+  "published": 1797690480.0,
+  "text": ""
+ },
+ {
+  "id": "47dcb3d65b396af8",
+  "source": "i24NEWS",
+  "title": "מחאת הימין צפויה להתחדש בתל אביב: אלו הכבישים שייחסמו",
+  "summary": "מחאת הימין נגד הממשלה צפויה להתחדש בתל אביב • מספר כבישים מרכזיים ייחסמו באזור צומת קפלן • המשטרה נערכת במקום בכוחות מתוגברים",
+  "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
+  "published": 1797690508.0,
+  "text": ""
+ },
+ {
+  "id": "30fa13066dbad9af",
+  "source": "ישראל היום",
+  "title": "נוקאאוט תוך 45 שניות: יוצא דובדבן הדהים את ארגנטינה",
+  "summary": "מאורו סטנדל, איש העסקים ששירת ביחידה המובחרת בצה\"ל והפך למיליונר, הכריע את כוכב הרשת מומו כבר בסיבוב הראשון • יריבו ספג חתך בפניו והשופט נאלץ לעצור את הקרב",
+  "url": "https://www.israelhayom.co.il/sport/other-sports/article/22096641",
+  "published": 1797690720.0,
+  "text": ""
+ },
+ {
+  "id": "1635d0d9c31c1ed5",
+  "source": "ישראל היום",
+  "title": "נוקאאוט תוך 45 שניות: יוצא דובדבן הדהים את ארגנטינה",
+  "summary": "נוקאאוט תוך 45 שניות: יוצא דובדבן הדהים את ארגנטינה היום",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBR3J3S0NJa0VWRkJEN1hxa0R0NnRQdThVM3ExbmtsSmMzOUFxWFBCQmZuNy0wLTY4SG5waU4zdXVtNVdaZi1RdndWNURMZzdWQ0ozVjhWekFxUWxqNHlENEVDLXFSV1pPS2F6UWs3S3JxbzQ?oc=5",
+  "published": 1797690730.0,
+  "text": ""
+ },
+ {
+  "id": "18f5a371bca868ea",
+  "source": "ישראל היום",
+  "title": "לקראת פסגת טראמפ-איזנקוט: בישראל שוקלים לצמצם תקיפות בעזה",
+  "summary": "הפגישה במאר-א-לאגו הוגדרה כ\"פגישת היכרות\", אך על הפרק החלטות הרות גורל • טראמפ מבקש לברר אם איזנקוט שותף ליעדי המלחמה באיראן, כשברקע התקוות לנורמליזציה עם סעודיה • בעזה, לפי גורם ישראלי, אם המהלך המדיני ייכשל, פירוק חמאס מנשקו יתבצע \"בדרך הקשה\"",
+  "url": "https://www.israelhayom.co.il/news/geopolitics/article/22096809",
+  "published": 1797690795.0,
+  "text": ""
+ },
+ {
+  "id": "7d2e9b125dbea1f6",
+  "source": "הארץ",
+  "title": "סוריה ונפאל דורשות חקירה עצמאית להרג ארבעת חיילי האו\"ם מירי צה\"ל",
+  "summary": "סוריה ונפאל דורשות חקירה עצמאית להרג ארבעת חיילי האו\"ם מירי צה\"ל הארץ",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1BMYmJmaHd1b2ZSU3ltTTZuM0JFWnpkckd1MW1ZbXlrUUlxSHhDc25YeTE4dFhDOEc1SDJ2Y2h5a2Y1ODdwV0c3SWZhaWNZWW9ibEF6Q2ZkLXVDWEEwcVA0VG1uck5YSXBJUVh5bUE2eUV3QkMtQlN0MkdFUlhDcklTRElCeGZKaW1fc2ZFRVZkNi1Wd2xNdnRhekZaYllPU3ZwbUxuTTZFbjA?oc=5",
+  "published": 1797691140.0,
+  "text": ""
+ },
+ {
+  "id": "6bc150cac96bb9a9",
+  "source": "ישראל היום",
+  "title": "רומניה יירטה כטב\"ם מעל הים השחור",
+  "summary": "רומניה יירטה כטב\"ם מעל הים השחור היום",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kTVZnV2dJQzhyRE00NUpmUUhucU5CLVNiWEk4NlBSY1lyOXlULTBVR0UzQlJ1REdqMjM0aVByYkpPSm5ua3hZOFN3SEFnbUJXZXlibkw0OU4yVy12Y2RHQ1RkdE1Vc28?oc=5",
+  "published": 1797691152.0,
+  "text": ""
+ },
+ {
+  "id": "893c6fe3ef8648ad",
+  "source": "דבר",
+  "title": "הפגנת הימין בתל אביב: צפי לאלפים רבים ולהמשך ההתפרעויות",
+  "summary": "הפגנת הימין בתל אביב: צפי לאלפים רבים ולהמשך ההתפרעויות אתר החדשות דבר",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44cEFOZWl4TjB3dC1iTm44a05QVS1uRzlwcVVVaGczaE5mQkVmb0Y2V1JlbkJITzAzQ2R5MEVNWDQyakNlcXBz?oc=5",
+  "published": 1797691320.0,
+  "text": ""
+ },
+ {
+  "id": "19556a9648df0cdb",
+  "source": "גלובס",
+  "title": "ההתרעה החריגה ביו\"ש: אחרי שעות - במערכת הביטחון החליטו לחזור לשגרה בחלק מהיישובים",
+  "summary": "כוחות רבים הוקפצו לגזרות השונות, הפלסטינים דיווחו על סגר בכמה יישובים, על הצבת מחסומים צבאיים וחסימת צירי תנועה • בין האזורים שבהם דווח על פעילות צה\"ל: עוטף ירושלים, שכם, קלקיליה וסלפית • צה\"ל הודיע: \"הועלתה רמת הכוננות, אין הנחיות לעורף\"; ובהמשך הוכרזה חזרה לשגרה בחלק מיישובי יו\"ש וקו התפר • עדכונים שוטפים",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568117",
+  "published": 1797691380.0,
+  "text": ""
+ },
+ {
+  "id": "c47c128ad8d1b834",
+  "source": "ישראל היום",
+  "title": "מנהל קבוצה ממעצר בית: אקס הפועל חיפה לא עוצר",
+  "summary": "מעצר הבית של גבריאל תאמאש, החשוד בתקיפת שני גברים ברומניה, הוארך ב-30 ימים נוספים • מאמן קבוצתו חשף כיצד השניים ממשיכים לעבוד מרחוק: \"מדברים כמה פעמים ביום\"",
+  "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22096897",
+  "published": 1797691488.0,
+  "text": ""
+ },
+ {
+  "id": "b841d3ad56d46d1e",
+  "source": "ישראל היום",
+  "title": "מנהל קבוצה ממעצר בית: אקס הפועל חיפה לא עוצר",
+  "summary": "מנהל קבוצה ממעצר בית: אקס הפועל חיפה לא עוצר היום",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bHdjSVdBY0s2TXBGMkFaR2l6ZTUycm1MQjRGZnhBa3lLWU5kZHJvMEtrQmRoZXN0RTJBM0FNSnd0alpKWEQ4VWY4NWtodFo3NDZfaWlTeWJJQmJ6U2l3ekk4MHp6M05rOTl0cHlNeWpnMC1yRlE?oc=5",
+  "published": 1797691495.0,
+  "text": ""
+ },
+ {
+  "id": "99d021028aab7a70",
+  "source": "ישראל היום",
+  "title": "בשל שוק חג המולד: עומסי תנועה חריגים בנמל יפו",
+  "summary": "בשל שוק חג המולד: עומסי תנועה חריגים בנמל יפו היום",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52WTRTMXNkUkhweG5iWHNFUFFfWFV0X285Z2R0TFQ4b2RRbG1fS3VxSTlNcG5EZlJzNGNWeGFuWHZOc01JcWREdmxybWZKbDBIRnhfcGhiMlZUdWdPTFhwM0YzR2xfRlE?oc=5",
+  "published": 1797691718.0,
+  "text": ""
+ },
+ {
+  "id": "c2a526cd46379140",
+  "source": "זמן ישראל",
+  "title": "יומן בחירות: יום שבת, 19 בדצמבר 2026",
+  "summary": "יומן בחירות: יום שבת, 19 בדצמבר 2026 זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1aZjVGMFJ2S2pCcC1xRC1Qb0NPM1oxcEJraXNaUm5HRHNIQ2VEZTlNam5JN1RtWm9HakRpR3lDXzA4elUx?oc=5",
+  "published": 1797691772.0,
+  "text": ""
+ },
+ {
+  "id": "e3132c2ad59df596",
+  "source": "ישראל היום",
+  "title": "נער בן 15 נפצע במהלך רכיבה על גמל בשגב שלום",
+  "summary": "נער בן 15 נפצע במהלך רכיבה על גמל בשגב שלום היום",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxN0JmdGNGX0xzMS1nUE1tVFo1OEgxOE13V2JPeUNLVmNEU2pYYVphM1FhazhkckRubEQwOGppVHB4Qnh5aFE0NVd2S2tyMlF1S1Z3enFWUUx0a1JSRVpObGtLOE13N2c?oc=5",
+  "published": 1797691972.0,
+  "text": ""
+ },
+ {
+  "id": "ccaea340ee4f594f",
+  "source": "ישראל היום",
+  "title": "רן דנקר נפרד: ''חוזר קצת אחר''",
+  "summary": "רגע לפני מופע הפסטיגל האחרון שלו העונה, רן דנקר שיתף תמונה מהספה עם בובת פרווה ורודה וטקסט אישי • הוא תיאר מה עובר עליו אחרי חודש אינטנסיבי, למה הוא מתגעגע כבר עכשיו ומה הדבר האחד שחשוב לו יותר מכל השאר",
+  "url": "https://www.israelhayom.co.il/culture/internet-culture/article/22096936",
+  "published": 1797692051.0,
+  "text": ""
+ },
+ {
+  "id": "8f630c694900924d",
+  "source": "ישראל היום",
+  "title": "מגבירים את הלחץ: הדמוקרטים יוזמים חקירה נגד המלחמה באיראן",
+  "summary": "יו\"ר ועדת החוץ החדש של הסנאט, כריס קונס, הודיע כי בכוונתו לפתוח בבדיקת הנסיבות שהביאו את הממשל לצאת לפעולה צבאית נגד טהרן • \"כיצד ייתכן שבעלות בריתנו בנאט\"ו ושותפותינו במפרץ לא נשאלו לדעתן, ואף לא עודכנו כלל, בנוגע למלחמה שערערה לחלוטין את המאזן האסטרטגי במפרץ?\", תהה המחוקק",
+  "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22096902",
+  "published": 1797692102.0,
+  "text": ""
+ },
+ {
+  "id": "bd69d12f15cdb259",
+  "source": "וואלה",
+  "title": "אלפים צפויים להפגין: תל אביב נערכת הערב למחאת הימין",
+  "summary": "מארגני המחאה הגישו בקשה לקיום הפגנה בהשתתפות 15 אלף איש, אך במשטרה צופים מספר גבוה יותר. בשב\"כ טרם התקבלה החלטה סופית לגבי הגעת נתניהו בשל מורכבות האבטחה. החסימות יחלו ב-18:30",
+  "url": "https://www.walla.co.il/news/israel/383966719",
+  "published": 1797692132.0,
+  "text": ""
+ },
+ {
+  "id": "7c7ae7e28bf19717",
+  "source": "ישראל היום",
+  "title": "מעידה ראשונה בבלומפילד: הפועל תל אביב אכזבה מול הכבשה השחורה",
+  "summary": "האדומים איבדו נקודות ראשונות העונה בבית, ותקועים על שני ניצחונות בלבד מ-20 משחקי הליגה האחרונים מול הפועל חיפה • שי אליאס כבש וחגג מול האקסית (49), רועי אלקוקין קבע 1:1 עם שער מקרי (60)",
+  "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22096909",
+  "published": 1797692170.0,
+  "text": ""
+ },
+ {
+  "id": "bb9bcae36712b850",
+  "source": "ישראל היום",
+  "title": "מעידה ראשונה בבלומפילד: הפועל תל אביב אכזבה מול הכבשה השחורה",
+  "summary": "מעידה ראשונה בבלומפילד: הפועל תל אביב אכזבה מול הכבשה השחורה היום",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWHNzQW5GOUNJZjg5eG5ZMDZyLVRORVVpcGxrekNhV1UtMS1yR1B0c2IzLXdneW5PRkhzZmUyei1wc1NZUHVnTkdRNlRsRi1uQ0JRb2x6RlhheTMzZl81QWFBUlhZTHFUODRYMmpxUE5EX0l2SUE?oc=5",
+  "published": 1797692180.0,
+  "text": ""
+ },
+ {
+  "id": "6c7b3da37579ffb5",
+  "source": "ישראל היום",
+  "title": "\"אבא, בוא נלך\": הכוכב הברזילאי שדחה את ריאל מדריד",
+  "summary": "דייגו ריבאס חשף כיצד פגישה עם בכירי הבלאנקוס גרמה לו לוותר על המעבר למועדון הפאר הספרדי ולחתום ביובנטוס: \"הרגשתי כאילו הם עושים לי טובה\"",
+  "url": "https://www.israelhayom.co.il/sport/world-soccer/article/22097001",
+  "published": 1797692204.0,
+  "text": ""
+ },
+ {
+  "id": "6bd5e8b8cac5d563",
+  "source": "ישראל היום",
+  "title": "\"אבא, בוא נלך\": הכוכב הברזילאי שדחה את ריאל מדריד",
+  "summary": "\"אבא, בוא נלך\": הכוכב הברזילאי שדחה את ריאל מדריד היום",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaXR6WjZKOURGVEhHR2RDclpQdlN1QjFTbDVzTGU2THgwNkVVRE13eTlsTmJaRzhlTTVjV2pXUnNxWjkwY1ZrUmVYaE1BVEVubUp5SUZ1M05OMS1OaUw1M1YzY1o5aWdPLWc2VkpXd2EzdnM?oc=5",
+  "published": 1797692213.0,
+  "text": ""
+ },
+ {
+  "id": "7cae4fb38fd59cc5",
+  "source": "הארץ",
+  "title": "הפועל תל אביב סיימה ב-1:1 נגד הפועל חיפה, משחק שלישי רצוף ללא ניצחון",
+  "summary": "הפועל תל אביב סיימה ב-1:1 נגד הפועל חיפה, משחק שלישי רצוף ללא ניצחון הארץ",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUJORDRqTVZJMFdSUmNCaWJIeWFWU2NQZjJ4ZXhoY1pwRDUyUUprMnhyWlFyR2xOd3RkeXd3MnRZMS04YzJ3SHB3dGtyN2RfRGkyTVV6X0VHYWRNclNQeFk0dXFVM2FTbEdaRUhEa2xRY1hCV29zNS1VamgxeWVTaTBvWTFGeVBmdW1RQVhzWWRYaVM5dFZHd3VMVFpXY1B0QXRHcUdtSQ?oc=5",
+  "published": 1797692460.0,
+  "text": ""
+ },
+ {
+  "id": "75f1b9a58239dbe2",
+  "source": "הארץ",
+  "title": "חוק תקדימי בצרפת מבהיר: קיום יחסי מין אינו חובה במסגרת הנישואים",
+  "summary": "חוק תקדימי בצרפת מבהיר: קיום יחסי מין אינו חובה במסגרת הנישואים הארץ",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjhVZzZyYjc0TkhQbVozNTVneTZtTzkzSEd3RUJ1b2hMeGFjdGpGVV9oYmcwZVVpdWx6NHNneWp6WERHblUxd29TRzNYd2E3eWNTbDh0RlBxZ2I0TGJTLXZJTmt2RnpFX0JLWHBXdkVsMmxtaWtQQWZfN0s3alRJd1Jrd0pWV05VY3RGUW9uS2JTQVZrNTdldTlkZGM1VGJKcVZYQ3hBYVc2Z0JoUHF6NEdmSjVUVFNKYmtsOA?oc=5",
+  "published": 1797692520.0,
+  "text": ""
+ },
+ {
+  "id": "864e0c13d1a616a1",
+  "source": "הארץ",
+  "title": "מחאות נגד ממשלת איזנקוט צפויות להתקיים הערב ברחבי הארץ",
+  "summary": "מחאות נגד ממשלת איזנקוט צפויות להתקיים הערב ברחבי הארץ הארץ",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlZ4NU1WN2pVZ2ZJWkd6UGJzRmdZaTBkbGRXTm53WERTVFFYS29aelY4WHRkVHhfUDZqekpNNGsySTdmQXd0bkY1VUNISi1iaDM4Tk1pZkt1SlF3U09LSTQwS29GMmxsWGdudkVUb2hkSERsSW40OWRseFlHNDdFZnhwZ3dRZHRQRzZaZGdwTEp3TXJoNmF5NUNQTWZPRExGeEJnX0lobHNfYnc?oc=5",
+  "published": 1797692640.0,
+  "text": ""
+ },
+ {
+  "id": "2aeab64f16c974fb",
+  "source": "וואלה",
+  "title": "תפנית בפרשת הרצח שטלטלה את ארה\"ב: עונש 130 שנות המאסר בוטל",
+  "summary": "כמעט עשור לאחר ששתי נערות נמצאו מתות בעיירה קטנה באינדיאנה, בית המשפט ביטל את הרשעתו של ריצ'רד אלן והורה על משפט חוזר. השופטים קבעו כי הודאותיו נמסרו בעת שסבל מפסיכוזה",
+  "url": "https://www.walla.co.il/news/world/383966698",
+  "published": 1797692734.0,
+  "text": ""
+ },
+ {
+  "id": "829563ced489d8f4",
+  "source": "וואלה",
+  "title": "רומאים סללו, ספרדים הזניחו: הבקשה המפתיעה מראש ממשלת איטליה",
+  "summary": "לאחר שנים של תלונות על כביש משובש שאף רשות בספרד אינה מוכנה לקבל עליו אחריות, שוטר בדימוס החליט לפנות לראש ממשלת איטליה. הנימוק שלו פשוט: הרומאים סללו את הדרך, ולכן על האיטלקים לדאוג לתיקונה",
+  "url": "https://www.walla.co.il/news/world/383966699",
+  "published": 1797692765.0,
+  "text": ""
+ },
+ {
+  "id": "11def1bcba86baed",
+  "source": "ישראל היום",
+  "title": "מאחורי הסורגים: הסוד שמסתתר בבניין האליטות",
+  "summary": "תאים נמוכים, סורגי מתכת שחורים ומנהגי אבלות נוקשים • אחד מבתי האופרה המפורסמים בעולם מסתיר סיפור יוצא דופן על נשים אלמנות בבואנוס איירס בתחילת המאה הקודמת",
+  "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22088618",
+  "published": 1797692911.0,
+  "text": ""
+ },
+ {
+  "id": "df5dcc2477ada56d",
+  "source": "ישראל היום",
+  "title": "אקס מכבי תל אביב זעם - והביך את אוברדוביץ' לעיני כולם",
+  "summary": "מתיאס לסור התקשה להסתיר את כעסו לאחר שהוחלף בניצחון פנאתינייקוס על באיירן מינכן • בסרביה דיווחו כי הסנטר סירב ללחוץ את ידו של המאמן המעוטר, בתקרית שעוררה הדים באירופה",
+  "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22097081",
+  "published": 1797693059.0,
+  "text": ""
+ },
+ {
+  "id": "3f599542a7fa5b28",
+  "source": "ישראל היום",
+  "title": "התרעה חריגה בפיקוד מרכז; תל אביב נערכת להפגנת הימין",
+  "summary": "התרעה חריגה על פיגוע מורכב הובילה להקפצת כוחות ברחבי יו\"ש • בתל אביב נערכים להפגנת הימין בתום שבוע של מחאות אלימות, ובעקבות תקיפת נהגי אוטובוס יתוגבר השיטור העירוני סביבם • לקראת פסגת טראמפ ואיזנקוט, בישראל שוקלים לצמצם את התקיפות בעזה • וגם: סיום מנדט יוניפי\"ל בלבנון והאכזבה של דור תורג'מן בגמר ה-MLS",
+  "url": "https://www.israelhayom.co.il/news/article/22096606",
+  "published": 1797693122.0,
+  "text": ""
+ },
+ {
+  "id": "22ddd240b9dc92d3",
+  "source": "מעריב",
+  "title": "הכוננות בשומרון, התגובה הצה\"לית הלילית וסקר האמון בממשלת איזנקוט החדשה | סיכום חדשות השבת",
+  "summary": "כוננות חריגה ביו\"ש בעקבות התרעה על פיגועים, טראמפ מקדם עסקת נשק ענקית לפני הפגישה עם איזנקוט, ההונאה הגדולה של פיקאסו ועוד: כל מה שקרה בסופ\"ש",
+  "url": "https://www.maariv.co.il/news/israel/article-1400248",
+  "published": 1797693124.0,
+  "text": ""
+ },
+ {
+  "id": "527cec9ca2928eab",
+  "source": "גלובס",
+  "title": "מדוע האנשים העשירים ביותר בעולם ממשיכים לחזור לסן בארט?",
+  "summary": "האי משמש כבר שנים כיעד נופש לאליטה העולמית, אך מחירי החופשות בו זינקו דרמטית, כמו גם מספר היאכטות הענקיות הפוקדות אותו",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001567666",
+  "published": 1797693240.0,
+  "text": ""
+ },
+ {
+  "id": "0dfd4883a91e2614",
+  "source": "הארץ",
+  "title": "תסריטאי \"סקראבס\" לשעבר הורשע באונס ובתקיפה מינית",
+  "summary": "תסריטאי \"סקראבס\" לשעבר הורשע באונס ובתקיפה מינית הארץ",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUXhja3VfU1dmZFQwc2hia2dpbHZXSVh2WHdYUlJ6M2Y3cGxFa1RMWkc3azlCRjFGUFJpakR2WDhJV3FOV0VqZ2k1M2hlOUdyNW1aOTBfXzN5R3paUmo4RlBoUkdZbWJvXzBnMWVYZHpUZVk3Z0N2TFRPeXpuVmplMi1id043WUVRSjNmTm9CMkF6czlTNEJkTWpYYW1Kcy1yM0UwX1BB?oc=5",
+  "published": 1797693240.0,
+  "text": ""
+ },
+ {
+  "id": "96c19456b710b94c",
+  "source": "i24NEWS",
+  "title": "בתום הערכת מצב: צומצמה ההתרעה למרחב מתוחם ביו\"ש, פעילות הכוחות נמשכת",
+  "summary": "כוחות צה\"ל פרוסים באזור, כולל בתוך יישובים, על רקע התרעה שהתקבלה לפיגוע בסדר גודל משמעותי • כבר במהלך הלילה הוזעקו יחידות מיוחדות, לרבות לוחמים שהיו בחופשה",
+  "url": "https://www.i24news.tv/he/news/news/defense-news/unusual-alert-west-bank-residents-told-stay-home",
+  "published": 1797693273.0,
+  "text": ""
+ },
+ {
+  "id": "f9291257f2b4c2e0",
+  "source": "מעריב",
+  "title": "גל התקיפות נגד אזרחים ערבים: האוניברסיטאות מכריזות על שורת צעדים",
+  "summary": "גל התקיפות נגד אזרחים ערבים בהפגנות הימין: באוניברסיטאות מתגברים את מערכי התמיכה וההסעות, במערכת החינוך קוראים לקיים שיחות עם תלמידים ויותר מ-100 ראשי רשויות דורשים פעולה מיידית",
+  "url": "https://www.maariv.co.il/news/israel/article-1400263",
+  "published": 1797693383.0,
+  "text": ""
+ },
+ {
+  "id": "b15bf200a6493013",
+  "source": "i24NEWS",
+  "title": "תושבים ביו״ש הונחו להישאר ביישובים עקב התרעה חריגה; דיווח: עובדים מצרים ייכנסו לעזה | סיכום חדשות השבת",
+  "summary": "תושבים ביישובים ביהודה ושומרון הונחו שלא לצאת הלילה מגבולות היישוב, בעקבות התרעה ביטחונית חריגה שהתקבלה בגזרה • גאווה כחול לבן: זיו שטוב וליה שפלר הם אלופי העולם לנוער בשיט • 35 שנות מאסר ללואיג'י מנג'יוני, \"הרוצח החתיך\" שירה למוות במנכ\"ל חברת ביטוח",
+  "url": "https://www.i24news.tv/he/news/news/west-bank-residents-told-to-stay-home-egyptian",
+  "published": 1797693540.0,
   "text": ""
  }
 ]
