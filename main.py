@@ -110,6 +110,7 @@ def main(demo=False, base_dir=HERE, data_dir=None, site_dir=None):
     # החינמית של ספקי ה-LLM מוגבלת. קודם הסיפורים עם הכי הרבה ערוצים.
     max_stories = int(os.environ.get("PEARIM_MAX_STORIES", "9"))
     todo.sort(key=lambda s: (-len(s["items"]), -s["latest"]))
+    capped = todo[max_stories:]
     todo = todo[:max_stories]
     double_check = demo or os.environ.get("PEARIM_DOUBLE_CHECK") == "1"
     result = (build.extract(todo, llm, double_check=double_check,
@@ -137,7 +138,12 @@ def main(demo=False, base_dir=HERE, data_dir=None, site_dir=None):
     _funnel([
         "כתבות לפי מקור: " + ", ".join(f"{k} {v}" for k, v in sorted(by_source.items())),
         f"סיפורים מקובצים ({min_sources}+ מקורות): {len(groups)}",
-        f"מהמטמון: {len(groups) - len(todo)}, נשלחו לחילוץ: {len(todo)}",
+        f"מהמטמון: {len(groups) - len(todo) - len(capped)}, "
+        f"נשלחו לחילוץ: {len(todo)}, נחתכו במכסה: {len(capped)}",
+        "לחילוץ: " + " | ".join(
+            f"{len(s['items'])} ערוצים: {s['title'][:50]}" for s in todo),
+        *([f"הגדול שנחתך במכסה: {len(capped[0]['items'])} ערוצים: "
+           f"{capped[0]['title'][:50]}"] if capped else []),
         f"חולצו ואומתו: {len(fresh)}, באתר: {len(stories)}",
         "טענות שנפסלו: " + (", ".join(f"{k} {v}" for k, v in sorted(dropped.items()))
                              if dropped else "0"),

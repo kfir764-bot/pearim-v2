@@ -41,6 +41,41 @@ class ClusterTests(unittest.TestCase):
         kept = {i["source"]: i["id"] for i in stories[0]["items"]}
         self.assertEqual(kept["ערוץ א"], "a2")
 
+    def test_bridge_item_does_not_chain_two_stories(self):
+        # רגרסיה 2026-12-19: כתבת גשר אחת הדביקה סיפורים שונים
+        # למגה-אשכול, וסיפור ההפגנה המרכזי נעלם מהאתר.
+        items = [
+            item("a1", "ערוץ א", "אלפא בטא גמא דלתא אפסילון", "", 1000),
+            item("a2", "ערוץ ב", "אלפא בטא גמא דלתא אפסילון", "", 1000),
+            item("c1", "ערוץ ג", "אטא טטא יוטא קפא למדא", "", 1000),
+            item("c2", "ערוץ ד", "אטא טטא יוטא קפא למדא", "", 1000),
+            item("br", "ערוץ ה",
+                 "אלפא בטא גמא דלתא אפסילון אטא טטא יוטא קפא למדא", "", 1000),
+        ]
+        stories = cluster.group(items)
+        for s in stories:
+            sources = {i["source"] for i in s["items"]}
+            self.assertFalse({"ערוץ א", "ערוץ ג"} <= sources,
+                             "שני הסיפורים נדבקו לאשכול אחד")
+
+    def test_common_words_alone_do_not_cluster(self):
+        # מילים שמופיעות כמעט בכל כתבה לא מעידות על אותו סיפור.
+        items = [
+            item(f"f{k}", f"ערוץ {k}", f"נתניהו והממשלה נושא{k} דבר{k}",
+                 f"פרט{k} נוסף{k}", 1000)
+            for k in range(20)
+        ]
+        items += [
+            item("x", "ערוץ א", "נתניהו והממשלה בהפגנה בקפלן",
+                 "המשטרה נערכה בכוחות מתוגברים", 1000),
+            item("y", "ערוץ ב", "נתניהו והממשלה בדיון תקציב",
+                 "האוצר הציג תוכנית כלכלית חדשה", 1000),
+        ]
+        stories = cluster.group(items)
+        for s in stories:
+            sources = {i["source"] for i in s["items"]}
+            self.assertFalse({"ערוץ א", "ערוץ ב"} <= sources)
+
     def test_story_id_changes_when_content_updates(self):
         base = [
             item("a", "ערוץ א", "הפסקת חשמל בגוש דן הלילה", "מאה אלף", 1000),
