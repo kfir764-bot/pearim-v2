@@ -1697,212 +1697,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "c493e4736b": {
-  "id": "c493e4736b",
-  "items": [
-   {
-    "id": "4aa88f0ca696c551",
-    "source": "ערוץ 14",
-    "title": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
-    "summary": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByMjhkTVFBX0NueV9EeVQtUjJtWWQtUTJLendCYjl5V3dMRjV6U1U4LVdhN3ZCUzlFNG12N3hOSlZvaXZUZ2VES2RVcl9wZw?oc=5",
-    "published": 1797712216.0,
-    "text": ""
-   },
-   {
-    "id": "9db30865149ab793",
-    "source": "וואלה",
-    "title": "רה\"מ איזנקוט שוחח עם נשיא האמירויות - אלו הסוגיות",
-    "summary": "השיחה התקיימה לקראת ביקורו הראשון של ראש הממשלה בארה\"ב מאז כניסתו לתפקיד. ביום שלישי הוא צפוי להיפגש עם טראמפ במאר א-לאגו, כשברקע הסוגיה האיראנית והמשך יישום התוכנית האמריקנית לעזה",
-    "url": "https://www.walla.co.il/news/israel/383966749",
-    "published": 1797712724.0,
-    "text": ""
-   },
-   {
-    "id": "c483a77e676f1e69",
-    "source": "ישראל היום",
-    "title": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
-    "summary": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\" היום",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1azBiYXJia2tuX1ZPNUJXMS1yQzVXaXg4MzVzYkwwRS1BMndTMFh3dEJLRl9LX0l0dGRETGVaOWxianpfRzlxMi1ib1JSZnVtVWlHM081S1BtbWloZU4zYXowOTJKREhCN1ZhRWlaZEs?oc=5",
-    "published": 1797714257.0,
-    "text": ""
-   },
-   {
-    "id": "28a8dfcfea4db715",
-    "source": "ערוץ 7",
-    "title": "איזנקוט לנשיא האמירויות: נפעל להרחבת שיתוף הפעולה",
-    "summary": "<p>ראש הממשלה גדי איזנקוט שוחח לראשונה מאז כניסתו לתפקיד עם נשיא איחוד האמירויות, השייח' מוחמד בן זאיד, והביע את הערכתו להחלטתו ההיסטורית לחתום על הסכמי אברהם ולכונן יחסים עם ישראל.</p><p>איזנקוט הדגיש את מחויבותו לחיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה בתחומי הביטחון, ההשקעות, האנרגיה, המים והטכנולוגיה.</p><p></p>",
-    "url": "https://www.inn.co.il/flashes/1146645",
-    "published": 1797714260.0,
-    "text": ""
-   },
-   {
-    "id": "c86288be404bc3ab",
-    "source": "דבר",
-    "title": "איזנקוט שוחח עם נשיא האמירויות: \"יפעל להרחבת שיתוף הפעולה\"",
-    "summary": "איזנקוט שוחח עם נשיא האמירויות: \"יפעל להרחבת שיתוף הפעולה\" אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0SHlXNVJLQTd0TjVDRW1Wb2N4c1VaVk9Kc0ctTXhnT2Z0WjVZWkh3T1hSb3hlek5MaTRocnB2MlVSRndVaVY0?oc=5",
-    "published": 1797714840.0,
-    "text": ""
-   }
-  ],
-  "title": "איזנקוט שוחח עם נשיא איחוד האמירויות",
-  "section": "פוליטיקה",
-  "latest": 1797714840.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "שיחת איזנקוט ונשיא איחוד האמירויות"
-   }
-  ],
-  "table": {
-   "4aa88f0ca696c551": {},
-   "9db30865149ab793": {},
-   "c483a77e676f1e69": {
-    "f1": {
-     "item_id": "c483a77e676f1e69",
-     "field": "f1",
-     "value": "בירך אותו על כניסתו לתפקיד",
-     "quote": "בירך אותו על כניסתו לתפקיד",
-     "same": "בירך אותו על כניסתו לתפקיד"
-    }
-   },
-   "28a8dfcfea4db715": {},
-   "c86288be404bc3ab": {}
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "4aa88f0ca696c551": [],
-   "9db30865149ab793": [],
-   "c483a77e676f1e69": [],
-   "28a8dfcfea4db715": [],
-   "c86288be404bc3ab": []
-  },
-  "in_headline": {
-   "4aa88f0ca696c551": [],
-   "9db30865149ab793": [],
-   "c483a77e676f1e69": [
-    "f1"
-   ],
-   "28a8dfcfea4db715": [],
-   "c86288be404bc3ab": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "f3937fab80": {
-  "id": "f3937fab80",
-  "items": [
-   {
-    "id": "c8ee6d0047d4c51c",
-    "source": "ישראל היום",
-    "title": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב",
-    "summary": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב היום",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UY0ZXZ3RaSGFJbEFleHZmRHdRZTlvc2tnX2pvbUNLMTM4cTBxWEZFQ2dhN1VIcGFFVDdWbEdBRm94dmpzaEphcWRHX2JfWUhOaGZrMzRaMnY4TUg2YWRla3BxUUF5UXR5?oc=5",
-    "published": 1797699271.0,
-    "text": ""
-   },
-   {
-    "id": "47dcb3d65b396af8",
-    "source": "i24NEWS",
-    "title": "מחאת הימין: נתיבי איילון נפתחו לתנועה אחרי כשש שעות, 45 מפגינים נעצרו ו-43 שוטרים נפצעו",
-    "summary": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
-    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
-    "published": 1797717602.0,
-    "text": ""
-   },
-   {
-    "id": "828d6af018e9b7c7",
-    "source": "הארץ",
-    "title": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו",
-    "summary": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו הארץ",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWVqaFVxaTlSWDdZOEp1cC1nQk1rQ19OQWNzR0padXpSR1pVTHptMHYtQXYyemN1Sl9JVlFxWi12d0JGdlJDZzVVYzdBUk94OHNiVnZLWDNaSUJmeHFzV3VVaElsZE9IN29HRUZwUmpJak5OdGd3cUUxcTdZdXhHcDhFU1UzSllCR21leg?oc=5",
-    "published": 1797729900.0,
-    "text": ""
-   },
-   {
-    "id": "e264e1051c64eeba",
-    "source": "ערוץ 14",
-    "title": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו",
-    "summary": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NRTFvRlBpQm5Sb3BvajlTYXFoa3c5VjdPN3BqZ1BiOTdrR3JzaTkxdXdKS2tyWlFCaFQ3SERUN1d0ZkJlMGhzcEdweDhDUQ?oc=5",
-    "published": 1797730828.0,
-    "text": ""
-   },
-   {
-    "id": "6ea73d4e522dee5e",
-    "source": "ערוץ 7",
-    "title": "המשטרה: 45 עצורים ו-43 שוטרים פצועים בהתפרעויות בתל אביב",
-    "summary": "<p>המשטרה הודיעה כי 45 בני אדם נעצרו במהלך ההתפרעויות האלימות בתל אביב. כלל צירי התנועה נפתחו והתנועה שבה לסדרה.</p> <p>\"43 שוטרים נפצעו בדרגות פציעה שונות, מהם 13 פונו לבתי החולים\", נמסר מהמשטרה.</p>",
-    "url": "https://www.inn.co.il/flashes/1146677",
-    "published": 1797731485.0,
-    "text": ""
-   },
-   {
-    "id": "78add17f79347731",
-    "source": "גלובס",
-    "title": "fאוס בתל אביב: 13 שוטרים נפצעו ופונו לבתי החולים, 45 מפגינים נעצרו",
-    "summary": "רבבות הפגינו נגד הממשלה בת\"א ובעשרות מוקדים בארץ • אחרי 6 שעות בהם מפגינים חסמו את איילון - הכבישים נפתחו לתנועה • ניידת הוצתה, מוטות ברזל הושלכו לעבר שוטרים • המשטרה הפעילה פרשים, מכת\"זיות ורימוני הלם לפיזור המוחים המונים תועדו פורצים לפסי הרכבת, בכירים ברכבת הזהירו: \"זה ייגמר באסון\" • ילד הוטח לקרקע באילת בידי שוטר • עדכונים שוטפים",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001568124",
-    "published": 1797736380.0,
-    "text": ""
-   }
-  ],
-  "title": "מחאת הימין בתל אביב: 45 עצורים ו-43 שוטרים נפצעו",
-  "section": "פוליטיקה",
-  "latest": 1797736380.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "45 מפגינים נעצרו ו-43 שוטרים נפצעו"
-   }
-  ],
-  "table": {
-   "c8ee6d0047d4c51c": {},
-   "47dcb3d65b396af8": {
-    "f1": {
-     "item_id": "47dcb3d65b396af8",
-     "field": "f1",
-     "value": "45 מפגינים נעצרו ו-43 שוטרים נפצעו",
-     "quote": "45 מפגינים נעצרו ו-43 שוטרים נפצעו",
-     "same": "45 מפגינים נעצרו ו-43 שוטרים נפצעו"
-    }
-   },
-   "828d6af018e9b7c7": {},
-   "e264e1051c64eeba": {},
-   "6ea73d4e522dee5e": {},
-   "78add17f79347731": {}
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "c8ee6d0047d4c51c": [],
-   "47dcb3d65b396af8": [],
-   "828d6af018e9b7c7": [],
-   "e264e1051c64eeba": [],
-   "6ea73d4e522dee5e": [],
-   "78add17f79347731": []
-  },
-  "in_headline": {
-   "c8ee6d0047d4c51c": [],
-   "47dcb3d65b396af8": [
-    "f1"
-   ],
-   "828d6af018e9b7c7": [],
-   "e264e1051c64eeba": [],
-   "6ea73d4e522dee5e": [],
-   "78add17f79347731": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
  "4290bfa03a": {
   "id": "4290bfa03a",
   "items": [
@@ -2173,8 +1967,8 @@
   "dropped": [],
   "check_status": "off"
  },
- "b85209825e": {
-  "id": "b85209825e",
+ "38c895e694": {
+  "id": "38c895e694",
   "items": [
    {
     "id": "3520dcd30c5e3447",
@@ -2195,94 +1989,706 @@
     "text": ""
    },
    {
+    "id": "ad02e0b2522ef91d",
+    "source": "ישראל היום",
+    "title": "השמש חוזרת - עם התחממות חריגה בהמשך השבוע: התחזית המלאה",
+    "summary": "ביום חמישי וביום שישי צפוי מזג אוויר חם ויבש מהרגיל לעונה ברוב אזורי הארץ, ובמיוחד בשפלה, בעמקים הפנימיים ובצפון הנגב • עד אז ילוו את תחילת השבוע ימים בהירים וקרים עם הקלה הדרגתית בטמפרטורות ביום שלישי",
+    "url": "https://www.israelhayom.co.il/weather/article/22099417",
+    "published": 1797733882.0,
+    "text": ""
+   },
+   {
     "id": "3c52afb9856d9b55",
     "source": "וואלה",
-    "title": "אחרי הימים הגשומים: השמש חוזרת והטמפרטורות מטפסות | תחזית",
+    "title": "אחרי הימים הגשומים: השמש חוזרת והטמפרטורות מטפסות",
     "summary": "היום יהיה בהיר עד מעונן חלקית, והטמפרטורות יעלו מעט אך יישארו נמוכות מהרגיל לעונה. מחר צפויה עלייה נוספת במידות החום, שישובו לממוצע העונתי. בהרי הצפון ימשיכו לנשב רוחות מזרחיות ערות.",
     "url": "https://www.walla.co.il/news/israel/383966771",
     "published": 1797739109.0,
     "text": ""
+   },
+   {
+    "id": "3783b3ac1cd9420a",
+    "source": "דבר",
+    "title": "מזג האוויר: בהיר עד מעונן חלקית, עלייה קלה בטמפרטורות",
+    "summary": "מזג האוויר: בהיר עד מעונן חלקית, עלייה קלה בטמפרטורות אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjZ1BYZ0tRWG9vSHhNYnpYaU1oSG5VbXJoSG5uc242WXF6OHpZWnpqWE5fenRlQkNSbEUxTnNVV0J5X3kzaTFB?oc=5",
+    "published": 1797742380.0,
+    "text": ""
    }
   ],
-  "title": "תחזית מזג אוויר יומית",
+  "title": "תחזית מזג אוויר יומי",
   "section": "חדשות בארץ",
-  "latest": 1797739109.0,
+  "latest": 1797742380.0,
   "provider": "openrouter",
   "fields": [
    {
     "key": "f1",
-    "label": "טמפרטורה"
-   },
-   {
-    "key": "f2",
     "label": "תנאי מזג אוויר"
    },
    {
-    "key": "f3",
-    "label": "רוחות"
+    "key": "f2",
+    "label": "שינוי בטמפרטורות"
    }
   ],
   "table": {
-   "3520dcd30c5e3447": {
-    "f1": {
-     "item_id": "3520dcd30c5e3447",
-     "field": "f1",
-     "value": "עלייה קלה בטמפרטורות",
-     "quote": "עלייה קלה בטמפרטורות",
-     "same": "טמפרטורה"
-    },
-    "f2": {
-     "item_id": "3520dcd30c5e3447",
-     "field": "f2",
-     "value": "בהיר",
-     "quote": "בהיר",
-     "same": "בהיר"
-    }
-   },
+   "3520dcd30c5e3447": {},
    "6961ae45566d9651": {
     "f1": {
      "item_id": "6961ae45566d9651",
      "field": "f1",
-     "value": "תחול עלייה קלה בטמפרטורות",
-     "quote": "תחול עלייה קלה בטמפרטורות",
-     "same": "טמפרטורה"
+     "value": "בהיר עד מעונן חלקית",
+     "quote": "מחר יהיה בהיר עד מעונן חלקית",
+     "same": "בהיר עד מעונן חלקית"
     },
     "f2": {
      "item_id": "6961ae45566d9651",
      "field": "f2",
-     "value": "בהיר עד מעונן חלקית",
-     "quote": "בהיר עד מעונן חלקית",
-     "same": "בהיר עד מעונן חלקית"
-    },
-    "f3": {
-     "item_id": "6961ae45566d9651",
-     "field": "f3",
-     "value": "רוחות מזרחיות",
-     "quote": "רוחות מזרחיות",
-     "same": "רוחות מזרחיות"
+     "value": "תחול עלייה קלה בטמפרטורות",
+     "quote": "ותחול עלייה קלה בטמפרטורות",
+     "same": "עלייה קלה בטמפרטורות"
     }
    },
+   "ad02e0b2522ef91d": {},
    "3c52afb9856d9b55": {
     "f1": {
      "item_id": "3c52afb9856d9b55",
      "field": "f1",
-     "value": "טמפרטורות יעלו מעט",
-     "quote": "טמפרטורות יעלו מעט",
-     "same": "טמפרטורה"
-    },
-    "f2": {
-     "item_id": "3c52afb9856d9b55",
-     "field": "f2",
+     "value": "בהיר עד מעונן חלקית",
+     "quote": "היום יהיה בהיר עד מעונן חלקית",
+     "same": "בהיר עד מעונן חלקית"
+    }
+   },
+   "3783b3ac1cd9420a": {
+    "f1": {
+     "item_id": "3783b3ac1cd9420a",
+     "field": "f1",
      "value": "בהיר עד מעונן חלקית",
      "quote": "בהיר עד מעונן חלקית",
      "same": "בהיר עד מעונן חלקית"
     },
+    "f2": {
+     "item_id": "3783b3ac1cd9420a",
+     "field": "f2",
+     "value": "עלייה קלה בטמפרטורות",
+     "quote": "עלייה קלה בטמפרטורות",
+     "same": "עלייה קלה בטמפרטורות"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "3520dcd30c5e3447": [],
+   "6961ae45566d9651": [],
+   "ad02e0b2522ef91d": [],
+   "3c52afb9856d9b55": [],
+   "3783b3ac1cd9420a": []
+  },
+  "in_headline": {
+   "3520dcd30c5e3447": [],
+   "6961ae45566d9651": [],
+   "ad02e0b2522ef91d": [],
+   "3c52afb9856d9b55": [],
+   "3783b3ac1cd9420a": [
+    "f1",
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "16db942121": {
+  "id": "16db942121",
+  "items": [
+   {
+    "id": "4aa88f0ca696c551",
+    "source": "ערוץ 14",
+    "title": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
+    "summary": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByMjhkTVFBX0NueV9EeVQtUjJtWWQtUTJLendCYjl5V3dMRjV6U1U4LVdhN3ZCUzlFNG12N3hOSlZvaXZUZ2VES2RVcl9wZw?oc=5",
+    "published": 1797712216.0,
+    "text": ""
+   },
+   {
+    "id": "9db30865149ab793",
+    "source": "וואלה",
+    "title": "רה\"מ איזנקוט שוחח עם נשיא האמירויות - אלו הסוגיות",
+    "summary": "השיחה התקיימה לקראת ביקורו הראשון של ראש הממשלה בארה\"ב מאז כניסתו לתפקיד. ביום שלישי הוא צפוי להיפגש עם טראמפ במאר א-לאגו, כשברקע הסוגיה האיראנית והמשך יישום התוכנית האמריקנית לעזה",
+    "url": "https://www.walla.co.il/news/israel/383966749",
+    "published": 1797712724.0,
+    "text": ""
+   },
+   {
+    "id": "c483a77e676f1e69",
+    "source": "ישראל היום",
+    "title": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
+    "summary": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\" היום",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1azBiYXJia2tuX1ZPNUJXMS1yQzVXaXg4MzVzYkwwRS1BMndTMFh3dEJLRl9LX0l0dGRETGVaOWxianpfRzlxMi1ib1JSZnVtVWlHM081S1BtbWloZU4zYXowOTJKREhCN1ZhRWlaZEs?oc=5",
+    "published": 1797714257.0,
+    "text": ""
+   },
+   {
+    "id": "28a8dfcfea4db715",
+    "source": "ערוץ 7",
+    "title": "איזנקוט לנשיא האמירויות: נפעל להרחבת שיתוף הפעולה",
+    "summary": "<p>ראש הממשלה גדי איזנקוט שוחח לראשונה מאז כניסתו לתפקיד עם נשיא איחוד האמירויות, השייח' מוחמד בן זאיד, והביע את הערכתו להחלטתו ההיסטורית לחתום על הסכמי אברהם ולכונן יחסים עם ישראל.</p><p>איזנקוט הדגיש את מחויבותו לחיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה בתחומי הביטחון, ההשקעות, האנרגיה, המים והטכנולוגיה.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1146645",
+    "published": 1797714260.0,
+    "text": ""
+   }
+  ],
+  "title": "שיחת ראש הממשלה עם נשיא איחוד האמירויות",
+  "section": "פוליטיקה",
+  "latest": 1797714260.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "שיחת ראש הממשלה ונשיא איחוד האמירויות"
+   },
+   {
+    "key": "f2",
+    "label": "בירך על כניסת ראש הממשלה לתפקיד"
+   }
+  ],
+  "table": {
+   "4aa88f0ca696c551": {
+    "f1": {
+     "item_id": "4aa88f0ca696c551",
+     "field": "f1",
+     "value": "שוחח עם נשיא האמירויות",
+     "quote": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
+     "same": "שיחת ראש הממשלה ונשיא איחוד האמירויות"
+    }
+   },
+   "9db30865149ab793": {},
+   "c483a77e676f1e69": {
+    "f1": {
+     "item_id": "c483a77e676f1e69",
+     "field": "f1",
+     "value": "שוחח עם ראש הממשלה איזנקוט",
+     "quote": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
+     "same": "שיחת ראש הממשלה ונשיא איחוד האמירויות"
+    },
+    "f2": {
+     "item_id": "c483a77e676f1e69",
+     "field": "f2",
+     "value": "בירך אותו על כניסתו לתפקיד",
+     "quote": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
+     "same": "בירך על כניסת ראש הממשלה לתפקיד"
+    }
+   },
+   "28a8dfcfea4db715": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "4aa88f0ca696c551": [],
+   "9db30865149ab793": [],
+   "c483a77e676f1e69": [],
+   "28a8dfcfea4db715": []
+  },
+  "in_headline": {
+   "4aa88f0ca696c551": [
+    "f1"
+   ],
+   "9db30865149ab793": [],
+   "c483a77e676f1e69": [
+    "f1",
+    "f2"
+   ],
+   "28a8dfcfea4db715": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "28a8dfcfea4db715",
+    "field": "f1",
+    "value": "שוחח עם נשיא איחוד האמירויות",
+    "quote": "ראש הממשלה גדי איזנקוט שוחח לראשונה מאז כניסתו לתפקיד עם נשיא איחוד האמירויות",
+    "same": "שיחת ראש הממשלה ונשיא איחוד האמירויות",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "28a8dfcfea4db715",
+    "field": "f3",
+    "value": "הרחבת שיתוף הפעולה",
+    "quote": "איזנקוט הדגיש את מחויבותו לחיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה",
+    "same": "הרחבת שיתוף הפעולה",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "9db30865149ab793",
+    "field": "f4",
+    "value": "סוגיה איראנית ותוכנית אמריקנית לעזה",
+    "quote": "כשברקע הסוגיה האיראנית והמשך יישום התוכנית האמריקנית לעזה",
+    "same": "סוגיה איראנית ותוכנית אמריקנית לעזה",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "8854c0b6ef": {
+  "id": "8854c0b6ef",
+  "items": [
+   {
+    "id": "6b26fefe49c6639b",
+    "source": "מעריב",
+    "title": "מחאת הימין חוזרת לקפלן: המשטרה נערכת בכוחות מתוגברים - אלו הכבישים שייחסמו",
+    "summary": "מתנגדי ממשלת איזנקוט יפגינו הערב בצומת קפלן בתל אביב, לאחר שיותר מ-20 מפגינים נעצרו ברחבי הארץ ביום חמישי. המשטרה נערכת בכוחות מתוגברים ותחסום צירי תנועה מרכזיים בעיר החל מהשעה 18:30",
+    "url": "https://www.maariv.co.il/news/israel/article-1400157",
+    "published": 1797694798.0,
+    "text": ""
+   },
+   {
+    "id": "c8ee6d0047d4c51c",
+    "source": "ישראל היום",
+    "title": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב",
+    "summary": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UY0ZXZ3RaSGFJbEFleHZmRHdRZTlvc2tnX2pvbUNLMTM4cTBxWEZFQ2dhN1VIcGFFVDdWbEdBRm94dmpzaEphcWRHX2JfWUhOaGZrMzRaMnY4TUg2YWRla3BxUUF5UXR5?oc=5",
+    "published": 1797699271.0,
+    "text": ""
+   },
+   {
+    "id": "47dcb3d65b396af8",
+    "source": "i24NEWS",
+    "title": "מחאת הימין: נתיבי איילון נפתחו לתנועה אחרי כשש שעות, 45 מפגינים נעצרו ו-43 שוטרים נפצעו",
+    "summary": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
+    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
+    "published": 1797717602.0,
+    "text": ""
+   },
+   {
+    "id": "828d6af018e9b7c7",
+    "source": "הארץ",
+    "title": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו",
+    "summary": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו הארץ",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWVqaFVxaTlSWDdZOEp1cC1nQk1rQ19OQWNzR0padXpSR1pVTHptMHYtQXYyemN1Sl9JVlFxWi12d0JGdlJDZzVVYzdBUk94OHNiVnZLWDNaSUJmeHFzV3VVaElsZE9IN29HRUZwUmpJak5OdGd3cUUxcTdZdXhHcDhFU1UzSllCR21leg?oc=5",
+    "published": 1797729900.0,
+    "text": ""
+   },
+   {
+    "id": "e264e1051c64eeba",
+    "source": "ערוץ 14",
+    "title": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו",
+    "summary": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NRTFvRlBpQm5Sb3BvajlTYXFoa3c5VjdPN3BqZ1BiOTdrR3JzaTkxdXdKS2tyWlFCaFQ3SERUN1d0ZkJlMGhzcEdweDhDUQ?oc=5",
+    "published": 1797730828.0,
+    "text": ""
+   }
+  ],
+  "title": "מחאת הימין בתל אביב",
+  "section": "חדשות בארץ",
+  "latest": 1797730828.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מספר מפגינים שנעצרו"
+   }
+  ],
+  "table": {
+   "6b26fefe49c6639b": {},
+   "c8ee6d0047d4c51c": {
+    "f1": {
+     "item_id": "c8ee6d0047d4c51c",
+     "field": "f1",
+     "value": "45 מפגינים נעצרו",
+     "quote": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב",
+     "same": "45 מפגינים נעצרו"
+    }
+   },
+   "47dcb3d65b396af8": {
+    "f1": {
+     "item_id": "47dcb3d65b396af8",
+     "field": "f1",
+     "value": "45 מפגינים נעצרו",
+     "quote": "מחאת הימין: נתיבי איילון נפתחו לתנועה אחרי כשש שעות, 45 מפגינים נעצרו ו-43 שוטרים נפצעו",
+     "same": "45 מפגינים נעצרו"
+    }
+   },
+   "828d6af018e9b7c7": {
+    "f1": {
+     "item_id": "828d6af018e9b7c7",
+     "field": "f1",
+     "value": "45 נעצרו ו־43 שוטרים נפצעו",
+     "quote": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו",
+     "same": "45 מפגינים נעצרו"
+    }
+   },
+   "e264e1051c64eeba": {
+    "f1": {
+     "item_id": "e264e1051c64eeba",
+     "field": "f1",
+     "value": "45 מפגינים נעצרו",
+     "quote": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו",
+     "same": "45 מפגינים נעצרו"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false
+  },
+  "outliers": {
+   "6b26fefe49c6639b": [],
+   "c8ee6d0047d4c51c": [],
+   "47dcb3d65b396af8": [],
+   "828d6af018e9b7c7": [],
+   "e264e1051c64eeba": []
+  },
+  "in_headline": {
+   "6b26fefe49c6639b": [],
+   "c8ee6d0047d4c51c": [
+    "f1"
+   ],
+   "47dcb3d65b396af8": [
+    "f1"
+   ],
+   "828d6af018e9b7c7": [
+    "f1"
+   ],
+   "e264e1051c64eeba": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "6b26fefe49c6639b",
+    "field": "f2",
+    "value": "אלה הכבישים שייחסמו",
+    "quote": "משטרה נערכת בכוחות מתוגברים ותחסום צירי תנועה מרכזיים בעיר החל מהשעה 18:30",
+    "same": "כבישים שייחסמו",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "58f17435c0": {
+  "id": "58f17435c0",
+  "items": [
+   {
+    "id": "9049cb2cf8dace60",
+    "source": "ישראל היום",
+    "title": "צום עשרה בטבת תשפ\"ז: זמני כניסת הצום ויציאתו",
+    "summary": "צום עשרה בטבת יחול מחר, מעלות השחר ועד צאת הכוכבים • יום התענית מציין את תחילת המצור על ירושלים לפני כ-2,600 שנה, שהוביל לחורבן בית המקדש הראשון • מדוע צמים, מהם מנהגי היום ומתי יסתיים הצום ברחבי הארץ? • בשנת 1951 נקבע יום זה גם כיום הקדיש הכללי לזכר קורבנות השואה שמועד מותם אינו ידוע",
+    "url": "https://www.israelhayom.co.il/news/local/article/22097499",
+    "published": 1797697852.0,
+    "text": ""
+   },
+   {
+    "id": "8c74bb1cbf39d20f",
+    "source": "i24NEWS",
+    "title": "עשרה בטבת 2026: מתי נכנס הצום ומתי הוא יוצא? כל הזמנים",
+    "summary": "צום עשרה בטבת יחול ביום ראשון, 20 בדצמבר • הוא יתחיל עם עלות השחר ויסתיים בצאת הכוכבים • כל זמני כניסת הצום ויציאתו בירושלים, תל אביב, חיפה, באר שבע וערים נוספות",
+    "url": "https://www.i24news.co.il/asara-betevet/tenth-of-tevet-fast-2026-times",
+    "published": 1797727504.0,
+    "text": ""
+   }
+  ],
+  "title": "זמני צום עשרה בטבת",
+  "section": "חדשות בארץ",
+  "latest": 1797727504.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זמן כניסת ויציאת הצום"
+   }
+  ],
+  "table": {
+   "9049cb2cf8dace60": {
+    "f1": {
+     "item_id": "9049cb2cf8dace60",
+     "field": "f1",
+     "value": "מעלות השחר ועד צאת הכוכבים",
+     "quote": "צום עשרה בטבת יחול מחר, מעלות השחר ועד צאת הכוכבים",
+     "same": "זמן כניסת ויציאת הצום"
+    }
+   },
+   "8c74bb1cbf39d20f": {}
+  },
+  "gaps": {
+   "f1": false
+  },
+  "outliers": {
+   "9049cb2cf8dace60": [],
+   "8c74bb1cbf39d20f": []
+  },
+  "in_headline": {
+   "9049cb2cf8dace60": [],
+   "8c74bb1cbf39d20f": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "8c74bb1cbf39d20f",
+    "field": "f1",
+    "value": "מעלות השחר ועד צאת הכוכבים",
+    "quote": "צום עשרה בטבת יחול ביום ראשון, 20 בדצמבר • הוא יתחיל עם עלות השחר ויסתיים בצאת הכוכבים",
+    "same": "זמן כניסת ויציאת הצום",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "071b7759fc": {
+  "id": "071b7759fc",
+  "items": [
+   {
+    "id": "b09eca786c576162",
+    "source": "ישראל היום",
+    "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+    "summary": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק היום",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5teDhhaXFHaXV5LVlmdlp2dnZsTUNlX3daUEhjT3FVZkc5V2lMZkFSZjhWQm5vMkNjWEFJZXdqazlTel9oNWZzcy1LR3lCR2V1NmFqalVDNkNyTURPT1VOYXNxOGFkQmgzckVjNk85VTRsa2JXcmJlTQ?oc=5",
+    "published": 1797731146.0,
+    "text": ""
+   },
+   {
+    "id": "8d469066a04be099",
+    "source": "וואלה",
+    "title": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+    "summary": "הישראלי סיים עם 16 נקודות ב-5 מ-17 מהשדה והוסיף 12 ריבאונדים ו-9 אסיסטים, הבלייזרס גירדו 108:119 על שארלוט אחרי הארכה.",
+    "url": "https://sports.walla.co.il/item/3880007",
+    "published": 1797739980.0,
+    "text": ""
+   },
+   {
+    "id": "a4da503e9962ce44",
+    "source": "הארץ",
+    "title": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+    "summary": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1BsLUMxRF92T0xiMlktbXN2aG9ZMzNZVW5icG9VZ2JxVW40aU96Vko3eUVBWEFWeHR5dW1xbFBRMmpRYmFUZnRlTG1FRlpOYXBPMFo1bVFIYUZodlNqa0tZRE5EYW5OcWEyMFdGdklJQml1Q29ZX3FLWm1vZlNuNHNJNnFUb3JWWnR1ZXdqY1o5VXBPenFqcUNn?oc=5",
+    "published": 1797740100.0,
+    "text": ""
+   },
+   {
+    "id": "998cb457693a7158",
+    "source": "ערוץ 7",
+    "title": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+    "summary": "<p>דני אבדיה ופורטלנד טרייל בלייזרס ניצחו בחוץ את שארלוט הורנטס 119:108 לאחר הארכה, ושיפרו את מאזנם ל-17 ניצחונות מול 11 הפסדים העונה.</p><p>אבדיה סיים עם 16 נקודות, 12 ריבאונדים ותשעה אסיסטים. ג'ה מוראנט קלע 31 נקודות וטומאני קמארה הוסיף 23, כולל שלשה שכפתה הארכה 3.3 שניות לסיום הזמן החוקי.</p>",
+    "url": "https://www.inn.co.il/flashes/1146685",
+    "published": 1797742103.0,
+    "text": ""
+   }
+  ],
+  "title": "ניצחון פורטלנד עם דני אבדיה",
+  "section": "אחר",
+  "latest": 1797742103.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תוצאה של המשחק"
+   }
+  ],
+  "table": {
+   "b09eca786c576162": {},
+   "8d469066a04be099": {},
+   "a4da503e9962ce44": {
+    "f1": {
+     "item_id": "a4da503e9962ce44",
+     "field": "f1",
+     "value": "ניצחון קשה בהארכה",
+     "quote": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+     "same": "ניצחון על שארלוט"
+    }
+   },
+   "998cb457693a7158": {
+    "f1": {
+     "item_id": "998cb457693a7158",
+     "field": "f1",
+     "value": "ניצחון פורטלנד על שארלוט",
+     "quote": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+     "same": "ניצחון על שארלוט"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false
+  },
+  "outliers": {
+   "b09eca786c576162": [],
+   "8d469066a04be099": [],
+   "a4da503e9962ce44": [],
+   "998cb457693a7158": []
+  },
+  "in_headline": {
+   "b09eca786c576162": [],
+   "8d469066a04be099": [],
+   "a4da503e9962ce44": [
+    "f1"
+   ],
+   "998cb457693a7158": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "b09eca786c576162",
+    "field": "f1",
+    "value": "ניצח את שארלוט",
+    "quote": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+    "same": "ניצחון על שארלוט",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "8d469066a04be099",
+    "field": "f1",
+    "value": "ניצחון דרמטי",
+    "quote": "ערב קליעה רעה, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+    "same": "ניצחון על שארלוט",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "4190f12c53": {
+  "id": "4190f12c53",
+  "items": [
+   {
+    "id": "86040c924cd00547",
+    "source": "כיפה",
+    "title": "מתי נכנס הצום? זמני כניסת ויציאת צום עשרה בטבת תשפ\"ז 2026",
+    "summary": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
+    "url": "https://www.kipa.co.il/%D7%99%D7%94%D7%93%D7%95%D7%AA/%D7%97%D7%92%D7%99%D7%9D/%D7%A2%D7%A9%D7%A8%D7%94-%D7%91%D7%98%D7%91%D7%AA/1239194-0/",
+    "published": 1797705300.0,
+    "text": ""
+   },
+   {
+    "id": "d908fc57b428239b",
+    "source": "i24NEWS",
+    "title": "עשרה בטבת 2026: למה צמים, מה קרה בירושלים - וכל מה שצריך לדעת",
+    "summary": "היום שבו החל המצור הבבלי על ירושלים היה רק תחילתה של הדרך לחורבן בית המקדש הראשון • למה נקבע דווקא עשרה בטבת כיום צום, מה הקשר ליום הקדיש הכללי לשואה, מתי מתחיל ומסתיים הצום - ומה המשמעות שלו עד היום?",
+    "url": "https://www.i24news.co.il/asara-betevet/tenth-of-tevet-2026-fast-explained",
+    "published": 1797741000.0,
+    "text": ""
+   }
+  ],
+  "title": "זמני צום עשרה בטבת תשפז 2026",
+  "section": "חדשות בארץ",
+  "latest": 1797741000.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זמני כניסת ויציאת הצום"
+   }
+  ],
+  "table": {
+   "86040c924cd00547": {
+    "f1": {
+     "item_id": "86040c924cd00547",
+     "field": "f1",
+     "value": "זמני כניסת ויציאת הצום בערים השונות",
+     "quote": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
+     "same": "זמן כניסת ויציאת הצום"
+    }
+   },
+   "d908fc57b428239b": {
+    "f1": {
+     "item_id": "d908fc57b428239b",
+     "field": "f1",
+     "value": "כל מה שצריך לדעת",
+     "quote": "עשרה בטבת 2026: למה צמים, מה קרה בירושלים - וכל מה שצריך לדעת",
+     "same": "זמן כניסת ויציאת הצום"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false
+  },
+  "outliers": {
+   "86040c924cd00547": [],
+   "d908fc57b428239b": []
+  },
+  "in_headline": {
+   "86040c924cd00547": [],
+   "d908fc57b428239b": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "6895cbb9a4": {
+  "id": "6895cbb9a4",
+  "items": [
+   {
+    "id": "526153df6b277e5b",
+    "source": "ישראל היום",
+    "title": "צמדים לגאקפו והאלנד, ניצחונות לליברפול ומנצ'סטר סיטי",
+    "summary": "ההולנדי סידר לאדומים 1:2 על טוטנהאם, טעות קשה של דונארומה לא מנעה מהתכולים ניצחון 1:2 על האל סיטי • שחקן נוסף מאוקלהומה סיטי ת'אנדר גמר את העונה",
+    "url": "https://www.israelhayom.co.il/sport/article/22097877",
+    "published": 1797699667.0,
+    "text": ""
+   },
+   {
+    "id": "0e9e55fa04cc2e4d",
+    "source": "הארץ",
+    "title": "מנצ'סטר סיטי גברה על האל 1:2 עם צמד של ארלינג הולאנד, ליברפול ניצחה את טוטנהאם 1:2",
+    "summary": "מנצ'סטר סיטי גברה על האל 1:2 עם צמד של ארלינג הולאנד, ליברפול ניצחה את טוטנהאם 1:2 הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGxfczVaay1HQWxHNDFPYzk5M3NLbnpZNDlhQkVqZFRMN2J4eVZaUmNwbVFWb2RlQ0NMYnE3YzdoZ0FvY3R6bkVWanhyXzdyRHgtVWRtSUlfTVhudHktRWRpME80ZmMzWW15QjNLWFktbjcxRTNzMWtkV2pWTzRrWE5JM1FIN0lUWVNTcHpFcnQzV3FXX1Nqa2FETjVWdUk5dmtZUS1B?oc=5",
+    "published": 1797699960.0,
+    "text": ""
+   }
+  ],
+  "title": "תוצאות משחקי כדורגל: ליברפול וטוטנהאם",
+  "section": "עולם",
+  "latest": 1797699960.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תוצאה"
+   },
+   {
+    "key": "f2",
+    "label": "מבקיע צמד"
+   },
+   {
+    "key": "f3",
+    "label": "פרט נוסף"
+   }
+  ],
+  "table": {
+   "526153df6b277e5b": {
+    "f1": {
+     "item_id": "526153df6b277e5b",
+     "field": "f1",
+     "value": "1:2",
+     "quote": "ההולנדי סידר לאדומים 1:2 על טוטנהאם",
+     "same": "1-2_ליברפוטנהאם"
+    },
     "f3": {
-     "item_id": "3c52afb9856d9b55",
+     "item_id": "526153df6b277e5b",
      "field": "f3",
-     "value": "רוחות מזרחיות",
-     "quote": "רוחות מזרחיות",
-     "same": "רוחות מזרחיות"
+     "value": "טעות קשה של דונארומה",
+     "quote": "טעות קשה של דונארומה לא מנעה מהתכולים ניצחון 1:2 על האל סיטי",
+     "same": "טעות_דונארומה"
+    }
+   },
+   "0e9e55fa04cc2e4d": {
+    "f1": {
+     "item_id": "0e9e55fa04cc2e4d",
+     "field": "f1",
+     "value": "1:2",
+     "quote": "ליברפול ניצחה את טוטנהאם 1:2",
+     "same": "1-2_ליברפוטנהאם"
+    },
+    "f2": {
+     "item_id": "0e9e55fa04cc2e4d",
+     "field": "f2",
+     "value": "צמד של ארלינג הולאנד",
+     "quote": "צמד של ארלינג הולאנד",
+     "same": "צמד_הולאנד"
     }
    }
   },
@@ -2292,20 +2698,231 @@
    "f3": false
   },
   "outliers": {
-   "3520dcd30c5e3447": [],
-   "6961ae45566d9651": [],
-   "3c52afb9856d9b55": []
+   "526153df6b277e5b": [],
+   "0e9e55fa04cc2e4d": []
   },
   "in_headline": {
-   "3520dcd30c5e3447": [
+   "526153df6b277e5b": [],
+   "0e9e55fa04cc2e4d": [
     "f1",
     "f2"
-   ],
-   "6961ae45566d9651": [],
-   "3c52afb9856d9b55": []
+   ]
   },
   "gap_count": 0,
   "dropped": [],
+  "check_status": "off"
+ },
+ "1de5600eec": {
+  "id": "1de5600eec",
+  "items": [
+   {
+    "id": "b93c3406487b4613",
+    "source": "ערוץ 7",
+    "title": "בן גביר הופל מזרם המכת\"זית בהפגנה בקפלן",
+    "summary": "<p>יו\"ר עוצמה יהודית, ח\"כ איתמר בן גביר, הופל הערב במהלך הפגנת הימין בקפלן בתל אביב כתוצאה מזרם מים של מכת\"זית משטרתית.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1146648",
+    "published": 1797714907.0,
+    "text": ""
+   },
+   {
+    "id": "7bab2f1c58fe3d01",
+    "source": "ישראל היום",
+    "title": "המשטרה על בן גביר: \"ניסה להידחק מתחת למכת\"זית והפיל את עצמו\"",
+    "summary": "המשטרה על בן גביר: \"ניסה להידחק מתחת למכת\"זית והפיל את עצמו\" היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSTE3Uk1GdkRkRmJZOFFkN3l4dWtDSE9nU1hfTlRKakdRRnlsbnpDOHNSV0xQQ1ZQamhoUkROQkRrWkhSS1NGSEJJSkllbHJGTVFpMTdZek00eF8yb1FpYjlrTlFOM28?oc=5",
+    "published": 1797715378.0,
+    "text": ""
+   },
+   {
+    "id": "ed2273abecb9ab25",
+    "source": "סרוגים",
+    "title": "בן גביר חטף מהמכת\"זית: \"למה לימין אסור להפגין?",
+    "summary": "יו\"ר עוצמה יהודית שוב הגיע לקו הראשון של המפגינים שחוסמים את איילון וחטף זרנוק מהמכת\"זית שהפילה אותו לרצפה. לקצין המשטרה הוא אמר: \"למה לשמאל מותר, ולימין אסור\"? צפו",
+    "url": "https://www.srugim.co.il/101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
+    "published": 1797715434.0,
+    "text": ""
+   }
+  ],
+  "title": "בן גביר נפגע ממכת\"זית בהפגנה בתל אביב",
+  "section": "חדשות בארץ",
+  "latest": 1797715434.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות המעורב"
+   },
+   {
+    "key": "f2",
+    "label": "אופן האירוע"
+   },
+   {
+    "key": "f3",
+    "label": "מיקום מרכזי"
+   },
+   {
+    "key": "f4",
+    "label": "ציטוט בולט"
+   }
+  ],
+  "table": {
+   "b93c3406487b4613": {
+    "f1": {
+     "item_id": "b93c3406487b4613",
+     "field": "f1",
+     "value": "איתמר בן גביר",
+     "quote": "ח\"כ איתמר בן גביר",
+     "same": "בן גביר"
+    },
+    "f3": {
+     "item_id": "b93c3406487b4613",
+     "field": "f3",
+     "value": "בקפלן בתל אביב",
+     "quote": "במהלך הפגנת הימין בקפלן בתל אביב",
+     "same": "בקפלן_תל אביב"
+    }
+   },
+   "7bab2f1c58fe3d01": {},
+   "ed2273abecb9ab25": {
+    "f2": {
+     "item_id": "ed2273abecb9ab25",
+     "field": "f2",
+     "value": "חטף זרנוק",
+     "quote": "חטף זרנוק מהמכת\"זית שהפילה אותו לרצפה",
+     "same": "חטף_זרנוק"
+    },
+    "f4": {
+     "item_id": "ed2273abecb9ab25",
+     "field": "f4",
+     "value": "למה לשמאל מותר, ולימין אסור",
+     "quote": "למה לשמאל מותר, ולימין אסור",
+     "same": "למה_לשמאל_מותר"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "b93c3406487b4613": [],
+   "7bab2f1c58fe3d01": [],
+   "ed2273abecb9ab25": []
+  },
+  "in_headline": {
+   "b93c3406487b4613": [],
+   "7bab2f1c58fe3d01": [],
+   "ed2273abecb9ab25": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "4e87dcd82a": {
+  "id": "4e87dcd82a",
+  "items": [
+   {
+    "id": "893c6fe3ef8648ad",
+    "source": "דבר",
+    "title": "אלפים רבים הגיעו להפגנת הימין בתל אביב; מדורה ומהומות באיילון, שוטרים נפצעו",
+    "summary": "אלפים רבים הגיעו להפגנת הימין בתל אביב; מדורה ומהומות באיילון, שוטרים נפצעו אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44cEFOZWl4TjB3dC1iTm44a05QVS1uRzlwcVVVaGczaE5mQkVmb0Y2V1JlbkJITzAzQ2R5MEVNWDQyakNlcXBz?oc=5",
+    "published": 1797691320.0,
+    "text": ""
+   },
+   {
+    "id": "3199a66f7bf7797b",
+    "source": "זמן ישראל",
+    "title": "שישה שוטרים נפצעו בהתפרעות נגד הממשלה באיילון בתל אביב",
+    "summary": "שישה שוטרים נפצעו בהתפרעות נגד הממשלה באיילון בתל אביב זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtQ3dCbWx3cjZwUmJzaUZINEgxWGJ1cGZXLUktYjBGOTI1V0R0RE12YkpzcTNlNF9xYXFvVDY1NnV2aHM3dDJiWE9KQQ?oc=5",
+    "published": 1797712556.0,
+    "text": ""
+   },
+   {
+    "id": "7fb925e051923460",
+    "source": "מעריב",
+    "title": "מפגינים פרצו למסילות וטיפסו על רכבות: \"מרגישה ניצבת בסרט אקשן\"",
+    "summary": "מפגיני הימין פרצו למסילות הרכבת בתל אביב והשביתו את התנועה באזור תחנת השלום. נוסעת סיפרה למעריב על הרגעים הקשים ברכבת, ובמשטרה דיווחו על שישה שוטרים שנפצעו בעימותים באיילון",
+    "url": "https://www.maariv.co.il/news/israel/article-1400365",
+    "published": 1797713931.0,
+    "text": ""
+   }
+  ],
+  "title": "הפגנת הימין בתל אביב: משטרה ומפגינים",
+  "section": "חדשות בארץ",
+  "latest": 1797713931.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מספר שוטרים נפצעו"
+   },
+   {
+    "key": "f4",
+    "label": "פרט נוסף"
+   }
+  ],
+  "table": {
+   "893c6fe3ef8648ad": {},
+   "3199a66f7bf7797b": {
+    "f1": {
+     "item_id": "3199a66f7bf7797b",
+     "field": "f1",
+     "value": "שישה שוטרים נפצעו",
+     "quote": "שישה שוטרים נפצעו בהתפרעות נגד הממשלה באיילון בתל אביב",
+     "same": "6_שוטרים_נפצעו"
+    }
+   },
+   "7fb925e051923460": {
+    "f4": {
+     "item_id": "7fb925e051923460",
+     "field": "f4",
+     "value": "מרגישה ניצבת בסרט אקשן",
+     "quote": "מרגישה ניצבת בסרט אקשן",
+     "same": "מרגישה_ניצבת"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f4": false
+  },
+  "outliers": {
+   "893c6fe3ef8648ad": [],
+   "3199a66f7bf7797b": [],
+   "7fb925e051923460": []
+  },
+  "in_headline": {
+   "893c6fe3ef8648ad": [],
+   "3199a66f7bf7797b": [
+    "f1"
+   ],
+   "7fb925e051923460": [
+    "f4"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "893c6fe3ef8648ad",
+    "field": "f2",
+    "value": "אילון",
+    "quote": "מדורה ומהומות באיילון",
+    "same": "אילון_תל אביב",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "7fb925e051923460",
+    "field": "f3",
+    "value": "פריצה למסילות",
+    "quote": "מפגיני הימין פרצו למסילות הרכבת",
+    "same": "פריצה_מסילות",
+    "reason": "value_not_supported"
+   }
+  ],
   "check_status": "off"
  }
 }
