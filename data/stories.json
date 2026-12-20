@@ -437,178 +437,6 @@
   ],
   "check_status": "off"
  },
- "342b6e39a7": {
-  "id": "342b6e39a7",
-  "items": [
-   {
-    "id": "98e648113931925e",
-    "source": "ישראל היום",
-    "title": "כוננות גבוהה בעקבות התרעת שב\"כ על ניסיון פיגוע מורכב",
-    "summary": "כוננות גבוהה בעקבות התרעת שב\"כ על ניסיון פיגוע מורכב היום",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4YjlwRmRadVdoSnhfLVZma01uQXJ3SkZ1bXppOU9QSlpma2M0anhjTFBCd3pTMjBqRWV2aDgtN0hDYWF3WFl2cmlBbm1LMTVBejE3TnU4QkkzRjA4bm1uSnlzd202TFk?oc=5",
-    "published": 1797659449.0,
-    "text": ""
-   },
-   {
-    "id": "42d59ac9f67f512f",
-    "source": "סרוגים",
-    "title": "בעקבות התרעה על מתקפה: כוננות מוגברת ביהודה ושומרון",
-    "summary": "בעקבות מידע מודיעיני על כוונה להוציא לפועל פיגוע במתווה מורכב, הוקפצו כוחות ביטחון רבים לפעילות סיכול | במערכת הביטחון מעריכים כי ניסיון הפיגוע שובש",
-    "url": "https://www.srugim.co.il/101019268-בעקבות-התרעה-משמעותית-כוננות-מוגברת",
-    "published": 1797694026.0,
-    "text": ""
-   },
-   {
-    "id": "d8494b943aa6ff1d",
-    "source": "כיפה",
-    "title": "בעקבות \"התרעה חריגה\": צה\"ל הכריז על כוננות גבוהה ביו\"ש | סיכום חדשות השבת",
-    "summary": "יחידות מיוחדות ומסוק קרב הוקפצו במהלך השבת ליהודה ושומרון מחשש לפיגוע מורכב בטווח הזמן המיידי. ראש מועצת קדומים לתושבים: \"ההתרעה עודנה בתוקף\"",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239188-0/",
-    "published": 1797696000.0,
-    "text": ""
-   }
-  ],
-  "title": "כוננות גבוהה בעקבות התרעת שב\"כ",
-  "section": "ביטחון",
-  "latest": 1797696000.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "מצב הכוננות"
-   },
-   {
-    "key": "f2",
-    "label": "גורם ההתרעה"
-   },
-   {
-    "key": "f3",
-    "label": "סוג המתקפה"
-   }
-  ],
-  "table": {
-   "98e648113931925e": {
-    "f1": {
-     "item_id": "98e648113931925e",
-     "field": "f1",
-     "value": "כוננות גבוהה",
-     "quote": "כוננות גבוהה בעקבות התרעת שב\"כ על ניסיון פיגוע מורכב היום",
-     "same": "מצב הכוננות"
-    },
-    "f2": {
-     "item_id": "98e648113931925e",
-     "field": "f2",
-     "value": "תרעת שב\"כ",
-     "quote": "כוננות גבוהה בעקבות התרעת שב\"כ על ניסיון פיגוע מורכב היום",
-     "same": "גורם ההתרעה"
-    },
-    "f3": {
-     "item_id": "98e648113931925e",
-     "field": "f3",
-     "value": "ניסיון פיגוע מורכב",
-     "quote": "כוננות גבוהה בעקבות התרעת שב\"כ על ניסיון פיגוע מורכב היום",
-     "same": "סוג המתקפה"
-    }
-   },
-   "42d59ac9f67f512f": {
-    "f1": {
-     "item_id": "42d59ac9f67f512f",
-     "field": "f1",
-     "value": "כוננות מוגברת",
-     "quote": "בעקבות התרעה על מתקפה: כוננות מוגברת ביהודה ושומרון",
-     "same": "מצב הכוננות"
-    }
-   },
-   "d8494b943aa6ff1d": {
-    "f1": {
-     "item_id": "d8494b943aa6ff1d",
-     "field": "f1",
-     "value": "כוננות גבוהה",
-     "quote": "בעקבות \"התרעה חריגה\": צה\"ל הכריז על כוננות גבוהה ביו\"ש | סיכום חדשות השבת",
-     "same": "מצב הכוננות"
-    },
-    "f2": {
-     "item_id": "d8494b943aa6ff1d",
-     "field": "f2",
-     "value": "תרעה חריגה",
-     "quote": "בעקבות \"התרעה חריגה\": צה\"ל הכריז על כוננות גבוהה ביו\"ש | סיכום חדשות השבת",
-     "same": "גורם ההתרעה"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "98e648113931925e": [],
-   "42d59ac9f67f512f": [],
-   "d8494b943aa6ff1d": []
-  },
-  "in_headline": {
-   "98e648113931925e": [],
-   "42d59ac9f67f512f": [
-    "f1"
-   ],
-   "d8494b943aa6ff1d": [
-    "f1",
-    "f2"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "42d59ac9f67f512f",
-    "field": "f2",
-    "value": "מידע מודיעיני על כוונה להוציא לפועל פיגוע",
-    "quote": "בעקבות התרעה על מתקפה: כוננות מוגברת ביהודה ושומרון",
-    "same": "גורם ההתרעה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "42d59ac9f67f512f",
-    "field": "f3",
-    "value": "פיגוע במתווה מורכב",
-    "quote": "בעקבות התרעה על מתקפה: כוננות מוגברת ביהודה ושומרון",
-    "same": "סוג המתקפה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "d8494b943aa6ff1d",
-    "field": "f3",
-    "value": "פיגוע מורכב",
-    "quote": "בעקבות \"התרעה חריגה\": צה\"ל הכריז על כוננות גבוהה ביו\"ש | סיכום חדשות השבת",
-    "same": "סוג המתקפה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "98e648113931925e",
-    "field": "f4",
-    "value": "הערכת מצב כי ניסיון הפיגוע שובש",
-    "quote": "כוננות גבוהה בעקבות התרעת שב\"כ על ניסיון פיגוע מורכב היום",
-    "same": "הערכת מצב",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "42d59ac9f67f512f",
-    "field": "f4",
-    "value": "במערכת הביטחון מעריכים כי ניסיון הפיגוע שובש",
-    "quote": "בעקבות התרעה על מתקפה: כוננות מוגברת ביהודה ושומרון",
-    "same": "הערכת מצב",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "d8494b943aa6ff1d",
-    "field": "f4",
-    "value": "ההתרעה עודנה בתוקף",
-    "quote": "בעקבות \"התרעה חריגה\": צה\"ל הכריז על כוננות גבוהה ביו\"ש | סיכום חדשות השבת",
-    "same": "הערכת מצב",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
  "6a2ce10617": {
   "id": "6a2ce10617",
   "items": [
@@ -1568,135 +1396,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "000a51642d": {
-  "id": "000a51642d",
-  "items": [
-   {
-    "id": "12caf4914d4dad48",
-    "source": "גלובס",
-    "title": "פצצות ומיירטים ב-7 מיליארד דולר: טראמפ מקדם עסקת נשק גדולה עם ישראל",
-    "summary": "על פי דיווח בניו יורק טיימס טראמפ מקדם עסקת ענק במסגרתה תקבל ישראל פצצות חודרות בונקרים מיירטים ועוד בסכום כולל של 7 מיליארד דולר • המהלך מגיע ימים ספורים לפני פגישתם של טראמפ וראש הממשלה גדי איזנקוט, ובצל חילופי השליטה הצפויים בקונגרס האמריקאי",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001568118",
-    "published": 1797660540.0,
-    "text": ""
-   },
-   {
-    "id": "57403083dde6becd",
-    "source": "הארץ",
-    "title": "ממשל טראמפ עוקף את הקונגרס ומקדם מכירת נשק לישראל ב־7 מיליארד דולר",
-    "summary": "ממשל טראמפ עוקף את הקונגרס ומקדם מכירת נשק לישראל ב־7 מיליארד דולר הארץ",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUpMaVB3YVhTX0xESWNQVEpOWEw3NGdLUDJueE15WGRrYU9oaGw1VTVXUWhuR0JrRUNxWDgyN0szcGZ2a1lodzFuZEw4VHVVYkcxeDBtMmVxSVZZSk1pdXphdW5TQ0MtTVpLU3RQbDJzRGZDa3p0a1puMXVxQkotRTJFZEEybU9CeTN2SDdPa00wUHh3aXhZaGNLMkdPRUhGRU1DaHMtWnkxcXM?oc=5",
-    "published": 1797660900.0,
-    "text": ""
-   },
-   {
-    "id": "c2994c6ef26ed42c",
-    "source": "מעריב",
-    "title": "רגע לפני הפגישה הגורלית עם איזנקוט: טראמפ מקדם עסקת נשק ענקית עם ישראל",
-    "summary": "ארבעה ימים לפני פגישתו עם איזנקוט, ממשל טראמפ מקדם עסקאות נשק עם ישראל בשווי כשבעה מיליארד דולר, הכוללות עשרות אלפי פצצות כבדות וטילי יירוט. עיתוי המהלך מקשה על הדמוקרטים לבלום את העסקאות",
-    "url": "https://www.maariv.co.il/news/world/article-1400167",
-    "published": 1797664406.0,
-    "text": ""
-   },
-   {
-    "id": "74322d2532f0759d",
-    "source": "דבר",
-    "title": "דיווח: ימים לפני פגרת הקונגרס, טראמפ מקדם עסקת נשק לישראל ב-7 מיליארד דולר",
-    "summary": "דיווח: ימים לפני פגרת הקונגרס, טראמפ מקדם עסקת נשק לישראל ב-7 מיליארד דולר אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85SE03N0dXVk9zLXAyTUI0eUl3X1pJY1BlVXg2eVpxVEJOR1Nvem1WQmo2Z0ZtVmZMcENOYzVhcFcyODVISnpR?oc=5",
-    "published": 1797670680.0,
-    "text": ""
-   },
-   {
-    "id": "95c6254075cdb520",
-    "source": "ערוץ 14",
-    "title": "לפני שהחלון נסגר: טראמפ מקדם חימוש לישראל בכ-7 מיליארד דולר",
-    "summary": "לפני שהחלון נסגר: טראמפ מקדם חימוש לישראל בכ-7 מיליארד דולר C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00X19DRngySGVIVC04OFpoQmxobFJLb0NoUzFCWi1MZlduS2ZLMmVrcGZzaTl6cWFld3ZUblBNTGFlamozZGZRbmFfUXlxdw?oc=5",
-    "published": 1797695359.0,
-    "text": ""
-   },
-   {
-    "id": "11dea41c86be795a",
-    "source": "i24NEWS",
-    "title": "עוקף את הקונגרס: טראמפ מקדם עסקת נשק בשווי מיליארדים דולרים עם ישראל | דיווח",
-    "summary": "הנשיא האמריקני מאשר מכירת נשק לישראל בשווי שישה מיליארד דולרים - למרות התנגדות גורמי בבית הנבחרים ובסנאט • מדובר בעסקאות הנמצאות בשלבים מתקדמים וכוללות בין היתר פצצות כבדים ופצצות חודרות בונקרים",
-    "url": "https://www.i24news.tv/he/news/international/usa-canada/trump-bypasses-congress-israel-arms-deal",
-    "published": 1797698621.0,
-    "text": ""
-   },
-   {
-    "id": "2c170ce62d7a773d",
-    "source": "ישראל היום",
-    "title": "\"מכונת המלחמה של טראמפ\": הדמוקרטים תוקפים את עסקת הפצצות לישראל",
-    "summary": "\"מכונת המלחמה של טראמפ\": הדמוקרטים תוקפים את עסקת הפצצות לישראל היום",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RRHlRNUpOdk8xYWdTdjdWYTA5cmhhY3JsTE9QSmZSNE1OZlNYMmlwbmJsdU8yck1CS1FGeVNCeDhObmJFbnQ4RUVtUkVtdlRQalREcjdlbklRS1ptWFBZcFg1ZTRNa0hOLW45dWdKZFktc2N5?oc=5",
-    "published": 1797723491.0,
-    "text": ""
-   }
-  ],
-  "title": "טראמפ מקדם עסקת נשק לישראל בסך 7 מיליארד דולר",
-  "section": "ביטחון",
-  "latest": 1797723491.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "סכום עסקת הנשק"
-   }
-  ],
-  "table": {
-   "12caf4914d4dad48": {
-    "f1": {
-     "item_id": "12caf4914d4dad48",
-     "field": "f1",
-     "value": "7 מיליארד דולר",
-     "quote": "בסכום כולל של 7 מיליארד דולר",
-     "same": "7 מיליארד דולר"
-    }
-   },
-   "57403083dde6becd": {
-    "f1": {
-     "item_id": "57403083dde6becd",
-     "field": "f1",
-     "value": "7 מיליארד דולר",
-     "quote": "מכירת נשק לישראל ב־7 מיליארד דולר",
-     "same": "7 מיליארד דולר"
-    }
-   },
-   "c2994c6ef26ed42c": {},
-   "74322d2532f0759d": {},
-   "95c6254075cdb520": {},
-   "11dea41c86be795a": {},
-   "2c170ce62d7a773d": {}
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "12caf4914d4dad48": [],
-   "57403083dde6becd": [],
-   "c2994c6ef26ed42c": [],
-   "74322d2532f0759d": [],
-   "95c6254075cdb520": [],
-   "11dea41c86be795a": [],
-   "2c170ce62d7a773d": []
-  },
-  "in_headline": {
-   "12caf4914d4dad48": [],
-   "57403083dde6becd": [
-    "f1"
-   ],
-   "c2994c6ef26ed42c": [],
-   "74322d2532f0759d": [],
-   "95c6254075cdb520": [],
-   "11dea41c86be795a": [],
-   "2c170ce62d7a773d": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
  "4290bfa03a": {
   "id": "4290bfa03a",
   "items": [
@@ -2100,618 +1799,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "16db942121": {
-  "id": "16db942121",
-  "items": [
-   {
-    "id": "4aa88f0ca696c551",
-    "source": "ערוץ 14",
-    "title": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
-    "summary": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByMjhkTVFBX0NueV9EeVQtUjJtWWQtUTJLendCYjl5V3dMRjV6U1U4LVdhN3ZCUzlFNG12N3hOSlZvaXZUZ2VES2RVcl9wZw?oc=5",
-    "published": 1797712216.0,
-    "text": ""
-   },
-   {
-    "id": "9db30865149ab793",
-    "source": "וואלה",
-    "title": "רה\"מ איזנקוט שוחח עם נשיא האמירויות - אלו הסוגיות",
-    "summary": "השיחה התקיימה לקראת ביקורו הראשון של ראש הממשלה בארה\"ב מאז כניסתו לתפקיד. ביום שלישי הוא צפוי להיפגש עם טראמפ במאר א-לאגו, כשברקע הסוגיה האיראנית והמשך יישום התוכנית האמריקנית לעזה",
-    "url": "https://www.walla.co.il/news/israel/383966749",
-    "published": 1797712724.0,
-    "text": ""
-   },
-   {
-    "id": "c483a77e676f1e69",
-    "source": "ישראל היום",
-    "title": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
-    "summary": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\" היום",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1azBiYXJia2tuX1ZPNUJXMS1yQzVXaXg4MzVzYkwwRS1BMndTMFh3dEJLRl9LX0l0dGRETGVaOWxianpfRzlxMi1ib1JSZnVtVWlHM081S1BtbWloZU4zYXowOTJKREhCN1ZhRWlaZEs?oc=5",
-    "published": 1797714257.0,
-    "text": ""
-   },
-   {
-    "id": "28a8dfcfea4db715",
-    "source": "ערוץ 7",
-    "title": "איזנקוט לנשיא האמירויות: נפעל להרחבת שיתוף הפעולה",
-    "summary": "<p>ראש הממשלה גדי איזנקוט שוחח לראשונה מאז כניסתו לתפקיד עם נשיא איחוד האמירויות, השייח' מוחמד בן זאיד, והביע את הערכתו להחלטתו ההיסטורית לחתום על הסכמי אברהם ולכונן יחסים עם ישראל.</p><p>איזנקוט הדגיש את מחויבותו לחיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה בתחומי הביטחון, ההשקעות, האנרגיה, המים והטכנולוגיה.</p><p></p>",
-    "url": "https://www.inn.co.il/flashes/1146645",
-    "published": 1797714260.0,
-    "text": ""
-   }
-  ],
-  "title": "שיחת ראש הממשלה עם נשיא איחוד האמירויות",
-  "section": "פוליטיקה",
-  "latest": 1797714260.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "שיחת ראש הממשלה ונשיא איחוד האמירויות"
-   },
-   {
-    "key": "f2",
-    "label": "בירך על כניסת ראש הממשלה לתפקיד"
-   }
-  ],
-  "table": {
-   "4aa88f0ca696c551": {
-    "f1": {
-     "item_id": "4aa88f0ca696c551",
-     "field": "f1",
-     "value": "שוחח עם נשיא האמירויות",
-     "quote": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
-     "same": "שיחת ראש הממשלה ונשיא איחוד האמירויות"
-    }
-   },
-   "9db30865149ab793": {},
-   "c483a77e676f1e69": {
-    "f1": {
-     "item_id": "c483a77e676f1e69",
-     "field": "f1",
-     "value": "שוחח עם ראש הממשלה איזנקוט",
-     "quote": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
-     "same": "שיחת ראש הממשלה ונשיא איחוד האמירויות"
-    },
-    "f2": {
-     "item_id": "c483a77e676f1e69",
-     "field": "f2",
-     "value": "בירך אותו על כניסתו לתפקיד",
-     "quote": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
-     "same": "בירך על כניסת ראש הממשלה לתפקיד"
-    }
-   },
-   "28a8dfcfea4db715": {}
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false
-  },
-  "outliers": {
-   "4aa88f0ca696c551": [],
-   "9db30865149ab793": [],
-   "c483a77e676f1e69": [],
-   "28a8dfcfea4db715": []
-  },
-  "in_headline": {
-   "4aa88f0ca696c551": [
-    "f1"
-   ],
-   "9db30865149ab793": [],
-   "c483a77e676f1e69": [
-    "f1",
-    "f2"
-   ],
-   "28a8dfcfea4db715": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "28a8dfcfea4db715",
-    "field": "f1",
-    "value": "שוחח עם נשיא איחוד האמירויות",
-    "quote": "ראש הממשלה גדי איזנקוט שוחח לראשונה מאז כניסתו לתפקיד עם נשיא איחוד האמירויות",
-    "same": "שיחת ראש הממשלה ונשיא איחוד האמירויות",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "28a8dfcfea4db715",
-    "field": "f3",
-    "value": "הרחבת שיתוף הפעולה",
-    "quote": "איזנקוט הדגיש את מחויבותו לחיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה",
-    "same": "הרחבת שיתוף הפעולה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "9db30865149ab793",
-    "field": "f4",
-    "value": "סוגיה איראנית ותוכנית אמריקנית לעזה",
-    "quote": "כשברקע הסוגיה האיראנית והמשך יישום התוכנית האמריקנית לעזה",
-    "same": "סוגיה איראנית ותוכנית אמריקנית לעזה",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "8854c0b6ef": {
-  "id": "8854c0b6ef",
-  "items": [
-   {
-    "id": "6b26fefe49c6639b",
-    "source": "מעריב",
-    "title": "מחאת הימין חוזרת לקפלן: המשטרה נערכת בכוחות מתוגברים - אלו הכבישים שייחסמו",
-    "summary": "מתנגדי ממשלת איזנקוט יפגינו הערב בצומת קפלן בתל אביב, לאחר שיותר מ-20 מפגינים נעצרו ברחבי הארץ ביום חמישי. המשטרה נערכת בכוחות מתוגברים ותחסום צירי תנועה מרכזיים בעיר החל מהשעה 18:30",
-    "url": "https://www.maariv.co.il/news/israel/article-1400157",
-    "published": 1797694798.0,
-    "text": ""
-   },
-   {
-    "id": "c8ee6d0047d4c51c",
-    "source": "ישראל היום",
-    "title": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב",
-    "summary": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב היום",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UY0ZXZ3RaSGFJbEFleHZmRHdRZTlvc2tnX2pvbUNLMTM4cTBxWEZFQ2dhN1VIcGFFVDdWbEdBRm94dmpzaEphcWRHX2JfWUhOaGZrMzRaMnY4TUg2YWRla3BxUUF5UXR5?oc=5",
-    "published": 1797699271.0,
-    "text": ""
-   },
-   {
-    "id": "47dcb3d65b396af8",
-    "source": "i24NEWS",
-    "title": "מחאת הימין: נתיבי איילון נפתחו לתנועה אחרי כשש שעות, 45 מפגינים נעצרו ו-43 שוטרים נפצעו",
-    "summary": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
-    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
-    "published": 1797717602.0,
-    "text": ""
-   },
-   {
-    "id": "828d6af018e9b7c7",
-    "source": "הארץ",
-    "title": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו",
-    "summary": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו הארץ",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWVqaFVxaTlSWDdZOEp1cC1nQk1rQ19OQWNzR0padXpSR1pVTHptMHYtQXYyemN1Sl9JVlFxWi12d0JGdlJDZzVVYzdBUk94OHNiVnZLWDNaSUJmeHFzV3VVaElsZE9IN29HRUZwUmpJak5OdGd3cUUxcTdZdXhHcDhFU1UzSllCR21leg?oc=5",
-    "published": 1797729900.0,
-    "text": ""
-   },
-   {
-    "id": "e264e1051c64eeba",
-    "source": "ערוץ 14",
-    "title": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו",
-    "summary": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NRTFvRlBpQm5Sb3BvajlTYXFoa3c5VjdPN3BqZ1BiOTdrR3JzaTkxdXdKS2tyWlFCaFQ3SERUN1d0ZkJlMGhzcEdweDhDUQ?oc=5",
-    "published": 1797730828.0,
-    "text": ""
-   }
-  ],
-  "title": "מחאת הימין בתל אביב",
-  "section": "חדשות בארץ",
-  "latest": 1797730828.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "מספר מפגינים שנעצרו"
-   }
-  ],
-  "table": {
-   "6b26fefe49c6639b": {},
-   "c8ee6d0047d4c51c": {
-    "f1": {
-     "item_id": "c8ee6d0047d4c51c",
-     "field": "f1",
-     "value": "45 מפגינים נעצרו",
-     "quote": "45 מפגינים נעצרו: הסתיימה ההפגנה בתל אביב",
-     "same": "45 מפגינים נעצרו"
-    }
-   },
-   "47dcb3d65b396af8": {
-    "f1": {
-     "item_id": "47dcb3d65b396af8",
-     "field": "f1",
-     "value": "45 מפגינים נעצרו",
-     "quote": "מחאת הימין: נתיבי איילון נפתחו לתנועה אחרי כשש שעות, 45 מפגינים נעצרו ו-43 שוטרים נפצעו",
-     "same": "45 מפגינים נעצרו"
-    }
-   },
-   "828d6af018e9b7c7": {
-    "f1": {
-     "item_id": "828d6af018e9b7c7",
-     "field": "f1",
-     "value": "45 נעצרו ו־43 שוטרים נפצעו",
-     "quote": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו",
-     "same": "45 מפגינים נעצרו"
-    }
-   },
-   "e264e1051c64eeba": {
-    "f1": {
-     "item_id": "e264e1051c64eeba",
-     "field": "f1",
-     "value": "45 מפגינים נעצרו",
-     "quote": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו",
-     "same": "45 מפגינים נעצרו"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "6b26fefe49c6639b": [],
-   "c8ee6d0047d4c51c": [],
-   "47dcb3d65b396af8": [],
-   "828d6af018e9b7c7": [],
-   "e264e1051c64eeba": []
-  },
-  "in_headline": {
-   "6b26fefe49c6639b": [],
-   "c8ee6d0047d4c51c": [
-    "f1"
-   ],
-   "47dcb3d65b396af8": [
-    "f1"
-   ],
-   "828d6af018e9b7c7": [
-    "f1"
-   ],
-   "e264e1051c64eeba": [
-    "f1"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "6b26fefe49c6639b",
-    "field": "f2",
-    "value": "אלה הכבישים שייחסמו",
-    "quote": "משטרה נערכת בכוחות מתוגברים ותחסום צירי תנועה מרכזיים בעיר החל מהשעה 18:30",
-    "same": "כבישים שייחסמו",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "58f17435c0": {
-  "id": "58f17435c0",
-  "items": [
-   {
-    "id": "9049cb2cf8dace60",
-    "source": "ישראל היום",
-    "title": "צום עשרה בטבת תשפ\"ז: זמני כניסת הצום ויציאתו",
-    "summary": "צום עשרה בטבת יחול מחר, מעלות השחר ועד צאת הכוכבים • יום התענית מציין את תחילת המצור על ירושלים לפני כ-2,600 שנה, שהוביל לחורבן בית המקדש הראשון • מדוע צמים, מהם מנהגי היום ומתי יסתיים הצום ברחבי הארץ? • בשנת 1951 נקבע יום זה גם כיום הקדיש הכללי לזכר קורבנות השואה שמועד מותם אינו ידוע",
-    "url": "https://www.israelhayom.co.il/news/local/article/22097499",
-    "published": 1797697852.0,
-    "text": ""
-   },
-   {
-    "id": "8c74bb1cbf39d20f",
-    "source": "i24NEWS",
-    "title": "עשרה בטבת 2026: מתי נכנס הצום ומתי הוא יוצא? כל הזמנים",
-    "summary": "צום עשרה בטבת יחול ביום ראשון, 20 בדצמבר • הוא יתחיל עם עלות השחר ויסתיים בצאת הכוכבים • כל זמני כניסת הצום ויציאתו בירושלים, תל אביב, חיפה, באר שבע וערים נוספות",
-    "url": "https://www.i24news.co.il/asara-betevet/tenth-of-tevet-fast-2026-times",
-    "published": 1797727504.0,
-    "text": ""
-   }
-  ],
-  "title": "זמני צום עשרה בטבת",
-  "section": "חדשות בארץ",
-  "latest": 1797727504.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "זמן כניסת ויציאת הצום"
-   }
-  ],
-  "table": {
-   "9049cb2cf8dace60": {
-    "f1": {
-     "item_id": "9049cb2cf8dace60",
-     "field": "f1",
-     "value": "מעלות השחר ועד צאת הכוכבים",
-     "quote": "צום עשרה בטבת יחול מחר, מעלות השחר ועד צאת הכוכבים",
-     "same": "זמן כניסת ויציאת הצום"
-    }
-   },
-   "8c74bb1cbf39d20f": {}
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "9049cb2cf8dace60": [],
-   "8c74bb1cbf39d20f": []
-  },
-  "in_headline": {
-   "9049cb2cf8dace60": [],
-   "8c74bb1cbf39d20f": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "8c74bb1cbf39d20f",
-    "field": "f1",
-    "value": "מעלות השחר ועד צאת הכוכבים",
-    "quote": "צום עשרה בטבת יחול ביום ראשון, 20 בדצמבר • הוא יתחיל עם עלות השחר ויסתיים בצאת הכוכבים",
-    "same": "זמן כניסת ויציאת הצום",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
- "071b7759fc": {
-  "id": "071b7759fc",
-  "items": [
-   {
-    "id": "b09eca786c576162",
-    "source": "ישראל היום",
-    "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
-    "summary": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק היום",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5teDhhaXFHaXV5LVlmdlp2dnZsTUNlX3daUEhjT3FVZkc5V2lMZkFSZjhWQm5vMkNjWEFJZXdqazlTel9oNWZzcy1LR3lCR2V1NmFqalVDNkNyTURPT1VOYXNxOGFkQmgzckVjNk85VTRsa2JXcmJlTQ?oc=5",
-    "published": 1797731146.0,
-    "text": ""
-   },
-   {
-    "id": "8d469066a04be099",
-    "source": "וואלה",
-    "title": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
-    "summary": "הישראלי סיים עם 16 נקודות ב-5 מ-17 מהשדה והוסיף 12 ריבאונדים ו-9 אסיסטים, הבלייזרס גירדו 108:119 על שארלוט אחרי הארכה.",
-    "url": "https://sports.walla.co.il/item/3880007",
-    "published": 1797739980.0,
-    "text": ""
-   },
-   {
-    "id": "a4da503e9962ce44",
-    "source": "הארץ",
-    "title": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
-    "summary": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה הארץ",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1BsLUMxRF92T0xiMlktbXN2aG9ZMzNZVW5icG9VZ2JxVW40aU96Vko3eUVBWEFWeHR5dW1xbFBRMmpRYmFUZnRlTG1FRlpOYXBPMFo1bVFIYUZodlNqa0tZRE5EYW5OcWEyMFdGdklJQml1Q29ZX3FLWm1vZlNuNHNJNnFUb3JWWnR1ZXdqY1o5VXBPenFqcUNn?oc=5",
-    "published": 1797740100.0,
-    "text": ""
-   },
-   {
-    "id": "998cb457693a7158",
-    "source": "ערוץ 7",
-    "title": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
-    "summary": "<p>דני אבדיה ופורטלנד טרייל בלייזרס ניצחו בחוץ את שארלוט הורנטס 119:108 לאחר הארכה, ושיפרו את מאזנם ל-17 ניצחונות מול 11 הפסדים העונה.</p><p>אבדיה סיים עם 16 נקודות, 12 ריבאונדים ותשעה אסיסטים. ג'ה מוראנט קלע 31 נקודות וטומאני קמארה הוסיף 23, כולל שלשה שכפתה הארכה 3.3 שניות לסיום הזמן החוקי.</p>",
-    "url": "https://www.inn.co.il/flashes/1146685",
-    "published": 1797742103.0,
-    "text": ""
-   }
-  ],
-  "title": "ניצחון פורטלנד עם דני אבדיה",
-  "section": "אחר",
-  "latest": 1797742103.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "תוצאה של המשחק"
-   }
-  ],
-  "table": {
-   "b09eca786c576162": {},
-   "8d469066a04be099": {},
-   "a4da503e9962ce44": {
-    "f1": {
-     "item_id": "a4da503e9962ce44",
-     "field": "f1",
-     "value": "ניצחון קשה בהארכה",
-     "quote": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
-     "same": "ניצחון על שארלוט"
-    }
-   },
-   "998cb457693a7158": {
-    "f1": {
-     "item_id": "998cb457693a7158",
-     "field": "f1",
-     "value": "ניצחון פורטלנד על שארלוט",
-     "quote": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
-     "same": "ניצחון על שארלוט"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "b09eca786c576162": [],
-   "8d469066a04be099": [],
-   "a4da503e9962ce44": [],
-   "998cb457693a7158": []
-  },
-  "in_headline": {
-   "b09eca786c576162": [],
-   "8d469066a04be099": [],
-   "a4da503e9962ce44": [
-    "f1"
-   ],
-   "998cb457693a7158": [
-    "f1"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "b09eca786c576162",
-    "field": "f1",
-    "value": "ניצח את שארלוט",
-    "quote": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
-    "same": "ניצחון על שארלוט",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "8d469066a04be099",
-    "field": "f1",
-    "value": "ניצחון דרמטי",
-    "quote": "ערב קליעה רעה, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
-    "same": "ניצחון על שארלוט",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
- "4190f12c53": {
-  "id": "4190f12c53",
-  "items": [
-   {
-    "id": "86040c924cd00547",
-    "source": "כיפה",
-    "title": "מתי נכנס הצום? זמני כניסת ויציאת צום עשרה בטבת תשפ\"ז 2026",
-    "summary": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
-    "url": "https://www.kipa.co.il/%D7%99%D7%94%D7%93%D7%95%D7%AA/%D7%97%D7%92%D7%99%D7%9D/%D7%A2%D7%A9%D7%A8%D7%94-%D7%91%D7%98%D7%91%D7%AA/1239194-0/",
-    "published": 1797705300.0,
-    "text": ""
-   },
-   {
-    "id": "d908fc57b428239b",
-    "source": "i24NEWS",
-    "title": "עשרה בטבת 2026: למה צמים, מה קרה בירושלים - וכל מה שצריך לדעת",
-    "summary": "היום שבו החל המצור הבבלי על ירושלים היה רק תחילתה של הדרך לחורבן בית המקדש הראשון • למה נקבע דווקא עשרה בטבת כיום צום, מה הקשר ליום הקדיש הכללי לשואה, מתי מתחיל ומסתיים הצום - ומה המשמעות שלו עד היום?",
-    "url": "https://www.i24news.co.il/asara-betevet/tenth-of-tevet-2026-fast-explained",
-    "published": 1797741000.0,
-    "text": ""
-   }
-  ],
-  "title": "זמני צום עשרה בטבת תשפז 2026",
-  "section": "חדשות בארץ",
-  "latest": 1797741000.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "זמני כניסת ויציאת הצום"
-   }
-  ],
-  "table": {
-   "86040c924cd00547": {
-    "f1": {
-     "item_id": "86040c924cd00547",
-     "field": "f1",
-     "value": "זמני כניסת ויציאת הצום בערים השונות",
-     "quote": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
-     "same": "זמן כניסת ויציאת הצום"
-    }
-   },
-   "d908fc57b428239b": {
-    "f1": {
-     "item_id": "d908fc57b428239b",
-     "field": "f1",
-     "value": "כל מה שצריך לדעת",
-     "quote": "עשרה בטבת 2026: למה צמים, מה קרה בירושלים - וכל מה שצריך לדעת",
-     "same": "זמן כניסת ויציאת הצום"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "86040c924cd00547": [],
-   "d908fc57b428239b": []
-  },
-  "in_headline": {
-   "86040c924cd00547": [],
-   "d908fc57b428239b": [
-    "f1"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "6895cbb9a4": {
-  "id": "6895cbb9a4",
-  "items": [
-   {
-    "id": "526153df6b277e5b",
-    "source": "ישראל היום",
-    "title": "צמדים לגאקפו והאלנד, ניצחונות לליברפול ומנצ'סטר סיטי",
-    "summary": "ההולנדי סידר לאדומים 1:2 על טוטנהאם, טעות קשה של דונארומה לא מנעה מהתכולים ניצחון 1:2 על האל סיטי • שחקן נוסף מאוקלהומה סיטי ת'אנדר גמר את העונה",
-    "url": "https://www.israelhayom.co.il/sport/article/22097877",
-    "published": 1797699667.0,
-    "text": ""
-   },
-   {
-    "id": "0e9e55fa04cc2e4d",
-    "source": "הארץ",
-    "title": "מנצ'סטר סיטי גברה על האל 1:2 עם צמד של ארלינג הולאנד, ליברפול ניצחה את טוטנהאם 1:2",
-    "summary": "מנצ'סטר סיטי גברה על האל 1:2 עם צמד של ארלינג הולאנד, ליברפול ניצחה את טוטנהאם 1:2 הארץ",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGxfczVaay1HQWxHNDFPYzk5M3NLbnpZNDlhQkVqZFRMN2J4eVZaUmNwbVFWb2RlQ0NMYnE3YzdoZ0FvY3R6bkVWanhyXzdyRHgtVWRtSUlfTVhudHktRWRpME80ZmMzWW15QjNLWFktbjcxRTNzMWtkV2pWTzRrWE5JM1FIN0lUWVNTcHpFcnQzV3FXX1Nqa2FETjVWdUk5dmtZUS1B?oc=5",
-    "published": 1797699960.0,
-    "text": ""
-   }
-  ],
-  "title": "תוצאות משחקי כדורגל: ליברפול וטוטנהאם",
-  "section": "עולם",
-  "latest": 1797699960.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "תוצאה"
-   },
-   {
-    "key": "f2",
-    "label": "מבקיע צמד"
-   },
-   {
-    "key": "f3",
-    "label": "פרט נוסף"
-   }
-  ],
-  "table": {
-   "526153df6b277e5b": {
-    "f1": {
-     "item_id": "526153df6b277e5b",
-     "field": "f1",
-     "value": "1:2",
-     "quote": "ההולנדי סידר לאדומים 1:2 על טוטנהאם",
-     "same": "1-2_ליברפוטנהאם"
-    },
-    "f3": {
-     "item_id": "526153df6b277e5b",
-     "field": "f3",
-     "value": "טעות קשה של דונארומה",
-     "quote": "טעות קשה של דונארומה לא מנעה מהתכולים ניצחון 1:2 על האל סיטי",
-     "same": "טעות_דונארומה"
-    }
-   },
-   "0e9e55fa04cc2e4d": {
-    "f1": {
-     "item_id": "0e9e55fa04cc2e4d",
-     "field": "f1",
-     "value": "1:2",
-     "quote": "ליברפול ניצחה את טוטנהאם 1:2",
-     "same": "1-2_ליברפוטנהאם"
-    },
-    "f2": {
-     "item_id": "0e9e55fa04cc2e4d",
-     "field": "f2",
-     "value": "צמד של ארלינג הולאנד",
-     "quote": "צמד של ארלינג הולאנד",
-     "same": "צמד_הולאנד"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "526153df6b277e5b": [],
-   "0e9e55fa04cc2e4d": []
-  },
-  "in_headline": {
-   "526153df6b277e5b": [],
-   "0e9e55fa04cc2e4d": [
-    "f1",
-    "f2"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
  "1de5600eec": {
   "id": "1de5600eec",
   "items": [
@@ -2820,107 +1907,1572 @@
   "dropped": [],
   "check_status": "off"
  },
- "4e87dcd82a": {
-  "id": "4e87dcd82a",
+ "3888db49d7": {
+  "id": "3888db49d7",
   "items": [
+   {
+    "id": "dcd43d58665240d0",
+    "source": "הארץ",
+    "title": "הפגנת הימין נגד הממשלה בת\"א: 45 נעצרו ו־43 שוטרים נפצעו, ניידת הוצתה",
+    "summary": "הפגנת הימין נגד הממשלה בת\"א: 45 נעצרו ו־43 שוטרים נפצעו, ניידת הוצתה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclJuMVpLS0I2RXdtMTU5ODRoU3NiM250enlxeVpUdTBQQ1A0TWphWGxqSGQ2T0wxR0I5SlVNWG1rSjBnNGpyeEt4dlF1ZUZOM0tPRFlmUVhZQVdFSnVMZTVaM0x3b2dZN3ZoRUhGbTUwZm5fZXUzSHRQMTRMckYwTTBFQUo1YmQ5R2FMdGhKUXRPWHp4T3EzVnI2V0w5SnAyN0dwX05iWFY?oc=5",
+    "published": 1797729900.0,
+    "text": ""
+   },
+   {
+    "id": "e264e1051c64eeba",
+    "source": "ערוץ 14",
+    "title": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו",
+    "summary": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NRTFvRlBpQm5Sb3BvajlTYXFoa3c5VjdPN3BqZ1BiOTdrR3JzaTkxdXdKS2tyWlFCaFQ3SERUN1d0ZkJlMGhzcEdweDhDUQ?oc=5",
+    "published": 1797730828.0,
+    "text": ""
+   },
+   {
+    "id": "6ea73d4e522dee5e",
+    "source": "ערוץ 7",
+    "title": "המשטרה: 45 עצורים ו-43 שוטרים פצועים בהתפרעויות בתל אביב",
+    "summary": "<p>המשטרה הודיעה כי 45 בני אדם נעצרו במהלך ההתפרעויות האלימות בתל אביב. כלל צירי התנועה נפתחו והתנועה שבה לסדרה.</p> <p>\"43 שוטרים נפצעו בדרגות פציעה שונות, מהם 13 פונו לבתי החולים\", נמסר מהמשטרה.</p>",
+    "url": "https://www.inn.co.il/flashes/1146677",
+    "published": 1797731485.0,
+    "text": ""
+   },
+   {
+    "id": "05cc2928ee31741f",
+    "source": "זמן ישראל",
+    "title": "45 נעצרו ו-43 שוטרים נפצעו בהפגנות הימין בתל אביב",
+    "summary": "45 נעצרו ו-43 שוטרים נפצעו בהפגנות הימין בתל אביב זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuc0Y1X1RWNWNzQjZsM1pNa1dxYWRmSHdsbjJlUWpJT0xYZFhfbU5Gd0N3RWp1V3pjazVaUTVPclpXdzZORUUxLTJ3dw?oc=5",
+    "published": 1797743485.0,
+    "text": ""
+   },
    {
     "id": "893c6fe3ef8648ad",
     "source": "דבר",
-    "title": "אלפים רבים הגיעו להפגנת הימין בתל אביב; מדורה ומהומות באיילון, שוטרים נפצעו",
-    "summary": "אלפים רבים הגיעו להפגנת הימין בתל אביב; מדורה ומהומות באיילון, שוטרים נפצעו אתר החדשות דבר",
+    "title": "כאוס בהפגנת הימין בת\"א: 45 נעצרו ו-43 שוטרים נפצעו",
+    "summary": "כאוס בהפגנת הימין בת\"א: 45 נעצרו ו-43 שוטרים נפצעו אתר החדשות דבר",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44cEFOZWl4TjB3dC1iTm44a05QVS1uRzlwcVVVaGczaE5mQkVmb0Y2V1JlbkJITzAzQ2R5MEVNWDQyakNlcXBz?oc=5",
-    "published": 1797691320.0,
+    "published": 1797745320.0,
     "text": ""
    },
    {
-    "id": "3199a66f7bf7797b",
-    "source": "זמן ישראל",
-    "title": "שישה שוטרים נפצעו בהתפרעות נגד הממשלה באיילון בתל אביב",
-    "summary": "שישה שוטרים נפצעו בהתפרעות נגד הממשלה באיילון בתל אביב זמן ישראל",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtQ3dCbWx3cjZwUmJzaUZINEgxWGJ1cGZXLUktYjBGOTI1V0R0RE12YkpzcTNlNF9xYXFvVDY1NnV2aHM3dDJiWE9KQQ?oc=5",
-    "published": 1797712556.0,
+    "id": "4a7c94bec7a688a1",
+    "source": "ישראל היום",
+    "title": "נאום נתניהו היה האות לתחילת הכאוס: 6 שעות של אלימות, הצתות והרס בת\"א",
+    "summary": "ניידת משטרה הוצתה, אבנים וברזלים הושלכו לעבר שוטרים וסוסים • 45 בני אדם נעצרו, 43 שוטרים נפצעו ו-13 מהם פונו לבתי חולים • נתניהו תקף את השר גולן: \"הפשיסט, השר לדיקטטורת הפנים\", ובן גביר הצהיר: \"נעשה לכם קפלן על סטרואידים\"",
+    "url": "https://www.israelhayom.co.il/news/local/article/22100020",
+    "published": 1797746405.0,
     "text": ""
    },
    {
-    "id": "7fb925e051923460",
-    "source": "מעריב",
-    "title": "מפגינים פרצו למסילות וטיפסו על רכבות: \"מרגישה ניצבת בסרט אקשן\"",
-    "summary": "מפגיני הימין פרצו למסילות הרכבת בתל אביב והשביתו את התנועה באזור תחנת השלום. נוסעת סיפרה למעריב על הרגעים הקשים ברכבת, ובמשטרה דיווחו על שישה שוטרים שנפצעו בעימותים באיילון",
-    "url": "https://www.maariv.co.il/news/israel/article-1400365",
-    "published": 1797713931.0,
+    "id": "26209bf47e5388d8",
+    "source": "וואלה",
+    "title": "השר גולן מאשים את נתניהו במהומות: \"מסכן את השוטרים\"",
+    "summary": "45 נעצרו, רעולי פנים שרפו ניידת והעלו באש את גשר יהודית. איילון נחסם ל-6 שעות ו-13 שוטרים נפצעו. האלימות הסלימה במחאות ימין נוספות ברחבי הארץ",
+    "url": "https://www.walla.co.il/news/israel/383966782",
+    "published": 1797749580.0,
     "text": ""
    }
   ],
-  "title": "הפגנת הימין בתל אביב: משטרה ומפגינים",
-  "section": "חדשות בארץ",
-  "latest": 1797713931.0,
+  "title": "הפגנת הימין בתל אביב",
+  "section": "ביטחון",
+  "latest": 1797749580.0,
   "provider": "openrouter",
   "fields": [
    {
     "key": "f1",
-    "label": "מספר שוטרים נפצעו"
+    "label": "45 עצורים"
    },
    {
-    "key": "f4",
-    "label": "פרט נוסף"
+    "key": "f2",
+    "label": "43 שוטרים נפצעו"
+   },
+   {
+    "key": "f3",
+    "label": "תל אביב"
    }
   ],
   "table": {
-   "893c6fe3ef8648ad": {},
-   "3199a66f7bf7797b": {
+   "dcd43d58665240d0": {
     "f1": {
-     "item_id": "3199a66f7bf7797b",
+     "item_id": "dcd43d58665240d0",
      "field": "f1",
-     "value": "שישה שוטרים נפצעו",
-     "quote": "שישה שוטרים נפצעו בהתפרעות נגד הממשלה באיילון בתל אביב",
-     "same": "6_שוטרים_נפצעו"
+     "value": "45 נעצרו",
+     "quote": "45 נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "dcd43d58665240d0",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
     }
    },
-   "7fb925e051923460": {
-    "f4": {
-     "item_id": "7fb925e051923460",
-     "field": "f4",
-     "value": "מרגישה ניצבת בסרט אקשן",
-     "quote": "מרגישה ניצבת בסרט אקשן",
-     "same": "מרגישה_ניצבת"
+   "e264e1051c64eeba": {
+    "f1": {
+     "item_id": "e264e1051c64eeba",
+     "field": "f1",
+     "value": "45 מפגינים נעצרו",
+     "quote": "45 מפגינים נעצרו",
+     "same": "45 נעצרו"
+    }
+   },
+   "6ea73d4e522dee5e": {
+    "f1": {
+     "item_id": "6ea73d4e522dee5e",
+     "field": "f1",
+     "value": "45 בני אדם נעצרו",
+     "quote": "45 בני אדם נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "6ea73d4e522dee5e",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
+    },
+    "f3": {
+     "item_id": "6ea73d4e522dee5e",
+     "field": "f3",
+     "value": "תל אביב",
+     "quote": "תל אביב",
+     "same": "תל אביב"
+    }
+   },
+   "05cc2928ee31741f": {
+    "f1": {
+     "item_id": "05cc2928ee31741f",
+     "field": "f1",
+     "value": "45 נעצרו",
+     "quote": "45 נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "05cc2928ee31741f",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
+    },
+    "f3": {
+     "item_id": "05cc2928ee31741f",
+     "field": "f3",
+     "value": "תל אביב",
+     "quote": "תל אביב",
+     "same": "תל אביב"
+    }
+   },
+   "893c6fe3ef8648ad": {
+    "f1": {
+     "item_id": "893c6fe3ef8648ad",
+     "field": "f1",
+     "value": "45 נעצרו",
+     "quote": "45 נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "893c6fe3ef8648ad",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
+    }
+   },
+   "4a7c94bec7a688a1": {
+    "f1": {
+     "item_id": "4a7c94bec7a688a1",
+     "field": "f1",
+     "value": "45 בני אדם נעצרו",
+     "quote": "45 בני אדם נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "4a7c94bec7a688a1",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
+    }
+   },
+   "26209bf47e5388d8": {
+    "f1": {
+     "item_id": "26209bf47e5388d8",
+     "field": "f1",
+     "value": "45 נעצרו",
+     "quote": "45 נעצרו",
+     "same": "45 נעצרו"
     }
    }
   },
   "gaps": {
    "f1": false,
-   "f4": false
+   "f2": false,
+   "f3": false
   },
   "outliers": {
+   "dcd43d58665240d0": [],
+   "e264e1051c64eeba": [],
+   "6ea73d4e522dee5e": [],
+   "05cc2928ee31741f": [],
    "893c6fe3ef8648ad": [],
-   "3199a66f7bf7797b": [],
-   "7fb925e051923460": []
+   "4a7c94bec7a688a1": [],
+   "26209bf47e5388d8": []
   },
   "in_headline": {
-   "893c6fe3ef8648ad": [],
-   "3199a66f7bf7797b": [
+   "dcd43d58665240d0": [
+    "f1",
+    "f2"
+   ],
+   "e264e1051c64eeba": [
     "f1"
    ],
-   "7fb925e051923460": [
-    "f4"
+   "6ea73d4e522dee5e": [
+    "f3"
+   ],
+   "05cc2928ee31741f": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "893c6fe3ef8648ad": [
+    "f1",
+    "f2"
+   ],
+   "4a7c94bec7a688a1": [],
+   "26209bf47e5388d8": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "dcd43d58665240d0",
+    "field": "f3",
+    "value": "בת\"א",
+    "quote": "בת\"א",
+    "same": "תל אביב",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "e264e1051c64eeba",
+    "field": "f3",
+    "value": "בת\"א",
+    "quote": "בת\"א",
+    "same": "תל אביב",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "893c6fe3ef8648ad",
+    "field": "f3",
+    "value": "בת\"א",
+    "quote": "בת\"א",
+    "same": "תל אביב",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "688fa3761a": {
+  "id": "688fa3761a",
+  "items": [
+   {
+    "id": "4aa88f0ca696c551",
+    "source": "ערוץ 14",
+    "title": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
+    "summary": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByMjhkTVFBX0NueV9EeVQtUjJtWWQtUTJLendCYjl5V3dMRjV6U1U4LVdhN3ZCUzlFNG12N3hOSlZvaXZUZ2VES2RVcl9wZw?oc=5",
+    "published": 1797712216.0,
+    "text": ""
+   },
+   {
+    "id": "820623bde1bb6727",
+    "source": "זמן ישראל",
+    "title": "נשיא האמירויות שוחח עם ראש הממשלה איזנקוט ובירך אותו על כניסתו לתפקיד",
+    "summary": "נשיא האמירויות שוחח עם ראש הממשלה איזנקוט ובירך אותו על כניסתו לתפקיד זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14S3ZVVi14UVJyNWdTS1dPWGhzRWpYam8wYlI3dERyUDNNSVJJWFdFRWNDajVoejZncDFGU1d1NkxUbjVlTl8ydC14UQ?oc=5",
+    "published": 1797712511.0,
+    "text": ""
+   },
+   {
+    "id": "9db30865149ab793",
+    "source": "וואלה",
+    "title": "רה\"מ איזנקוט שוחח עם נשיא האמירויות - אלו הסוגיות",
+    "summary": "השיחה התקיימה לקראת ביקורו הראשון של ראש הממשלה בארה\"ב מאז כניסתו לתפקיד. ביום שלישי הוא צפוי להיפגש עם טראמפ במאר א-לאגו, כשברקע הסוגיה האיראנית והמשך יישום התוכנית האמריקנית לעזה",
+    "url": "https://www.walla.co.il/news/israel/383966749",
+    "published": 1797712724.0,
+    "text": ""
+   },
+   {
+    "id": "c483a77e676f1e69",
+    "source": "ישראל היום",
+    "title": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
+    "summary": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\" היום",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1azBiYXJia2tuX1ZPNUJXMS1yQzVXaXg4MzVzYkwwRS1BMndTMFh3dEJLRl9LX0l0dGRETGVaOWxianpfRzlxMi1ib1JSZnVtVWlHM081S1BtbWloZU4zYXowOTJKREhCN1ZhRWlaZEs?oc=5",
+    "published": 1797714257.0,
+    "text": ""
+   },
+   {
+    "id": "28a8dfcfea4db715",
+    "source": "ערוץ 7",
+    "title": "איזנקוט לנשיא האמירויות: נפעל להרחבת שיתוף הפעולה",
+    "summary": "<p>ראש הממשלה גדי איזנקוט שוחח לראשונה מאז כניסתו לתפקיד עם נשיא איחוד האמירויות, השייח' מוחמד בן זאיד, והביע את הערכתו להחלטתו ההיסטורית לחתום על הסכמי אברהם ולכונן יחסים עם ישראל.</p><p>איזנקוט הדגיש את מחויבותו לחיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה בתחומי הביטחון, ההשקעות, האנרגיה, המים והטכנולוגיה.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1146645",
+    "published": 1797714260.0,
+    "text": ""
+   }
+  ],
+  "title": "שיחת ראש הממשלה איזנקוט עם נשיא איחוד האמירויות",
+  "section": "פוליטיקה",
+  "latest": 1797714260.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "שוחח עם נשיא האמירויות"
+   },
+   {
+    "key": "f2",
+    "label": "בירך אותו על כניסתו לתפקיד"
+   }
+  ],
+  "table": {
+   "4aa88f0ca696c551": {
+    "f1": {
+     "item_id": "4aa88f0ca696c551",
+     "field": "f1",
+     "value": "שוחח עם נשיא האמירויות",
+     "quote": "שוחח עם נשיא האמירויות",
+     "same": "שוחח עם נשיא האמירויות"
+    }
+   },
+   "820623bde1bb6727": {
+    "f1": {
+     "item_id": "820623bde1bb6727",
+     "field": "f1",
+     "value": "שוחח עם ראש הממשלה איזנקוט",
+     "quote": "שוחח עם ראש הממשלה איזנקוט",
+     "same": "שוחח עם נשיא האמירויות"
+    },
+    "f2": {
+     "item_id": "820623bde1bb6727",
+     "field": "f2",
+     "value": "בירך אותו על כניסתו לתפקיד",
+     "quote": "בירך אותו על כניסתו לתפקיד",
+     "same": "בירך אותו על כניסתו לתפקיד"
+    }
+   },
+   "9db30865149ab793": {
+    "f1": {
+     "item_id": "9db30865149ab793",
+     "field": "f1",
+     "value": "השיחה התקיימה",
+     "quote": "השיחה התקיימה",
+     "same": "שוחח עם נשיא האמירויות"
+    }
+   },
+   "c483a77e676f1e69": {
+    "f1": {
+     "item_id": "c483a77e676f1e69",
+     "field": "f1",
+     "value": "שוחח עם ראש הממשלה איזנקוט",
+     "quote": "שוחח עם ראש הממשלה איזנקוט",
+     "same": "שוחח עם נשיא האמירויות"
+    },
+    "f2": {
+     "item_id": "c483a77e676f1e69",
+     "field": "f2",
+     "value": "בירך אותו על כניסתו לתפקיד",
+     "quote": "בירך אותו על כניסתו לתפקיד",
+     "same": "בירך אותו על כניסתו לתפקיד"
+    }
+   },
+   "28a8dfcfea4db715": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "4aa88f0ca696c551": [],
+   "820623bde1bb6727": [],
+   "9db30865149ab793": [],
+   "c483a77e676f1e69": [],
+   "28a8dfcfea4db715": []
+  },
+  "in_headline": {
+   "4aa88f0ca696c551": [
+    "f1"
+   ],
+   "820623bde1bb6727": [
+    "f1",
+    "f2"
+   ],
+   "9db30865149ab793": [],
+   "c483a77e676f1e69": [
+    "f1",
+    "f2"
+   ],
+   "28a8dfcfea4db715": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "28a8dfcfea4db715",
+    "field": "f1",
+    "value": "שוחח עם נשיא איחוד האמירויות",
+    "quote": "שוחח עם נשיא איחוד האמירויות",
+    "same": "שוחח עם נשיא האמירויות",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "98184ead3f": {
+  "id": "98184ead3f",
+  "items": [
+   {
+    "id": "033a09c4ee44e699",
+    "source": "ישראל היום",
+    "title": "אגף התקציבים: מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים",
+    "summary": "אגף התקציבים: מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqNDZlR2x6UER3d3lzOTlNNEFGT3J1VFpQT19VMXB2TVlYelVwVVhXV09uZUphYVBRM2dsNTluNkZHQWQtUUxDSEQ2dGFiWEFqRTZCTUx3eWljQmg2cTFkbXp0V01NNXc?oc=5",
+    "published": 1797705073.0,
+    "text": ""
+   },
+   {
+    "id": "526ef64cb89b5222",
+    "source": "גלובס",
+    "title": "אגף התקציבים נגד מתווה הגיוס: \"הפסד כפול\" גם לצבא וגם למשק",
+    "summary": "אגף התקציבים באוצר יוצא נגד מתווה הגיוס שמקדמת הממשלה ומזהיר כי הוא לא יגדיל את מספר המתגייסים החרדים ולא יפחית את הנטל על משרתי המילואים • לפי חוות הדעת, השבת ההטבות הכלכליות ללומדי התורה תבטל את התמריצים שהובילו לעלייה בגיוס בשנתיים האחרונות • באוצר מזהירים כי הפגיעה צפויה להתחיל עוד לפני השלמת החקיקה",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001568122",
+    "published": 1797705120.0,
+    "text": ""
+   },
+   {
+    "id": "7e4e3784dee6cd88",
+    "source": "וואלה",
+    "title": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
+    "summary": "באגף התקציבים מזהירים כי מתווה הסדרת השירות \"מבטל את מערך התמריצים שהביא לעלייה בהיקפי הגיוס בשנתיים האחרונות\", ומתריעים מפני פגיעה בתוצר לנפש והמשך נטל מילואים כבד. ההשלכות הכלכליות נאמדות",
+    "url": "https://finance.walla.co.il/item/3880025",
+    "published": 1797705567.0,
+    "text": ""
+   },
+   {
+    "id": "518621fa92788237",
+    "source": "זמן ישראל",
+    "title": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים ולא יקל על המילואימניקים",
+    "summary": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים ולא יקל על המילואימניקים זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yRnFoMUFKUkFmdVJxS1REUS1rZ01Ndm8zSGdzU3hubjVMX3ktRUtGVVdRb2ktSGEyTzZVQWV4bGY3bnNqZlp3M2xEdw?oc=5",
+    "published": 1797706133.0,
+    "text": ""
+   },
+   {
+    "id": "19a394b43244d6e7",
+    "source": "סרוגים",
+    "title": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+    "summary": "לקראת הדיון הדרמטי בממשלה, נייר עמדה חריף של אגף התקציבים במשרד האוצר תוקף בחריפות את עקרונות מתווה הסדרת השירות. באגף מזהירים: המתווה המוצע יבטל את התמריצים הכלכליים שהובילו לגידול בגיוס חרדים, יפגע ביכולת צה\"ל למלא את צורכיו המבצעיים, ויסב נזק כלכלי של עשרות מיליארדי שקלים בשנה למשק",
+    "url": "https://www.srugim.co.il/101019286-אגף-התקציבים-נגד-איזנקוט-יעלה-למשק",
+    "published": 1797708260.0,
+    "text": ""
+   },
+   {
+    "id": "c6376726cb3f6b2f",
+    "source": "כיפה",
+    "title": "משרד האוצר נגד מתווה הפטור מגיוס של איזנקוט: \"נזק של עשרות מיליארדים\"",
+    "summary": "אגף התקציבים במשרד האוצר מתנגד לתוכנית הגיוס שמקדמת הממשלה וטוען כי היא לא תביא ליותר מתגייסים חרדים, אלא עלולה דווקא לעודד הישארות בישיבות. במשרד מזהירים גם מפגיעה בשוק העבודה ובהעמקת הנטל על משרתי המילואים",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239205-0/",
+    "published": 1797745680.0,
+    "text": ""
+   }
+  ],
+  "title": "אגף התקציבים נגד מתווה הפטור מגיוס",
+  "section": "כלכלה",
+  "latest": 1797745680.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים"
+   },
+   {
+    "key": "f2",
+    "label": "אגף התקציבים מזהיר נזק כלכלי"
+   },
+   {
+    "key": "f3",
+    "label": "פגיעה בגיוס חרדים"
+   }
+  ],
+  "table": {
+   "033a09c4ee44e699": {
+    "f1": {
+     "item_id": "033a09c4ee44e699",
+     "field": "f1",
+     "value": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים",
+     "quote": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים",
+     "same": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים"
+    }
+   },
+   "526ef64cb89b5222": {
+    "f1": {
+     "item_id": "526ef64cb89b5222",
+     "field": "f1",
+     "value": "אגף התקציבים נגד מתווה הגיוס: הפסד כפול",
+     "quote": "אגף התקציבים נגד מתווה הגיוס: הפסד כפול",
+     "same": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים"
+    },
+    "f2": {
+     "item_id": "526ef64cb89b5222",
+     "field": "f2",
+     "value": "אגף התקציבים נגד מתווה הגיוס: הפסד כפול גם לצבא וגם למשק",
+     "quote": "אגף התקציבים נגד מתווה הגיוס: הפסד כפול גם לצבא וגם למשק",
+     "same": "אגף התקציבים מזהיר נזק כלכלי"
+    },
+    "f3": {
+     "item_id": "526ef64cb89b5222",
+     "field": "f3",
+     "value": "אגף התקציבים נגד מתווה הגיוס: הפסד כפול גם לצבא וגם למשק",
+     "quote": "אגף התקציבים נגד מתווה הגיוס: הפסד כפול גם לצבא וגם למשק",
+     "same": "פגיעה בגיוס חרדים"
+    }
+   },
+   "7e4e3784dee6cd88": {
+    "f1": {
+     "item_id": "7e4e3784dee6cd88",
+     "field": "f1",
+     "value": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
+     "quote": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
+     "same": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים"
+    },
+    "f2": {
+     "item_id": "7e4e3784dee6cd88",
+     "field": "f2",
+     "value": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
+     "quote": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
+     "same": "אגף התקציבים מזהיר נזק כלכלי"
+    },
+    "f3": {
+     "item_id": "7e4e3784dee6cd88",
+     "field": "f3",
+     "value": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
+     "quote": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
+     "same": "פגיעה בגיוס חרדים"
+    }
+   },
+   "518621fa92788237": {
+    "f1": {
+     "item_id": "518621fa92788237",
+     "field": "f1",
+     "value": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים",
+     "quote": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים",
+     "same": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים"
+    },
+    "f2": {
+     "item_id": "518621fa92788237",
+     "field": "f2",
+     "value": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים",
+     "quote": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים",
+     "same": "אגף התקציבים מזהיר נזק כלכלי"
+    },
+    "f3": {
+     "item_id": "518621fa92788237",
+     "field": "f3",
+     "value": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים",
+     "quote": "האוצר מזהיר שמתווה הפטור לחרדים יסב נזק של מיליארדים",
+     "same": "פגיעה בגיוס חרדים"
+    }
+   },
+   "19a394b43244d6e7": {
+    "f1": {
+     "item_id": "19a394b43244d6e7",
+     "field": "f1",
+     "value": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+     "quote": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+     "same": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים"
+    },
+    "f2": {
+     "item_id": "19a394b43244d6e7",
+     "field": "f2",
+     "value": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+     "quote": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+     "same": "אגף התקציבים מזהיר נזק כלכלי"
+    },
+    "f3": {
+     "item_id": "19a394b43244d6e7",
+     "field": "f3",
+     "value": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+     "quote": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+     "same": "פגיעה בגיוס חרדים"
+    }
+   },
+   "c6376726cb3f6b2f": {
+    "f1": {
+     "item_id": "c6376726cb3f6b2f",
+     "field": "f1",
+     "value": "משרד האוצר נגד מתווה הפטור מגיוס של איזנקוט: נזק של עשרות מיליארדים",
+     "quote": "משרד האוצר נגד מתווה הפטור מגיוס של איזנקוט: נזק של עשרות מיליארדים",
+     "same": "מתווה הפטור מגיוס יעלה למשק עשרות מיליארדים"
+    },
+    "f2": {
+     "item_id": "c6376726cb3f6b2f",
+     "field": "f2",
+     "value": "משרד האוצר נגד מתווה הפטור מגיוס של איזנקוט: נזק של עשרות מיליארדים",
+     "quote": "משרד האוצר נגד מתווה הפטור מגיוס של איזנקוט: נזק של עשרות מיליארדים",
+     "same": "אגף התקציבים מזהיר נזק כלכלי"
+    },
+    "f3": {
+     "item_id": "c6376726cb3f6b2f",
+     "field": "f3",
+     "value": "משרד האוצר נגד מתווה הפטור מגיוס של איזנקוט: נזק של עשרות מיליארדים",
+     "quote": "משרד האוצר נגד מתווה הפטור מגיוס של איזנקוט: נזק של עשרות מיליארדים",
+     "same": "פגיעה בגיוס חרדים"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "033a09c4ee44e699": [],
+   "526ef64cb89b5222": [],
+   "7e4e3784dee6cd88": [],
+   "518621fa92788237": [],
+   "19a394b43244d6e7": [],
+   "c6376726cb3f6b2f": []
+  },
+  "in_headline": {
+   "033a09c4ee44e699": [
+    "f1"
+   ],
+   "526ef64cb89b5222": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "7e4e3784dee6cd88": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "518621fa92788237": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "19a394b43244d6e7": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "c6376726cb3f6b2f": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "6a5548d005": {
+  "id": "6a5548d005",
+  "items": [
+   {
+    "id": "6e4cdbd10230f056",
+    "source": "הארץ",
+    "title": "בן 30 נורה למוות באום אל־פחם",
+    "summary": "בן 30 נורה למוות באום אל־פחם הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0tKangyZHpram9VcXNYSzFkUjU5bFk0Q0JtMXo0NmxTMUxVOVZHT1VrTkhoRFJxT0g3R1lmS3NmM2dnU19OUjhabmlKM1k1YVpON0FjOXpnNS1pOUNPS2ktY1FfTVBOU2F1Z2pSaExMU0lnblgtVXEwX1BBSWlrRW11Q2ozR3JreWo3RExvQTNjZDRQbFlBYmZkb3lUMHF6WnFKYw?oc=5",
+    "published": 1797747180.0,
+    "text": ""
+   },
+   {
+    "id": "719c4859489de7d3",
+    "source": "ערוץ 14",
+    "title": "גבר כבן 30 נורה למוות באום אל-פחם",
+    "summary": "גבר כבן 30 נורה למוות באום אל-פחם C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQUHZoU01XQll0WFktc0FUT2MzRWRXYTR0U0ZQWVVjdkJYZXBGejF3bjNTUXNVMENkV0R2WmYzWWJINWp2RXNSaVBkR2hPZw?oc=5",
+    "published": 1797747331.0,
+    "text": ""
+   },
+   {
+    "id": "15451d7d4a2b67f4",
+    "source": "ישראל היום",
+    "title": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות",
+    "summary": "צוותי מד\"א מצאו את הקורבן, ד\"ר מחמוד כסאב, ללא דופק וללא נשימה, עם פציעות חודרות בגופו • חובש מד\"א סלאח אגבאריה: \"ביצענו בדיקות רפואיות ונאלצנו לקבוע את מותו במקום\"",
+    "url": "https://www.israelhayom.co.il/news/crime/article/22100169",
+    "published": 1797747540.0,
+    "text": ""
+   },
+   {
+    "id": "de5ff581fc983d7c",
+    "source": "דבר",
+    "title": "חשד לרצח באום אל-פחם: בן 30 נורה למוות",
+    "summary": "חשד לרצח באום אל-פחם: בן 30 נורה למוות אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OVk5qNzNuQW5LbWRfWHp0ODhVUHV0TWdOb0ZrN202RUlQMlFVOWZEdWk1QTBkVzJhaHVFd0NIbDRlTnBLbDA4?oc=5",
+    "published": 1797747900.0,
+    "text": ""
+   },
+   {
+    "id": "3a01f1ab96c1f6e7",
+    "source": "כיפה",
+    "title": "אירוע קשה בצפון: \"נאלצנו לקבוע את מותו במקום\"",
+    "summary": "גבר בן 30 נפצע באירוע ירי בעיר אום אל פחם ומותו נקבע בזירה על ידי צוותי מד\"א. המשטרה פתחה בסריקות לאיתור חשודים ומסרה כי הרקע לאירוע פלילי",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239210-0/",
+    "published": 1797750709.0,
+    "text": ""
+   }
+  ],
+  "title": "חשד לרצח באום אל-פחם",
+  "section": "ביטחון",
+  "latest": 1797750709.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "בן 30 נורה למוות"
+   },
+   {
+    "key": "f2",
+    "label": "רקע פלילי"
+   },
+   {
+    "key": "f3",
+    "label": "אום אל-פחם"
+   }
+  ],
+  "table": {
+   "6e4cdbd10230f056": {
+    "f1": {
+     "item_id": "6e4cdbd10230f056",
+     "field": "f1",
+     "value": "בן 30 נורה למוות",
+     "quote": "בן 30 נורה למוות",
+     "same": "בן 30 נורה למוות"
+    }
+   },
+   "719c4859489de7d3": {
+    "f1": {
+     "item_id": "719c4859489de7d3",
+     "field": "f1",
+     "value": "גבר כבן 30 נורה למוות",
+     "quote": "גבר כבן 30 נורה למוות",
+     "same": "בן 30 נורה למוות"
+    },
+    "f3": {
+     "item_id": "719c4859489de7d3",
+     "field": "f3",
+     "value": "אום אל-פחם",
+     "quote": "אום אל-פחם",
+     "same": "אום אל-פחם"
+    }
+   },
+   "15451d7d4a2b67f4": {
+    "f1": {
+     "item_id": "15451d7d4a2b67f4",
+     "field": "f1",
+     "value": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות",
+     "quote": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות",
+     "same": "בן 30 נורה למוות"
+    },
+    "f3": {
+     "item_id": "15451d7d4a2b67f4",
+     "field": "f3",
+     "value": "אום אל פחם",
+     "quote": "אום אל פחם",
+     "same": "אום אל-פחם"
+    }
+   },
+   "de5ff581fc983d7c": {
+    "f1": {
+     "item_id": "de5ff581fc983d7c",
+     "field": "f1",
+     "value": "חשד לרצח באום אל-פחם: בן 30 נורה למוות",
+     "quote": "חשד לרצח באום אל-פחם: בן 30 נורה למוות",
+     "same": "בן 30 נורה למוות"
+    },
+    "f3": {
+     "item_id": "de5ff581fc983d7c",
+     "field": "f3",
+     "value": "אום אל-פחם",
+     "quote": "אום אל-פחם",
+     "same": "אום אל-פחם"
+    }
+   },
+   "3a01f1ab96c1f6e7": {
+    "f1": {
+     "item_id": "3a01f1ab96c1f6e7",
+     "field": "f1",
+     "value": "גבר בן 30 נפצע באירוע ירי בעיר אום אל פחם ומותו נקבע בזירה",
+     "quote": "גבר בן 30 נפצע באירוע ירי בעיר אום אל פחם ומותו נקבע בזירה",
+     "same": "בן 30 נורה למוות"
+    },
+    "f2": {
+     "item_id": "3a01f1ab96c1f6e7",
+     "field": "f2",
+     "value": "הרקע לאירוע פלילי",
+     "quote": "הרקע לאירוע פלילי",
+     "same": "רקע פלילי"
+    },
+    "f3": {
+     "item_id": "3a01f1ab96c1f6e7",
+     "field": "f3",
+     "value": "אום אל פחם",
+     "quote": "אום אל פחם",
+     "same": "אום אל-פחם"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "6e4cdbd10230f056": [],
+   "719c4859489de7d3": [],
+   "15451d7d4a2b67f4": [],
+   "de5ff581fc983d7c": [],
+   "3a01f1ab96c1f6e7": []
+  },
+  "in_headline": {
+   "6e4cdbd10230f056": [
+    "f1"
+   ],
+   "719c4859489de7d3": [
+    "f1",
+    "f3"
+   ],
+   "15451d7d4a2b67f4": [
+    "f1",
+    "f3"
+   ],
+   "de5ff581fc983d7c": [
+    "f1",
+    "f3"
+   ],
+   "3a01f1ab96c1f6e7": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "6e4cdbd10230f056",
+    "field": "f2",
+    "value": "רקע פלילי",
+    "quote": "רקע פלילי",
+    "same": "רקע פלילי",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "719c4859489de7d3",
+    "field": "f2",
+    "value": "רקע פלילי",
+    "quote": "רקע פלילי",
+    "same": "רקע פלילי",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "6e4cdbd10230f056",
+    "field": "f3",
+    "value": "אום אל-פחם",
+    "quote": "אום אל-פחם",
+    "same": "אום אל-פחם",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "76f7657fb4": {
+  "id": "76f7657fb4",
+  "items": [
+   {
+    "id": "5c3dc42e58dd1fb9",
+    "source": "ישראל היום",
+    "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+    "summary": "אחרי שקמארה כפה 106:106 עם שלשה בשניות הסיום של הזמן החוקי, הבלייזרס השתלטו על ההארכה וברחו לניצחון חוץ משכנע • קמארה, גיבור המשחק, סיים עם 23 נקודות • דני אבדיה הוסיף 16 נקודות ו-9 אסיסטים (כולל שלשה מכריעה בדקות הנוספות), ומנגד הצגות של קובי ווייט ונאז ריד לא הספיקו להורנטס",
+    "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22099853",
+    "published": 1797731134.0,
+    "text": ""
+   },
+   {
+    "id": "8d469066a04be099",
+    "source": "וואלה",
+    "title": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+    "summary": "הישראלי סיים עם 16 נקודות ב-5 מ-17 מהשדה והוסיף 12 ריבאונדים ו-9 אסיסטים, הבלייזרס גירדו 108:119 על שארלוט אחרי הארכה.",
+    "url": "https://sports.walla.co.il/item/3880007",
+    "published": 1797739980.0,
+    "text": ""
+   },
+   {
+    "id": "a4da503e9962ce44",
+    "source": "הארץ",
+    "title": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+    "summary": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1BsLUMxRF92T0xiMlktbXN2aG9ZMzNZVW5icG9VZ2JxVW40aU96Vko3eUVBWEFWeHR5dW1xbFBRMmpRYmFUZnRlTG1FRlpOYXBPMFo1bVFIYUZodlNqa0tZRE5EYW5OcWEyMFdGdklJQml1Q29ZX3FLWm1vZlNuNHNJNnFUb3JWWnR1ZXdqY1o5VXBPenFqcUNn?oc=5",
+    "published": 1797740100.0,
+    "text": ""
+   },
+   {
+    "id": "998cb457693a7158",
+    "source": "ערוץ 7",
+    "title": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+    "summary": "<p>דני אבדיה ופורטלנד טרייל בלייזרס ניצחו בחוץ את שארלוט הורנטס 119:108 לאחר הארכה, ושיפרו את מאזנם ל-17 ניצחונות מול 11 הפסדים העונה.</p><p>אבדיה סיים עם 16 נקודות, 12 ריבאונדים ותשעה אסיסטים. ג'ה מוראנט קלע 31 נקודות וטומאני קמארה הוסיף 23, כולל שלשה שכפתה הארכה 3.3 שניות לסיום הזמן החוקי.</p>",
+    "url": "https://www.inn.co.il/flashes/1146685",
+    "published": 1797742103.0,
+    "text": ""
+   },
+   {
+    "id": "f01ab5b8bd837840",
+    "source": "ערוץ 14",
+    "title": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל",
+    "summary": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JZ3BTaFNDMDZMRm9aX3lGVUNfOURxZ0NjRHl0WjQtdDZRbVlNSXRQc0s3djVhU0xPMXVSdUFreTFnX3R6R1ZBUFBrWmUxUQ?oc=5",
+    "published": 1797750618.0,
+    "text": ""
+   }
+  ],
+  "title": "ניצחון פורטלנד ודני אבדיה",
+  "section": "חדשות",
+  "latest": 1797750618.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "דני אבדיה במשחק"
+   },
+   {
+    "key": "f2",
+    "label": "ניצחון לאחר הארכה"
+   }
+  ],
+  "table": {
+   "5c3dc42e58dd1fb9": {
+    "f1": {
+     "item_id": "5c3dc42e58dd1fb9",
+     "field": "f1",
+     "value": "פורטלנד ודני אבדיה ניצחו",
+     "quote": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+     "same": "דני אבדיה במשחק"
+    },
+    "f2": {
+     "item_id": "5c3dc42e58dd1fb9",
+     "field": "f2",
+     "value": "בתום דרמת ענק",
+     "quote": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+     "same": "ניצחון לאחר הארכה"
+    }
+   },
+   "8d469066a04be099": {
+    "f1": {
+     "item_id": "8d469066a04be099",
+     "field": "f1",
+     "value": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+     "quote": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+     "same": "דני אבדיה במשחק"
+    },
+    "f2": {
+     "item_id": "8d469066a04be099",
+     "field": "f2",
+     "value": "ניצחון דרמטי",
+     "quote": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+     "same": "ניצחון לאחר הארכה"
+    }
+   },
+   "a4da503e9962ce44": {
+    "f1": {
+     "item_id": "a4da503e9962ce44",
+     "field": "f1",
+     "value": "אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+     "quote": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+     "same": "דני אבדיה במשחק"
+    },
+    "f2": {
+     "item_id": "a4da503e9962ce44",
+     "field": "f2",
+     "value": "ניצחון קשה בהארכה",
+     "quote": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+     "same": "ניצחון לאחר הארכה"
+    }
+   },
+   "998cb457693a7158": {
+    "f1": {
+     "item_id": "998cb457693a7158",
+     "field": "f1",
+     "value": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+     "quote": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+     "same": "דני אבדיה במשחק"
+    },
+    "f2": {
+     "item_id": "998cb457693a7158",
+     "field": "f2",
+     "value": "ניצחון פורטלנד על שארלוט",
+     "quote": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+     "same": "ניצחון לאחר הארכה"
+    }
+   },
+   "f01ab5b8bd837840": {
+    "f1": {
+     "item_id": "f01ab5b8bd837840",
+     "field": "f1",
+     "value": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל",
+     "quote": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל",
+     "same": "דני אבדיה במשחק"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "5c3dc42e58dd1fb9": [],
+   "8d469066a04be099": [],
+   "a4da503e9962ce44": [],
+   "998cb457693a7158": [],
+   "f01ab5b8bd837840": []
+  },
+  "in_headline": {
+   "5c3dc42e58dd1fb9": [
+    "f1",
+    "f2"
+   ],
+   "8d469066a04be099": [
+    "f1",
+    "f2"
+   ],
+   "a4da503e9962ce44": [
+    "f1",
+    "f2"
+   ],
+   "998cb457693a7158": [
+    "f1",
+    "f2"
+   ],
+   "f01ab5b8bd837840": [
+    "f1"
    ]
   },
   "gap_count": 0,
   "dropped": [
    {
-    "item_id": "893c6fe3ef8648ad",
+    "item_id": "f01ab5b8bd837840",
     "field": "f2",
-    "value": "אילון",
-    "quote": "מדורה ומהומות באיילון",
-    "same": "אילון_תל אביב",
+    "value": "ניצחון כמעט טריפל דאבל",
+    "quote": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל",
+    "same": "ניצחון לאחר הארכה",
     "reason": "value_not_supported"
    },
    {
-    "item_id": "7fb925e051923460",
+    "item_id": "5c3dc42e58dd1fb9",
     "field": "f3",
-    "value": "פריצה למסילות",
-    "quote": "מפגיני הימין פרצו למסילות הרכבת",
-    "same": "פריצה_מסילות",
+    "value": "16 נקודות",
+    "quote": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+    "same": "16 נקודות לאבדיה",
     "reason": "value_not_supported"
+   },
+   {
+    "item_id": "8d469066a04be099",
+    "field": "f3",
+    "value": "16 נקודות",
+    "quote": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+    "same": "16 נקודות לאבדיה",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "a4da503e9962ce44",
+    "field": "f3",
+    "value": "16 נקודות",
+    "quote": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+    "same": "16 נקודות לאבדיה",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "998cb457693a7158",
+    "field": "f3",
+    "value": "16 נקודות",
+    "quote": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+    "same": "16 נקודות לאבדיה",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "f01ab5b8bd837840",
+    "field": "f3",
+    "value": "16 נקודות",
+    "quote": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל",
+    "same": "16 נקודות לאבדיה",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "c01d0d91a3": {
+  "id": "c01d0d91a3",
+  "items": [
+   {
+    "id": "07e248471610a816",
+    "source": "ערוץ 14",
+    "title": "ראשי הרשויות ביו\"ש במאבק על תקציבי הביטחון: \"אל תחכו לאסון\"",
+    "summary": "ראשי הרשויות ביו\"ש במאבק על תקציבי הביטחון: \"אל תחכו לאסון\" C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sYURkdHpZZG9zcEt3blRkR2JEODh6a0Y3Ti05WW5yaE1ZQ0lManpEVDUxYzlNRGtGdDhLS3BDbnpmZzh5b0YyT1BWdWIyZw?oc=5",
+    "published": 1797697953.0,
+    "text": ""
+   },
+   {
+    "id": "536b8b4bde54055d",
+    "source": "מעריב",
+    "title": "\"אל תחכו לאסון\": ראשי רשויות ביו\"ש יפגינו מחר בירושלים בשל אי העברת תקציבי ביטחון",
+    "summary": "בצל ההתרעה המודיעינית החריגה במהלך השבת, ראשי רשויות ביהודה ושומרון, בהובלת מועצת יש\"ע, הודיעו כי יקיימו מחר הפגנה מול משרד האוצר בירושלים בדרישה להעברה מיידית של תקציבי ביטחון למועצות לשנת 2026",
+    "url": "https://www.maariv.co.il/news/israel/article-1400293",
+    "published": 1797700807.0,
+    "text": ""
+   },
+   {
+    "id": "93a8f462455c2d14",
+    "source": "כיפה",
+    "title": "בעקבות עיכוב תקציבי הביטחון: הרשויות ביו\"ש ישביתו את פעילותן",
+    "summary": "על רקע אי העברת תקציבי הביטחון לשנת 2026, כלל הרשויות ביהודה ושומרון ישבתו היום וראשיהן יפגינו בירושלים. ראש מועצת גוש עציון: \"חלק מהרשויות יקרסו מבחינה כלכלית\"",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239206-0/",
+    "published": 1797748022.0,
+    "text": ""
+   },
+   {
+    "id": "c43a4cb8e2b2f4aa",
+    "source": "ערוץ 7",
+    "title": "ראשי הרשויות ביו\"ש לשרים: \"אל תפקירו את הביטחון\"",
+    "summary": "<p>ראשי הרשויות במועצת יש\"ע הגיעו הבוקר למשרד ראש הממשלה, עיכבו את השרים יצחק גולדקנופף ונועם תיבון בכניסה לישיבת הממשלה ודרשו העברה מיידית של תקציבי הביטחון למניעת השבתת מוקדי החירום ביהודה ושומרון.</p><p>\"אחרי ההתרעות בשבת, מי יכול להרשות לעצמו לסגור מוקדי חירום בישראל? לא נחכה לשבעה באוקטובר נוסף כדי שמישהו בממשלה יתעורר. אנחנו דורשים מהשרים להיכנס עכשיו לישיבת הממשלה ולצאת ממנה עם פתרון. אל תפקירו את הביטחון\", אמרו ראשי הרשויות.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1146713",
+    "published": 1797752387.0,
+    "text": ""
+   }
+  ],
+  "title": "מאבק ראשי רשויות ביו\"ש על תקציבי ביטחון",
+  "section": "ביטחון",
+  "latest": 1797752387.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "ראשי הרשויות דורשים תקציבי ביטחון"
+   },
+   {
+    "key": "f2",
+    "label": "אי העברת תקציבים"
+   },
+   {
+    "key": "f3",
+    "label": "השבתת רשויות"
+   }
+  ],
+  "table": {
+   "07e248471610a816": {
+    "f1": {
+     "item_id": "07e248471610a816",
+     "field": "f1",
+     "value": "ראשי הרשויות ביו\"ש במאבק על תקציבי הביטחון",
+     "quote": "ראשי הרשויות ביו\"ש במאבק על תקציבי הביטחון: אל תחכו לאסון",
+     "same": "ראשי הרשויות דורשים תקציבי ביטחון"
+    },
+    "f3": {
+     "item_id": "07e248471610a816",
+     "field": "f3",
+     "value": "אל תחכו לאסון",
+     "quote": "ראשי הרשויות ביו\"ש במאבק על תקציבי הביטחון: אל תחכו לאסון",
+     "same": "השבתת רשויות"
+    }
+   },
+   "536b8b4bde54055d": {
+    "f1": {
+     "item_id": "536b8b4bde54055d",
+     "field": "f1",
+     "value": "ראשי רשויות ביו\"ש יפגינו מחר בירושלים",
+     "quote": "\"אל תחכו לאסון\": ראשי רשויות ביו\"ש יפגינו מחר בירושלים בשל אי העברת תקציבי ביטחון",
+     "same": "ראשי הרשויות דורשים תקציבי ביטחון"
+    },
+    "f2": {
+     "item_id": "536b8b4bde54055d",
+     "field": "f2",
+     "value": "אי העברת תקציבי ביטחון",
+     "quote": "\"אל תחכו לאסון\": ראשי רשויות ביו\"ש יפגינו מחר בירושלים בשל אי העברת תקציבי ביטחון",
+     "same": "אי העברת תקציבים"
+    }
+   },
+   "93a8f462455c2d14": {
+    "f1": {
+     "item_id": "93a8f462455c2d14",
+     "field": "f1",
+     "value": "הרשויות ביו\"ש ישביתו את פעילותן",
+     "quote": "בעקבות עיכוב תקציבי הביטחון: הרשויות ביו\"ש ישביתו את פעילותן",
+     "same": "ראשי הרשויות דורשים תקציבי ביטחון"
+    },
+    "f3": {
+     "item_id": "93a8f462455c2d14",
+     "field": "f3",
+     "value": "הרשויות ביו\"ש ישביתו את פעילותן",
+     "quote": "בעקבות עיכוב תקציבי הביטחון: הרשויות ביו\"ש ישביתו את פעילותן",
+     "same": "השבתת רשויות"
+    }
+   },
+   "c43a4cb8e2b2f4aa": {
+    "f1": {
+     "item_id": "c43a4cb8e2b2f4aa",
+     "field": "f1",
+     "value": "ראשי הרשויות ביו\"ש לשרים: אל תפקירו את הביטחון",
+     "quote": "ראשי הרשויות ביו\"ש לשרים: אל תפקירו את הביטחון",
+     "same": "ראשי הרשויות דורשים תקציבי ביטחון"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "07e248471610a816": [],
+   "536b8b4bde54055d": [],
+   "93a8f462455c2d14": [],
+   "c43a4cb8e2b2f4aa": []
+  },
+  "in_headline": {
+   "07e248471610a816": [
+    "f1",
+    "f3"
+   ],
+   "536b8b4bde54055d": [
+    "f1",
+    "f2"
+   ],
+   "93a8f462455c2d14": [
+    "f1",
+    "f3"
+   ],
+   "c43a4cb8e2b2f4aa": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "07e248471610a816",
+    "field": "f2",
+    "value": "אי העברת תקציבי ביטחון",
+    "quote": "ראשי הרשויות ביו\"ש במאבק על תקציבי הביטחון: אל תחכו לאסון",
+    "same": "אי העברת תקציבים",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "93a8f462455c2d14",
+    "field": "f2",
+    "value": "עיכוב תקציבי ביטחון",
+    "quote": "בעקבות עיכוב תקציבי הביטחון: הרשויות ביו\"ש ישביתו את פעילותן",
+    "same": "אי העברת תקציבים",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "c43a4cb8e2b2f4aa",
+    "field": "f2",
+    "value": "אי העברת תקציבי ביטחון",
+    "quote": "ראשי הרשויות ביו\"ש לשרים: אל תפקירו את הביטחון",
+    "same": "אי העברת תקציבים",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "536b8b4bde54055d",
+    "field": "f3",
+    "value": "השבתת רשויות",
+    "quote": "\"אל תחכו לאסון\": ראשי רשויות ביו\"ש יפגינו מחר בירושלים בשל אי העברת תקציבי ביטחון",
+    "same": "השבתת רשויות",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "c43a4cb8e2b2f4aa",
+    "field": "f3",
+    "value": "מניעת השבתת מוקדי חירום",
+    "quote": "ראשי הרשויות ביו\"ש לשרים: אל תפקירו את הביטחון",
+    "same": "השבתת רשויות",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "0de5efa16b": {
+  "id": "0de5efa16b",
+  "items": [
+   {
+    "id": "86040c924cd00547",
+    "source": "כיפה",
+    "title": "מתי נכנס הצום? זמני כניסת ויציאת צום עשרה בטבת תשפ\"ז 2026",
+    "summary": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
+    "url": "https://www.kipa.co.il/%D7%99%D7%94%D7%93%D7%95%D7%AA/%D7%97%D7%92%D7%99%D7%9D/%D7%A2%D7%A9%D7%A8%D7%94-%D7%91%D7%98%D7%91%D7%AA/1239194-0/",
+    "published": 1797705300.0,
+    "text": ""
+   },
+   {
+    "id": "d908fc57b428239b",
+    "source": "i24NEWS",
+    "title": "עשרה בטבת 2026: למה צמים, מה קרה בירושלים - וכל מה שצריך לדעת",
+    "summary": "היום שבו החל המצור הבבלי על ירושלים היה רק תחילתה של הדרך לחורבן בית המקדש הראשון • למה נקבע דווקא עשרה בטבת כיום צום, מה הקשר ליום הקדיש הכללי לשואה, מתי מתחיל ומסתיים הצום - ומה המשמעות שלו עד היום?",
+    "url": "https://www.i24news.co.il/asara-betevet/tenth-of-tevet-2026-fast-explained",
+    "published": 1797741000.0,
+    "text": ""
+   },
+   {
+    "id": "b990514c4367ad1f",
+    "source": "ערוץ 14",
+    "title": "עשרה בטבת תשפ\"ז - עד מתי צמים ומה משמעות היום?",
+    "summary": "עשרה בטבת תשפ\"ז - עד מתי צמים ומה משמעות היום? C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCaHBNRTNCOXdxd1ItR3cyVHVXT3g1UlA3NlltNDNuWHZmcExHWmgyWlgwYnRtT3hMTTRwZjY1eG85NlpWeDZucC10enlxZw?oc=5",
+    "published": 1797743138.0,
+    "text": ""
+   }
+  ],
+  "title": "פרטי צום עשרה בטבת תשפז 2026",
+  "section": "חדשות בארץ",
+  "latest": 1797743138.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "יום צום עשרה בטבת"
+   },
+   {
+    "key": "f2",
+    "label": "מצור על ירושלים"
+   },
+   {
+    "key": "f3",
+    "label": "יום הקדיש הכללי"
+   },
+   {
+    "key": "f4",
+    "label": "זמני כניסת ויציאת הצום"
+   }
+  ],
+  "table": {
+   "86040c924cd00547": {
+    "f1": {
+     "item_id": "86040c924cd00547",
+     "field": "f1",
+     "value": "יום הצום",
+     "quote": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
+     "same": "tevet_fast_day"
+    },
+    "f2": {
+     "item_id": "86040c924cd00547",
+     "field": "f2",
+     "value": "תחילת המצור של נבוכדנאצר על ירושלים",
+     "quote": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
+     "same": "siege_jerusalem"
+    },
+    "f3": {
+     "item_id": "86040c924cd00547",
+     "field": "f3",
+     "value": "יום הקדיש הכללי על נספי השואה",
+     "quote": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
+     "same": "holocaust_remembrance"
+    },
+    "f4": {
+     "item_id": "86040c924cd00547",
+     "field": "f4",
+     "value": "זמני כניסת ויציאת הצום",
+     "quote": "עשרה בטבת הוא יום הצום שנקבע לזכר תחילת המצור של נבוכדנאצר על ירושלים, אחד מארבע התעניות הקבועות לזכר החורבן. מאז קום המדינה מצוין גם כיום הקדיש הכללי על נספי השואה | זמני כניסת ויציאת הצום בערים השונות",
+     "same": "fast_times"
+    }
+   },
+   "d908fc57b428239b": {
+    "f1": {
+     "item_id": "d908fc57b428239b",
+     "field": "f1",
+     "value": "יום צום",
+     "quote": "היום שבו החל המצור הבבלי על ירושלים היה רק תחילתה של הדרך לחורבן בית המקדש הראשון • למה נקבע דווקא עשרה בטבת כיום צום, מה הקשר ליום הקדיש הכללי לשואה, מתי מתחיל ומסתיים הצום - ומה המשמעות שלו עד היום?",
+     "same": "tevet_fast_day"
+    },
+    "f2": {
+     "item_id": "d908fc57b428239b",
+     "field": "f2",
+     "value": "המצור הבבלי על ירושלים",
+     "quote": "היום שבו החל המצור הבבלי על ירושלים היה רק תחילתה של הדרך לחורבן בית המקדש הראשון • למה נקבע דווקא עשרה בטבת כיום צום, מה הקשר ליום הקדיש הכללי לשואה, מתי מתחיל ומסתיים הצום - ומה המשמעות שלו עד היום?",
+     "same": "siege_jerusalem"
+    },
+    "f3": {
+     "item_id": "d908fc57b428239b",
+     "field": "f3",
+     "value": "קשר ליום הקדיש הכללי לשואה",
+     "quote": "היום שבו החל המצור הבבלי על ירושלים היה רק תחילתה של הדרך לחורבן בית המקדש הראשון • למה נקבע דווקא עשרה בטבת כיום צום, מה הקשר ליום הקדיש הכללי לשואה, מתי מתחיל ומסתיים הצום - ומה המשמעות שלו עד היום?",
+     "same": "holocaust_remembrance"
+    },
+    "f4": {
+     "item_id": "d908fc57b428239b",
+     "field": "f4",
+     "value": "מתי מתחיל ומסתיים הצום",
+     "quote": "היום שבו החל המצור הבבלי על ירושלים היה רק תחילתה של הדרך לחורבן בית המקדש הראשון • למה נקבע דווקא עשרה בטבת כיום צום, מה הקשר ליום הקדיש הכללי לשואה, מתי מתחיל ומסתיים הצום - ומה המשמעות שלו עד היום?",
+     "same": "fast_times"
+    }
+   },
+   "b990514c4367ad1f": {
+    "f1": {
+     "item_id": "b990514c4367ad1f",
+     "field": "f1",
+     "value": "עד מתי צמים",
+     "quote": "עשרה בטבת תשפז - עד מתי צמים ומה משמעות היום? C14",
+     "same": "tevet_fast_day"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "86040c924cd00547": [],
+   "d908fc57b428239b": [],
+   "b990514c4367ad1f": []
+  },
+  "in_headline": {
+   "86040c924cd00547": [],
+   "d908fc57b428239b": [],
+   "b990514c4367ad1f": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "cd8a334139": {
+  "id": "cd8a334139",
+  "items": [
+   {
+    "id": "d227e085dd3a48c9",
+    "source": "הארץ",
+    "title": "פעילי ימין צפויים להפגין הערב ברחבי הארץ נגד ממשלת איזנקוט",
+    "summary": "פעילי ימין צפויים להפגין הערב ברחבי הארץ נגד ממשלת איזנקוט הארץ",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1RJejJUWnlBYW54MWd5RlJqWGdXeDNJdy1hNXQxVWpTM1R2bHVDT1kteHhQUktLSWxoeGh5YTZuNkd5SlpRR2FkRUEtTDEyak1OV19OVDZTbHMwVXgzVjZXY09pSFRYcWtwQ3RjWnB1aHl0RUJVUzczdzZocmY3RXlUSEpfSk82ZzVLQmwweFJGSU9QMEN2VWxxQkV4NzQ?oc=5",
+    "published": 1797692640.0,
+    "text": ""
+   },
+   {
+    "id": "950d39b23eee73b9",
+    "source": "זמן ישראל",
+    "title": "מחאות נגד ממשלת איזנקוט יתקיימו הערב ברחבי הארץ, נתניהו צפוי לנאום בקפלן",
+    "summary": "מחאות נגד ממשלת איזנקוט יתקיימו הערב ברחבי הארץ, נתניהו צפוי לנאום בקפלן זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ya2phbzBwV180aHBtU1V0a2ZIdnNJUmtJTWE0VmpDMUpMbm1LZVAxeG11ay1La3VkTjRON2ZhMkhOemJacVhsX3dzdw?oc=5",
+    "published": 1797693461.0,
+    "text": ""
+   },
+   {
+    "id": "6b26fefe49c6639b",
+    "source": "מעריב",
+    "title": "מחאת הימין חוזרת לקפלן: המשטרה נערכת בכוחות מתוגברים - אלו הכבישים שייחסמו",
+    "summary": "מתנגדי ממשלת איזנקוט יפגינו הערב בצומת קפלן בתל אביב, לאחר שיותר מ-20 מפגינים נעצרו ברחבי הארץ ביום חמישי. המשטרה נערכת בכוחות מתוגברים ותחסום צירי תנועה מרכזיים בעיר החל מהשעה 18:30",
+    "url": "https://www.maariv.co.il/news/israel/article-1400157",
+    "published": 1797694798.0,
+    "text": ""
+   },
+   {
+    "id": "f37ce7e47dcd232a",
+    "source": "ישראל היום",
+    "title": "כ-2,000 מפגינים בהפגנת הימין בקפלן: נתניהו צפוי לנאום",
+    "summary": "כ-2,000 מפגינים בהפגנת הימין בקפלן: נתניהו צפוי לנאום היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94WkhyUTh2WHQtLVY1SkN3NXZzTmxwVGxRcGp5OVRfb1hFc3BQLWQ1MElkVVlJUWJNUkdsX21sWUhmUzhGT0QzV1kzZ050RU5Yb21zMG5VOFdESUE2MVk4dVB5dTRHZWc?oc=5",
+    "published": 1797703648.0,
+    "text": ""
+   }
+  ],
+  "title": "הפגנות ימין נגד ממשלת איזנקוט",
+  "section": "פוליטיקה",
+  "latest": 1797703648.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f2",
+    "label": "נתניהו צפוי לנאום"
+   },
+   {
+    "key": "f3",
+    "label": "מיקום ההפגנה בכיכר קפלן"
+   }
+  ],
+  "table": {
+   "d227e085dd3a48c9": {},
+   "950d39b23eee73b9": {},
+   "6b26fefe49c6639b": {},
+   "f37ce7e47dcd232a": {
+    "f2": {
+     "item_id": "f37ce7e47dcd232a",
+     "field": "f2",
+     "value": "נתניהו צפוי לנאום",
+     "quote": "כ-2,000 מפגינים בהפגנת הימין בקפלן: נתניהו צפוי לנאום היום",
+     "same": "netanyahu_speaking"
+    },
+    "f3": {
+     "item_id": "f37ce7e47dcd232a",
+     "field": "f3",
+     "value": "בקפלן",
+     "quote": "כ-2,000 מפגינים בהפגנת הימין בקפלן: נתניהו צפוי לנאום היום",
+     "same": "protest_at_Kaplan"
+    }
+   }
+  },
+  "gaps": {
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "d227e085dd3a48c9": [],
+   "950d39b23eee73b9": [],
+   "6b26fefe49c6639b": [],
+   "f37ce7e47dcd232a": []
+  },
+  "in_headline": {
+   "d227e085dd3a48c9": [],
+   "950d39b23eee73b9": [],
+   "6b26fefe49c6639b": [],
+   "f37ce7e47dcd232a": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "d227e085dd3a48c9",
+    "field": "f1",
+    "value": "protest tonight across country against Aizencot Government",
+    "quote": "P activists expected to protest tonight across country against Aizencot Government הארץ",
+    "same": "protests_against_Aizencot_government",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "950d39b23eee73b9",
+    "field": "f1",
+    "value": "Protests against Aizencot Government",
+    "quote": "Protests against Aizencot Government will be held tonight across country, נתניהו צפוי לנאום בקפלן זמן ישראל",
+    "same": "protests_against_Aizencot_government",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "950d39b23eee73b9",
+    "field": "f2",
+    "value": "נתניהו צפוי לנאום",
+    "quote": "Protests against Aizencot Government will be held tonight across country, נתניהו צפוי לנאום בקפלן זמן ישראל",
+    "same": "netanyahu_speaking",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "950d39b23eee73b9",
+    "field": "f3",
+    "value": "בקפלן",
+    "quote": "Protests against Aizencot Government will be held tonight across country, נתניהו צפוי לנאום בקפלן זמן ישראל",
+    "same": "protest_at_Kaplan",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "6b26fefe49c6639b",
+    "field": "f3",
+    "value": "to Kaplan",
+    "quote": "Right-wing protest returns to Kaplan: police deployed in reinforced forces - which roads will be blocked",
+    "same": "protest_at_Kaplan",
+    "reason": "quote_not_found"
    }
   ],
   "check_status": "off"
