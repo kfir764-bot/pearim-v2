@@ -640,156 +640,6 @@
   ],
   "check_status": "off"
  },
- "12459d3d2b": {
-  "id": "12459d3d2b",
-  "items": [
-   {
-    "id": "15ad5895d7524701",
-    "source": "הארץ",
-    "title": "מקורות ל־CNN: בכירים בצבא ארה\"ב קיימו דיון על מבצע אפשרי בקובה",
-    "summary": "מקורות ל־CNN: בכירים בצבא ארה\"ב קיימו דיון על מבצע אפשרי בקובה הארץ",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzlYYlFvLVhtdjNsZndkbGl4dzNzYjkwRTJKLUpRaWo1U0xqQnZ6VVBDdk9uNG9CZXN6Z3BodHlmTU1tM1FhU2t4VWFNSjlFc0FDUUVfMndYT3RhdHhlMEw3V0xmMWNKVE9ZYXUtWjVoQVhNSXEyQ2UxUE1JQXoyODBxQjNybFZjdy1pMU9KUW53d2E1MnU0VXVvNnJYZTZKZTZnQW1B?oc=5",
-    "published": 1797673680.0,
-    "text": ""
-   },
-   {
-    "id": "dd5b0a58955aaef9",
-    "source": "מעריב",
-    "title": "אחרי ונצואלה: ארה\"ב נערכת למבצע צבאי חשאי בקריביים",
-    "summary": "בכירים בפנטגון דנו השבוע, לפי CNN, במבצע צבאי אפשרי בקובה, שבשלב זה מתמקד בהפעלת כוחות מיוחדים. מטרות המבצע ומועדו עדיין לא ברורים, ובפנטגון מסרבים להתייחס",
-    "url": "https://www.maariv.co.il/news/world/article-1400210",
-    "published": 1797678585.0,
-    "text": ""
-   },
-   {
-    "id": "7cb6ecaf6945c9bd",
-    "source": "i24NEWS",
-    "title": "דיווח: בכירים בפנטגון בחנו תוכניות למבצע צבאי אפשרי נגד קובה",
-    "summary": "בכירים בפנטגון קיימו השבוע פגישה על מנת לבחון תוכניות הנוגעות למבצע צבאי אפשרי נגד קובה, כך אמרו שני גורמים אמריקנים ל-ABC News • אחד הגורמים ציין כי במהלך הפגישה נדונו מגוון אפשרויות, אך הבהיר כי אין מדובר בסימן לפעולה קרובה",
-    "url": "https://www.i24news.tv/he/news/international/pentagon-officials-review-possible-cuba-military",
-    "published": 1797696180.0,
-    "text": ""
-   }
-  ],
-  "title": "בכירים בארה\"ב דנים במבצע צבאי אפשרי נגד קובה",
-  "section": "עולם",
-  "latest": 1797696180.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "זהות הגורמים המעורבים"
-   },
-   {
-    "key": "f2",
-    "label": "סוג הפעולה המתוכנת"
-   },
-   {
-    "key": "f3",
-    "label": "היעד הגיאוגרפי"
-   }
-  ],
-  "table": {
-   "15ad5895d7524701": {
-    "f1": {
-     "item_id": "15ad5895d7524701",
-     "field": "f1",
-     "value": "בכירים בצבא ארה\"ב",
-     "quote": "מקורות ל־CNN: בכירים בצבא ארה\"ב קיימו דיון על מבצע אפשרי בקובה",
-     "same": "גורמים אמריקנים"
-    },
-    "f2": {
-     "item_id": "15ad5895d7524701",
-     "field": "f2",
-     "value": "דיון על מבצע אפשרי",
-     "quote": "מקורות ל־CNN: בכירים בצבא ארה\"ב קיימו דיון על מבצע אפשרי בקובה",
-     "same": "מבצע צבאי אפשרי"
-    },
-    "f3": {
-     "item_id": "15ad5895d7524701",
-     "field": "f3",
-     "value": "בקובה",
-     "quote": "מקורות ל־CNN: בכירים בצבא ארה\"ב קיימו דיון על מבצע אפשרי בקובה",
-     "same": "נגד קובה"
-    }
-   },
-   "dd5b0a58955aaef9": {
-    "f1": {
-     "item_id": "dd5b0a58955aaef9",
-     "field": "f1",
-     "value": "ארה\"ב",
-     "quote": "אחרי ונצואלה: ארה\"ב נערכת למבצע צבאי חשאי בקריביים",
-     "same": "גורמים אמריקנים"
-    },
-    "f2": {
-     "item_id": "dd5b0a58955aaef9",
-     "field": "f2",
-     "value": "מבצע צבאי חשאי",
-     "quote": "אחרי ונצואלה: ארה\"ב נערכת למבצע צבאי חשאי בקריביים",
-     "same": "מבצע צבאי אפשרי"
-    },
-    "f3": {
-     "item_id": "dd5b0a58955aaef9",
-     "field": "f3",
-     "value": "בקריביים",
-     "quote": "אחרי ונצואלה: ארה\"ב נערכת למבצע צבאי חשאי בקריביים",
-     "same": "נגד קובה"
-    }
-   },
-   "7cb6ecaf6945c9bd": {}
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "15ad5895d7524701": [],
-   "dd5b0a58955aaef9": [],
-   "7cb6ecaf6945c9bd": []
-  },
-  "in_headline": {
-   "15ad5895d7524701": [
-    "f1",
-    "f2",
-    "f3"
-   ],
-   "dd5b0a58955aaef9": [
-    "f1",
-    "f2",
-    "f3"
-   ],
-   "7cb6ecaf6945c9bd": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "7cb6ecaf6945c9bd",
-    "field": "f1",
-    "value": "גורמים אמריקנים",
-    "quote": "דיווח: בכירים בפנטגון קיימו פגישה על מנת לבחון תוכניות הנוגעות למבצע צבאי אפשרי נגד קובה, כך אמרו שני גורמים אמריקנים ל-ABC News • אחד הגורמים ציין כי במהלך הפגישה נדונו מגוון אפשרויות, אך הבהיר כי אין מדובר בסימן לפעולה קרובה",
-    "same": "גורמים אמריקנים",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "7cb6ecaf6945c9bd",
-    "field": "f2",
-    "value": "מבצע צבאי אפשרי",
-    "quote": "דיווח: בכירים בפנטגון קיימו פגישה על מנת לבחון תוכניות הנוגעות למבצע צבאי אפשרי נגד קובה, כך אמרו שני גורמים אמריקנים ל-ABC News • אחד הגורמים ציין כי במהלך הפגישה נדונו מגוון אפשרויות, אך הבהיר כי אין מדובר בסימן לפעולה קרובה",
-    "same": "מבצע צבאי אפשרי",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "7cb6ecaf6945c9bd",
-    "field": "f3",
-    "value": "נגד קובה",
-    "quote": "דיווח: בכירים בפנטגון קיימו פגישה על מנת לבחון תוכניות הנוגעות למבצע צבאי אפשרי נגד קובה, כך אמרו שני גורמים אמריקנים ל-ABC News • אחד הגורמים ציין כי במהלך הפגישה נדונו מגוון אפשרויות, אך הבהיר כי אין מדובר בסימן לפעולה קרובה",
-    "same": "נגד קובה",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
  "d171d244cb": {
   "id": "d171d244cb",
   "items": [
@@ -1948,177 +1798,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "3346696d3c": {
-  "id": "3346696d3c",
-  "items": [
-   {
-    "id": "719c4859489de7d3",
-    "source": "ערוץ 14",
-    "title": "גבר כבן 30 נורה למוות באום אל-פחם",
-    "summary": "גבר כבן 30 נורה למוות באום אל-פחם C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQUHZoU01XQll0WFktc0FUT2MzRWRXYTR0U0ZQWVVjdkJYZXBGejF3bjNTUXNVMENkV0R2WmYzWWJINWp2RXNSaVBkR2hPZw?oc=5",
-    "published": 1797747331.0,
-    "text": ""
-   },
-   {
-    "id": "de5ff581fc983d7c",
-    "source": "דבר",
-    "title": "חשד לרצח באום אל-פחם: בן 30 נורה למוות",
-    "summary": "חשד לרצח באום אל-פחם: בן 30 נורה למוות אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OVk5qNzNuQW5LbWRfWHp0ODhVUHV0TWdOb0ZrN202RUlQMlFVOWZEdWk1QTBkVzJhaHVFd0NIbDRlTnBLbDA4?oc=5",
-    "published": 1797747900.0,
-    "text": ""
-   },
-   {
-    "id": "f77388afcb5bb230",
-    "source": "i24NEWS",
-    "title": "מנהל השירות הפסיכולוגי של אום אל-פחם נרצח ביריות בעיר",
-    "summary": "ד\"ר מחמוד כסאב הוא הנרצח ה-222 בחברה הערבית בשנת 2026 • המשטרה: כוחות גדולים הגיעו למקום, הרקע לאירוע ככל הנראה פלילי • חובש שהוזעק לזירה: \"הוא אותר מחוסר הכרה, נאלצנו לקבוע את מותו במקום\"",
-    "url": "https://www.i24news.tv/he/news/news/criminal/umm-al-fahm-psychological-services-director-shot",
-    "published": 1797751253.0,
-    "text": ""
-   },
-   {
-    "id": "02426fe04179c21b",
-    "source": "ישראל היום",
-    "title": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות",
-    "summary": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות היום",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iTi1CRmlSWEdkYjRqT20tcUJkVUZJMDduNVQtZVE0ZVVpWGsyR1JpY2t2V0hQT0ZJR2UtVDRXS1Bjd3ZEOTV1NDNUYlRtcnc3dExxQ1dwWTZpMnJ2aFk3MUdnZFh4b3Ju?oc=5",
-    "published": 1797752641.0,
-    "text": ""
-   },
-   {
-    "id": "6ac446c79c947580",
-    "source": "מעריב",
-    "title": "ד\"ר מחמוד כסאב הוא הנרצח באירוע האלימות באום אל פחם",
-    "summary": "מנהל מחלקת השירות הפסיכולוגי בעיריית אום אל פחם, ד\"ר מחמוד כסאב, נורה הבוקר למוות בעיר בדרכו לעבודה. צוותי מד\"א שהגיעו לזירה נאלצו לקבוע את מותו במקום",
-    "url": "https://www.maariv.co.il/news/law/article-1400449",
-    "published": 1797752890.0,
-    "text": ""
-   },
-   {
-    "id": "360620a36b9099d6",
-    "source": "ערוץ 7",
-    "title": "בעקבות רצח הפסיכולוג: עיריית אום אל פחם הודיעה על שביתה כללית",
-    "summary": "<p>עיריית אום אל־פחם הודיעה על שביתה כללית של עובדיה היום, במחאה ובאבל על רצח ד\"ר מחמוד כסאב, שהיה האחראי על השירות הפסיכולוגי בעירייה.</p><p>העירייה גינתה בחריפות את הרצח וקראה למשטרה לפעול במהירות לפענוחו ולהעמדת האחראים לדין.</p>",
-    "url": "https://www.inn.co.il/flashes/1146727",
-    "published": 1797754360.0,
-    "text": ""
-   }
-  ],
-  "title": "רצח חוקר פסיכולוג באום אל-פחם",
-  "section": "חדשות בארץ",
-  "latest": 1797754360.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "719c4859489de7d3": {},
-   "de5ff581fc983d7c": {},
-   "f77388afcb5bb230": {},
-   "02426fe04179c21b": {},
-   "6ac446c79c947580": {},
-   "360620a36b9099d6": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "719c4859489de7d3": [],
-   "de5ff581fc983d7c": [],
-   "f77388afcb5bb230": [],
-   "02426fe04179c21b": [],
-   "6ac446c79c947580": [],
-   "360620a36b9099d6": []
-  },
-  "in_headline": {
-   "719c4859489de7d3": [],
-   "de5ff581fc983d7c": [],
-   "f77388afcb5bb230": [],
-   "02426fe04179c21b": [],
-   "6ac446c79c947580": [],
-   "360620a36b9099d6": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "67da5c5d19": {
-  "id": "67da5c5d19",
-  "items": [
-   {
-    "id": "1aa2a51bc6629837",
-    "source": "סרוגים",
-    "title": "אחרי ההתחייבות לסגור: איזנקוט מבהיר מה יעלה בגורל ערוץ 14",
-    "summary": "לאחר שיאיר גולן התחייב לסגור את ערוץ 14 עם עלייתו לשלטון, ראש הממשלה גדי איזנקוט התייחס בישיבת הממשלה לעתידם של הערוץ וגלי ישראל",
-    "url": "https://www.srugim.co.il/101019318-אחרי-ההתחייבות-לסגור-איזנקוט-מבהיר-מה",
-    "published": 1797753025.0,
-    "text": ""
-   },
-   {
-    "id": "b5a1d87d03326770",
-    "source": "כיפה",
-    "title": "איזנקוט הודיע בישיבת הממשלה: \"לא נסגור את ערוץ 14, זה הכל שקרים\"",
-    "summary": "",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%9E%D7%91%D7%96%D7%A7%D7%99%D7%9D/1239216-0/",
-    "published": 1797754426.0,
-    "text": ""
-   },
-   {
-    "id": "b643db2719e8157f",
-    "source": "מעריב",
-    "title": "\"הסתה פרועה\": גדי איזנקוט מבהיר - לא נסגור את ערוץ 14",
-    "summary": "ביהדות התורה מביעים שביעות רצון מהחלטת הממשלה שתובא היום לאישור, באוצר מזהירים מפגיעה בגיוס ובמשק | גדי איזנקוט הגיב בחריפות לאירועי אמש בתל אביב",
-    "url": "https://www.maariv.co.il/news/politics/article-1400466",
-    "published": 1797755042.0,
-    "text": ""
-   }
-  ],
-  "title": "גורל ערוץ 14: איזנקוט והתייחסויות",
-  "section": "פוליטיקה",
-  "latest": 1797755042.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "זהות המעורב"
-   }
-  ],
-  "table": {
-   "1aa2a51bc6629837": {
-    "f1": {
-     "item_id": "1aa2a51bc6629837",
-     "field": "f1",
-     "value": "גדי איזנקוט",
-     "quote": "ראש הממשלה גדי איזנקוט",
-     "same": "izhakot_identity"
-    }
-   },
-   "b5a1d87d03326770": {},
-   "b643db2719e8157f": {
-    "f1": {
-     "item_id": "b643db2719e8157f",
-     "field": "f1",
-     "value": "גדי איזנקוט",
-     "quote": "גדי איזנקוט הגיב בחריפות לאירועי אמש בתל אביב",
-     "same": "izhakot_identity"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "1aa2a51bc6629837": [],
-   "b5a1d87d03326770": [],
-   "b643db2719e8157f": []
-  },
-  "in_headline": {
-   "1aa2a51bc6629837": [],
-   "b5a1d87d03326770": [],
-   "b643db2719e8157f": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
  "c8b76758b7": {
   "id": "c8b76758b7",
   "items": [
@@ -2213,6 +1892,1822 @@
     "reason": "quote_not_found"
    }
   ],
+  "check_status": "off"
+ },
+ "f5dcdf4950": {
+  "id": "f5dcdf4950",
+  "items": [
+   {
+    "id": "e1c596ed173192a8",
+    "source": "וואלה",
+    "title": "יומיים לאחר מות אשתו: הקשר האגדי של הפועל ב\"ש הלך לעולמו",
+    "summary": "קשר העבר האגדי מת בגיל 77. היה מאדריכלי שתי האליפויות ההיסטוריות בשנות ה-70 ורשם 13 הופעות בנבחרת ישראל",
+    "url": "https://sports.walla.co.il/item/3880062",
+    "published": 1797751140.0,
+    "text": ""
+   },
+   {
+    "id": "24bb00bae0ac1422",
+    "source": "ישראל היום",
+    "title": "בגיל 77: מאיר ברד אגדת הפועל באר שבע הלך לעולמו",
+    "summary": "בגיל 77: מאיר ברד אגדת הפועל באר שבע הלך לעולמו היום",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SS2F1SlFYVmRyQlY1VEU3MXY1aE9CeDZNakNzbXk4X1dLcDFWNjh4RUo5MXhQZGhCN1hDWWhMYzZFTTVmWXdKWmJ6Q2JzV3kzQlNXRnBnR3hVakFqMXdZTjBpdlc5N1FYbl9QTjNCVmplTHpKQnc?oc=5",
+    "published": 1797751648.0,
+    "text": ""
+   },
+   {
+    "id": "80397b0eee555075",
+    "source": "סרוגים",
+    "title": "אבל בכדורגל הישראלי: מאיר ברד הלך לעולמו",
+    "summary": "כדורגלן העבר מאיר ברד, מגדולי שחקני הפועל באר שבע, שזכה עמה בשתי אליפויות ורשם 13 הופעות במדי נבחרת ישראל, הלך לעולמו בגיל 77",
+    "url": "https://www.srugim.co.il/101019316-אבל-בכדורגל-הישראלי-מאיר-ברד-הלך-לעולמו",
+    "published": 1797752226.0,
+    "text": ""
+   },
+   {
+    "id": "36a3979b0a567845",
+    "source": "ערוץ 14",
+    "title": "אגדת הפועל באר שבע מאיר ברד הלך לעולמו בגיל 77",
+    "summary": "אגדת הפועל באר שבע מאיר ברד הלך לעולמו בגיל 77 C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PbHZrT1pURFBETVNOU3lLX3d2NV9YdHFBY21yWXJLclI0RURRalVnYmlKTUJmRFcycC1HTGtMZGEwcmRtaXJjXy1iR3dJdw?oc=5",
+    "published": 1797752645.0,
+    "text": ""
+   },
+   {
+    "id": "a70a5fa9e83d5281",
+    "source": "i24NEWS",
+    "title": "מאיר ברד, שחקן העבר של הפועל באר שבע, הלך לעולמו בגיל 77",
+    "summary": "ברד ז\"ל נפטר יומיים לאחר אשתו • ברד שיחק במשך 14 עונות במדי הפועל באר שבע, ונחשב לאחד מגדולי שחקני הנבחרת, עם 103 שערים ו-427 הופעות • ברד הופיע גם ב-13 משחקים של נבחרת ישראל",
+    "url": "https://www.i24news.tv/he/news/sport/meir-berad-hapoel-beer-sheva",
+    "published": 1797753343.0,
+    "text": ""
+   },
+   {
+    "id": "bcb6a5778b0c81de",
+    "source": "הארץ",
+    "title": "מאיר ברד, שחקן הפועל באר שבע ונבחרת ישראל לשעבר, מת בגיל 77",
+    "summary": "מאיר ברד, שחקן הפועל באר שבע ונבחרת ישראל לשעבר, מת בגיל 77 הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHhOZEVBY2lQV0F5M0c2TlYybTVYcDRsZ2dtbVNGZjkxb2I1ZkViaVBzM0hYUVpXMjlzdld6T0lEa3c2Zy15UV9McGZRX3BzS1ZMbmRKN2d3M21FQnJ2STE0RXN5ZmlRN0J6LWdxSTFvN0ZRZ0pMbktYcS1fSi11MkREV09UY0FfVlg1TWc3SlFDUXV1cmJzZTQ0cjhmdHJXc2k0NzRYQQ?oc=5",
+    "published": 1797755580.0,
+    "text": ""
+   },
+   {
+    "id": "478dfafc4572b746",
+    "source": "כיפה",
+    "title": "אבל בעיר באר שבע: אגדת הכדורגל המקומית מאיר ברד הלך לעולמו",
+    "summary": "מאיר ברד, אגדת קבוצת הכדורגל הפועל באר שבע, הלך לעולמו בגיל 77. הוא שיחק 14 עונות במדי הקבוצה, מוצב במקום השני בטבלת מלכות השערים של המועדון ונבחר להיכל התהילה",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239226-0/",
+    "published": 1797758520.0,
+    "text": ""
+   }
+  ],
+  "title": "מות מאיר ברד, אגדת הפועל באר שבע, בגיל 77",
+  "section": "חדשות בארץ",
+  "latest": 1797758520.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "גיל 77"
+   },
+   {
+    "key": "f2",
+    "label": "הפועל באר שבע"
+   },
+   {
+    "key": "f3",
+    "label": "13 הופעות"
+   },
+   {
+    "key": "f4",
+    "label": "14 עונות"
+   }
+  ],
+  "table": {
+   "e1c596ed173192a8": {
+    "f1": {
+     "item_id": "e1c596ed173192a8",
+     "field": "f1",
+     "value": "גיל 77",
+     "quote": "מת בגיל 77.",
+     "same": "גיל 77"
+    },
+    "f3": {
+     "item_id": "e1c596ed173192a8",
+     "field": "f3",
+     "value": "13 הופעות",
+     "quote": "13 הופעות בנבחרת ישראל",
+     "same": "13 הופעות"
+    }
+   },
+   "24bb00bae0ac1422": {
+    "f1": {
+     "item_id": "24bb00bae0ac1422",
+     "field": "f1",
+     "value": "גיל 77",
+     "quote": "בגיל 77",
+     "same": "גיל 77"
+    },
+    "f2": {
+     "item_id": "24bb00bae0ac1422",
+     "field": "f2",
+     "value": "הפועל באר שבע",
+     "quote": "אגדת הפועל באר שבע",
+     "same": "הפועל באר שבע"
+    }
+   },
+   "80397b0eee555075": {
+    "f1": {
+     "item_id": "80397b0eee555075",
+     "field": "f1",
+     "value": "גיל 77",
+     "quote": "הלך לעולמו בגיל 77",
+     "same": "גיל 77"
+    },
+    "f2": {
+     "item_id": "80397b0eee555075",
+     "field": "f2",
+     "value": "הפועל באר שבע",
+     "quote": "שחקני הפועל באר שבע",
+     "same": "הפועל באר שבע"
+    },
+    "f3": {
+     "item_id": "80397b0eee555075",
+     "field": "f3",
+     "value": "13 הופעות",
+     "quote": "13 הופעות במדי נבחרת ישראל",
+     "same": "13 הופעות"
+    }
+   },
+   "36a3979b0a567845": {
+    "f1": {
+     "item_id": "36a3979b0a567845",
+     "field": "f1",
+     "value": "גיל 77",
+     "quote": "גיל 77",
+     "same": "גיל 77"
+    },
+    "f2": {
+     "item_id": "36a3979b0a567845",
+     "field": "f2",
+     "value": "הפועל באר שבע",
+     "quote": "אגדת הפועל באר שבע",
+     "same": "הפועל באר שבע"
+    }
+   },
+   "a70a5fa9e83d5281": {
+    "f2": {
+     "item_id": "a70a5fa9e83d5281",
+     "field": "f2",
+     "value": "הפועל באר שבע",
+     "quote": "מדי הפועל באר שבע",
+     "same": "הפועל באר שבע"
+    },
+    "f3": {
+     "item_id": "a70a5fa9e83d5281",
+     "field": "f3",
+     "value": "13 משחקים",
+     "quote": "13 משחקים של נבחרת ישראל",
+     "same": "13 הופעות"
+    },
+    "f4": {
+     "item_id": "a70a5fa9e83d5281",
+     "field": "f4",
+     "value": "14 עונות",
+     "quote": "14 עונות במדי הפועל באר שבע",
+     "same": "14 עונות"
+    }
+   },
+   "bcb6a5778b0c81de": {
+    "f1": {
+     "item_id": "bcb6a5778b0c81de",
+     "field": "f1",
+     "value": "גיל 77",
+     "quote": "מת בגיל 77",
+     "same": "גיל 77"
+    },
+    "f2": {
+     "item_id": "bcb6a5778b0c81de",
+     "field": "f2",
+     "value": "הפועל באר שבע",
+     "quote": "שחקן הפועל באר שבע",
+     "same": "הפועל באר שבע"
+    }
+   },
+   "478dfafc4572b746": {
+    "f1": {
+     "item_id": "478dfafc4572b746",
+     "field": "f1",
+     "value": "גיל 77",
+     "quote": "הלך לעולמו בגיל 77.",
+     "same": "גיל 77"
+    },
+    "f2": {
+     "item_id": "478dfafc4572b746",
+     "field": "f2",
+     "value": "הפועל באר שבע",
+     "quote": "הפועל באר שבע",
+     "same": "הפועל באר שבע"
+    },
+    "f4": {
+     "item_id": "478dfafc4572b746",
+     "field": "f4",
+     "value": "14 עונות",
+     "quote": "14 עונות במדי הקבוצה",
+     "same": "14 עונות"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "e1c596ed173192a8": [],
+   "24bb00bae0ac1422": [],
+   "80397b0eee555075": [],
+   "36a3979b0a567845": [],
+   "a70a5fa9e83d5281": [],
+   "bcb6a5778b0c81de": [],
+   "478dfafc4572b746": []
+  },
+  "in_headline": {
+   "e1c596ed173192a8": [],
+   "24bb00bae0ac1422": [
+    "f1",
+    "f2"
+   ],
+   "80397b0eee555075": [],
+   "36a3979b0a567845": [
+    "f1",
+    "f2"
+   ],
+   "a70a5fa9e83d5281": [],
+   "bcb6a5778b0c81de": [
+    "f1",
+    "f2"
+   ],
+   "478dfafc4572b746": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "21d76f0545": {
+  "id": "21d76f0545",
+  "items": [
+   {
+    "id": "6e4cdbd10230f056",
+    "source": "הארץ",
+    "title": "מנהל השירותים הפסיכולוגיים באום אל־פחם נרצח; העירייה הודיעה על שביתה",
+    "summary": "מנהל השירותים הפסיכולוגיים באום אל־פחם נרצח; העירייה הודיעה על שביתה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0tKangyZHpram9VcXNYSzFkUjU5bFk0Q0JtMXo0NmxTMUxVOVZHT1VrTkhoRFJxT0g3R1lmS3NmM2dnU19OUjhabmlKM1k1YVpON0FjOXpnNS1pOUNPS2ktY1FfTVBOU2F1Z2pSaExMU0lnblgtVXEwX1BBSWlrRW11Q2ozR3JreWo3RExvQTNjZDRQbFlBYmZkb3lUMHF6WnFKYw?oc=5",
+    "published": 1797747180.0,
+    "text": ""
+   },
+   {
+    "id": "02426fe04179c21b",
+    "source": "ישראל היום",
+    "title": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות",
+    "summary": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iTi1CRmlSWEdkYjRqT20tcUJkVUZJMDduNVQtZVE0ZVVpWGsyR1JpY2t2V0hQT0ZJR2UtVDRXS1Bjd3ZEOTV1NDNUYlRtcnc3dExxQ1dwWTZpMnJ2aFk3MUdnZFh4b3Ju?oc=5",
+    "published": 1797747548.0,
+    "text": ""
+   },
+   {
+    "id": "de5ff581fc983d7c",
+    "source": "דבר",
+    "title": "הנרצח באום אל-פחם: ראש המחלקה לשירותים פסיכולוגיים בעיר - ד\"ר מחמוד כסאב",
+    "summary": "הנרצח באום אל-פחם: ראש המחלקה לשירותים פסיכולוגיים בעיר - ד\"ר מחמוד כסאב אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OVk5qNzNuQW5LbWRfWHp0ODhVUHV0TWdOb0ZrN202RUlQMlFVOWZEdWk1QTBkVzJhaHVFd0NIbDRlTnBLbDA4?oc=5",
+    "published": 1797747900.0,
+    "text": ""
+   },
+   {
+    "id": "6ac446c79c947580",
+    "source": "מעריב",
+    "title": "ד\"ר מחמוד כסאב הוא הנרצח באירוע האלימות באום אל פחם",
+    "summary": "מנהל מחלקת השירות הפסיכולוגי בעיריית אום אל פחם, ד\"ר מחמוד כסאב, נורה הבוקר למוות בעיר בדרכו לעבודה. צוותי מד\"א שהגיעו לזירה נאלצו לקבוע את מותו במקום",
+    "url": "https://www.maariv.co.il/news/law/article-1400449",
+    "published": 1797752890.0,
+    "text": ""
+   },
+   {
+    "id": "360620a36b9099d6",
+    "source": "ערוץ 7",
+    "title": "בעקבות רצח הפסיכולוג: עיריית אום אל פחם הודיעה על שביתה כללית",
+    "summary": "<p>עיריית אום אל־פחם הודיעה על שביתה כללית של עובדיה היום, במחאה ובאבל על רצח ד\"ר מחמוד כסאב, שהיה האחראי על השירות הפסיכולוגי בעירייה.</p><p>העירייה גינתה בחריפות את הרצח וקראה למשטרה לפעול במהירות לפענוחו ולהעמדת האחראים לדין.</p>",
+    "url": "https://www.inn.co.il/flashes/1146727",
+    "published": 1797754360.0,
+    "text": ""
+   },
+   {
+    "id": "f77388afcb5bb230",
+    "source": "i24NEWS",
+    "title": "מנהל השירות הפסיכולוגי של אום אל-פחם נרצח ביריות בעיר",
+    "summary": "ד\"ר מחמוד כסאב הוא הנרצח ה-222 בחברה הערבית בשנת 2026 • המשטרה: כוחות גדולים הגיעו למקום, הרקע לאירוע ככל הנראה פלילי • חובש שהוזעק לזירה: \"הוא אותר מחוסר הכרה, נאלצנו לקבוע את מותו במקום\"",
+    "url": "https://www.i24news.tv/he/news/news/criminal/umm-al-fahm-psychological-services-director-shot",
+    "published": 1797755574.0,
+    "text": ""
+   }
+  ],
+  "title": "רצח מנהל השירותים הפסיכולוגיים באום אל-פחם",
+  "section": "חדשות בארץ",
+  "latest": 1797755574.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "שם הנרצח"
+   },
+   {
+    "key": "f2",
+    "label": "תפקיד"
+   },
+   {
+    "key": "f3",
+    "label": "מיקום"
+   },
+   {
+    "key": "f4",
+    "label": "סיבת המוות"
+   }
+  ],
+  "table": {
+   "6e4cdbd10230f056": {
+    "f2": {
+     "item_id": "6e4cdbd10230f056",
+     "field": "f2",
+     "value": "מנהל השירותים הפסיכולוגיים",
+     "quote": "מנהל השירותים הפסיכולוגיים",
+     "same": "תפקיד"
+    }
+   },
+   "02426fe04179c21b": {
+    "f2": {
+     "item_id": "02426fe04179c21b",
+     "field": "f2",
+     "value": "האחראי על השירות הפסיכולוגי",
+     "quote": "האחראי על השירות הפסיכולוגי",
+     "same": "תפקיד"
+    },
+    "f4": {
+     "item_id": "02426fe04179c21b",
+     "field": "f4",
+     "value": "נורה למוות",
+     "quote": "נורה למוות",
+     "same": "סיבת המוות"
+    }
+   },
+   "de5ff581fc983d7c": {
+    "f1": {
+     "item_id": "de5ff581fc983d7c",
+     "field": "f1",
+     "value": "ד\"ר מחמוד כסאב",
+     "quote": "ד\"ר מחמוד כסאב",
+     "same": "שם הנרצח"
+    },
+    "f2": {
+     "item_id": "de5ff581fc983d7c",
+     "field": "f2",
+     "value": "ראש המחלקה לשירותים פסיכולוגיים",
+     "quote": "ראש המחלקה לשירותים פסיכולוגיים",
+     "same": "תפקיד"
+    },
+    "f3": {
+     "item_id": "de5ff581fc983d7c",
+     "field": "f3",
+     "value": "אום אל-פחם",
+     "quote": "אום אל-פחם",
+     "same": "מיקום"
+    }
+   },
+   "6ac446c79c947580": {
+    "f1": {
+     "item_id": "6ac446c79c947580",
+     "field": "f1",
+     "value": "ד\"ר מחמוד כסאב",
+     "quote": "ד\"ר מחמוד כסאב",
+     "same": "שם הנרצח"
+    },
+    "f2": {
+     "item_id": "6ac446c79c947580",
+     "field": "f2",
+     "value": "מנהל מחלקת השירות הפסיכולוגי",
+     "quote": "מנהל מחלקת השירות הפסיכולוגי",
+     "same": "תפקיד"
+    },
+    "f4": {
+     "item_id": "6ac446c79c947580",
+     "field": "f4",
+     "value": "נורה הבוקר למוות",
+     "quote": "נורה הבוקר למוות",
+     "same": "סיבת המוות"
+    }
+   },
+   "360620a36b9099d6": {
+    "f1": {
+     "item_id": "360620a36b9099d6",
+     "field": "f1",
+     "value": "ד\"ר מחמוד כסאב",
+     "quote": "ד\"ר מחמוד כסאב",
+     "same": "שם הנרצח"
+    }
+   },
+   "f77388afcb5bb230": {
+    "f1": {
+     "item_id": "f77388afcb5bb230",
+     "field": "f1",
+     "value": "ד\"ר מחמוד כסאב",
+     "quote": "ד\"ר מחמוד כסאב",
+     "same": "שם הנרצח"
+    },
+    "f3": {
+     "item_id": "f77388afcb5bb230",
+     "field": "f3",
+     "value": "אום אל-פחם",
+     "quote": "אום אל-פחם",
+     "same": "מיקום"
+    },
+    "f4": {
+     "item_id": "f77388afcb5bb230",
+     "field": "f4",
+     "value": "נרצח ביריות",
+     "quote": "נרצח ביריות",
+     "same": "סיבת המוות"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "6e4cdbd10230f056": [],
+   "02426fe04179c21b": [],
+   "de5ff581fc983d7c": [],
+   "6ac446c79c947580": [],
+   "360620a36b9099d6": [],
+   "f77388afcb5bb230": []
+  },
+  "in_headline": {
+   "6e4cdbd10230f056": [
+    "f2"
+   ],
+   "02426fe04179c21b": [
+    "f2",
+    "f4"
+   ],
+   "de5ff581fc983d7c": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "6ac446c79c947580": [
+    "f1"
+   ],
+   "360620a36b9099d6": [],
+   "f77388afcb5bb230": [
+    "f3",
+    "f4"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "e264e1051c64eeba",
+    "field": "f3",
+    "value": "אום אל-פחם",
+    "quote": "אום אל-פחם",
+    "same": "מיקום",
+    "reason": "unknown_item_or_field"
+   },
+   {
+    "item_id": "02426fe04179c21b",
+    "field": "f3",
+    "value": "אום אל-פחם",
+    "quote": "אום אל-פחם",
+    "same": "מיקום",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "6ac446c79c947580",
+    "field": "f3",
+    "value": "אום אל-פחם",
+    "quote": "אום אל-פחם",
+    "same": "מיקום",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "360620a36b9099d6",
+    "field": "f3",
+    "value": "אום אל-פחם",
+    "quote": "אום אל-פחם",
+    "same": "מיקום",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "a8f69db03e": {
+  "id": "a8f69db03e",
+  "items": [
+   {
+    "id": "f93ddb52d5c286e8",
+    "source": "i24NEWS",
+    "title": "בגלל תמיכה בדלאי לאמה? סין ביטלה את הקרנות הבכורה של \"חולית 3\"",
+    "summary": "משפט אחד של מעצבת תלבושות הספיק כדי לעורר סערה פוליטית בבייג'ינג • רשות הקולנוע הסינית הורתה לבטל את הפרמיירה וההקרנות המוקדמות של הסרט המדובר בגלל אזכור של הדלאי לאמה • כעת קיים חשש כבד לגורל ההפצה בשוק הקולנוע השני בגודלו בעולם",
+    "url": "https://www.i24news.tv/he/news/culture/china-cancels-dune-part-three-premieres",
+    "published": 1797685469.0,
+    "text": ""
+   },
+   {
+    "id": "22a1f5dfb9c766b7",
+    "source": "ערוץ 14",
+    "title": "בגלל התבטאות אחת: סין ביטלה הקרנות של סרט הוליוודי",
+    "summary": "בגלל התבטאות אחת: סין ביטלה הקרנות של סרט הוליוודי C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NMzNsZDJaZ0lVZXhLREEwU1ppY0JxeE43QldrSGJSZEwzY0xQdnFrTEh4eV9qMUVFX0VIYm5PVFpXTGw5d3RnTUhNelNtZw?oc=5",
+    "published": 1797732561.0,
+    "text": ""
+   },
+   {
+    "id": "91f6a5818bc53320",
+    "source": "ישראל היום",
+    "title": "סערה \"חולית\" בסין: הקרנות הבכורה בוטלו בגלל \"הגלימה של הדלאי לאמה\"",
+    "summary": "סערה \"חולית\" בסין: הקרנות הבכורה בוטלו בגלל \"הגלימה של הדלאי לאמה\" היום",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02c0JZZGdhRXBEVUlCSElva0lldElTd3V5QkxzX3llMlQyWkNPRTdMT3JYUnVkdWM0bkVRdGM0SDVVWVBSZjhTZXRSN0d5T2IxTUk3ZWI5Q2RJdXNsdnhWVHBJa3dzelR2aG9uYUYyNWF2SHlGNngw?oc=5",
+    "published": 1797744516.0,
+    "text": ""
+   },
+   {
+    "id": "745cb57d9ddb7ec9",
+    "source": "מעריב",
+    "title": "הסרט הגדול של סוף השנה מסתבך בסין בגלל גלימה אחת",
+    "summary": "הקרנת הבכורה של \"חולית: חלק שלישי\" בסין בוטלה לאחר שמעצבת התלבושות חשפה כי הגלימה של טימותי שאלאמה עוצבה בהשראת הדלאי לאמה. כעת גם הפצת הסרט במדינה מוטלת בספק",
+    "url": "https://www.maariv.co.il/news/world/article-1400426",
+    "published": 1797748649.0,
+    "text": ""
+   },
+   {
+    "id": "8473c2a27dba6d5a",
+    "source": "וואלה",
+    "title": "בגלל לבוש שנוי במחלוקת: סין מחרימה את הסרט החדש של חולית",
+    "summary": "מי היה מאמין שדווקא התלבושות של \"חולית: חלק שלישי\" עלולות לעלות ליוצריו בעשרות מיליוני דולרים? ההשראה שנשאבה מלבושו של הדלאי לאמה הובילה לביטול הקרנות הבכורה בסין, ועתיד הפצת הסרט במדינה לוט בערפל",
+    "url": "https://www.walla.co.il/entertainment/cinema/383966787",
+    "published": 1797754740.0,
+    "text": ""
+   },
+   {
+    "id": "3ad0066d1ae0daeb",
+    "source": "הארץ",
+    "title": "הקרנות \"חולית: חלק שלישי\" בסין בוטלו בעקבות התבטאויות בנוגע לדלאי לאמה",
+    "summary": "הקרנות \"חולית: חלק שלישי\" בסין בוטלו בעקבות התבטאויות בנוגע לדלאי לאמה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUU5jZlZVSWNwUlVUYVZKTHVRZGloSUVZcmRqalU0a0lwZzZpV3ptSm1aREt6cTFtZ2JidEFSU2tWT1R0Z2M0OU51aGxqWVdiUU03RVpQcUVaWW9BMHhYSjZvNmpmLW8xZWxyZGJNZnBDVVJsampvay1LQzZWT0Y4eDF3MmQteS1teUFObk5sZG5qSHk3azk2dlFleVpLaUxa?oc=5",
+    "published": 1797755280.0,
+    "text": ""
+   }
+  ],
+  "title": "ביטול הקרנות \"חולית: חלק שלישי\" בסין בעקבות דלאי לאמה",
+  "section": "עולם",
+  "latest": 1797755280.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "אזכור הדלאי לאמה"
+   },
+   {
+    "key": "f2",
+    "label": "חולית: חלק שלישי"
+   },
+   {
+    "key": "f3",
+    "label": "ביטול הקרנות"
+   },
+   {
+    "key": "f4",
+    "label": "גורל ההפצה"
+   }
+  ],
+  "table": {
+   "f93ddb52d5c286e8": {
+    "f1": {
+     "item_id": "f93ddb52d5c286e8",
+     "field": "f1",
+     "value": "אזכור של הדלאי לאמה",
+     "quote": "אזכור של הדלאי לאמה",
+     "same": "אזכור הדלאי לאמה"
+    },
+    "f4": {
+     "item_id": "f93ddb52d5c286e8",
+     "field": "f4",
+     "value": "שוק הקולנוע השני בגודלו בעולם",
+     "quote": "שוק הקולנוע השני בגודלו בעולם",
+     "same": "גורל ההפצה"
+    }
+   },
+   "22a1f5dfb9c766b7": {
+    "f3": {
+     "item_id": "22a1f5dfb9c766b7",
+     "field": "f3",
+     "value": "ביטלה הקרנות",
+     "quote": "ביטלה הקרנות",
+     "same": "ביטול הקרנות"
+    }
+   },
+   "91f6a5818bc53320": {
+    "f1": {
+     "item_id": "91f6a5818bc53320",
+     "field": "f1",
+     "value": "הגלימה של הדלאי לאמה",
+     "quote": "הגלימה של הדלאי לאמה",
+     "same": "אזכור הדלאי לאמה"
+    },
+    "f3": {
+     "item_id": "91f6a5818bc53320",
+     "field": "f3",
+     "value": "בוטלו",
+     "quote": "בוטלו",
+     "same": "ביטול הקרנות"
+    }
+   },
+   "745cb57d9ddb7ec9": {
+    "f1": {
+     "item_id": "745cb57d9ddb7ec9",
+     "field": "f1",
+     "value": "בהשראת הדלאי לאמה",
+     "quote": "בהשראת הדלאי לאמה",
+     "same": "אזכור הדלאי לאמה"
+    },
+    "f2": {
+     "item_id": "745cb57d9ddb7ec9",
+     "field": "f2",
+     "value": "חולית: חלק שלישי",
+     "quote": "חולית: חלק שלישי",
+     "same": "חולית: חלק שלישי"
+    },
+    "f3": {
+     "item_id": "745cb57d9ddb7ec9",
+     "field": "f3",
+     "value": "בוטלה",
+     "quote": "בוטלה",
+     "same": "ביטול הקרנות"
+    },
+    "f4": {
+     "item_id": "745cb57d9ddb7ec9",
+     "field": "f4",
+     "value": "מוטלת בספק",
+     "quote": "מוטלת בספק",
+     "same": "גורל ההפצה"
+    }
+   },
+   "8473c2a27dba6d5a": {
+    "f1": {
+     "item_id": "8473c2a27dba6d5a",
+     "field": "f1",
+     "value": "מלבושו של הדלאי לאמה",
+     "quote": "מלבושו של הדלאי לאמה",
+     "same": "אזכור הדלאי לאמה"
+    },
+    "f2": {
+     "item_id": "8473c2a27dba6d5a",
+     "field": "f2",
+     "value": "חולית: חלק שלישי",
+     "quote": "חולית: חלק שלישי",
+     "same": "חולית: חלק שלישי"
+    },
+    "f3": {
+     "item_id": "8473c2a27dba6d5a",
+     "field": "f3",
+     "value": "ביטול הקרנות הבכורה",
+     "quote": "ביטול הקרנות הבכורה",
+     "same": "ביטול הקרנות"
+    },
+    "f4": {
+     "item_id": "8473c2a27dba6d5a",
+     "field": "f4",
+     "value": "עתיד הפצת הסרט במדינה לוט בערפל",
+     "quote": "עתיד הפצת הסרט במדינה לוט בערפל",
+     "same": "גורל ההפצה"
+    }
+   },
+   "3ad0066d1ae0daeb": {
+    "f1": {
+     "item_id": "3ad0066d1ae0daeb",
+     "field": "f1",
+     "value": "בנוגע לדלאי לאמה",
+     "quote": "בנוגע לדלאי לאמה",
+     "same": "אזכור הדלאי לאמה"
+    },
+    "f2": {
+     "item_id": "3ad0066d1ae0daeb",
+     "field": "f2",
+     "value": "חולית: חלק שלישי",
+     "quote": "חולית: חלק שלישי",
+     "same": "חולית: חלק שלישי"
+    },
+    "f3": {
+     "item_id": "3ad0066d1ae0daeb",
+     "field": "f3",
+     "value": "בוטלו",
+     "quote": "בוטלו",
+     "same": "ביטול הקרנות"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "f93ddb52d5c286e8": [],
+   "22a1f5dfb9c766b7": [],
+   "91f6a5818bc53320": [],
+   "745cb57d9ddb7ec9": [],
+   "8473c2a27dba6d5a": [],
+   "3ad0066d1ae0daeb": []
+  },
+  "in_headline": {
+   "f93ddb52d5c286e8": [],
+   "22a1f5dfb9c766b7": [
+    "f3"
+   ],
+   "91f6a5818bc53320": [
+    "f1",
+    "f3"
+   ],
+   "745cb57d9ddb7ec9": [],
+   "8473c2a27dba6d5a": [],
+   "3ad0066d1ae0daeb": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "f93ddb52d5c286e8",
+    "field": "f3",
+    "value": "לבטל את ההקרנות",
+    "quote": "לבטל את ההקרנות",
+    "same": "ביטול הקרנות",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "bd4674d6ab": {
+  "id": "bd4674d6ab",
+  "items": [
+   {
+    "id": "4aa88f0ca696c551",
+    "source": "ערוץ 14",
+    "title": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
+    "summary": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByMjhkTVFBX0NueV9EeVQtUjJtWWQtUTJLendCYjl5V3dMRjV6U1U4LVdhN3ZCUzlFNG12N3hOSlZvaXZUZ2VES2RVcl9wZw?oc=5",
+    "published": 1797712216.0,
+    "text": ""
+   },
+   {
+    "id": "820623bde1bb6727",
+    "source": "זמן ישראל",
+    "title": "נשיא האמירויות שוחח עם ראש הממשלה איזנקוט ובירך אותו על כניסתו לתפקיד",
+    "summary": "נשיא האמירויות שוחח עם ראש הממשלה איזנקוט ובירך אותו על כניסתו לתפקיד זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14S3ZVVi14UVJyNWdTS1dPWGhzRWpYam8wYlI3dERyUDNNSVJJWFdFRWNDajVoejZncDFGU1d1NkxUbjVlTl8ydC14UQ?oc=5",
+    "published": 1797712511.0,
+    "text": ""
+   },
+   {
+    "id": "9db30865149ab793",
+    "source": "וואלה",
+    "title": "רה\"מ איזנקוט שוחח עם נשיא האמירויות - אלו הסוגיות",
+    "summary": "השיחה התקיימה לקראת ביקורו הראשון של ראש הממשלה בארה\"ב מאז כניסתו לתפקיד. ביום שלישי הוא צפוי להיפגש עם טראמפ במאר א-לאגו, כשברקע הסוגיה האיראנית והמשך יישום התוכנית האמריקנית לעזה",
+    "url": "https://www.walla.co.il/news/israel/383966749",
+    "published": 1797712724.0,
+    "text": ""
+   },
+   {
+    "id": "c483a77e676f1e69",
+    "source": "ישראל היום",
+    "title": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
+    "summary": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\" היום",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1azBiYXJia2tuX1ZPNUJXMS1yQzVXaXg4MzVzYkwwRS1BMndTMFh3dEJLRl9LX0l0dGRETGVaOWxianpfRzlxMi1ib1JSZnVtVWlHM081S1BtbWloZU4zYXowOTJKREhCN1ZhRWlaZEs?oc=5",
+    "published": 1797714257.0,
+    "text": ""
+   },
+   {
+    "id": "28a8dfcfea4db715",
+    "source": "ערוץ 7",
+    "title": "איזנקוט לנשיא האמירויות: נפעל להרחבת שיתוף הפעולה",
+    "summary": "<p>ראש הממשלה גדי איזנקוט שוחח לראשונה מאז כניסתו לתפקיד עם נשיא איחוד האמירויות, השייח' מוחמד בן זאיד, והביע את הערכתו להחלטתו ההיסטורית לחתום על הסכמי אברהם ולכונן יחסים עם ישראל.</p><p>איזנקוט הדגיש את מחויבותו לחיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה בתחומי הביטחון, ההשקעות, האנרגיה, המים והטכנולוגיה.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1146645",
+    "published": 1797714260.0,
+    "text": ""
+   },
+   {
+    "id": "78add17f79347731",
+    "source": "גלובס",
+    "title": "ליל הכאוס בתל אביב: 13 שוטרים נפצעו ופונו לבתי החולים, 45 מפגינים נעצרו הלילה",
+    "summary": "רה\"מ איזנקוט שוחח עם נשיא איחוד האמירויות מוחמד בן זאיד • כאלף שוטרים נפרסו בת\"א, אך במשטרה הופתעו מעוצמת האלימות והתקשו להשיב את הסדר ובחלק מהמוקדים התפתחו עימותים אלימים ונחסמו כבישים למשך שעות • לפי המשטרה, בתל אביב נעצרו 45 חשודים ו-43 שוטרים נפצעו • עדכונים שוטפים",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001568124",
+    "published": 1797753540.0,
+    "text": ""
+   }
+  ],
+  "title": "שיחת רה\"מ איזנקוט עם נשיא האמירויות",
+  "section": "פוליטיקה",
+  "latest": 1797753540.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "איזנקוט ונשיא איחוד האמירויות"
+   },
+   {
+    "key": "f2",
+    "label": "הסכמי אברהם"
+   },
+   {
+    "key": "f3",
+    "label": "ביקור בארה\"ב ופגישה עם טראמפ"
+   }
+  ],
+  "table": {
+   "4aa88f0ca696c551": {
+    "f1": {
+     "item_id": "4aa88f0ca696c551",
+     "field": "f1",
+     "value": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
+     "quote": "רה\"מ גדי איזנקוט שוחח עם נשיא האמירויות",
+     "same": "איזנקוט ונשיא איחוד האמירויות"
+    }
+   },
+   "820623bde1bb6727": {
+    "f1": {
+     "item_id": "820623bde1bb6727",
+     "field": "f1",
+     "value": "נשיא האמירויות שוחח עם ראש הממשלה איזנקוט",
+     "quote": "נשיא האמירויות שוחח עם ראש הממשלה איזנקוט",
+     "same": "איזנקוט ונשיא איחוד האמירויות"
+    }
+   },
+   "9db30865149ab793": {
+    "f3": {
+     "item_id": "9db30865149ab793",
+     "field": "f3",
+     "value": "ביקורו הראשון של ראש הממשלה בארה\"ב",
+     "quote": "ביקורו הראשון של ראש הממשלה בארה\"ב מאז כניסתו לתפקיד",
+     "same": "ביקור בארה\"ב ופגישה עם טראמפ"
+    }
+   },
+   "c483a77e676f1e69": {
+    "f1": {
+     "item_id": "c483a77e676f1e69",
+     "field": "f1",
+     "value": "בירך אותו על כניסתו לתפקיד",
+     "quote": "בירך אותו על כניסתו לתפקיד",
+     "same": "איזנקוט ונשיא איחוד האמירויות"
+    }
+   },
+   "28a8dfcfea4db715": {
+    "f2": {
+     "item_id": "28a8dfcfea4db715",
+     "field": "f2",
+     "value": "הסכמי אברהם",
+     "quote": "הסכמי אברהם",
+     "same": "הסכמי אברהם"
+    }
+   },
+   "78add17f79347731": {
+    "f1": {
+     "item_id": "78add17f79347731",
+     "field": "f1",
+     "value": "איזנקוט שוחח עם נשיא איחוד האמירויות מוחמד בן זאיד",
+     "quote": "איזנקוט שוחח עם נשיא איחוד האמירויות מוחמד בן זאיד",
+     "same": "איזנקוט ונשיא איחוד האמירויות"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "4aa88f0ca696c551": [],
+   "820623bde1bb6727": [],
+   "9db30865149ab793": [],
+   "c483a77e676f1e69": [],
+   "28a8dfcfea4db715": [],
+   "78add17f79347731": []
+  },
+  "in_headline": {
+   "4aa88f0ca696c551": [
+    "f1"
+   ],
+   "820623bde1bb6727": [
+    "f1"
+   ],
+   "9db30865149ab793": [],
+   "c483a77e676f1e69": [
+    "f1"
+   ],
+   "28a8dfcfea4db715": [],
+   "78add17f79347731": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "9db30865149ab793",
+    "field": "f1",
+    "value": "שיחת ראש הממשלה איזנקוט עם נשיא איחוד האמירויות",
+    "quote": "שיחת ראש הממשלה איזנקוט עם נשיא איחוד האמירויות",
+    "same": "איזנקוט ונשיא איחוד האמירויות",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "28a8dfcfea4db715",
+    "field": "f1",
+    "value": "איזנקוט ונשיא האמירויות",
+    "quote": "איזנקוט לנשיא האמירויות: נפעל להרחבת שיתוף הפעולה",
+    "same": "איזנקוט ונשיא איחוד האמירויות",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "820623bde1bb6727",
+    "field": "f2",
+    "value": "הסכמי אברהם",
+    "quote": "הסכמי אברהם",
+    "same": "הסכמי אברהם",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "9db30865149ab793",
+    "field": "f3",
+    "value": "פגישה עם טראמפ",
+    "quote": "לפגוש עם טראמפ במאר א-לאגו",
+    "same": "ביקור בארה\"ב ופגישה עם טראמפ",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "9db30865149ab793",
+    "field": "f4",
+    "value": "חיזוק שיתוף הפעולה",
+    "quote": "חיזוק היחסים בין המדינות ואת כוונתו להרחיב את שיתוף הפעולה",
+    "same": "הרחבת שיתוף פעולה",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "28a8dfcfea4db715",
+    "field": "f4",
+    "value": "הרחבת שיתוף הפעולה",
+    "quote": "להרחיב את שיתוף הפעולה בתחומי הביטחון, ההשקעות, האנרגיה, המים והטכנולוגיה",
+    "same": "הרחבת שיתוף פעולה",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "cf330dac54": {
+  "id": "cf330dac54",
+  "items": [
+   {
+    "id": "dcd43d58665240d0",
+    "source": "הארץ",
+    "title": "הפגנת הימין נגד הממשלה בת\"א: 45 נעצרו ו־43 שוטרים נפצעו, ניידת הוצתה",
+    "summary": "הפגנת הימין נגד הממשלה בת\"א: 45 נעצרו ו־43 שוטרים נפצעו, ניידת הוצתה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclJuMVpLS0I2RXdtMTU5ODRoU3NiM250enlxeVpUdTBQQ1A0TWphWGxqSGQ2T0wxR0I5SlVNWG1rSjBnNGpyeEt4dlF1ZUZOM0tPRFlmUVhZQVdFSnVMZTVaM0x3b2dZN3ZoRUhGbTUwZm5fZXUzSHRQMTRMckYwTTBFQUo1YmQ5R2FMdGhKUXRPWHp4T3EzVnI2V0w5SnAyN0dwX05iWFY?oc=5",
+    "published": 1797729900.0,
+    "text": ""
+   },
+   {
+    "id": "e264e1051c64eeba",
+    "source": "ערוץ 14",
+    "title": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו",
+    "summary": "מחאת הימין בת\"א הסיימה, 45 מפגינים נעצרו C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NRTFvRlBpQm5Sb3BvajlTYXFoa3c5VjdPN3BqZ1BiOTdrR3JzaTkxdXdKS2tyWlFCaFQ3SERUN1d0ZkJlMGhzcEdweDhDUQ?oc=5",
+    "published": 1797730828.0,
+    "text": ""
+   },
+   {
+    "id": "6ea73d4e522dee5e",
+    "source": "ערוץ 7",
+    "title": "המשטרה: 45 עצורים ו-43 שוטרים פצועים בהתפרעויות בתל אביב",
+    "summary": "<p>המשטרה הודיעה כי 45 בני אדם נעצרו במהלך ההתפרעויות האלימות בתל אביב. כלל צירי התנועה נפתחו והתנועה שבה לסדרה.</p> <p>\"43 שוטרים נפצעו בדרגות פציעה שונות, מהם 13 פונו לבתי החולים\", נמסר מהמשטרה.</p>",
+    "url": "https://www.inn.co.il/flashes/1146677",
+    "published": 1797731485.0,
+    "text": ""
+   },
+   {
+    "id": "05cc2928ee31741f",
+    "source": "זמן ישראל",
+    "title": "45 נעצרו ו-43 שוטרים נפצעו בהפגנות הימין בתל אביב",
+    "summary": "45 נעצרו ו-43 שוטרים נפצעו בהפגנות הימין בתל אביב זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuc0Y1X1RWNWNzQjZsM1pNa1dxYWRmSHdsbjJlUWpJT0xYZFhfbU5Gd0N3RWp1V3pjazVaUTVPclpXdzZORUUxLTJ3dw?oc=5",
+    "published": 1797743485.0,
+    "text": ""
+   },
+   {
+    "id": "893c6fe3ef8648ad",
+    "source": "דבר",
+    "title": "כאוס בהפגנת הימין בת\"א: 45 נעצרו ו-43 שוטרים נפצעו",
+    "summary": "כאוס בהפגנת הימין בת\"א: 45 נעצרו ו-43 שוטרים נפצעו אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44cEFOZWl4TjB3dC1iTm44a05QVS1uRzlwcVVVaGczaE5mQkVmb0Y2V1JlbkJITzAzQ2R5MEVNWDQyakNlcXBz?oc=5",
+    "published": 1797745320.0,
+    "text": ""
+   },
+   {
+    "id": "4a7c94bec7a688a1",
+    "source": "ישראל היום",
+    "title": "נאום נתניהו היה האות לתחילת הכאוס: 6 שעות של אלימות, הצתות והרס בת\"א",
+    "summary": "ניידת משטרה הוצתה, אבנים וברזלים הושלכו לעבר שוטרים וסוסים • 51 בני אדם נעצרו, 43 שוטרים נפצעו ו-13 מהם פונו לבתי חולים • נתניהו תקף את השר גולן: \"הפשיסט, השר לדיקטטורת הפנים\", ובן גביר הצהיר: \"נעשה לכם קפלן על סטרואידים\" • איזנקוט: \"לא נאפשר אלימות ברחובות ממניעים פוליטיים\"",
+    "url": "https://www.israelhayom.co.il/news/local/article/22100020",
+    "published": 1797746405.0,
+    "text": ""
+   }
+  ],
+  "title": "הפגנת הימין בת\"א: 45 נעצרו ו-43 שוטרים נפצעו",
+  "section": "חדשות בארץ",
+  "latest": 1797746405.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "45 נעצרו"
+   },
+   {
+    "key": "f2",
+    "label": "43 שוטרים נפצעו"
+   },
+   {
+    "key": "f3",
+    "label": "ניידת הוצתה"
+   },
+   {
+    "key": "f4",
+    "label": "נאום נתניהו"
+   }
+  ],
+  "table": {
+   "dcd43d58665240d0": {
+    "f1": {
+     "item_id": "dcd43d58665240d0",
+     "field": "f1",
+     "value": "45 נעצרו",
+     "quote": "45 נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f3": {
+     "item_id": "dcd43d58665240d0",
+     "field": "f3",
+     "value": "ניידת הוצתה",
+     "quote": "ניידת הוצתה",
+     "same": "ניידת הוצתה"
+    }
+   },
+   "e264e1051c64eeba": {
+    "f1": {
+     "item_id": "e264e1051c64eeba",
+     "field": "f1",
+     "value": "45 מפגינים נעצרו",
+     "quote": "45 מפגינים נעצרו",
+     "same": "45 נעצרו"
+    }
+   },
+   "6ea73d4e522dee5e": {
+    "f1": {
+     "item_id": "6ea73d4e522dee5e",
+     "field": "f1",
+     "value": "45 עצורים",
+     "quote": "45 עצורים",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "6ea73d4e522dee5e",
+     "field": "f2",
+     "value": "43 שוטרים פצועים",
+     "quote": "43 שוטרים פצועים",
+     "same": "43 שוטרים נפצעו"
+    }
+   },
+   "05cc2928ee31741f": {
+    "f1": {
+     "item_id": "05cc2928ee31741f",
+     "field": "f1",
+     "value": "45 נעצרו",
+     "quote": "45 נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "05cc2928ee31741f",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
+    }
+   },
+   "893c6fe3ef8648ad": {
+    "f1": {
+     "item_id": "893c6fe3ef8648ad",
+     "field": "f1",
+     "value": "45 נעצרו",
+     "quote": "45 נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "893c6fe3ef8648ad",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
+    }
+   },
+   "4a7c94bec7a688a1": {
+    "f1": {
+     "item_id": "4a7c94bec7a688a1",
+     "field": "f1",
+     "value": "51 בני אדם נעצרו",
+     "quote": "51 בני אדם נעצרו",
+     "same": "45 נעצרו"
+    },
+    "f2": {
+     "item_id": "4a7c94bec7a688a1",
+     "field": "f2",
+     "value": "43 שוטרים נפצעו",
+     "quote": "43 שוטרים נפצעו",
+     "same": "43 שוטרים נפצעו"
+    },
+    "f4": {
+     "item_id": "4a7c94bec7a688a1",
+     "field": "f4",
+     "value": "נאום נתניהו היה האות",
+     "quote": "נאום נתניהו היה האות לתחילת הכאוס",
+     "same": "נאום נתניהו"
+    }
+   }
+  },
+  "gaps": {
+   "f1": true,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "dcd43d58665240d0": [],
+   "e264e1051c64eeba": [],
+   "6ea73d4e522dee5e": [],
+   "05cc2928ee31741f": [],
+   "893c6fe3ef8648ad": [],
+   "4a7c94bec7a688a1": [
+    "f1"
+   ]
+  },
+  "in_headline": {
+   "dcd43d58665240d0": [
+    "f1",
+    "f3"
+   ],
+   "e264e1051c64eeba": [
+    "f1"
+   ],
+   "6ea73d4e522dee5e": [
+    "f1",
+    "f2"
+   ],
+   "05cc2928ee31741f": [
+    "f1",
+    "f2"
+   ],
+   "893c6fe3ef8648ad": [
+    "f1",
+    "f2"
+   ],
+   "4a7c94bec7a688a1": [
+    "f4"
+   ]
+  },
+  "gap_count": 1,
+  "dropped": [
+   {
+    "item_id": "cf330dac54",
+    "field": "f2",
+    "value": "43 שוטרים נפצעו",
+    "quote": "43 שוטרים נפצעו",
+    "same": "43 שוטרים נפצעו",
+    "reason": "unknown_item_or_field"
+   },
+   {
+    "item_id": "e264e1051c64eeba",
+    "field": "f2",
+    "value": "43 שוטרים פצועים",
+    "quote": "43 שוטרים פצועים",
+    "same": "43 שוטרים נפצעו",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "e264e1051c64eeba",
+    "field": "f3",
+    "value": "ניידת הוצתה",
+    "quote": "ניידת הוצתה",
+    "same": "ניידת הוצתה",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "76f7657fb4": {
+  "id": "76f7657fb4",
+  "items": [
+   {
+    "id": "5c3dc42e58dd1fb9",
+    "source": "ישראל היום",
+    "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+    "summary": "אחרי שקמארה כפה 106:106 עם שלשה בשניות הסיום של הזמן החוקי, הבלייזרס השתלטו על ההארכה וברחו לניצחון חוץ משכנע • קמארה, גיבור המשחק, סיים עם 23 נקודות • דני אבדיה הוסיף 16 נקודות ו-9 אסיסטים (כולל שלשה מכריעה בדקות הנוספות), ומנגד הצגות של קובי ווייט ונאז ריד לא הספיקו להורנטס",
+    "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22099853",
+    "published": 1797731134.0,
+    "text": ""
+   },
+   {
+    "id": "8d469066a04be099",
+    "source": "וואלה",
+    "title": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+    "summary": "הישראלי סיים עם 16 נקודות ב-5 מ-17 מהשדה והוסיף 12 ריבאונדים ו-9 אסיסטים, הבלייזרס גירדו 108:119 על שארלוט אחרי הארכה.",
+    "url": "https://sports.walla.co.il/item/3880007",
+    "published": 1797739980.0,
+    "text": ""
+   },
+   {
+    "id": "a4da503e9962ce44",
+    "source": "הארץ",
+    "title": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה",
+    "summary": "הכדור סירב להיכנס, אבל אבדיה סייע לפורטלנד להשיג ניצחון קשה בהארכה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1BsLUMxRF92T0xiMlktbXN2aG9ZMzNZVW5icG9VZ2JxVW40aU96Vko3eUVBWEFWeHR5dW1xbFBRMmpRYmFUZnRlTG1FRlpOYXBPMFo1bVFIYUZodlNqa0tZRE5EYW5OcWEyMFdGdklJQml1Q29ZX3FLWm1vZlNuNHNJNnFUb3JWWnR1ZXdqY1o5VXBPenFqcUNn?oc=5",
+    "published": 1797740100.0,
+    "text": ""
+   },
+   {
+    "id": "998cb457693a7158",
+    "source": "ערוץ 7",
+    "title": "אבדיה היה רחוק אסיסט מטריפל דאבל בניצחון פורטלנד על שארלוט",
+    "summary": "<p>דני אבדיה ופורטלנד טרייל בלייזרס ניצחו בחוץ את שארלוט הורנטס 119:108 לאחר הארכה, ושיפרו את מאזנם ל-17 ניצחונות מול 11 הפסדים העונה.</p><p>אבדיה סיים עם 16 נקודות, 12 ריבאונדים ותשעה אסיסטים. ג'ה מוראנט קלע 31 נקודות וטומאני קמארה הוסיף 23, כולל שלשה שכפתה הארכה 3.3 שניות לסיום הזמן החוקי.</p>",
+    "url": "https://www.inn.co.il/flashes/1146685",
+    "published": 1797742103.0,
+    "text": ""
+   },
+   {
+    "id": "f01ab5b8bd837840",
+    "source": "ערוץ 14",
+    "title": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל",
+    "summary": "למרות ערב קליעה חלש: דני אבדיה כמעט רשם טריפל דאבל C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JZ3BTaFNDMDZMRm9aX3lGVUNfOURxZ0NjRHl0WjQtdDZRbVlNSXRQc0s3djVhU0xPMXVSdUFreTFnX3R6R1ZBUFBrWmUxUQ?oc=5",
+    "published": 1797750618.0,
+    "text": ""
+   }
+  ],
+  "title": "ניצחון פורטלנד על שארלוט לאחר הארכה",
+  "section": "חדשות בארץ",
+  "latest": 1797750618.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "16 נקודות"
+   },
+   {
+    "key": "f2",
+    "label": "9 אסיסטים"
+   },
+   {
+    "key": "f3",
+    "label": "אחרי הארכה"
+   },
+   {
+    "key": "f4",
+    "label": "שלשה מכריעה"
+   }
+  ],
+  "table": {
+   "5c3dc42e58dd1fb9": {
+    "f1": {
+     "item_id": "5c3dc42e58dd1fb9",
+     "field": "f1",
+     "value": "16 נקודות",
+     "quote": "16 נקודות",
+     "same": "16 נקודות"
+    },
+    "f2": {
+     "item_id": "5c3dc42e58dd1fb9",
+     "field": "f2",
+     "value": "9 אסיסטים",
+     "quote": "9 אסיסטים",
+     "same": "9 אסיסטים"
+    },
+    "f3": {
+     "item_id": "5c3dc42e58dd1fb9",
+     "field": "f3",
+     "value": "ההארכה",
+     "quote": "ההארכה",
+     "same": "אחרי הארכה"
+    },
+    "f4": {
+     "item_id": "5c3dc42e58dd1fb9",
+     "field": "f4",
+     "value": "קמארה כפה 106:106 עם שלשה בשניות הסיום של הזמן החוקי,",
+     "quote": "קמארה כפה 106:106 עם שלשה בשניות הסיום של הזמן החוקי,",
+     "same": "שלשה מכריעה"
+    }
+   },
+   "8d469066a04be099": {
+    "f1": {
+     "item_id": "8d469066a04be099",
+     "field": "f1",
+     "value": "16 נקודות",
+     "quote": "16 נקודות",
+     "same": "16 נקודות"
+    },
+    "f2": {
+     "item_id": "8d469066a04be099",
+     "field": "f2",
+     "value": "9 אסיסטים",
+     "quote": "9 אסיסטים",
+     "same": "9 אסיסטים"
+    },
+    "f3": {
+     "item_id": "8d469066a04be099",
+     "field": "f3",
+     "value": "אחרי הארכה",
+     "quote": "אחרי הארכה",
+     "same": "אחרי הארכה"
+    }
+   },
+   "a4da503e9962ce44": {
+    "f3": {
+     "item_id": "a4da503e9962ce44",
+     "field": "f3",
+     "value": "בהארכה",
+     "quote": "בהארכה",
+     "same": "אחרי הארכה"
+    }
+   },
+   "998cb457693a7158": {
+    "f1": {
+     "item_id": "998cb457693a7158",
+     "field": "f1",
+     "value": "16 נקודות",
+     "quote": "16 נקודות",
+     "same": "16 נקודות"
+    },
+    "f2": {
+     "item_id": "998cb457693a7158",
+     "field": "f2",
+     "value": "תשעה אסיסטים",
+     "quote": "תשעה אסיסטים",
+     "same": "9 אסיסטים"
+    },
+    "f3": {
+     "item_id": "998cb457693a7158",
+     "field": "f3",
+     "value": "לאחר הארכה",
+     "quote": "לאחר הארכה",
+     "same": "אחרי הארכה"
+    },
+    "f4": {
+     "item_id": "998cb457693a7158",
+     "field": "f4",
+     "value": "שלשה שכפתה הארכה 3.3 שניות לסיום הזמן החוקי",
+     "quote": "שלשה שכפתה הארכה 3.3 שניות לסיום הזמן החוקי",
+     "same": "שלשה מכריעה"
+    }
+   },
+   "f01ab5b8bd837840": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": true
+  },
+  "outliers": {
+   "5c3dc42e58dd1fb9": [],
+   "8d469066a04be099": [],
+   "a4da503e9962ce44": [],
+   "998cb457693a7158": [],
+   "f01ab5b8bd837840": []
+  },
+  "in_headline": {
+   "5c3dc42e58dd1fb9": [],
+   "8d469066a04be099": [],
+   "a4da503e9962ce44": [
+    "f3"
+   ],
+   "998cb457693a7158": [],
+   "f01ab5b8bd837840": []
+  },
+  "gap_count": 1,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "b096bb5402": {
+  "id": "b096bb5402",
+  "items": [
+   {
+    "id": "6540fe3da189acc3",
+    "source": "זמן ישראל",
+    "title": "זאב תקף שלושה בני אדם בבית קשת, אחד מהם נפצע בינוני",
+    "summary": "זאב תקף שלושה בני אדם בבית קשת, אחד מהם נפצע בינוני זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fQUcxSE1OaWd3RGViZlZpa1htMmFPaVVsV2k4eGhuWjdWR2Z5cHFzY3BvOXYzQWRfbklDZ2drSGtxUkY2Y1p2Y184NA?oc=5",
+    "published": 1797753663.0,
+    "text": ""
+   },
+   {
+    "id": "b6e491cf131ce569",
+    "source": "ערוץ 14",
+    "title": "בית קשת: זאב פצע שלושה בני אדם באורח בינוני וקל",
+    "summary": "בית קשת: זאב פצע שלושה בני אדם באורח בינוני וקל C14",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fQnAxWHZBTXg3aklXNGdaMHl1U0pDQmZZVVVYcHUwbTFpLTlWeF9nX1M3TnBfV09QQW5YbkNCV1FEbzFtRXdIa21lRTgtRjRsdXQw?oc=5",
+    "published": 1797754110.0,
+    "text": ""
+   },
+   {
+    "id": "47300ef9960174ed",
+    "source": "i24NEWS",
+    "title": "אימה בצפון: זאבה נשכה ארבעה בני אדם בקיבוץ בית קשת בגליל התחתון, נבדק חשד לכלבת",
+    "summary": "הזאבה שפלשה לשכונת ההרחבה בקיבוץ ונשכה ארבעה בני אדם נלכדה על ידי רשות הטבע והגנים, והועברה לבדיקת כלבת • ארבעת הננשכים פונו לקבלת טיפול רפואי מונע למחלת הכלבת, שלושה מהם שוחררו לביתם",
+    "url": "https://www.i24news.tv/he/news/news/health/beit-keshet-wolf-attack",
+    "published": 1797754395.0,
+    "text": ""
+   },
+   {
+    "id": "3196cfe3657cd7f2",
+    "source": "כיפה",
+    "title": "בהלה בקיבוץ בצפון: זאבה תקפה תושבים, 4 פונו לבית החולים",
+    "summary": "ארבעה מתושבי מקיבוץ בית קשת שבגליל התחתון התפנו לבית החולים פוריה בעקבות תקיפת זאבה. הזאבה נשכה את התושבים שנפצעו, ולבסוף נתפסה והועברה לידי רשות הטבע והגנים ונבדקת בחשד לכלבת",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239230-0/",
+    "published": 1797762037.0,
+    "text": ""
+   }
+  ],
+  "title": "תקיפת זאב בבית קשת",
+  "section": "חדשות בארץ",
+  "latest": 1797762037.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "בית קשת"
+   },
+   {
+    "key": "f2",
+    "label": "תוקף: זאב"
+   },
+   {
+    "key": "f3",
+    "label": "מספר נפגעים"
+   },
+   {
+    "key": "f4",
+    "label": "חשד לכלבת"
+   }
+  ],
+  "table": {
+   "6540fe3da189acc3": {
+    "f1": {
+     "item_id": "6540fe3da189acc3",
+     "field": "f1",
+     "value": "בית קשת",
+     "quote": "בית קשת",
+     "same": "בית קשת"
+    },
+    "f3": {
+     "item_id": "6540fe3da189acc3",
+     "field": "f3",
+     "value": "שלושה בני אדם",
+     "quote": "שלושה בני אדם",
+     "same": "3"
+    }
+   },
+   "b6e491cf131ce569": {
+    "f1": {
+     "item_id": "b6e491cf131ce569",
+     "field": "f1",
+     "value": "בית קשת",
+     "quote": "בית קשת",
+     "same": "בית קשת"
+    },
+    "f3": {
+     "item_id": "b6e491cf131ce569",
+     "field": "f3",
+     "value": "שלושה בני אדם",
+     "quote": "שלושה בני אדם",
+     "same": "3"
+    }
+   },
+   "47300ef9960174ed": {
+    "f1": {
+     "item_id": "47300ef9960174ed",
+     "field": "f1",
+     "value": "קיבוץ בית קשת",
+     "quote": "קיבוץ בית קשת",
+     "same": "בית קשת"
+    },
+    "f2": {
+     "item_id": "47300ef9960174ed",
+     "field": "f2",
+     "value": "זאבה",
+     "quote": "זאבה",
+     "same": "זאב"
+    },
+    "f3": {
+     "item_id": "47300ef9960174ed",
+     "field": "f3",
+     "value": "ארבעה בני אדם",
+     "quote": "ארבעה בני אדם",
+     "same": "4"
+    },
+    "f4": {
+     "item_id": "47300ef9960174ed",
+     "field": "f4",
+     "value": "נבדק חשד לכלבת",
+     "quote": "נבדק חשד לכלבת",
+     "same": "חשד לכלבת"
+    }
+   },
+   "3196cfe3657cd7f2": {
+    "f1": {
+     "item_id": "3196cfe3657cd7f2",
+     "field": "f1",
+     "value": "קיבוץ בית קשת",
+     "quote": "קיבוץ בית קשת",
+     "same": "בית קשת"
+    },
+    "f2": {
+     "item_id": "3196cfe3657cd7f2",
+     "field": "f2",
+     "value": "זאבה",
+     "quote": "זאבה",
+     "same": "זאב"
+    },
+    "f3": {
+     "item_id": "3196cfe3657cd7f2",
+     "field": "f3",
+     "value": "ארבעה מתושבי",
+     "quote": "ארבעה מתושבי",
+     "same": "4"
+    },
+    "f4": {
+     "item_id": "3196cfe3657cd7f2",
+     "field": "f4",
+     "value": "נבדקת בחשד לכלבת",
+     "quote": "נבדקת בחשד לכלבת",
+     "same": "חשד לכלבת"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": true,
+   "f4": false
+  },
+  "outliers": {
+   "6540fe3da189acc3": [],
+   "b6e491cf131ce569": [],
+   "47300ef9960174ed": [],
+   "3196cfe3657cd7f2": [
+    "f3"
+   ]
+  },
+  "in_headline": {
+   "6540fe3da189acc3": [
+    "f1",
+    "f3"
+   ],
+   "b6e491cf131ce569": [
+    "f1",
+    "f3"
+   ],
+   "47300ef9960174ed": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ],
+   "3196cfe3657cd7f2": [
+    "f2"
+   ]
+  },
+  "gap_count": 1,
+  "dropped": [
+   {
+    "item_id": "6540fe3da189acc3",
+    "field": "f2",
+    "value": "זאב",
+    "quote": "זאב",
+    "same": "זאב",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "b6e491cf131ce569",
+    "field": "f2",
+    "value": "זאב",
+    "quote": "זאב",
+    "same": "זאב",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "454b873ceb": {
+  "id": "454b873ceb",
+  "items": [
+   {
+    "id": "1e47e74b932c6253",
+    "source": "ישראל היום",
+    "title": "הממשלה אישרה פה אחד: הליך הפטור מגיוס יוצא לדרך",
+    "summary": "הממשלה אישרה פה אחד: הליך הפטור מגיוס יוצא לדרך היום",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50YkdMR3hCRmpXdVdCZXdxSW5aQmlPajN4bnRyYXY2Tl9abWxmVWQ0YVNVUTJSQ2s0NTNISU5QbUc0OTNlUVNwQk53cHBHSjIzb2RQZ3ZDU0VHNnZvdVp2Wi14dEtiWTFSbmM2MQ?oc=5",
+    "published": 1797747378.0,
+    "text": ""
+   },
+   {
+    "id": "710e9c4343375eb0",
+    "source": "סרוגים",
+    "title": "פה אחד: הממשלה אישרה את קידום מתווה הפטור מגיוס",
+    "summary": "לאחר שהושמט סעיף הקפאת המעצרים: הממשלה אישרה לפני זמן קצר פה אחד את ההחלטה להקים ועדה שתעסוק בהסדרת מעמדם של לומדי התורה",
+    "url": "https://www.srugim.co.il/101019333-פה-אחד-הממשלה-אישרה-את-קידום-מתווה-הפטור",
+    "published": 1797759735.0,
+    "text": ""
+   },
+   {
+    "id": "23396fedab74f3fb",
+    "source": "i24NEWS",
+    "title": "הממשלה אישרה פה אחד את קידום מתווה הפטור מגיוס",
+    "summary": "ברגע האחרון, הוסר הסעיף הנוגע להקפאת מעצרים של עריקים חרדים בשל התנגדות הייעוץ המשפטי • במקום זה, הממשלה תאשר את הקמת ועדת שקדי לקידום חוק הפטור • היועמ\"שית תגבש נוהל לשינוי סדרי האכיפה הפלילית",
+    "url": "https://www.i24news.tv/he/news/news/politics/government-skips-vote-freezing-haredi-deserter",
+    "published": 1797761094.0,
+    "text": ""
+   },
+   {
+    "id": "9fc3dfc06604fccf",
+    "source": "כיפה",
+    "title": "הממשלה אישרה פה אחד: מתווה הפטור מגיוס יוצא לדרך",
+    "summary": "הממשלה אישרה את הקמת הוועדה שתנסח את ההסדר החדש לשירות ולמעמדם של לומדי התורה, כחלק מההתחייבויות ליהדות התורה. בעקבות התנגדות היועמ\"שית הוסר הסעיף שאפשר לעריקים להצהיר על לימודיהם ולעכב את האכיפה נגדם. בתוך 21 ימים יגובש נוהל חדש לקביעת סדרי העדיפויות באכיפה",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239233-0/",
+    "published": 1797762014.0,
+    "text": ""
+   }
+  ],
+  "title": "אישור הממשלה: הליך פטור מגיוס",
+  "section": "חדשות בארץ",
+  "latest": 1797762014.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "פה אחד"
+   },
+   {
+    "key": "f2",
+    "label": "הקמת ועדה"
+   },
+   {
+    "key": "f3",
+    "label": "הסרת סעיף"
+   },
+   {
+    "key": "f4",
+    "label": "התנגדות היועמ\"שית"
+   }
+  ],
+  "table": {
+   "1e47e74b932c6253": {
+    "f1": {
+     "item_id": "1e47e74b932c6253",
+     "field": "f1",
+     "value": "פה אחד",
+     "quote": "פה אחד",
+     "same": "פה אחד"
+    }
+   },
+   "710e9c4343375eb0": {
+    "f1": {
+     "item_id": "710e9c4343375eb0",
+     "field": "f1",
+     "value": "פה אחד",
+     "quote": "פה אחד",
+     "same": "פה אחד"
+    },
+    "f2": {
+     "item_id": "710e9c4343375eb0",
+     "field": "f2",
+     "value": "להקים ועדה שתעסוק בהסדרת מעמדם של לומדי התורה",
+     "quote": "להקים ועדה שתעסוק בהסדרת מעמדם של לומדי התורה",
+     "same": "הקמת ועדה"
+    },
+    "f3": {
+     "item_id": "710e9c4343375eb0",
+     "field": "f3",
+     "value": "הושמט סעיף הקפאת המעצרים",
+     "quote": "הושמט סעיף הקפאת המעצרים",
+     "same": "הסרת סעיף"
+    }
+   },
+   "23396fedab74f3fb": {
+    "f1": {
+     "item_id": "23396fedab74f3fb",
+     "field": "f1",
+     "value": "פה אחד",
+     "quote": "פה אחד",
+     "same": "פה אחד"
+    },
+    "f2": {
+     "item_id": "23396fedab74f3fb",
+     "field": "f2",
+     "value": "הקמת ועדת שקדי",
+     "quote": "הקמת ועדת שקדי",
+     "same": "הקמת ועדה"
+    },
+    "f3": {
+     "item_id": "23396fedab74f3fb",
+     "field": "f3",
+     "value": "הוסר הסעיף הנוגע להקפאת מעצרים",
+     "quote": "הוסר הסעיף הנוגע להקפאת מעצרים",
+     "same": "הסרת סעיף"
+    },
+    "f4": {
+     "item_id": "23396fedab74f3fb",
+     "field": "f4",
+     "value": "התנגדות הייעוץ המשפטי",
+     "quote": "התנגדות הייעוץ המשפטי",
+     "same": "התנגדות היועמ\"שית"
+    }
+   },
+   "9fc3dfc06604fccf": {
+    "f1": {
+     "item_id": "9fc3dfc06604fccf",
+     "field": "f1",
+     "value": "פה אחד",
+     "quote": "פה אחד",
+     "same": "פה אחד"
+    },
+    "f2": {
+     "item_id": "9fc3dfc06604fccf",
+     "field": "f2",
+     "value": "הקמת הוועדה",
+     "quote": "הקמת הוועדה",
+     "same": "הקמת ועדה"
+    },
+    "f3": {
+     "item_id": "9fc3dfc06604fccf",
+     "field": "f3",
+     "value": "הוסר הסעיף",
+     "quote": "הוסר הסעיף",
+     "same": "הסרת סעיף"
+    },
+    "f4": {
+     "item_id": "9fc3dfc06604fccf",
+     "field": "f4",
+     "value": "התנגדות היועמ\"שית",
+     "quote": "התנגדות היועמ\"שית",
+     "same": "התנגדות היועמ\"שית"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "1e47e74b932c6253": [],
+   "710e9c4343375eb0": [],
+   "23396fedab74f3fb": [],
+   "9fc3dfc06604fccf": []
+  },
+  "in_headline": {
+   "1e47e74b932c6253": [
+    "f1"
+   ],
+   "710e9c4343375eb0": [
+    "f1"
+   ],
+   "23396fedab74f3fb": [
+    "f1"
+   ],
+   "9fc3dfc06604fccf": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
   "check_status": "off"
  }
 }
