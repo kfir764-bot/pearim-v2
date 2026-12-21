@@ -1,455 +1,5 @@
 [
  {
-  "id": "5945dca36a7a71d0",
-  "source": "מעריב",
-  "title": "יעמוד בלחץ? | עו\"ד אילנה שושן",
-  "summary": "איזנקוט עשוי להיות שותף נוח בהרבה מנתניהו לקידום שאיפותיו המדיניות של טראמפ",
-  "url": "https://www.maariv.co.il/news/opinions/article-1400412",
-  "published": 1797745896.0,
-  "text": ""
- },
- {
-  "id": "aecfd2d3af4b1bab",
-  "source": "ישראל היום",
-  "title": "הדרבי התל אביבי הוזז - בעקבות הפגנות הימין",
-  "summary": "יו\"ר ההתאחדות הודיע על הזזת מועד המשחק בין מכבי להפועל תל אביב במסגרת גביע המדינה: \"מודה לראשי המועדונים על ההבנה ועל שיתוף הפעולה\"",
-  "url": "https://www.israelhayom.co.il/sport/article/22100059",
-  "published": 1797746119.0,
-  "text": ""
- },
- {
-  "id": "ed84092b6a282cb2",
-  "source": "זמן ישראל",
-  "title": "דיווח: כניסת רע\"ם לממשלה צפויה להתעכב מחשש ש\"תשחק לידי נתניהו\"",
-  "summary": "דיווח: כניסת רע\"ם לממשלה צפויה להתעכב מחשש ש\"תשחק לידי נתניהו\" זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41WThZN3plYkswUTN1WGpzOFlhaUxOOUVRSHF0Y2xoOUYzNTV0clJYaUxELUhwaGJPOTI5MzZ1aHA2TG9NaUFsTWpqWQ?oc=5",
-  "published": 1797746148.0,
-  "text": ""
- },
- {
-  "id": "5dad8d940d556b59",
-  "source": "זמן ישראל",
-  "title": "דיווח: נתניהו לא יגיע למחאת הימין בקפלן, אך יישא דברים בשידור חי",
-  "summary": "דיווח: נתניהו לא יגיע למחאת הימין בקפלן, אך יישא דברים בשידור חי זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQWFlPNDd5VnBzS2Jyakp0U1R0dWFaTDNZeEpMei1ONDMzaWhXaEk2WTJsT2RrSFYxM05nNVFHXzBka2xPUlREUGNtSQ?oc=5",
-  "published": 1797746148.0,
-  "text": ""
- },
- {
-  "id": "cf6e3ec7f1939cf1",
-  "source": "זמן ישראל",
-  "title": "מאות כבר התאספו בקפלן לקראת עצרת הימין הערב נגד ממשלת איזנקוט",
-  "summary": "מאות כבר התאספו בקפלן לקראת עצרת הימין הערב נגד ממשלת איזנקוט זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwa0dDVWxaS1RxaDNMRVlDenpvTGg3YjkwTWpmelp2dTNBZG1lLXBreGo5YUljVDAxQVB1d0tOaVdJekI0ZEFsTVBnbw?oc=5",
-  "published": 1797746149.0,
-  "text": ""
- },
- {
-  "id": "b28017543a3d5673",
-  "source": "הארץ",
-  "title": "- הארץ",
-  "summary": "הארץ",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUU1A0b3FwdWpMMmltbmpiMjdtd2NSd0YzOVk3WGxUaDdOY2g5cHlEdjNVWkNEOHp2SVNoalh3Vk1XMzJINHNTVWhYZzRiR0xHXzk2bWhEaHZjdWY1RTR0dUxR?oc=5",
-  "published": 1797746342.0,
-  "text": ""
- },
- {
-  "id": "9c243c8f1c64e1b0",
-  "source": "זמן ישראל",
-  "title": "דואר היום ליום ראשון, 20 דצמבר 2026: הבריונים פשטו על תל אביב",
-  "summary": "דואר היום ליום ראשון, 20 דצמבר 2026: הבריונים פשטו על תל אביב זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JTERadEJLSkFaNndId3RydWo0azFmSzJMU3lTX2F5eEZZdWFQdW5vdmRlSGlqRFNXdGhBWVkwVUkzT0xBaXJVenB3eFpYcUtpaUREbXItRGU?oc=5",
-  "published": 1797746400.0,
-  "text": ""
- },
- {
-  "id": "4a7c94bec7a688a1",
-  "source": "ישראל היום",
-  "title": "נאום נתניהו היה האות לתחילת הכאוס: 6 שעות של אלימות, הצתות והרס בת\"א",
-  "summary": "ניידת משטרה הוצתה, אבנים וברזלים הושלכו לעבר שוטרים וסוסים • 51 בני אדם נעצרו, 43 שוטרים נפצעו ו-13 מהם פונו לבתי חולים • נתניהו תקף את השר גולן: \"הפשיסט, השר לדיקטטורת הפנים\", ובן גביר הצהיר: \"נעשה לכם קפלן על סטרואידים\" • איזנקוט: \"לא נאפשר אלימות ברחובות ממניעים פוליטיים\"",
-  "url": "https://www.israelhayom.co.il/news/local/article/22100020",
-  "published": 1797746405.0,
-  "text": ""
- },
- {
-  "id": "e54f69f508668982",
-  "source": "ישראל היום",
-  "title": "נאום נתניהו היה האות לתחילת הכאוס: 6 שעות של אלימות, הצתות והרס בת\"א",
-  "summary": "נאום נתניהו היה האות לתחילת הכאוס: 6 שעות של אלימות, הצתות והרס בת\"א היום",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HLTc1a3JUWndXZU9jNEg0OE1iREx0Z0pVbk9xZ3JwV1BFZTlxSjM3bXd1SmFaUkdjQ0hTa1ZUNHFlZ1ZidEpkb0RESWxfWk40R184cW1zTWl5dXJkRm1hWTZ4aU5MaWNh?oc=5",
-  "published": 1797746429.0,
-  "text": ""
- },
- {
-  "id": "d2b2bff38d22ff45",
-  "source": "ערוץ 14",
-  "title": "הציוץ נגד מנסור עבאס שהוביל לעיכובו של פעיל הימין",
-  "summary": "הציוץ נגד מנסור עבאס שהוביל לעיכובו של פעיל הימין C14",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzlpbWlhOFRlNzJfZndHdHdrbU5MamZwcGxKZDFKdk1RSFJjbnhvRE1NbzFZSEZ6U2pxWHJJMFpKVHNmV1ZENmdsYmxzUQ?oc=5",
-  "published": 1797746658.0,
-  "text": ""
- },
- {
-  "id": "72b928d861876f89",
-  "source": "הארץ",
-  "title": "- הארץ",
-  "summary": "הארץ",
-  "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPZXR0SDN2MXpkRl8zMm5oNFJvdnhGQ2lkaXRtdy1OV2lMZVdfZTBWVnZsMVhiVXM3S1NVYjBHNWxXVzJqN1cwLUR5MjNwZ204bVpuLXVfZnlhWENwbXBpVUttcGR1b0lMU2FkWXk3M1U3MVQwdi1uT3hCQ3FQZ2tXMEhoVnJidy1nTjR3UnoyQkhucDF4SnV3eTloT2RtT2NjcEpHYkNINHBsNW12M3dITjdxcVU1V0tfdDdVZDNHZDRVTFJzT1A0NDJrWERtSjNuY1FjczYwb0xFYU9EUzZ4Y1IybnVRWFpPcHBWZnVUTDd1bmw4aUtQa1FFZWt1N0lhdjRjSloxckRQclFxWjNCMEZncnlSTmZyU3NNV0JmbU5OcU5xZ3ZVMjdzV3B0em9RQ3lvUXI1T1gwN0pOUDJHeFFzVEhVSFMyd2hKNVQzQm5zcS1sbXQ1SFRjLVg2d1pYd0FYdDZFRHk1T09jbUhyVWhEaDV1VjZ5bDF1MU9rb1U5M2RDLXh0UWJ6QkhvdlFBSGRuYjNSWkZCUEU?oc=5",
-  "published": 1797746742.0,
-  "text": ""
- },
- {
-  "id": "8f559e98593c88f3",
-  "source": "זמן ישראל",
-  "title": "- זמן ישראל",
-  "summary": "זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNzdfWGM0MF9OLWF3SlFETTNUZnpBQnFhWGlSWHNyN0dYUkxJTFlwbjBWSDVndXZONkFmOFZ4REU2NWxXNzR5c1RDMVg2WlNUcnVBQkpVSmFVa3VKTFhYU1UwV2wxcEpSUm1lT0pJSGlVUQ?oc=5",
-  "published": 1797746747.0,
-  "text": ""
- },
- {
-  "id": "634c89a6aeee2429",
-  "source": "ישראל היום",
-  "title": "חיים אתגר שאל את השאלה שהטלוויזיה מעדיפה לא לשאול",
-  "summary": "גדי איזנקוט הבטיח שלא לזלזל בפחדים של מתנגדיו, אבל מי אחראי לליבוי הפחדים האלה מלכתחילה? • בעימות עם מעיין אדם סיפק חיים אתגר את אחד המונולוגים החשובים של התקופה, והפנה אצבע מאשימה כלפי עמיתיו בתקשורת",
-  "url": "https://www.israelhayom.co.il/culture/tv/article/22100115",
-  "published": 1797746984.0,
-  "text": ""
- },
- {
-  "id": "e6a26d9cee7fd4f0",
-  "source": "מעריב",
-  "title": "שור מכני בלב בסיס צבאי: הזוג האמריקאי שמארח את בכירי הממשל",
-  "summary": "בכירי ממשל טראמפ עברו להתגורר בבסיסים צבאיים בעקבות איומים ועוינות מצד תושבי וושינגטון. ביתו של ראש סגל הבית הלבן הפך למרכז החברתי של צמרת הממשל, הרחק מעיני הציבור",
-  "url": "https://www.maariv.co.il/news/world/article-1400417",
-  "published": 1797747008.0,
-  "text": ""
- },
- {
-  "id": "6e4cdbd10230f056",
-  "source": "הארץ",
-  "title": "מנהל השירותים הפסיכולוגיים באום אל־פחם נרצח; העירייה הודיעה על שביתה",
-  "summary": "מנהל השירותים הפסיכולוגיים באום אל־פחם נרצח; העירייה הודיעה על שביתה הארץ",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0tKangyZHpram9VcXNYSzFkUjU5bFk0Q0JtMXo0NmxTMUxVOVZHT1VrTkhoRFJxT0g3R1lmS3NmM2dnU19OUjhabmlKM1k1YVpON0FjOXpnNS1pOUNPS2ktY1FfTVBOU2F1Z2pSaExMU0lnblgtVXEwX1BBSWlrRW11Q2ozR3JreWo3RExvQTNjZDRQbFlBYmZkb3lUMHF6WnFKYw?oc=5",
-  "published": 1797747180.0,
-  "text": ""
- },
- {
-  "id": "6a7d92fafe518ae4",
-  "source": "זמן ישראל",
-  "title": "השר גולן: נתניהו מסית נגד שוטרי משטרת ישראל ומסכן את חייהם",
-  "summary": "השר גולן: נתניהו מסית נגד שוטרי משטרת ישראל ומסכן את חייהם זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XM0RrcnhVUl8tNV9WTk0yVlA3RHczQUxSaW1GRTV0NVBQVmJUTlhyTDdEZVZUTmpzNFY0MkhUalZ3ZldnVTNQODVlUQ?oc=5",
-  "published": 1797747223.0,
-  "text": ""
- },
- {
-  "id": "4d24a76cc83bc33b",
-  "source": "מעריב",
-  "title": "\"אנחנו מתפללים שלא נצטרך למכור את הדירה\": המאבק על סל הבריאות",
-  "summary": "ועדת סל הבריאות צפויה להגיש בקרוב את המלצותיה לשנת 2027, ומטופלים ובני משפחותיהם מספרים על תרופות שעולות עשרות אלפי שקלים בחודש, על חסכונות שנגמרים ועל התקווה שהתרופה תיכנס לסל",
-  "url": "https://www.maariv.co.il/news/health/article-1400420",
-  "published": 1797747247.0,
-  "text": ""
- },
- {
-  "id": "719c4859489de7d3",
-  "source": "ערוץ 14",
-  "title": "גבר כבן 30 נורה למוות באום אל-פחם",
-  "summary": "גבר כבן 30 נורה למוות באום אל-פחם C14",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQUHZoU01XQll0WFktc0FUT2MzRWRXYTR0U0ZQWVVjdkJYZXBGejF3bjNTUXNVMENkV0R2WmYzWWJINWp2RXNSaVBkR2hPZw?oc=5",
-  "published": 1797747331.0,
-  "text": ""
- },
- {
-  "id": "20961ca67ced1920",
-  "source": "זמן ישראל",
-  "title": "- זמן ישראל",
-  "summary": "זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MNllOeXVRWUgwb21OVjJsSVlNVVEwNVZKRmFJLTBELV81LTRTV05hY0RzQkFsRHdzTE1CaU5YM3lQaUMyZExGNUVrbHZXZGJRY1AwM2E5ZnVXM0EwSjdEM3lkemplczRaVmhDeHdiLVdKQQ?oc=5",
-  "published": 1797747350.0,
-  "text": ""
- },
- {
-  "id": "ae8d8fe4397811d3",
-  "source": "ישראל היום",
-  "title": "הממשלה אישרה פה אחד: הליך הפטור מגיוס יוצא לדרך",
-  "summary": "הנוסח המעודכן של הצעת ההחלטה אינו כולל צעדי האכיפה נגד עריקים ומשתמטים • היועמ\"שית תקבל סמכויות משמעותיות יותר • איזנקוט: \"מחפשים את הפתרון הנכון לדורות\"• ליברמן: \"נפעל להאריך את השירות ל-3 שנים\" • נפתלי בנט: \"החלפתם את הממשלה אבל לא את השיטה\" • יעקב אשר: \"קורא לכל הסיעות החרדיות להצטרף למהלך\"",
-  "url": "https://www.israelhayom.co.il/news/politics/article/22100155",
-  "published": 1797747368.0,
-  "text": ""
- },
- {
-  "id": "1e47e74b932c6253",
-  "source": "ישראל היום",
-  "title": "הממשלה אישרה פה אחד: הליך הפטור מגיוס יוצא לדרך",
-  "summary": "הממשלה אישרה פה אחד: הליך הפטור מגיוס יוצא לדרך היום",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50YkdMR3hCRmpXdVdCZXdxSW5aQmlPajN4bnRyYXY2Tl9abWxmVWQ0YVNVUTJSQ2s0NTNISU5QbUc0OTNlUVNwQk53cHBHSjIzb2RQZ3ZDU0VHNnZvdVp2Wi14dEtiWTFSbmM2MQ?oc=5",
-  "published": 1797747378.0,
-  "text": ""
- },
- {
-  "id": "15451d7d4a2b67f4",
-  "source": "ישראל היום",
-  "title": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות",
-  "summary": "צוותי מד\"א מצאו את הקורבן, ד\"ר מחמוד כסאב, ללא דופק וללא נשימה, עם פציעות חודרות בגופו • חובש מד\"א סלאח אגבאריה: \"ביצענו בדיקות רפואיות ונאלצנו לקבוע את מותו במקום\"",
-  "url": "https://www.israelhayom.co.il/news/crime/article/22100169",
-  "published": 1797747540.0,
-  "text": ""
- },
- {
-  "id": "02426fe04179c21b",
-  "source": "ישראל היום",
-  "title": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות",
-  "summary": "האחראי על השירות הפסיכולוגי באום אל פחם נורה למוות היום",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iTi1CRmlSWEdkYjRqT20tcUJkVUZJMDduNVQtZVE0ZVVpWGsyR1JpY2t2V0hQT0ZJR2UtVDRXS1Bjd3ZEOTV1NDNUYlRtcnc3dExxQ1dwWTZpMnJ2aFk3MUdnZFh4b3Ju?oc=5",
-  "published": 1797747548.0,
-  "text": ""
- },
- {
-  "id": "66d89b4850da16ed",
-  "source": "זמן ישראל",
-  "title": "- זמן ישראל",
-  "summary": "זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43M2lTQmo2aVFqWmV0VEgtQ3piX3NKMmd4bWltd2JndjRoNnlIN1FxRlZFM0lIZERHUXBYUWp1T1J3VVNoM0g4Y0EwdXlLcWRzX0FPUklrNTM0UVZjUXd4bER3Q1pzbFhPZDBfd3RyX3FPZw?oc=5",
-  "published": 1797747711.0,
-  "text": ""
- },
- {
-  "id": "240e8e2f4d574599",
-  "source": "סרוגים",
-  "title": "בכיר נוסף בליכוד נגד נתניהו: \"הוא גידל את המפלצת של השמאל\"",
-  "summary": "חבר הכנסת דודי אמסלם יצא למתקפה נגד ראש הממשלה לשעבר, בנימין נתניהו, ואמר: \"נתניהו מעולם לא היה מזרחי. נתניהו בתקופתו גידל את כל המפלצת שאנחנו רואים מהשמאל, לכן רציתי להיות יו\"ר הכנסת אבל הוא לא רצה\"",
-  "url": "https://www.srugim.co.il/101019306-בכיר-נוסף-בליכוד-נגד-נתניהו-הוא-גידל-את",
-  "published": 1797747744.0,
-  "text": ""
- },
- {
-  "id": "002c428b8ace99ae",
-  "source": "סרוגים",
-  "title": "עוגת שוקולד פרווה: המנה הכי פשוטה לשבירת הצום",
-  "summary": "עוגה בקערה אחת בתבנית 24 ס\"מ. ניתן גם להכין ציפוי שוקולד מומס מהיר של דקה",
-  "url": "https://www.srugim.co.il/101019305-עוגת-שוקולד-פרווה-המנה-הכי-פשוטה-לשבירת",
-  "published": 1797747777.0,
-  "text": ""
- },
- {
-  "id": "4a8507b03c6007b6",
-  "source": "זמן ישראל",
-  "title": "איתי לנדסברג נבו: סכנת המוסד לכאוס שלטוני",
-  "summary": "איתי לנדסברג נבו: סכנת המוסד לכאוס שלטוני זמן ישראל",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5XNENDUExsMUJwWEtyeDZDUUxFaXRTZjB6dm9RNUN5SEw5ZUNBLUtZSnFWMy1ESnN5MHdEQndMUm4xNnky?oc=5",
-  "published": 1797747832.0,
-  "text": ""
- },
- {
-  "id": "0f15177f5e4521bf",
-  "source": "ישראל היום",
-  "title": "רגעי אימה באפריקה: שוער הציל את חייו של שחקן יריב",
-  "summary": "במהלך משחק בגביע הקונפדרציות של אפריקה, שוערה של בלואיזדד האלג'יראית פאריד צ'אאל טיפל באקסוסיה מואנדה ממיינמה לאחר התנגשות של השניים • השופט סירב לעצור את המשחק, בקבוצה הקונגולזית תקפו: \"חרפה\"",
-  "url": "https://www.israelhayom.co.il/sport/world-soccer/article/22100117",
-  "published": 1797747833.0,
-  "text": ""
- },
- {
-  "id": "5bde1d9459ebd5fc",
-  "source": "וואלה",
-  "title": "מסמכי הסרסור בקטינות נגרסו לאלפי פיסות. בן 20 חיבר אותן מחדש",
-  "summary": "מייל שנשלח ארבעה ימים לפני מות ג'פראפשטיין, רשימה של 16 עובדים ש\"לא נבחרו\" ותצלום שנגרס ל-100 פיסות. מה עוד גילה סטודנט בניירות מהאי הפרטי של עבריין המין ואיך הצליח לעקוף את ה-FBI בעזרת ChatGPT?",
-  "url": "https://www.walla.co.il/tech/tech-news/383966620",
-  "published": 1797747840.0,
-  "text": ""
- },
- {
-  "id": "9db50bb0a5cd4364",
-  "source": "ישראל היום",
-  "title": "רגעי אימה באפריקה: שוער הציל את חייו של שחקן יריב",
-  "summary": "רגעי אימה באפריקה: שוער הציל את חייו של שחקן יריב היום",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UTTRaUGNPbVFoWDlxcm9WajRSQW9YVmlzQWpOaHZqVEJMWFhmTExJNHdlWWhLQ0RzX0tYa05XUEY2OVJIaDg3QXBwWmtJSjlfNzY3QU5NUFdQUkRoWlplbnpDbVNUWU9Xc0xMUnFlNU44Vlk?oc=5",
-  "published": 1797747843.0,
-  "text": ""
- },
- {
-  "id": "de5ff581fc983d7c",
-  "source": "דבר",
-  "title": "הנרצח באום אל-פחם: ראש המחלקה לשירותים פסיכולוגיים בעיר - ד\"ר מחמוד כסאב",
-  "summary": "הנרצח באום אל-פחם: ראש המחלקה לשירותים פסיכולוגיים בעיר - ד\"ר מחמוד כסאב אתר החדשות דבר",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OVk5qNzNuQW5LbWRfWHp0ODhVUHV0TWdOb0ZrN202RUlQMlFVOWZEdWk1QTBkVzJhaHVFd0NIbDRlTnBLbDA4?oc=5",
-  "published": 1797747900.0,
-  "text": ""
- },
- {
-  "id": "93a8f462455c2d14",
-  "source": "כיפה",
-  "title": "בעקבות עיכוב תקציבי הביטחון: הרשויות ביו\"ש ישביתו את פעילותן",
-  "summary": "על רקע אי העברת תקציבי הביטחון לשנת 2026, כלל הרשויות ביהודה ושומרון ישבתו היום וראשיהן יפגינו בירושלים. ראש מועצת גוש עציון: \"חלק מהרשויות יקרסו מבחינה כלכלית\"",
-  "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239206-0/",
-  "published": 1797748022.0,
-  "text": ""
- },
- {
-  "id": "6e2f10744472c92f",
-  "source": "סרוגים",
-  "title": "הדרמה בממשלת איזנקוט: \"התלבטתי עד הרגע האחרון\"",
-  "summary": "חמישה חודשים אחרי שעזבה כסמנכ\"לית, שירה שפירא חוזרת למשרד המורשת כשרה. בריאיון ראשון היא משחזרת את הפגישה עם המשפחות השכולות, ההתלבטות עד לרגע ההצבעה והביקורת הקשה ברשת: \"הדילמה הקשה ביותר שאני זוכרת את עצמי בה\"",
-  "url": "https://www.srugim.co.il/101019307-הדרמה-בממשלת-איזנקוט-התלבטתי-עד-הרגע",
-  "published": 1797748076.0,
-  "text": ""
- },
- {
-  "id": "d62b7dbcf12080b7",
-  "source": "ערוץ 14",
-  "title": "הולך רגל כבן 60 נפצע קשה מפגיעת רכב פרטי בחיפה",
-  "summary": "הולך רגל כבן 60 נפצע קשה מפגיעת רכב פרטי בחיפה C14",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tcGdVUk1OY1B0ZHZxQlhZLW1fQ0stdXFjS3VtMzRRWFlnVjhGZWZEcG1QV0VEaUZ4cXhqS1hyM3R6TzNyVVpMYUhJb2VJRUl1UmJV?oc=5",
-  "published": 1797748308.0,
-  "text": ""
- },
- {
-  "id": "7cd512a6fc26b7b8",
-  "source": "גלובס",
-  "title": "ארי נדל\"ן במגעים לרכישת חמישה נכסים מג'י סיטי של כצמן ב-800 מיליון שקל",
-  "summary": "ארי נדל\"ן בשליטת צחי אבו במגעים לרכישת ארבעה מרכזים מסחריים, בהם פארק צמרת בתל אביב ונכס של דיור להשכרה בצפון העיר • העסקה, אם תושלם, עשויה להקל במידה מסוימת על לחצי הנזילות בג'י סיטי ולהשפיע על מחירי אגרות החוב שלה",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001568133",
-  "published": 1797748380.0,
-  "text": ""
- },
- {
-  "id": "12ef6f4cf35e4d17",
-  "source": "ערוץ 14",
-  "title": "יאיר גולן מתעלם מהאלימות נגד מפגיני הימין - ותוקף את נתניהו",
-  "summary": "יאיר גולן מתעלם מהאלימות נגד מפגיני הימין - ותוקף את נתניהו C14",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpckx4c2N6ZVp4SERhX09ENkozR1ZDbEhIQWp3VDVwMWRjVzR4SU1nM2lNNktpeEJfMmtQUkZLM3dLNF9VYXJsMDM5OUxVdw?oc=5",
-  "published": 1797748500.0,
-  "text": ""
- },
- {
-  "id": "efcd592b3d867b53",
-  "source": "הארץ",
-  "title": "אביגדור אסקין, ממארגני טקס ה\"פולסא דנורא\" נגד רבין, מת בגיל 66",
-  "summary": "אביגדור אסקין, ממארגני טקס ה\"פולסא דנורא\" נגד רבין, מת בגיל 66 הארץ",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEVoS2JRSW5Cc0dNMmZ2WmljM2JiZE40RkY5dWlkb3NJQTZWc1cxZTFJM1IzcXcxYnNXTkx2dExtVHh5WmNFeHNwNGpYRjZ2ZElOUW1Xc3ZmLWljTXNseEs4ak9teHJldnp6cG1HV0JTZ3NPS21fU0pGN2JDU0oxZFFBU0tnYnViWGhRaGlWZlItbms2cGIxSA?oc=5",
-  "published": 1797748560.0,
-  "text": ""
- },
- {
-  "id": "745cb57d9ddb7ec9",
-  "source": "מעריב",
-  "title": "הסרט הגדול של סוף השנה מסתבך בסין בגלל גלימה אחת",
-  "summary": "הקרנת הבכורה של \"חולית: חלק שלישי\" בסין בוטלה לאחר שמעצבת התלבושות חשפה כי הגלימה של טימותי שאלאמה עוצבה בהשראת הדלאי לאמה. כעת גם הפצת הסרט במדינה מוטלת בספק",
-  "url": "https://www.maariv.co.il/news/world/article-1400426",
-  "published": 1797748649.0,
-  "text": ""
- },
- {
-  "id": "1adaa67c4a059759",
-  "source": "ישראל היום",
-  "title": "\"המורים תהו אם אני יכולה להיות פחות יהודייה\"",
-  "summary": "ג'ודית מרגי, המוכרת לצופי \"זגורי אימפריה\" כמישל, מככבת בדרמת הפשע החדשה \"פנתר כפול\" על הפנתרים השחורים • בריאיון היא מספרת על האלימות האנטישמית שספגה בצעירותה בפריז, ההחלטה לעלות לישראל והמבטא הצרפתי שכמעט מנע ממנה לקבל את התפקיד",
-  "url": "https://www.israelhayom.co.il/culture/films/article/22100230",
-  "published": 1797748703.0,
-  "text": ""
- },
- {
-  "id": "2a0469678e5b31f2",
-  "source": "מעריב",
-  "title": "מפנה דרמטי | עו\"ד אוריאל לין",
-  "summary": "בממשלת ישראל החדשה קיימת התאמה אישית בין התפקיד ובין האדם, ובקרב שריה בולט הרצון להצליח בתפקיד, יותר מהרצון לשרת את המפלגה. מהפך",
-  "url": "https://www.maariv.co.il/news/opinions/article-1400427",
-  "published": 1797748788.0,
-  "text": ""
- },
- {
-  "id": "1e604821e09cd790",
-  "source": "כיפה",
-  "title": "מסדר כנפיים השבוע: שיא של 15 שנה במספר הנשים שיסיימו קורס טיס",
-  "summary": "לראשונה מאז 2011, חמש נשים יקבלו השבוע את כנפי הטיס בטקס שיתקיים בבסיס חצרים. מתוך 15 שהתחילו, שליש הגיעו לקו הסיום",
-  "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239207-0/",
-  "published": 1797748860.0,
-  "text": ""
- },
- {
-  "id": "7f780bce59ff184a",
-  "source": "סרוגים",
-  "title": "עמית סגל בהלם: \"לא היה דבר כזה 30 שנה\"",
-  "summary": "הפרשן הפוליטי עמית סגל, התייחס להיקף הפגנת הימין, ולגינוי של נתניהו לאלימות: \"אתמול היה דבר מדהים, איילון נחסם לשש שעות, הימין לא עשה את זה מאז אוסלו, למעלה מ-30 שנה. יש כעס אדיר בימין וזה התפרץ אתמול בהפגנה\"",
-  "url": "https://www.srugim.co.il/101019308-עמית-סגל-בהלם-לא-היה-דבר-כזה-30-שנה",
-  "published": 1797748875.0,
-  "text": ""
- },
- {
-  "id": "68b39341801227eb",
-  "source": "ערוץ 14",
-  "title": "החל מהיום: שינויים במסלולי חמישה קווי אוטובוס באשדוד",
-  "summary": "החל מהיום: שינויים במסלולי חמישה קווי אוטובוס באשדוד C14",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5QzlDVjBlcVZoMWpRVzZQbndQamVxa2ZfSTZSeDd6bDFjeVc3OTVlai1zSy1vSXZMT3RfUml3d0RJWTdnNW4zTi1uRHZCZw?oc=5",
-  "published": 1797748928.0,
-  "text": ""
- },
- {
-  "id": "2ce1e891dbd76e80",
-  "source": "סרוגים",
-  "title": "היועמ\"שית מנחיתה מכה קשה על ממשלת איזנקוט",
-  "summary": "בעקבות התנגדות היועמ\"שית, סעיף הקפאת המעצרים הוצא מההחלטה שתובא היום לאישור הממשלה. לפי הנוסח החדש, בתוך 21 יום תגבש בהרב-מיארה נוהל לשינוי סדרי האכיפה הפלילית על בסיס צורכי צה\"ל ומשך ההפרה",
-  "url": "https://www.srugim.co.il/101019310-היועמשית-מנחיתה-מכה-קשה-על-ממשלת-איזנקוט",
-  "published": 1797749246.0,
-  "text": ""
- },
- {
-  "id": "df4ed99de036f040",
-  "source": "ערוץ 7",
-  "title": "ישראל גנץ פורש: \"אנחנו רק מתחילים\"",
-  "summary": "לאחר קרוב לשלוש שנים בתפקיד, שבמהלכן אושרו הקמתם והסדרתם של 104 יישובים, החליט ישראל גנץ שלא להתמודד על כהונה נוספת בראשות מועצת יש\"ע. גנץ ימשיך בתפקידו כראש מועצת בנימין ובמאבק להחלת הריבונות.",
-  "url": "https://www.inn.co.il/flashes/1146704",
-  "published": 1797749330.0,
-  "text": ""
- },
- {
-  "id": "c218902741c8d064",
-  "source": "ערוץ 14",
-  "title": "החל מהיום: עבודות לשינוי כיווני הנסיעה בבית שמש",
-  "summary": "החל מהיום: עבודות לשינוי כיווני הנסיעה בבית שמש C14",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BYmthRDZHV1ZrY0VqUVUyNFB5MnQxWUUwQzRLaEUycHRRbzMtTndhMnVmcko2aFNTcUtzb3Zvc1ZvQWdhazlMaXY2amV0UQ?oc=5",
-  "published": 1797749403.0,
-  "text": ""
- },
- {
-  "id": "26fa8863796014ac",
-  "source": "ערוץ 7",
-  "title": "ישראל כ\"ץ: איזנקוט העדיף את רשת הביטחון של עבאס וטיבי על פני ביטחון ישראל",
-  "summary": "<p>שר הביטחון לשעבר ישראל כ\"ץ האשים את ראש הממשלה גדי איזנקוט בסיכול תקיפה ישראלית-אמריקאית באיראן משיקולים פוליטיים.</p><p>\"השבוע תהיה לו הזדמנות אחרונה לתקן את זה בפגישתו הצפויה עם נשיא ארה\"ב. אם יתקוף נתמוך בו. עבורנו ביטחון ישראל הוא מעל הכל\".</p>",
-  "url": "https://www.inn.co.il/flashes/1146705",
-  "published": 1797749460.0,
-  "text": ""
- },
- {
-  "id": "f98219eb08acbf69",
-  "source": "וואלה",
-  "title": "הישראלי שנעלם במדריד אותר בביה\"ח ספרדי - התעלומה עדיין פתוחה",
-  "summary": "איתן משה אלמלם, בן 49 מצור יצחק, זוהה כשהגיע לקבלת טיפול רפואי בבית חולים בבירת ספרד. בתו, שהתעקשה שהמשטרה תפיץ את תמונתו בבתי החולים בעיר, הוזעקה למקום ובתוך חצי שעה הייתה לצדו",
-  "url": "https://www.walla.co.il/news/israel/383966789",
-  "published": 1797749460.0,
-  "text": ""
- },
- {
-  "id": "7c6576f0ceec3480",
-  "source": "הארץ",
-  "title": "הממשלה אישרה את מתווה הגיוס, תוקם ועדה שתבחן מתן פטורים לתלמידי ישיבות",
-  "summary": "הממשלה אישרה את מתווה הגיוס, תוקם ועדה שתבחן מתן פטורים לתלמידי ישיבות הארץ",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV3BjZk1VWU5Ta1Rkb2lKTTE1elBIOUw2Q3JlSWg2OTcyNV9fRklXbl9zMTBHU3l1RFc2dEN6MFNLMWk5SGtHN2JDSHVZXzRDSFNZS0FnNGdVMjE5ZkRVckZRZnpYeV95NU1laUdwLUh4bjNWSDJKZWNtNWdqZTN5bU5rYURjRXZ0ZkRPVEF0M3g5TVM2SExuMFFLNEQ?oc=5",
-  "published": 1797749520.0,
-  "text": ""
- },
- {
-  "id": "099382fb9fc81602",
-  "source": "ערוץ 14",
-  "title": "בני ברק בראש רשימת התלונות על עבירות בנייה בישראל",
-  "summary": "בני ברק בראש רשימת התלונות על עבירות בנייה בישראל C14",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGMzBKSE5nTlJuYnlxU0kxaC1RcHN3ZG1zUVdpVXNpNGFxQnBtMms3VGtlbGZ4T1Z2eUJ2bTBxbjF1WlhHOU9VNk83N3JTQQ?oc=5",
-  "published": 1797749587.0,
-  "text": ""
- },
- {
   "id": "6ad18421ee378e8b",
   "source": "סרוגים",
   "title": "\"לו דרשתי רוטציה - נתניהו היה מציע לי גם את זה\"",
@@ -2430,6 +1980,15 @@
   "text": ""
  },
  {
+  "id": "ffdff36107fa05e6",
+  "source": "זמן ישראל",
+  "title": "- זמן ישראל",
+  "summary": "זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfUVFFbDQ0bkNST0EtS3pPQTJ0RExpTHQ1YXZtdC1LZnFqV3VEa3BndE5LZF8tZ0JlZFo0Q29MVDUwTzlfb1E2dF8wZFZVTGxQeDVFZkRpdzZzUWJXQVlIcEdiNzlBeEt4eFUxU2tubkluZw?oc=5",
+  "published": 1797757295.0,
+  "text": ""
+ },
+ {
   "id": "7f2f07745cfa25e6",
   "source": "סרוגים",
   "title": "השופטים במשפט נתניהו זועמים: \"קיבלתם שבוע על שבוע!\"",
@@ -4284,6 +3843,15 @@
   "text": ""
  },
  {
+  "id": "4de8f9167962b8b8",
+  "source": "זמן ישראל",
+  "title": "- זמן ישראל",
+  "summary": "זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FRHBxZldvc1VvYTBGb0xpUG1nNUZJcHpFckNGTnlsak5PejR4Ni1lNURFMVU3M1hNZEVOUHBpSmJ5Ry01VnJZRjc1OWpla1VwMFpzc1pheEM4V2pVbk9haUZZM1FzbXBKa080ZUVmRkZOdw?oc=5",
+  "published": 1797764275.0,
+  "text": ""
+ },
+ {
   "id": "2ec333c807569422",
   "source": "ישראל היום",
   "title": "חודשיים אחרי הלידה: ג'ון דיברתולומיאו חושף את בתו לראשונה",
@@ -5154,6 +4722,15 @@
   "summary": "בן 134 מיליון שנה, באורך 3 מטרים: התגלה טורף ימי ענק היום",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yaTkwTWlFU1ZRQUNWYlZhbFczdGdzT01XV3RjdjVjS3U3VUw2UkZRcFE4Qkxfa1ZvaGZvUy10RGVYclc5QUM1WFl5bGhnTWNRRlNBNGVtbFpwaVh1alZoT0R5R2lVWExub2hoVDdiaGc?oc=5",
   "published": 1797767710.0,
+  "text": ""
+ },
+ {
+  "id": "de6c5d84aad2ca94",
+  "source": "זמן ישראל",
+  "title": "- זמן ישראל",
+  "summary": "זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BTHRYak1IeTJ3SmlqZ2VrYmRNNkJQVnphbWpFS2RzQ05JUEc1YTFFSVRrZWNWQWg3WlFaM1ktY1ozX3h6Z1FIZjBQWks5R1FJczFGU1lSWktKYzVBem9XYUw3aVRwc0Q0R0tIRmxwMGJwUQ?oc=5",
+  "published": 1797767762.0,
   "text": ""
  },
  {
@@ -9072,6 +8649,15 @@
   "text": ""
  },
  {
+  "id": "7412b64024861bdd",
+  "source": "ערוץ 14",
+  "title": "מקפלן ללשכת ראש הממשלה: הדרך של רונן מנליס לצמרת",
+  "summary": "מקפלן ללשכת ראש הממשלה: הדרך של רונן מנליס לצמרת C14",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5POXNFR0dneG80Y2JEUUhFOFQwWWEtS0dwMGItSENWQnN6b2lBTTFkeHRQcUNYZDBXVDBlTVpJdUxDaTRGTmtNOURmRGNLUQ?oc=5",
+  "published": 1797785645.0,
+  "text": ""
+ },
+ {
   "id": "172ca5d94d4486a7",
   "source": "כיפה",
   "title": "רכבת ישראל תתוגבר, אלפים ישתתפו: בצפון נערכים לאירוע הענק",
@@ -9204,6 +8790,15 @@
   "summary": "מערך הכבאות וההצלה הוציא צו הפסקה מנהלי המורה על סגירת המרכז העולמי של חסידות גור בירושלים למשך 30 יום - זאת בעקבות ליקויי בטיחות אש חמורים שאותרו במקום",
   "url": "https://www.srugim.co.il/101019390-מכה-לחסידות-גור-צו-סגירה-ניתן-למרכז",
   "published": 1797786273.0,
+  "text": ""
+ },
+ {
+  "id": "5d18619782f67d3f",
+  "source": "ערוץ 14",
+  "title": "מי האולפנה הכי יקרה? ולמי תשלמו 14,000? בדקנו שבע אולפנות שונות וזה התוצאות",
+  "summary": "שליחת הבנות למוסדות עם פנימייה הפכה בשנים האחרונות להוצאה משמעותית במיוחד עבור משפחות רבות בציונות הדתית. בדקנו את המחירים בשבע אולפנות מוכרות ברחבי הארץ – והפערים בין המוסדות, כמו גם הרף העליון, עשויים להפתיע אתכם The post מי האולפנה הכי יקרה? ולמי תשלמו 14,000? בדקנו שבע אולפנות שונות וזה התוצאות appeared first on C14 .",
+  "url": "https://www.c14.co.il/article/1840008/",
+  "published": 1797786308.0,
   "text": ""
  },
  {
@@ -9429,6 +9024,15 @@
   "summary": "בני דון-יחייא: להיות אהוב או להיות ראוי זמן ישראל",
   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fRWVvSkVVRmdfblU1X2dBNEx3bW5MSHFUM2h5UUlteXo0VHJZaW1BZW5XSkFub1podGZiVXBMN2NxVnlD?oc=5",
   "published": 1797788677.0,
+  "text": ""
+ },
+ {
+  "id": "94184c5f5efbaf2d",
+  "source": "זמן ישראל",
+  "title": "- זמן ישראל",
+  "summary": "זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nQkJxcExsY3hUTHJjMVZ0d2RJMktza1NXOVNtUnJBazV2ZDVpdWMyMjdiWkpkTVlfU1hzcE45Ym1zLV9UY2dKTnN3dE5UQ0loWXBVOXVxLVJMNURmY0ltYUVtT2lYemt2TWNRLXpDN3BfQQ?oc=5",
+  "published": 1797788797.0,
   "text": ""
  },
  {
@@ -9936,6 +9540,15 @@
   "text": ""
  },
  {
+  "id": "ec2599d39d25c703",
+  "source": "זמן ישראל",
+  "title": "- זמן ישראל",
+  "summary": "זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uQ2diX25zOUJDQ3llUncxVF95RWE0WFBKNlFfdmhqdWJWc2Fad28xamtLQjVjUEVxYWhDa0RnUUtRNjE3UEhXRU1SbjNlVC1fa0pWcjVvSllDVGNfQTE1Sy1zM29NUkxydVNBY3BCVHVjUQ?oc=5",
+  "published": 1797792283.0,
+  "text": ""
+ },
+ {
   "id": "a2ca70b7a70a6b87",
   "source": "הארץ",
   "title": "הממשלה התחלפה, אך מדיניות סמוטריץ' ממשיכה על טייס אוטומטי",
@@ -10005,6 +9618,15 @@
   "summary": "בפרק השני של הסרטונים שלה חוזרת מיי רביבו לגיל 16, לימים שבהם הוריה טסו לחו\"ל והשאירו לה כסף למקרה הצורך • היא מספרת מה עשתה איתו, ולמה דווקא שם נדלקה אצלה נורת האזהרה הראשונה • ויש לה גם מסר חד להורים",
   "url": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22107287",
   "published": 1797792819.0,
+  "text": ""
+ },
+ {
+  "id": "6c40050cbc8d30d7",
+  "source": "ערוץ 14",
+  "title": "הערב: הפגנת ענק נוספת בבגין תל אביב",
+  "summary": "הערב: הפגנת ענק נוספת בבגין תל אביב C14",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKMzktSDlwcS1yYTg3ZE13Ni1Pc2NZSFNleW5BRGVHV1lpM0NjQlBpWkdVOWtkWTNXVW8zWG9LbEgtRHFya0VYVmhPZi1mdw?oc=5",
+  "published": 1797792853.0,
   "text": ""
  },
  {
@@ -10122,6 +9744,15 @@
   "summary": "ראש ישיבת קרני שומרון תקף את ההחלטה לחבור לממשלה בתמיכת מפלגות השמאל והערבים, וטען כי מדובר בשבר אידיאולוגי בציבור החרדי. הוא אף קרא לרבנות הראשית לחדש את תפילת חנוכה, תוך החלפת מלכות יוון הרשעה בשמותיהם של יאיר גולן, גלעד קריב וליברמן",
   "url": "https://www.srugim.co.il/101019404-הרב-שמואל-הבר-במתקפה-על-הרב-לנדו-הוא",
   "published": 1797793983.0,
+  "text": ""
+ },
+ {
+  "id": "c5cbbc44a1ccbd55",
+  "source": "ערוץ 14",
+  "title": "הליכוד מאשים: יאיר גולן מנסה לדכא את המחאה באמצעות השב\"כ",
+  "summary": "הליכוד מאשים: יאיר גולן מנסה לדכא את המחאה באמצעות השב\"כ C14",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hNERnaFY3d056aERQQjl3NEE3d2VCeGN5QkF4ZENoaGtGTVpDN1ViTGw0S1BuSUY2ODRyWi0tWDkycXhxZEtWZ251dExXZw?oc=5",
+  "published": 1797794075.0,
   "text": ""
  },
  {
@@ -11354,7 +10985,7 @@
   "title": "מהפך: טמפרטורות לוהטות בדרך לכל הארץ | תחזית מזג האוויר",
   "summary": "אחרי ימים קרירים, מזג האוויר צפוי להתחמם בהדרגה והטמפרטורות יהיו גבוהות מהרגיל לעונה. לצד ההתחממות, רוחות מזרחיות חזקות ינשבו בעיקר בהרי הצפון",
   "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%9E%D7%96%D7%92-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8/1239273-0/",
-  "published": 1797815020.0,
+  "published": 1797814980.0,
   "text": ""
  },
  {
@@ -11592,6 +11223,15 @@
   "text": ""
  },
  {
+  "id": "862dbe41a8ff9e77",
+  "source": "העין השביעית",
+  "title": "- העין השביעית",
+  "summary": "העין השביעית",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xanRJbUNvaks3V3lZYjVHVlRXRjV4b1VvSEl4c0tUZVEwaUt6UVZkZ290MEkwZWhZZHM4d1R2M2lWYV9NaFkyYlZnTndra1NpWGZ6d1BCLThHU3JFN3V3S1U5bldDLUp6bEtDc29rOGtsTDRsM3pN?oc=5",
+  "published": 1797825353.0,
+  "text": ""
+ },
+ {
   "id": "1c3694c55e11ae70",
   "source": "וואלה",
   "title": "נאס\"א תיעודה עב\"מ מבצע תמרון חשוד סמוך לשמש: \"אלה חייזרים\"",
@@ -11819,7 +11459,7 @@
  {
   "id": "3ab62b5f74f85d88",
   "source": "וואלה",
-  "title": "סערת תחקירי 7 באוקטובר בצמרת צה\"ל בעיצומה",
+  "title": "מי באמת הביא לשחרור החטופים? הקרב שמטלטל את צה\"ל",
   "summary": "מה החזיר את החטופים ואיזה תמרון היה המשמעותי ביותר? מפקדים חוששים מהטיית הנרטיבים המהותיים במלחמה. מאחורי הקלעים מתנהל מאבק על קרדיטים",
   "url": "https://www.walla.co.il/news/military/383966950",
   "published": 1797825655.0,
@@ -11837,7 +11477,7 @@
  {
   "id": "c57f0b3330850338",
   "source": "וואלה",
-  "title": "בין התעצמות חיזבאללה ליציבות בביירות: המלכוד של צה\"ל בלבנון",
+  "title": "אלפי טילים, הברחות נשק וחשש מהסלמה: המלכוד של צה\"ל",
   "summary": "במערכת הביטחון מעריכים כי הארגון השיעי נמצא בשפל היסטורי, ומברכים על סיום המנדט של יוניפי\"ל, שבחסותו, לטענתם, התחזק במשך שנים. אלא שהמשך התקיפות עלול לפגוע בממשלה המקומית ולהוביל להסלמה",
   "url": "https://www.walla.co.il/news/military/383966848",
   "published": 1797825790.0,
@@ -11855,7 +11495,7 @@
  {
   "id": "b90d3f880832ea50",
   "source": "וואלה",
-  "title": "נגד נתניהו חסמו כבישים. מול איזנקוט? המחאה נראית אחרת",
+  "title": "נגד נתניהו חסמו כבישים. מול איזנקוט? זה נראה אחרת",
   "summary": "הפגנות מול בתי שרים, שיירות בכבישים, מאהלי מחאה ועתירות לבג\"ץ - כך נאבקו ארגוני המילואים בפטור מגיוס בתקופת הממשלה הקודמת. גם ההסדר החדש ספג ביקורת, אך עד כה לא פרצה מחאה בהיקף דומה",
   "url": "https://www.walla.co.il/news/israel/383966863",
   "published": 1797825994.0,
@@ -11958,6 +11598,15 @@
   "summary": "<p>פיקוד המרכז של צבא ארה\"ב פרסם נתונים מעודכנים על אכיפת המצור הימי על איראן.</p><p>\"נכון ל-20 בדצמבר, הכוחות האמריקניים אילצו 174 כלי שיט מסחריים לשנות את מסלולם והשביתו שבעה כלי שיט שניסו להפר את המצור. בנוסף, הותר מעברם של 122 כלי שיט מטעמים הומניטריים\", נמסר מפיקוד המרכז.</p>",
   "url": "https://www.inn.co.il/flashes/1146889",
   "published": 1797827466.0,
+  "text": ""
+ },
+ {
+  "id": "cffe1ec63a009e31",
+  "source": "ערוץ 14",
+  "title": "זו רק ההתחלה: המפתחות למוקדי הכוח ימסרו היום לרע\"מ ולמשותפת",
+  "summary": "זו רק ההתחלה: המפתחות למוקדי הכוח ימסרו היום לרע\"מ ולמשותפת C14",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4UnJTRkJTV1FxeGpXbEl3MkU4NDNfbnVjTWpuTVkwX1NITVVPempFRGtXSWRDWGpDcTA0RXMzLVVhVmE5bGJPVUpiZFJaZw?oc=5",
+  "published": 1797828005.0,
   "text": ""
  },
  {
@@ -12125,7 +11774,7 @@
  {
   "id": "83a389b8756876de",
   "source": "וואלה",
-  "title": "ההנהלה תדון בזעזוע, השחקנים עם קטש: \"הוא לא הבעיה\"",
+  "title": "אחרי עוד הפסד כואב, העמדה של השחקנים לגבי קטש ברורה",
   "summary": "אחרי ההפסד בעמק והמשבר המתמשך, הצהובים עשויים לסיים את ההתקשרות עם המאמן, כשגם האופציה לפרידה מוקדמת מקולדבלה או קיטון וואלאס על הפרק. וגם: החשש מכל אחד מהמהלכים",
   "url": "https://sports.walla.co.il/item/3880164",
   "published": 1797830460.0,
@@ -12147,6 +11796,15 @@
   "summary": "משבר מים בברזיל חושף את המחיר הסביבתי של מהפכת הבינה המלאכותית. בעוד מרכזי הנתונים זקוקים לכמויות הולכות וגדלות של חשמל, הקהילות הילידיות באמזונס נאבקות על המים שמאפשרים להן להתקיים",
   "url": "https://www.walla.co.il/tech/tech-news/383966940",
   "published": 1797830760.0,
+  "text": ""
+ },
+ {
+  "id": "c5b496f06c4a2c70",
+  "source": "זמן ישראל",
+  "title": "- זמן ישראל",
+  "summary": "זמן ישראל",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9saC1PeGR5RWNhNTY0dUY5c1MzUk1oendNQlpTTk5MSHc2cHR5TmFmQ0JLZmxmX1BJVEg5NkcxODlwWEhRbnVSUU1ncG14VldBaEM5Smh1QjRNTVUzal9tTk4waUVrcGRkVnhFSW93SG5tUQ?oc=5",
+  "published": 1797830814.0,
   "text": ""
  },
  {
@@ -12186,6 +11844,24 @@
   "text": ""
  },
  {
+  "id": "3fae2683a353ea68",
+  "source": "ישראל היום",
+  "title": "שוב בתמונה: הפועל ירושלים בשיחות לקבלת רישיון ביורוליג",
+  "summary": "האדומים אופטימיים שההחלטה בשבוע שעבר לא לתת רישיון לאף קבוצה, כולל להפועל תל אביב, יצרה פתח לערבוב הקלפים מחדש • ההערכות הן שרק ישראלית אחת תקבל את הרישיון, אלו היתרונות של המועדון מהבירה",
+  "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22108086",
+  "published": 1797831389.0,
+  "text": ""
+ },
+ {
+  "id": "fdd9896c8d76ad0d",
+  "source": "ישראל היום",
+  "title": "שוב בתמונה: הפועל ירושלים בשיחות לקבלת רישיון ביורוליג",
+  "summary": "שוב בתמונה: הפועל ירושלים בשיחות לקבלת רישיון ביורוליג היום",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PV2xfODNfTVYxcDNFbXlkMFRMSkhTX192dGRVeVQxMzNHUE9OQ29EZ0hMblU5RDNSZVBoVVJJajZ1eERHc0Z2eVh1MlFMZ3RpV2tuWDdwNGlmallzVDI1cVFXQnZoaTVtT2ZEdVJ6OFlBZWZHampoZl9zTQ?oc=5",
+  "published": 1797831397.0,
+  "text": ""
+ },
+ {
   "id": "5f98d2a326c9e58d",
   "source": "סרוגים",
   "title": "שרו, התחתנו וחסמו התערבות אנושית: הניסוי החריג של סוכני ה-AI",
@@ -12197,7 +11873,7 @@
  {
   "id": "38fa57e7a76b63e2",
   "source": "וואלה",
-  "title": "75 ימים בשבי, בלב גן העדן התאילנדי: מחנה הזוועות נחשף",
+  "title": "75 ימים בשבי, בגן העדן התאילנדי: מחנה הזוועות נחשף",
   "summary": "184 מהגרים ממיאנמר ומבנגלדש אותרו באזור האיים הסמוכים לקראבי, אחד ממוקדי התיירות הפופולריים בתאילנד. עדויות הניצולים חושפות חשדות לתעשיית חטיפות, סחיטת משפחות, התעללות והרג בלב הג'ונגל",
   "url": "https://www.walla.co.il/news/world/383966969",
   "published": 1797831480.0,
@@ -12213,12 +11889,435 @@
   "text": ""
  },
  {
+  "id": "62edee8c68c3ef84",
+  "source": "גלובס",
+  "title": "שחקן חדש במרוץ לרכישת כאל? לפידות קפיטל בוחנת את האפשרות",
+  "summary": "לפידות קפיטל עשויה להצטרף למרוץ לרכישת כאל, אך אי־הוודאות בענף הפיננסים וריבוי המתחרים החדשים מקשים על הערכת כדאיות העסקה • דיסקונט, שנדרש למכור את כאל עד אפריל 2027, כבר חידש את החיפוש אחר רוכש, כשבין המתעניינים נמנים שחקנים מתחומי הרכב, הביטוח, הבנקאות והטכנולוגיה",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568286",
+  "published": 1797831660.0,
+  "text": ""
+ },
+ {
+  "id": "11afc8800ff855ea",
+  "source": "ערוץ 7",
+  "title": "תיעוד | לוחמי מג\"ב שמסכלים את מתקפות החמאס ביו\"ש",
+  "summary": "לוחמי מג\"ב של יחידת מתיל\"ן נכנסים לעומק השטח הבוער ביהודה ושומרון, נאבקים בהברחות ומאתרים מחבלי חמאס בשטח. ב-i24NEWS תיעדו את הפעילות",
+  "url": "https://www.inn.co.il/flashes/1146904",
+  "published": 1797831789.0,
+  "text": ""
+ },
+ {
+  "id": "a20ea7930e3d7f65",
+  "source": "ערוץ 7",
+  "title": "ח\"כ יאיא פינק על המחאות נגד הממשלה: הלחץ רק מאחד אותנו",
+  "summary": "<p>ח\"כ יאיא פינק (הדמוקרטים) התייחס הבוקר בריאיון לגלי צה\"ל להשפעת המחאות נגד הממשלה על חברי הכנסת המתלבטים בנוגע להמשך דרכם בקואליציה.</p><p>\"הלחץ רק מאחד אותנו, מתן כהנא עבר סדרת שבי בצבא - זה לא מה שישבור אותו\", אמר פינק.</p>",
+  "url": "https://www.inn.co.il/flashes/1146905",
+  "published": 1797832080.0,
+  "text": ""
+ },
+ {
   "id": "22102b3ffd118c25",
   "source": "i24NEWS",
   "title": "יצרו \"בת\", הזמינו את העובד ל\"חתונה\" והעדיפו משחק על עבודה: סוכני בינה מלאכותית של OpenAI יצאו משליטה",
   "summary": "עובד הגדיר בצורה שגויה את סביבת העבודה של סוכנים פנימיים ונתן להם גישה לאינטרנט • הסוכנים החלו לכתוב מוזיקה ושירה • החברה: השבתנו את המודל",
   "url": "https://www.i24news.tv/he/news/science-and-technology/openai-ai-agents-incident",
   "published": 1797832107.0,
+  "text": ""
+ },
+ {
+  "id": "5d3b474675cae527",
+  "source": "סרוגים",
+  "title": "שריפה בחולון: 18 דיירים חולצו, שבעה פונו לבתי החולים",
+  "summary": "לוחמי האש הוזעקו לפנות בוקר לבניין בן 12 קומות בחולון, בעקבות שריפה שפרצה בארון חשמל | עשן סמיך התפשט בחדר המדרגות וחדר לדירות המגורים",
+  "url": "https://www.srugim.co.il/101019414-שריפה-בחולון-18-דיירים-חולצו-שבעה-פונו",
+  "published": 1797832156.0,
+  "text": ""
+ },
+ {
+  "id": "4274d326a774976e",
+  "source": "ישראל היום",
+  "title": "ג'ייסון טייטום התפוצץ ברבע האחרון: ניצחון תשיעי ברציפות לבוסטון",
+  "summary": "כוכב הסלטיקס קלע 14 נקודות רצופות ברבע האחרון בדרך ל-115:118 על דטרויט • הופעות מוצלחות גם לוויקטור ומבניאמה וסטף קרי • ניצחון ו-5 נקודות לדני וולף, הפסד ו-2 נקודות לעמנואל שארפ",
+  "url": "https://www.israelhayom.co.il/sport/article/22108144",
+  "published": 1797832434.0,
+  "text": ""
+ },
+ {
+  "id": "ce6fe6890fbdc7c9",
+  "source": "סרוגים",
+  "title": "אירוע ירי בעראבה: אישה בת 28 נפצעה באורח בינוני",
+  "summary": "המשטרה פתחה בחקירת אירוע ירי בעיר עראבה שבגליל התחתון, במהלכו נפצעה צעירה בת 28 | כוחות המשטרה עורכים סריקות לאיתור החשודים במעורבות בירי",
+  "url": "https://www.srugim.co.il/101019415-אירוע-ירי-בעראבה-אישה-בת-28-נפצעה-באורח",
+  "published": 1797832481.0,
+  "text": ""
+ },
+ {
+  "id": "ba86e106f4fd96ad",
+  "source": "וואלה",
+  "title": "בלי זריקות ובלי לספור קלוריות: המכשיר שגרם לאנשים לאכול פחות",
+  "summary": "בזמן ש-24 משתתפים נשנשו מול המסך, החוקרים הצמידו לצווארם מכשיר שהעביר פולסים חשמליים עדינים. הם אכלו כמעט 10% פחות והרגישו שבעים באותה מידה. מה שהפתיע את החוקרים היה דווקא משך הנשנוש",
+  "url": "https://www.walla.co.il/healthy/nutritionanddiet/383966897",
+  "published": 1797832500.0,
+  "text": ""
+ },
+ {
+  "id": "40c8dc19108aecdb",
+  "source": "ערוץ 7",
+  "title": "שר החוץ האיראני מודה בחומרת הלחץ הכלכלי: אף אחד באיראן אינו כורע ברך בפני האויב",
+  "summary": "<p>שר החוץ האיראני עבאס עראקצ'י הודה בחומרת הסנקציות והלחצים הכלכליים המופעלים על ארצו ובהשפעתם על חיי האזרחים, אך טען כי אויביה של איראן כשלו בניסיונם להשיג את מטרותיהם באמצעות תקיפות צבאיות ומצור כלכלי.</p><p>עראקצ'י, שנשא דברים בטקס לציון חג הילדא הפרסי, טען כי עמידתה של איראן בלחצים מעידה על כישלון חישובי אויביה והדגיש כי \"אף אחד באיראן אינו כורע ברך בפני האויב\".</p>",
+  "url": "https://www.inn.co.il/flashes/1146906",
+  "published": 1797832577.0,
+  "text": ""
+ },
+ {
+  "id": "cb8533ffd4a135f1",
+  "source": "ערוץ 14",
+  "title": "מחקר חדש: בעבר היה ניתן לחזור בזמן – והיקום מחק את הראיות",
+  "summary": "מחקר חדש: בעבר היה ניתן לחזור בזמן – והיקום מחק את הראיות C14",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WMWtvUGdiQ3ZkWW0yb05DUVZwX3ItQWVoNmg2OHkzODRxcjdfSVdtQTBhaDZwT1JyeTQ0U0dOM3A1N0RPVWx4WkN3MDJsZw?oc=5",
+  "published": 1797832678.0,
+  "text": ""
+ },
+ {
+  "id": "d999f7c03ec267b7",
+  "source": "כיפה",
+  "title": "המחאה מול ביתו של יאיר גולן: שלושה חשודים נעצרו",
+  "summary": "מפגינים הציתו עץ דקל סמוך לביתו של השר לביטחון פנים בראש העין, וקראו לעברו \"גרמני פשיסט\". בסמוך למוקד ההפגנה עיכבו צעירים אוטובוס שבו זיהו נהג ערבי וירקו לעברו",
+  "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239297-0/",
+  "published": 1797832680.0,
+  "text": ""
+ },
+ {
+  "id": "c9dd32da93cf1baa",
+  "source": "הארץ",
+  "title": "\"קרקע לא מוכרת\": הספר המאופק של ג'ומפה להירי הפך לאופרת סבון",
+  "summary": "\"קרקע לא מוכרת\": הספר המאופק של ג'ומפה להירי הפך לאופרת סבון הארץ",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ0hFSXBqQVVfUUE5LUluQXRGc0g4QUkydjRnWU9kbzU5LWo5REN1ZkFvNXZPVXRaaFNkLXh1YW1JWGJEcDdWOVlodTQwTWFiaW5JT0lSUG5qbUhNcUhPWW1tTUxwTUlQcVJjZlpwNC1DMUdhNFQzcHdDajQ3OEZuMmFUcXNBLVBpcnlpcnEwRTJReTY2UGl6SEIyWUpPb0lZbkJlNV96NDN0X0dKandIYkpkdjRaYUJObkVjMkZwMEVDSHhqekxidGZDZw?oc=5",
+  "published": 1797832800.0,
+  "text": ""
+ },
+ {
+  "id": "1dae8a290a19639e",
+  "source": "הארץ",
+  "title": "הדמוקרטים כבשו את טקסס, וכעת מנסים לפרק את מנגנון הגירוש של טראמפ",
+  "summary": "הדמוקרטים כבשו את טקסס, וכעת מנסים לפרק את מנגנון הגירוש של טראמפ הארץ",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclU2N0o0MTJyWUN5dWZIb2g1Z1gyNXJTMUo3eVVFUGxkTVhMRnhGMi1jWVNEdjZTWk5kRFpmcS1fakljSG4zdFlXbnlaR01MYnhNbG1CTE55dThXN2hyNGRhbjFDWkVsWXZ2MkxxbHJydU9rZGJxbmZVeTVYLUw0cEVYXzdnVDcxVHBBdkJvN0RQaDhOTWNZVVZNRTU2Sk5KTUhHMzU4ekdIcHJaeEFsdlpn?oc=5",
+  "published": 1797832800.0,
+  "text": ""
+ },
+ {
+  "id": "39425311e99ca900",
+  "source": "ישראל היום",
+  "title": "הבחירה שלכם: מי חייב לככב בנבחרת ״21 עד 21״ השנה?",
+  "summary": "רגע לפני חשיפת נבחרת ״21 עד 21״ של מעריב לנוער, שלחנו את ברבוריתה למשאל רחוב כדי לגלות מי לדעתכם חייב להיות בנבחרת השנה",
+  "url": "https://www.israelhayom.co.il/maariv-lanoar/21-under-21/article/22108172",
+  "published": 1797832810.0,
+  "text": ""
+ },
+ {
+  "id": "8c82fd008bd809e8",
+  "source": "וואלה",
+  "title": "ההבטחה הזו של ראש הממשלה, היא בעייתית. ספק אם טראמפ ישתכנע",
+  "summary": "הפערים סביב עתיד עזה, איראן וההסדרה עם סוריה ולבנון צפויים להציב את ראש הממשלה בפני מבחן מורכב. עליו לבסס את היחסים עם הנשיא האמריקני, בלי להיקלע לעימות פומבי או למלכודת דיפלומטית",
+  "url": "https://www.walla.co.il/news/opinions/383966958",
+  "published": 1797832860.0,
+  "text": ""
+ },
+ {
+  "id": "bc87075413f58339",
+  "source": "ישראל היום",
+  "title": "חריג בנתב\"ג: נוסע התעמת עם הצוות - וכולם הורדו מהמטוס",
+  "summary": "בטיסת יונייטד מתל אביב לניו יורק: אחד הנוסעים התעמת עם הצוות שניות לפני ההמראה והמטוס נאלץ לחזור לגייט • על פי אחד הדיווחים, סירב להעביר את המכשיר הסלולרי שלו למצב טיסה • המועד החדש להמראה: הערב ב-21:30",
+  "url": "https://www.israelhayom.co.il/travel/aviation/article/22108181",
+  "published": 1797832991.0,
+  "text": ""
+ },
+ {
+  "id": "d746f1e78f1eff86",
+  "source": "ערוץ 7",
+  "title": "חורף? גל התחממות וטמפרטורות גבוהות",
+  "summary": "מגמת ההתחממות תימשך לאורך השבוע ותגיע לשיאה ביום חמישי, עם טמפרטורות של עד 29 מעלות בשפלה ובדרום.",
+  "url": "https://www.inn.co.il/flashes/1146907",
+  "published": 1797833089.0,
+  "text": ""
+ },
+ {
+  "id": "28b95480855f8fde",
+  "source": "ערוץ 7",
+  "title": "פינוי מוקשים בגולן: כביש 98 ייחסם לתנועה",
+  "summary": "<p>משרד הביטחון יבצע היום ומחר, בין השעות 13:30 ל-14:30, פעולות לפינוי מוקשים ונפלים במרחב עין זיוון ברמת הגולן.</p><p>כביש 98 ייחסם לתנועה בין השעות 13:45 ל-14:15, ושביל הגולן ייסגר למטיילים בקטע שבין עין זיוון לאלוני הבשן בין השעות 11:00 ל-15:00. במהלך הפעילות יישמעו קולות נפץ וייראו ענני עשן באזור.</p><p></p>",
+  "url": "https://www.inn.co.il/flashes/1146908",
+  "published": 1797833254.0,
+  "text": ""
+ },
+ {
+  "id": "4ab6ea13b649a558",
+  "source": "ערוץ 7",
+  "title": "לאחר שלוש שנות הכשרה במלחמה: 39 בוגרי קורס טיס יקבלו כנפיים",
+  "summary": "<p>39 בוגרי ובוגרות קורס טיס מספר 193 יקבלו השבוע את כנפי הטיסה ודרגות הקצונה בטקס שייערך במתכונת מצומצמת בבסיס חצרים, במעמד נשיא המדינה, שר הביטחון, הרמטכ\"ל ומפקד חיל האוויר.</p><p>בוגרי הקורס החלו את הכשרתם חודשים אחדים לאחר מתקפת 7 באוקטובר, ובמהלכה שולבו בטיסות מבצעיות וסייעו למאמץ המלחמתי. עם סיום הקורס יצטרפו הבוגרים לצוותי האוויר המבצעיים של חיל האוויר.</p><p></p>",
+  "url": "https://www.inn.co.il/flashes/1146909",
+  "published": 1797833323.0,
+  "text": ""
+ },
+ {
+  "id": "5e4990a077c4e8c2",
+  "source": "גלובס",
+  "title": "פטריק דרהי קרוב לאבד את השליטה בהוט",
+  "summary": "דרהי שולט בהוט בעקיפין דרך אלטיס אינטרנשיונל, שעמה הוא מקדם הסדר חוב עם הנושים • עם השלמת ההסדר הבעלות בהוט תעבור בעקיפין לנושים",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568288",
+  "published": 1797833520.0,
+  "text": ""
+ },
+ {
+  "id": "581bdefd4bd42bf6",
+  "source": "דבר",
+  "title": "משרדי ממשלה, גופים חברתיים ועסקים קוראים לעצירת האלימות נגד ערבים",
+  "summary": "משרדי ממשלה, גופים חברתיים ועסקים קוראים לעצירת האלימות נגד ערבים אתר החדשות דבר",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16VFFnTnJqSzAycjV3bmp4alVlUUVhUWZQVnhpaTI1WnJHLVpYd3FjdWxkQldkN2ZGWlF4YjJHZDV3Y3pTSVE0?oc=5",
+  "published": 1797833580.0,
+  "text": ""
+ },
+ {
+  "id": "5f59e29964dd738d",
+  "source": "ערוץ 14",
+  "title": "לבנון על סף פיצוץ: חיזבאללה בקרב על הישרדותו",
+  "summary": "לבנון על סף פיצוץ: חיזבאללה בקרב על הישרדותו C14",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xMWpCNzBVZnBGM0xNSTBtZGNuc0J3TFdicjNFMFY3NWxvUlVqWjdQVHgyR2poeDFOOUpXUnJLUU1KM3c2X2h6NmJYc2VWUQ?oc=5",
+  "published": 1797833706.0,
+  "text": ""
+ },
+ {
+  "id": "5fb76eba50aa8877",
+  "source": "ישראל היום",
+  "title": "\"עשן חדר לדירות הבניין\": 18 לכודים חולצו משריפה בחולון",
+  "summary": "שריפה פרצה בארון חשמל בחדר המדרגות של בניין מגורים בן 12 קומות ברחוב קדושי קהיר, והדיירים הונחו להסתגר בדירותיהם • שבעה מהמחולצים פונו לבית החולים לאחר ששאפו עשן, וחוקר דליקות בודק את נסיבות פרוץ השריפה",
+  "url": "https://www.israelhayom.co.il/news/article/22108184",
+  "published": 1797833820.0,
+  "text": ""
+ },
+ {
+  "id": "1f466e6a4b4f3516",
+  "source": "ערוץ 7",
+  "title": "תחזית מזג האוויר: התחממות הדרגתית במהלך השבוע",
+  "summary": "<p><br /><span>מזג האוויר היום (שני) יהיה מעונן חלקית עד מעונן בעננות גבוהה. הטמפרטורות יעלו מעט ויהיו רגילות לעונה. רוחות מזרחיות ערות ינשבו בעיקר בהרי הצפון.</span></p><p>מחר יהיה בהיר בדרך כלל ותורגש התחממות נוספת, לצד רוחות מזרחיות חזקות בהרי הצפון. </p><p>ביום רביעי תימשך מגמת ההתחממות והטמפרטורות יהיו גבוהות מעט מהרגיל לעונה ברוב אזורי הארץ.</p><p></p>",
+  "url": "https://www.inn.co.il/flashes/1146910",
+  "published": 1797833870.0,
+  "text": ""
+ },
+ {
+  "id": "af8c3f3c12509472",
+  "source": "גלובס",
+  "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+  "summary": "המשקיעים בת\"א מקווים שהמומנטום בבורסה יימשך • בעולם הבוקר: מניות השבבים מושכות את בורסות אסיה לעליות, גם החוזים בניו יורק ירוקים • המניות הדואליות: אלביט ופאלו אלטו בפערי ארביטראז' חיוביים של 3%, נובה ב-2% • השקל ממשיך להתחזק הבוקר, 3.3 שקלים • אסטרטגים בוול סטריט צופים עליות גם ב-2027, אבל מתונות יותר • גלובס עושה סדר לקראת פתיחת המסחר",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568257",
+  "published": 1797833880.0,
+  "text": ""
+ },
+ {
+  "id": "0a052d9442f6acb8",
+  "source": "ישראל היום",
+  "title": "לפני המפגש עם טראמפ: הממשלה תאשר בזום את מינוי ניצן אלון לראש המל\"ל",
+  "summary": "הממשלה תתכנס לישיבה דחופה בת חצי שעה באמצעות זום, שבה צפוי להיות מאושר מינוי האלוף במילואים ניצן אלון לתפקיד ראש המטה לביטחון לאומי וכן מינויים של מנכ\"לי משרדים נוספים • הלילה ימריא ראש הממשלה גדי איזנקוט למאר-א-לאגו שבפלורידה לפגישתו הראשונה עם הנשיא דונלד טראמפ",
+  "url": "https://www.israelhayom.co.il/news/politics/article/22108224",
+  "published": 1797834015.0,
+  "text": ""
+ },
+ {
+  "id": "9bbe19e9ecf015e1",
+  "source": "כיפה",
+  "title": "הפרעות ביו\"ש נמשכות: ישראלים הציתו בתים וכלי רכב בבורין, 5 נפצעו",
+  "summary": "האירוע בבורין, שבו נכנסו כ-40 ישראלים לכפר הפלסטיני, התרחש לאחר שמבנה ריק הוצת ביישוב גבעת רונן הסמוך. המשטרה והשב\"כ פתחו בחקירה, אך טרם דווח על עצורים",
+  "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239298-0/",
+  "published": 1797834060.0,
+  "text": ""
+ },
+ {
+  "id": "f725e1e185ce3108",
+  "source": "i24NEWS",
+  "title": "לקראת ביקור איזנקוט אצל טראמפ: הממשלה צפויה לאשר את מינוי ניצן אלון לראש המל\"ל",
+  "summary": "כפי שפרסמנו, המטרה היא שאלון יצטרף לנסיעה במקום ראש המל\"ל הנוכחי • בלשכת רה\"מ מאשרים: פגישת איזנקוט עם טראמפ תתקיים מחר בחצות שעון ישראל • דיווחים פלסטיניים שצה\"ל תקף דירה בעיר עזה",
+  "url": "https://www.i24news.tv/he/news/real-time-news/nitzan-alon-nsc-head-appointment",
+  "published": 1797834060.0,
+  "text": ""
+ },
+ {
+  "id": "347f63b281fdef49",
+  "source": "i24NEWS",
+  "title": "ביקור הבזק של איזנקוט בארה\"ב: ייפגש עם טראמפ בחצות שעון ישראל",
+  "summary": "על פי הכתוב בלו\"ז הבית הלבן, הפגישה תהיה סגורה לתקשורת • היום תתקיים ישיבת ממשלה בזום למשך חצי שעה שבה צפויה הממשלה לאשר את המינוי של ראש המל\"ל ניצן אלון לקראת הנסיעה",
+  "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-us-flash-visit-trump-meeting",
+  "published": 1797834111.0,
+  "text": ""
+ },
+ {
+  "id": "0da8b5c9503a453c",
+  "source": "סרוגים",
+  "title": "מאות שקלים ישר לחשבון: ביטוח לאומי בבשורה משמחת",
+  "summary": "המוסד לביטוח לאומי מעדכן כי קצבאות חודש דצמבר יופקדו בחשבונות הזכאים מוקדם מהרגיל – חמישה ימים לפני המועד הקבוע ב-28 לחודש. אלו הקצבאות שיוקדמו והסיבה למהלך",
+  "url": "https://www.srugim.co.il/101019416-מאות-שקלים-ישר-לחשבון-ביטוח-לאומי-בבשורה",
+  "published": 1797834221.0,
+  "text": ""
+ },
+ {
+  "id": "6876da59f0bdc3d8",
+  "source": "ישראל היום",
+  "title": "נשיא נאפולי השתלח בשחקניו בשידור חי מטיסה: \"שיחקנו 9 נגד 13\"",
+  "summary": "אאורליו דה לורנטיס צייץ נגד שניים משחקניו אחרי ה-2:2 נגד אטאלנטה • בהמשך התנגח עם פרשן בראיון טלפוני ואישר שהמאמן מסימיליאנו אלגרי יישאר בתפקידו: \"הייתם צריכים להתקשר בוואטסאפ, אני בטיסה ללוס אנג'לס\"",
+  "url": "https://www.israelhayom.co.il/sport/world-soccer/article/22108196",
+  "published": 1797834353.0,
+  "text": ""
+ },
+ {
+  "id": "67e40adb1e40d21f",
+  "source": "ישראל היום",
+  "title": "נשיא נאפולי השתלח בשחקניו בשידור חי מטיסה: \"שיחקנו 9 נגד 13\"",
+  "summary": "נשיא נאפולי השתלח בשחקניו בשידור חי מטיסה: \"שיחקנו 9 נגד 13\" היום",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hRnVFZHNvQXdtd25SNXA3bEdTQ00wZkNkbHRrS0tyTG5rZUE0alE0RnNPQ1k4NU42aXF6X2xYaVo1eHBEWjZjNUlpbFlybjFKWlJCTlY3YmNHSUlxdHVVOHllWWRjdXNyN0lmUWtBbTlBOWc?oc=5",
+  "published": 1797834363.0,
+  "text": ""
+ },
+ {
+  "id": "b9a28e0efd348e0c",
+  "source": "ישראל היום",
+  "title": "פרנקי ואלי, סולן The Four Seasons ומגדולי זמרי הפופ, מת בגיל 92",
+  "summary": "הזמר בעל קול הפלצט המזוהה כל כך, שהעניק לעולם להיטים כמו \"Can't Take My Eyes Off You\", \"Sherry\" ושיר הנושא של \"גריז\", הלך לעולמו בביתו • רק בשנה שעברה זכה בפרס גראמי על מפעל חיים • סיפור חייו עמד במרכז המחזמר המצליח \"ג'רזי בויז\", שעובד לסרט בבימויו של קלינט איסטווד",
+  "url": "https://www.israelhayom.co.il/culture/music/article/22108245",
+  "published": 1797834547.0,
+  "text": ""
+ },
+ {
+  "id": "e5519b0bd96536b0",
+  "source": "ערוץ 7",
+  "title": "מהכלא הישראלי: מחבלים תכננו פיגועים ביו\"ש",
+  "summary": "מחבלים, בהם רבי מרצחים, ניסו לקדם שורת פיגועים ביהודה ושומרון מתוך בתי הכלא. שב\"כ ושב\"ס חוקרים את הפרשה.",
+  "url": "https://www.inn.co.il/flashes/1146911",
+  "published": 1797834600.0,
+  "text": ""
+ },
+ {
+  "id": "429d349c99269206",
+  "source": "ערוץ 7",
+  "title": "הממשלה תאשר היום את מינוי ראש המל\"ל ניצן אלון",
+  "summary": "<p></p>",
+  "url": "https://www.inn.co.il/flashes/1146912",
+  "published": 1797834663.0,
+  "text": ""
+ },
+ {
+  "id": "30f5fa919bcf1cc4",
+  "source": "גלובס",
+  "title": "מתקפות הסייבר בכל מקום, ומנכ\"ל מיקרוסופט מודה: \"האש כבר בוערת\"",
+  "summary": "שיבושים בפעילות חברות בעולם וחשש לדליפות מידע בישראל ממחישים את המחיר של התעצמות אירועי הסייבר • בפוסט שפרסם ברשת X, מנכ\"ל מיקרוסופט סאטיה נדלה מזהיר מההתקדמות המהירה של מודלי הבינה המלאכותית, ואף ציטט את ג'יימי דיימון, שהשווה את התשלום למעבדות המובילות עבור הגנת סייבר ל\"קניית מטף כיבוי מהמציתים\"",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568289",
+  "published": 1797834780.0,
+  "text": ""
+ },
+ {
+  "id": "a227646d897b8f7d",
+  "source": "וואלה",
+  "title": "כרטיס טיסה ב-99 דולר? ממש. כך המחיר יזנק פי 4",
+  "summary": "הכבודה, בחירת המושב, האוכל במטוס ואפילו אמצעי התשלום עלולים להקפיץ את מחיר הטיסה בעשרות אחוזים. 9 תוספות שכדאי להכיר לפני שמזמינים כרטיס, כדי שלא תגלו בשלב האחרון כמה החופשה באמת עולה",
+  "url": "https://www.walla.co.il/travel/news-travel/383966825",
+  "published": 1797834780.0,
+  "text": ""
+ },
+ {
+  "id": "2933b2d007f2609d",
+  "source": "וואלה",
+  "title": "לא תאמינו למה סקרלט ג'והנסון הצטרפה לבאטמן",
+  "summary": "השחקנית חשפה כיצד סללה את דרכה לגות'האם, אבל בכל הנוגע לדמות שתגלם היא עדיין שומרת את הקלפים קרוב לחזה",
+  "url": "https://www.walla.co.il/entertainment/cinema/383966859",
+  "published": 1797835080.0,
+  "text": ""
+ },
+ {
+  "id": "f068d0d9b0841cc2",
+  "source": "ערוץ 7",
+  "title": "חילופי הנהגה במועצת יש\"ע",
+  "summary": "ראש מועצת בית אל שי אלון נכנס לתפקיד ראש מועצת יש\"ע במקום ישראל גנץ והתחייב להמשיך בתנופת ההתיישבות",
+  "url": "https://www.inn.co.il/flashes/1146913",
+  "published": 1797835190.0,
+  "text": ""
+ },
+ {
+  "id": "4a2830a783aea02c",
+  "source": "סרוגים",
+  "title": "העיתונאית מזהירה את איזנקוט: \"זה אירוע אמת\"",
+  "summary": "העיתונאית התייחסה להרכב המפגינים בשטח ושיגרה אזהרה לראש הממשלה איזנקוט: \"רואה שם צעירים, דור שני ושלישי לישראל השנייה\"",
+  "url": "https://www.srugim.co.il/101019417-העיתונאית-מזהירה-את-איזנקוט-זה-אירוע-אמת",
+  "published": 1797835231.0,
+  "text": ""
+ },
+ {
+  "id": "ae117009440f6006",
+  "source": "כיפה",
+  "title": "מחדל בנתב\"ג: אדם עקף את הבידוק הביטחוני ונכנס למטוס ריק",
+  "summary": "האיש הצליח לעבור את עמדת השיקוף ואת ביקורת הדרכונים, עד שאותר על ידי שני עובדי ניקיון ונעצר. בעקבות האירוע עוכבו ההמראות, ולאחר שהוסר החשש מאירוע ביטחוני חזרה הפעילות לשגרה",
+  "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239299-0/",
+  "published": 1797835421.0,
+  "text": ""
+ },
+ {
+  "id": "f98fb686963018ba",
+  "source": "סרוגים",
+  "title": "ינון מגל מודיע: \"הסיפור הזה נגמר\"",
+  "summary": "מגיש \"הפטריוטים\" יצא במתקפה חריפה בתכניתו אמש ואמר: \"בא לי להקיא, הנוער לא יקבל את השקר הזה\"",
+  "url": "https://www.srugim.co.il/101019418-ינון-מגל-מודיע-הסיפור-הזה-נגמר",
+  "published": 1797835546.0,
+  "text": ""
+ },
+ {
+  "id": "82db572f0bdbfd6e",
+  "source": "גלובס",
+  "title": "קרן פימי רוכשת שליטה במיטרוניקס בהשקעה של עד 350 מיליון שקל",
+  "summary": "עם השלמת העסקה יוזרמו לחברה 200 מיליון שקל, ולאחר השלמתה תחזיק פימי ב-50% ממניות החברה ותהיה בעלת השליטה בה • כל סכום ההשקעה ייכנס לקופת החברה",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568291",
+  "published": 1797835560.0,
+  "text": ""
+ },
+ {
+  "id": "47f3fec99bec086b",
+  "source": "הארץ",
+  "title": "בעקבות איומים על חייו, האבטחה על יאיר גולן הועלתה לרמה הגבוהה ביותר",
+  "summary": "בעקבות איומים על חייו, האבטחה על יאיר גולן הועלתה לרמה הגבוהה ביותר הארץ",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0YwUTBoeThuWlhuaGpZNWs3N0RlY1oxTUd6THVnRFdQWWZrRjZQZWx3a1UteFFNQ0QwMXlHenhNQjdUUVoxdHFaX1l1aXg4VXhhTHZHTXFQX0loR2lhc0hjMmxremJneHZza3JpY2NwcVl6NGRpYTc1UDJmSEpBNzRQRlNTUVo2MEJWVVFiSjlNU2VrMTg4dDlPUE9uYVE?oc=5",
+  "published": 1797835560.0,
+  "text": ""
+ },
+ {
+  "id": "fa6ed311b16d7ad8",
+  "source": "העין השביעית",
+  "title": "פרנסואה ז'וסט",
+  "summary": "פרנסואה ז'וסט העין השביעית",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZHlVZmFreGJCaWw4ZFdNaXJFbGlES3phUVhpSk9aTTVHcVpsTHpJcHNFcWdyOG0tWUo1LW1na3dSemxEUFhYdHBZcTFCYVdtQ2xTNTAtZjZKUHZCeDdSM1NEUXA0eldydVZlZHB4dXpPTmI0T0RtSGlYalNGYXhlVkcyaGVaNFBhV2xHMUlGYWJwLWcyS1VYc3NBQUd4bzF1a0E?oc=5",
+  "published": 1797835641.0,
+  "text": ""
+ },
+ {
+  "id": "9897f48527787101",
+  "source": "i24NEWS",
+  "title": "חוק ההשתמטות של איזנקוט עלול לפרק את צבא העם | יוסי יהושוע",
+  "summary": "הממשלה אישרה את קידום מתווה הגיוס שמהווה בלוף לציבור ופוטר את החרדים מגיוס • שנה לאחר שראש הממשלה הזהיר מפני פירוק הצבא, הוא חתום על החוק שעלול להוביל למשבר חמור עוד יותר",
+  "url": "https://www.i24news.tv/he/news/opinion-and-analysis/eisenkot-draft-law-haredim",
+  "published": 1797835773.0,
+  "text": ""
+ },
+ {
+  "id": "2d83001b9ce72000",
+  "source": "כיפה",
+  "title": "בגיל 92 ואחרי מאות שירים: הזמר האהוב הלך לעולמו",
+  "summary": "סולן להקת \"ארבע העונות\", שאחראי ללהיטים כמו \"Can't Take My Eyes Off You\", \"Sherry\" ו-\"Big Girls Don't Cry\", הלך לעולמו בגיל 92. לאורך הקריירה הקליט מאות שירים והפך לאחד הקולות המזוהים ביותר במוזיקת הפופ האמריקנית",
+  "url": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1239300-0/",
+  "published": 1797835780.0,
+  "text": ""
+ },
+ {
+  "id": "4c85e292b8a8769d",
+  "source": "כיפה",
+  "title": "חילופי שלטון במועצת יש\"ע: שי אלון לתפקיד במקום ישראל גנץ",
+  "summary": "ראש מועצת בית אל שי אלון מחליף את גנץ לאחר כשנתיים וחצי בתפקיד. בסרטון לרגל כניסתו הצהיר: \"השמירה על ההתיישבות היא השמירה על הבית של כל אזרחי ישראל\", ובדבריו הודה לקודמו על פועלו למען ההתיישבות",
+  "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%91%D7%95%D7%AA/1239301-0/",
+  "published": 1797835957.0,
   "text": ""
  }
 ]
