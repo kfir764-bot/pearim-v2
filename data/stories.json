@@ -1,279 +1,4 @@
 {
- "1e5b11681a": {
-  "id": "1e5b11681a",
-  "items": [
-   {
-    "id": "0aa0f30d68ec04fd",
-    "source": "ערוץ 7",
-    "title": "הליכוד משיב לליברמן: \"עדיף שישתוק\"",
-    "summary": "<p>בליכוד הגיבו למתקפה של שר הביטחון אביגדור ליברמן על בנימין נתניהו ומסרו: \"בערב שבו אחמד טיבי חוגג עם רעולי פנים ודגלי פלסטין בטייבה רק בזכות אביגדור ליברמן שסלל את דרכו לממשלה, עדיף שישתוק\".</p>",
-    "url": "https://www.inn.co.il/flashes/1147734",
-    "published": 1798142801.0,
-    "text": ""
-   },
-   {
-    "id": "b029e6758a7e48c8",
-    "source": "ערוץ 14",
-    "title": "הליכוד משיב לליברמן: סללת את הדרך לטיבי - עדיף שתשתוק",
-    "summary": "הליכוד משיב לליברמן: סללת את הדרך לטיבי - עדיף שתשתוק C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oOUNoSE1CR1d3SmR2a0NMYTdoclYwSU4wOUxMVVA4ZTlpRWlZUndQU3FTWW8xakVqLUI1dTcycFJoQ1VQQXN2WDYyOGdMQQ?oc=5",
-    "published": 1798143654.0,
-    "text": ""
-   }
-  ],
-  "title": "הליכוד משיב לליברמן: סללת את הדרך לטיבי - עדיף שתשתוק",
-  "section": "חדשות",
-  "latest": 1798143654.0,
-  "provider": "openrouter",
-  "fields": [],
-  "table": {
-   "0aa0f30d68ec04fd": {},
-   "b029e6758a7e48c8": {}
-  },
-  "gaps": {},
-  "outliers": {
-   "0aa0f30d68ec04fd": [],
-   "b029e6758a7e48c8": []
-  },
-  "in_headline": {
-   "0aa0f30d68ec04fd": [],
-   "b029e6758a7e48c8": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "c464c1c320": {
-  "id": "c464c1c320",
-  "items": [
-   {
-    "id": "83412c2c0ea73914",
-    "source": "ערוץ 14",
-    "title": "נתניהו על הסרטון של ח\"כ טיבי מטייבה: \"מכירת חיסול של המדינה\"",
-    "summary": "נתניהו על הסרטון של ח\"כ טיבי מטייבה: \"מכירת חיסול של המדינה\" C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02Q1FiMUxqaHRYRy1pU1ZJQnNJOER0UmVmNVN6OF9BYmVHMDVtSG04LXMxOUNLdFdCbHQ4elpxTHF2U0tnMGlRZlB2RGEwQQ?oc=5",
-    "published": 1798142208.0,
-    "text": ""
-   },
-   {
-    "id": "3394b43307617f86",
-    "source": "ערוץ 7",
-    "title": "נתניהו בעקבות האירועים בטייבה: \"איזנקוט ממשיך במכירת החיסול של המדינה\"",
-    "summary": "<p>יו\"ר האופוזיציה בנימין נתניהו תקף את ראש הממשלה בעקבות האירועים האלימים בטייבה. </p><p>\"איזנקוט מינה השבוע את שותפו אחמד טיבי ליו\"ר ועדת הבריאות. היום הוא חוגג בטייבה עם רעולי פנים ודגלי אש\"ף. איזנקוט שתלוי בכל דקה בתומכי טרור ממשיך במכירת החיסול של המדינה כדי לשמור על כיסאו\", אמר נתניהו.</p>",
-    "url": "https://www.inn.co.il/flashes/1147730",
-    "published": 1798142400.0,
-    "text": ""
-   },
-   {
-    "id": "ccefabc72a37ed62",
-    "source": "ישראל היום",
-    "title": "מגי טביבי עונה למבקרים: ״הנה התשובה״",
-    "summary": "יממה לאחר שנבחר אחמד טיבי לראשות ועדת הבריאות, מגישת המהדורה המרכזית של ערוץ 14 שיתפה סרטון מההפגנה בטייבה • והעבירה מסר למי שביקרו את המחאה נגדו",
-    "url": "https://www.israelhayom.co.il/culture/internet-culture/article/22138053",
-    "published": 1798142814.0,
-    "text": ""
-   }
-  ],
-  "title": "נתניהו ומגיבים על סרטון ח״כ טיבי מטייבה",
-  "section": "פוליטיקה",
-  "latest": 1798142814.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "אמירה מכירת חיסול של המדינה"
-   },
-   {
-    "key": "f2",
-    "label": "אישיות טיבי"
-   },
-   {
-    "key": "f3",
-    "label": "אירוע טייבה"
-   }
-  ],
-  "table": {
-   "83412c2c0ea73914": {
-    "f1": {
-     "item_id": "83412c2c0ea73914",
-     "field": "f1",
-     "value": "מכירת חיסול של המדינה",
-     "quote": "מכירת חיסול של המדינה",
-     "same": "אמירה מכירת חיסול של המדינה"
-    },
-    "f2": {
-     "item_id": "83412c2c0ea73914",
-     "field": "f2",
-     "value": "ח״כ טיבי",
-     "quote": "ח״כ טיבי",
-     "same": "אישיות טיבי"
-    },
-    "f3": {
-     "item_id": "83412c2c0ea73914",
-     "field": "f3",
-     "value": "טייבה",
-     "quote": "טייבה",
-     "same": "אירוע טייבה"
-    }
-   },
-   "3394b43307617f86": {
-    "f1": {
-     "item_id": "3394b43307617f86",
-     "field": "f1",
-     "value": "מכירת החיסול של המדינה",
-     "quote": "מכירת החיסול של המדינה",
-     "same": "אמירה מכירת חיסול של המדינה"
-    },
-    "f2": {
-     "item_id": "3394b43307617f86",
-     "field": "f2",
-     "value": "אחמד טיבי",
-     "quote": "אחמד טיבי",
-     "same": "אישיות טיבי"
-    },
-    "f3": {
-     "item_id": "3394b43307617f86",
-     "field": "f3",
-     "value": "טייבה",
-     "quote": "טייבה",
-     "same": "אירוע טייבה"
-    }
-   },
-   "ccefabc72a37ed62": {
-    "f2": {
-     "item_id": "ccefabc72a37ed62",
-     "field": "f2",
-     "value": "אחמד טיבי",
-     "quote": "אחמד טיבי",
-     "same": "אישיות טיבי"
-    },
-    "f3": {
-     "item_id": "ccefabc72a37ed62",
-     "field": "f3",
-     "value": "טייבה",
-     "quote": "טייבה",
-     "same": "אירוע טייבה"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "83412c2c0ea73914": [],
-   "3394b43307617f86": [],
-   "ccefabc72a37ed62": []
-  },
-  "in_headline": {
-   "83412c2c0ea73914": [
-    "f1",
-    "f2",
-    "f3"
-   ],
-   "3394b43307617f86": [
-    "f1",
-    "f3"
-   ],
-   "ccefabc72a37ed62": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "79b8dffbb6": {
-  "id": "79b8dffbb6",
-  "items": [
-   {
-    "id": "6a27d1f5d1978d9e",
-    "source": "ישראל היום",
-    "title": "ערן זהבי במסר חריף: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
-    "summary": "ערן זהבי במסר חריף: \"מקווה שנתעורר לפני שיהיה מאוחר\" היום",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qNEJQcTlPTGxkWmRRN2pvZDVCVHBtRkpyX21VYVc1TWltd0k5cF90dTZPQ1hmVm1IZEFtakUzNUJfeGFJNERacmpJcWZjNnRNQjhTeVZWM3JVNXBlOXhwY2ZualBGcjYtSFRZNQ?oc=5",
-    "published": 1798141005.0,
-    "text": ""
-   },
-   {
-    "id": "bf812fe7d237becc",
-    "source": "ערוץ 14",
-    "title": "ערן זהבי במסר נוקב: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
-    "summary": "ערן זהבי במסר נוקב: \"מקווה שנתעורר לפני שיהיה מאוחר\" C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15clBlaGE0T0pPcE1kQWFRai0zY1ZxUTE3X05adzdVRmVRV1hpQUpyeHhrOHQ3UjNQSkRDeU9xZk52czYxRzlGOUFaeXVUdw?oc=5",
-    "published": 1798148426.0,
-    "text": ""
-   },
-   {
-    "id": "2b579af32647ba27",
-    "source": "וואלה",
-    "title": "ערן זהבי על האירועים בטייבה: \"צריכים להתבייש כמדינה\"",
-    "summary": "כדורגלן העבר הגיב לקריאות שנשמעו בעיר מצד תושבים מקומיים שנערכו לקראת בואם של מפגיני ימין: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
-    "url": "https://sports.walla.co.il/item/3880606",
-    "published": 1798155540.0,
-    "text": ""
-   }
-  ],
-  "title": "ערן זהבי במסר חריף: מקווה שנתעורר לפני שיהיה מאוחר",
-  "section": "חדשות",
-  "latest": 1798155540.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "תוכן המסר"
-   }
-  ],
-  "table": {
-   "6a27d1f5d1978d9e": {
-    "f1": {
-     "item_id": "6a27d1f5d1978d9e",
-     "field": "f1",
-     "value": "מקווה שנתעורר לפני שיהיה מאוחר",
-     "quote": "ערן זהבי במסר חריף: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
-     "same": "מסר חריף"
-    }
-   },
-   "bf812fe7d237becc": {
-    "f1": {
-     "item_id": "bf812fe7d237becc",
-     "field": "f1",
-     "value": "מקווה שנתעורר לפני שיהיה מאוחר",
-     "quote": "ערן זהבי במסר נוקב: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
-     "same": "מסר חריף"
-    }
-   },
-   "2b579af32647ba27": {}
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "6a27d1f5d1978d9e": [],
-   "bf812fe7d237becc": [],
-   "2b579af32647ba27": []
-  },
-  "in_headline": {
-   "6a27d1f5d1978d9e": [
-    "f1"
-   ],
-   "bf812fe7d237becc": [
-    "f1"
-   ],
-   "2b579af32647ba27": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "2b579af32647ba27",
-    "field": "f2",
-    "value": "תושבי טייבה",
-    "quote": "כדורגלן העבר הגיב לקריאות שנשמעו בעיר מצד תושבים מקומיים שנערכו לקראת בואם של מפגיני ימין: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
-    "same": "הקשר האירועים",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
  "aa95c2c0bd": {
   "id": "aa95c2c0bd",
   "items": [
@@ -2589,6 +2314,86 @@
     "reason": "quote_not_found"
    }
   ],
+  "check_status": "off"
+ },
+ "bdf79f570b": {
+  "id": "bdf79f570b",
+  "items": [
+   {
+    "id": "c05feef430aca9bf",
+    "source": "הארץ",
+    "title": "נשיא פינלנד: יירטנו ביום רביעי טיל רוסי בשטח האווירי שלנו",
+    "summary": "נשיא פינלנד: יירטנו ביום רביעי טיל רוסי בשטח האווירי שלנו הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMk45WmNzVnZtNHJKb1FpNUJ2b2dOeFN1OHJnTVVFQkdMVGl4SU9ZQnBZOVViSXNtT3UwQ2Rma0tmNnk4ZW10WGdtQjREaFpjM3ZHQVBhUUstM2VlaUlpVXhoWVZFWDFKUE1mNWlqZGxkcVhma3hkR05lTDBuTnE3QmM3Qlc1SldfTXpsY2xodGQ1RnpYbzJaaG5vVnF4cTNqbDh4Sw?oc=5",
+    "published": 1798195860.0,
+    "text": ""
+   },
+   {
+    "id": "b3900a270d274773",
+    "source": "ישראל היום",
+    "title": "נשיא המדינה האירופית חושף: \"טיל רוסי חדר לשטחנו - יירטנו אותו\"",
+    "summary": "נשיא פינלנד אלכסנדר סטוב הודיע כי העצם שיורט ביום רביעי היה קרוב לוודאי טיל שיוט, אך לטענתו \"אין בסיס להניח\" שמדובר במעשה מכוון • לפי הצבא המקומי, זו הפעם הראשונה מאז מלחמת העולם השנייה שהמדינה פותחת באש על מטרה עוינת בשטחה",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22140907",
+    "published": 1798201163.0,
+    "text": ""
+   },
+   {
+    "id": "b62cb3c296d3925b",
+    "source": "ערוץ 7",
+    "title": "נשיא פינלנד: ככל הנראה יירטנו טיל שיוט רוסי",
+    "summary": "<p>נשיא פינלנד אלכסנדר סטוב הודיע כי העצם האווירי שיירטו השבוע כוחות ההגנה האווירית של ארצו היה ככל הנראה טיל שיוט רוסי. </p><p>סטוב הבהיר כי אין בסיס להניח שהטיל שוגר במכוון לעבר פינלנד.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1147851",
+    "published": 1798201664.0,
+    "text": ""
+   },
+   {
+    "id": "12e11a8590cdf470",
+    "source": "וואלה",
+    "title": "פינלנד מאשימה: טיל שיוט רוסי חדר לשטחנו - ויורט",
+    "summary": "פינלנד הודיעה כי העצם המעופף שהפילה השבוע היה ככל הנראה טיל שיוט רוסי שנשא חומר נפץ. נשיא המדינה החברה בנאט\"ו הבהיר כי למרות חומרת התקרית, אין בסיס להניח שמדובר בתקיפה מכוונת נגד ארצו",
+    "url": "https://www.walla.co.il/news/world/383967772",
+    "published": 1798202460.0,
+    "text": ""
+   },
+   {
+    "id": "67778545111e5a40",
+    "source": "מעריב",
+    "title": "אחרי היירוט החריג בשמי פינלנד - התגלה מה באמת נפל בשטחה",
+    "summary": "נשיא פינלנד הודיע כי העצם הבלתי מאויש שיורט השבוע בשמי ארצו היה כנראה טיל שיוט חמוש רוסי מסוג Kh-101. ברוסיה נמנעים להגיב על הידיעה וטוענים כי העצם \"יכול היה להגיע מכל מקום\"",
+    "url": "https://www.maariv.co.il/news/world/article-1402407",
+    "published": 1798206777.0,
+    "text": ""
+   }
+  ],
+  "title": "Finland reports intercepting Russian aerial object",
+  "section": "חדשות",
+  "latest": 1798206777.0,
+  "provider": "openrouter",
+  "fields": [],
+  "table": {
+   "c05feef430aca9bf": {},
+   "b3900a270d274773": {},
+   "b62cb3c296d3925b": {},
+   "12e11a8590cdf470": {},
+   "67778545111e5a40": {}
+  },
+  "gaps": {},
+  "outliers": {
+   "c05feef430aca9bf": [],
+   "b3900a270d274773": [],
+   "b62cb3c296d3925b": [],
+   "12e11a8590cdf470": [],
+   "67778545111e5a40": []
+  },
+  "in_headline": {
+   "c05feef430aca9bf": [],
+   "b3900a270d274773": [],
+   "b62cb3c296d3925b": [],
+   "12e11a8590cdf470": [],
+   "67778545111e5a40": []
+  },
+  "gap_count": 0,
+  "dropped": [],
   "check_status": "off"
  }
 }
