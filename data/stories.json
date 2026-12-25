@@ -1,132 +1,4 @@
 {
- "30412d9939": {
-  "id": "30412d9939",
-  "items": [
-   {
-    "id": "af35bbef1d9feeb3",
-    "source": "ישראל היום",
-    "title": "מכה נוספת בעיראק: חמישה נהרגו בתקיפה במעוז כתאיב חיזבאללה",
-    "summary": "שני כלי רכב של המיליציה הפרו-איראנית הופצצו מהאוויר בג'ורף א-סחר וזהות התוקפים עדיין לא ידועה • הפגיעה מגיעה שלושה ימים אחרי החיסול האמריקני שגרר איומי נקמה באיראן • האירוע מצטרף לחיסול המדען סמוך לטהרן ולמהלך בבגדד נגד הארגון",
-    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22137852",
-    "published": 1798139551.0,
-    "text": ""
-   },
-   {
-    "id": "83ce255d00b26350",
-    "source": "מעריב",
-    "title": "תקיפה קטלנית בעיראק: חמישה הרוגים, והמתיחות עם איראן גוברת",
-    "summary": "שני כלי רכב של גדודי חיזבאללה הותקפו מדרום לבגדאד, וזהות התוקפים עדיין אינה ידועה. במקביל נמשך גל התקיפות נגד מכליות נפט מול חופי עיראק, על רקע מאמצי הממשלה לפרק את המיליציות הנתמכות בידי איראן מנשקן",
-    "url": "https://www.maariv.co.il/news/world/article-1402266",
-    "published": 1798143773.0,
-    "text": ""
-   },
-   {
-    "id": "907518dbfd2740cb",
-    "source": "ערוץ 14",
-    "title": "שני כלי רכב הותקפו בדרום עיראק, לפחות 5 בני אדם נהרגו",
-    "summary": "שני כלי רכב הותקפו בדרום עיראק, לפחות 5 בני אדם נהרגו C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51YkljUlpyMDdzd1d1TGlLWURaaFB3bW84WjdGRGo5bEoyaGpqTVB6TEVJZWxQOExpTWRhbktvY3M5ZDQxQ0V4b3VtY1liQQ?oc=5",
-    "published": 1798145612.0,
-    "text": ""
-   }
-  ],
-  "title": "תקיפה בעיראק וחמישה הרוגים",
-  "section": "ביטחון",
-  "latest": 1798145612.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "חמישה נהרגו"
-   },
-   {
-    "key": "f2",
-    "label": "שני כלי רכב הותקפו"
-   },
-   {
-    "key": "f3",
-    "label": "בדרום עיראק"
-   }
-  ],
-  "table": {
-   "af35bbef1d9feeb3": {
-    "f3": {
-     "item_id": "af35bbef1d9feeb3",
-     "field": "f3",
-     "value": "בג'ורף א-סחר",
-     "quote": "שני כלי רכב של המיליציה הפרו-איראנית הופצצו מהאוויר בג'ורף א-סחר וזהות התוקפים עדיין לא ידועה • הפגיעה מגיעה שלושה ימים אחרי החיסול האמריקני שגרר איומי נקמה באיראן • האירוע מצטרף לחיסול המדען סמוך לטהרן ולמהלך בבגדד נגד הארגון",
-     "same": "בדרום עיראק"
-    }
-   },
-   "83ce255d00b26350": {
-    "f3": {
-     "item_id": "83ce255d00b26350",
-     "field": "f3",
-     "value": "מדרום לבגדאד",
-     "quote": "שני כלי רכב של גדודי חיזבאללה הותקפו מדרום לבגדאד, וזהות התוקפים עדיין אינה ידועה. במקביל נמשך גל התקיפות נגד מכליות נפט מול חופי עיראק, על רקע מאמצי הממשלה לפרק את המיליציות הנתמכות בידי איראן מנשקן",
-     "same": "בדרום עיראק"
-    }
-   },
-   "907518dbfd2740cb": {
-    "f1": {
-     "item_id": "907518dbfd2740cb",
-     "field": "f1",
-     "value": "לפחות 5 בני אדם נהרגו",
-     "quote": "שני כלי רכב הותקפו בדרום עיראק, לפחות 5 בני אדם נהרגו C14",
-     "same": "חמישה נהרגו"
-    },
-    "f2": {
-     "item_id": "907518dbfd2740cb",
-     "field": "f2",
-     "value": "שני כלי רכב הותקפו",
-     "quote": "שני כלי רכב הותקפו בדרום עיראק, לפחות 5 בני אדם נהרגו C14",
-     "same": "שני כלי רכב הותקפו"
-    },
-    "f3": {
-     "item_id": "907518dbfd2740cb",
-     "field": "f3",
-     "value": "בדרום עיראק",
-     "quote": "שני כלי רכב הותקפו בדרום עיראק, לפחות 5 בני אדם נהרגו C14",
-     "same": "בדרום עיראק"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "af35bbef1d9feeb3": [],
-   "83ce255d00b26350": [],
-   "907518dbfd2740cb": []
-  },
-  "in_headline": {
-   "af35bbef1d9feeb3": [],
-   "83ce255d00b26350": [],
-   "907518dbfd2740cb": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "af35bbef1d9feeb3",
-    "field": "f2",
-    "value": "שני כלי רכב הותקפו",
-    "quote": "שני כלי רכב של המיליציה הפרו-איראנית הופצצו מהאוויר בג'ורף א-סחר וזהות התוקפים עדיין לא ידועה • הפגיעה מגיעה שלושה ימים אחרי החיסול האמריקני שגרר איומי נקמה באיראן • האירוע מצטרף לחיסול המדען סמוך לטהרן ולמהלך בבגדד נגד הארגון",
-    "same": "שני כלי רכב הותקפו",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "83ce255d00b26350",
-    "field": "f2",
-    "value": "שני כלי רכב הותקפו",
-    "quote": "שני כלי רכב של גדודי חיזבאללה הותקפו מדרום לבגדאד, וזהות התוקפים עדיין אינה ידועה. במקביל נמשך גל התקיפות נגד מכליות נפט מול חופי עיראק, על רקע מאמצי הממשלה לפרק את המיליציות הנתמכות בידי איראן מנשקן",
-    "same": "שני כלי רכב הותקפו",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
  "1e5b11681a": {
   "id": "1e5b11681a",
   "items": [
@@ -491,408 +363,6 @@
   },
   "gap_count": 0,
   "dropped": [],
-  "check_status": "off"
- },
- "5cf15d1092": {
-  "id": "5cf15d1092",
-  "items": [
-   {
-    "id": "ddbf9a56c26e0a2a",
-    "source": "ישראל היום",
-    "title": "אחרי הביקורת על עסקת הנשק: שיחה ראשונה בין איזנקוט ליו\"ר בית הנבחרים הדמוקרטי",
-    "summary": "הדמוקרט האקים ג'פריס דן עם ראש הממשלה בפירוק חמאס, במשבר ההומניטרי בעזה וב\"אלימות מתנחלים\" ביו\"ש, ימים ספורים לאחר שתקף את עסקת הנשק עם ישראל • איזנקוט ושר החוץ לפיד שוחחו גם עם צ'אק שומר, מנהיג הרוב המיועד בסנאט",
-    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22137538",
-    "published": 1798140119.0,
-    "text": ""
-   },
-   {
-    "id": "fd5505354c40a86d",
-    "source": "דבר",
-    "title": "איזנקוט שוחח עם הסנאטור צ׳אק שומר, מנהיג הרוב הבא בסנאט האמריקאי",
-    "summary": "איזנקוט שוחח עם הסנאטור צ׳אק שומר, מנהיג הרוב הבא בסנאט האמריקאי אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02czZPMkNYX1pzMkltRDRnTjhKTnRuenNzOThha2kzbnc0VXlCUUxuUjN3cXJHRG5FWEd4LWFYeHNnV0JsNk5V?oc=5",
-    "published": 1798148880.0,
-    "text": ""
-   },
-   {
-    "id": "51d5ce9caad0f4a2",
-    "source": "וואלה",
-    "title": "מוחקים את מורשת נתניהו: המהלך החדש של איזנקוט ולפיד",
-    "summary": "עשרה ימים לפני שהדמוקרטים יקבלו את השליטה בשני בתי הקונגרס, ראש הממשלה ושר החוץ שוחחו עם האקים ג׳פריס וצ׳אק שומר",
-    "url": "https://www.walla.co.il/news/world/383967716",
-    "published": 1798186500.0,
-    "text": ""
-   }
-  ],
-  "title": "שיחות איזנקוט עם מנהיגים אמריקאים",
-  "section": "פוליטיקה",
-  "latest": 1798186500.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "מעורבים בשיחות"
-   },
-   {
-    "key": "f2",
-    "label": "שמות מנהיגים אמריקאים"
-   }
-  ],
-  "table": {
-   "ddbf9a56c26e0a2a": {
-    "f1": {
-     "item_id": "ddbf9a56c26e0a2a",
-     "field": "f1",
-     "value": "צ'אק שומר",
-     "quote": "צ'אק שומר",
-     "same": "צ'אק שומר"
-    },
-    "f2": {
-     "item_id": "ddbf9a56c26e0a2a",
-     "field": "f2",
-     "value": "האקים ג'פריס",
-     "quote": "האקים ג'פריס",
-     "same": "האקים ג'פריס"
-    }
-   },
-   "fd5505354c40a86d": {
-    "f1": {
-     "item_id": "fd5505354c40a86d",
-     "field": "f1",
-     "value": "צ׳אק שומר",
-     "quote": "צ׳אק שומר",
-     "same": "צ'אק שומר"
-    }
-   },
-   "51d5ce9caad0f4a2": {
-    "f1": {
-     "item_id": "51d5ce9caad0f4a2",
-     "field": "f1",
-     "value": "צ׳אק שומר",
-     "quote": "צ׳אק שומר",
-     "same": "צ'אק שומר"
-    },
-    "f2": {
-     "item_id": "51d5ce9caad0f4a2",
-     "field": "f2",
-     "value": "האקים ג׳פריס",
-     "quote": "האקים ג׳פריס",
-     "same": "האקים ג'פריס"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false
-  },
-  "outliers": {
-   "ddbf9a56c26e0a2a": [],
-   "fd5505354c40a86d": [],
-   "51d5ce9caad0f4a2": []
-  },
-  "in_headline": {
-   "ddbf9a56c26e0a2a": [],
-   "fd5505354c40a86d": [
-    "f1"
-   ],
-   "51d5ce9caad0f4a2": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "4cdb27d013": {
-  "id": "4cdb27d013",
-  "items": [
-   {
-    "id": "ea6911208932c44d",
-    "source": "דבר",
-    "title": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו",
-    "summary": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ReW5Oa2pYczREZXFwdnV5bWlqcWIyV1UzYk00N1FsR0MzMElyQzA2ZHVORVcteG1hVmFaX29KeDRLWmFvVjZ3?oc=5",
-    "published": 1798144020.0,
-    "text": ""
-   },
-   {
-    "id": "9436280a0a78724a",
-    "source": "i24NEWS",
-    "title": "תאונה קשה בקריית אתא: רכב פגע בנערים שרכבו על קורקינט - בן 12 נהרג; ארבעה נפצעו אנוש וקשה",
-    "summary": "חמישה נערים פונו לבית החולים כשהם במצב קשה ואנוש • בהמשך נקבע מותו של נער בן 12 • הפראמדיקים שחזרו: \"ראינו שני נערים כשהם מחוסרי הכרה, שוכבים לצד הדרך, ללא דופק וללא נשימה • שלושה חשודים נעצרו",
-    "url": "https://www.i24news.tv/he/news/news/local/kiryat-ata-crash-two-teens-critical",
-    "published": 1798144100.0,
-    "text": ""
-   },
-   {
-    "id": "cdea057d33939304",
-    "source": "ישראל היום",
-    "title": "רכב פגע בנערים על קורקינטים בקריית אתא: שניים במצב אנוש",
-    "summary": "רכב פגע בנערים על קורקינטים בקריית אתא: שניים במצב אנוש היום",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uVWZhTlFMd3FKdGRHbURTRDBDR0ZUSGYxbTY0SXNpdTNoV2lXN0dMZmM2OThqRnVXNTZLQ19pTkdITDFnWHRhdzBMRll1S1VrVXRtbkZDbWx0OUcta1ZwMC1HaGR5Wmc?oc=5",
-    "published": 1798144270.0,
-    "text": ""
-   },
-   {
-    "id": "89483181e42b9d51",
-    "source": "וואלה",
-    "title": "נקבע מותו של בן ה-12 שנפצע בתאונה בקריית אתא. נוסף במצב אנוש",
-    "summary": "צוותי מד\"א פינו את הנפגעים, כבני 15, לבתי החולים רמב\"ם ובני ציון. נער נוסף נפצע באורח קשה ושניים באורח בינוני. בוחני תאונות הדרכים של המשטרה פתחו בחקירת נסיבות התאונה",
-    "url": "https://www.walla.co.il/news/israel/383967713",
-    "published": 1798144786.0,
-    "text": ""
-   },
-   {
-    "id": "6014dbb2dc65ecc3",
-    "source": "כיפה",
-    "title": "תאונה קשה בקריית אתא: שני נערים במצב אנוש, שלושה נוספים נפצעו",
-    "summary": "חמישה נערים כבני 15 נפצעו בתאונת דרכים קשה ברחוב העצמאות בקריית אתא, שבה היו מעורבים שני קורקינטים חשמליים ורכב פרטי. שניים מהם פונו במצב אנוש, נער נוסף במצב קשה ושניים במצב בינוני",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239717-0/",
-    "published": 1798145820.0,
-    "text": ""
-   },
-   {
-    "id": "dd5375dce2b46746",
-    "source": "ערוץ 14",
-    "title": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה",
-    "summary": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVVjJ6cGJKTnRvbjFQTEhfZ1pldnFQelJZXzV0LXdrX2ZXNC1DcnVpWnhwek1Ra2xSb3I2bWJUdXFXWk5LRzhRUVN2UHdCdw?oc=5",
-    "published": 1798153324.0,
-    "text": ""
-   },
-   {
-    "id": "211921d363b1f165",
-    "source": "הארץ",
-    "title": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו",
-    "summary": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו הארץ",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOemdjZGc3N0lZMFUzTklsT2RwYkhYRk5xOC0yTjNYYWxJZ3daRlppT2pRdVZNYzZ0eHl0V2FlY21kWmdPcEpkaFpnaGZJeGJEX1VPRFQ3QnFHVWduYkhNWVBlai01aVVrYUxGTjlVdEo5OVNoTnlUazlaSTFDbzZycFM4aDNNb09DTnk4Nmtnckl0X2F4bDNHbGF2aVF4WXEwNVByVw?oc=5",
-    "published": 1798177260.0,
-    "text": ""
-   },
-   {
-    "id": "074c462408366895",
-    "source": "מעריב",
-    "title": "אחרי מות בן ה-12: האזהרה להורים בעקבות התאונה",
-    "summary": "נער בן 12 נהרג בתאונה בין רכב לשני קורקינטים חשמליים בקריית אתא, וארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש. שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
-    "url": "https://www.maariv.co.il/news/israel/article-1402323",
-    "published": 1798184235.0,
-    "text": ""
-   }
-  ],
-  "title": "תאונת קורקינטים בקריית אתא: מות נער בן 12",
-  "section": "חדשות בארץ",
-  "latest": 1798184235.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "נער נהרג בתאונה"
-   },
-   {
-    "key": "f2",
-    "label": "מספר פצועים"
-   },
-   {
-    "key": "f3",
-    "label": "חשודים נעצרו"
-   },
-   {
-    "key": "f4",
-    "label": "מקום התאונה"
-   }
-  ],
-  "table": {
-   "ea6911208932c44d": {
-    "f1": {
-     "item_id": "ea6911208932c44d",
-     "field": "f1",
-     "value": "בן 12 נהרג",
-     "quote": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו",
-     "same": "נער נהרג בתאונה"
-    },
-    "f2": {
-     "item_id": "ea6911208932c44d",
-     "field": "f2",
-     "value": "חמישה נערים נפצעו",
-     "quote": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו",
-     "same": "מספר פצועים"
-    },
-    "f3": {
-     "item_id": "ea6911208932c44d",
-     "field": "f3",
-     "value": "שלושה חשודים נעצרו",
-     "quote": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו",
-     "same": "חשודים נעצרו"
-    },
-    "f4": {
-     "item_id": "ea6911208932c44d",
-     "field": "f4",
-     "value": "קריית אתא",
-     "quote": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו",
-     "same": "מקום התאונה"
-    }
-   },
-   "9436280a0a78724a": {
-    "f1": {
-     "item_id": "9436280a0a78724a",
-     "field": "f1",
-     "value": "בן 12 נהרג",
-     "quote": "חמישה נערים פונו לבית החולים כשהם במצב קשה ואנוש • בהמשך נקבע מותו של נער בן 12 • הפראמדיקים שחזרו: \"ראינו שני נערים כשהם מחוסרי הכרה, שוכבים לצד הדרך, ללא דופק וללא נשימה • שלושה חשודים נעצרו",
-     "same": "נער נהרג בתאונה"
-    },
-    "f2": {
-     "item_id": "9436280a0a78724a",
-     "field": "f2",
-     "value": "חמישה נערים פונו",
-     "quote": "חמישה נערים פונו לבית החולים כשהם במצב קשה ואנוש • בהמשך נקבע מותו של נער בן 12 • הפראמדיקים שחזרו: \"ראינו שני נערים כשהם מחוסרי הכרה, שוכבים לצד הדרך, ללא דופק וללא נשימה • שלושה חשודים נעצרו",
-     "same": "מספר פצועים"
-    },
-    "f3": {
-     "item_id": "9436280a0a78724a",
-     "field": "f3",
-     "value": "שלושה חשודים נעצרו",
-     "quote": "חמישה נערים פונו לבית החולים כשהם במצב קשה ואנוש • בהמשך נקבע מותו של נער בן 12 • הפראמדיקים שחזרו: \"ראינו שני נערים כשהם מחוסרי הכרה, שוכבים לצד הדרך, ללא דופק וללא נשימה • שלושה חשודים נעצרו",
-     "same": "חשודים נעצרו"
-    }
-   },
-   "cdea057d33939304": {
-    "f2": {
-     "item_id": "cdea057d33939304",
-     "field": "f2",
-     "value": "שניים במצב אנוש",
-     "quote": "רכב פגע בנערים על קורקינטים בקריית אתא: שניים במצב אנוש",
-     "same": "מספר פצועים"
-    }
-   },
-   "89483181e42b9d51": {},
-   "6014dbb2dc65ecc3": {
-    "f2": {
-     "item_id": "6014dbb2dc65ecc3",
-     "field": "f2",
-     "value": "חמישה נערים נפצעו",
-     "quote": "חמישה נערים כבני 15 נפצעו בתאונת דרכים קשה ברחוב העצמאות בקריית אתא, שבה היו מעורבים שני קורקינטים חשמליים ורכב פרטי. שניים מהם פונו במצב אנוש, נער נוסף במצב קשה ושניים במצב בינוני",
-     "same": "מספר פצועים"
-    }
-   },
-   "dd5375dce2b46746": {
-    "f1": {
-     "item_id": "dd5375dce2b46746",
-     "field": "f1",
-     "value": "נקבע מותו של בן 12",
-     "quote": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה C14",
-     "same": "נער נהרג בתאונה"
-    },
-    "f2": {
-     "item_id": "dd5375dce2b46746",
-     "field": "f2",
-     "value": "נער נוסף במצב אנוש ושלושה במצב קשה",
-     "quote": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה C14",
-     "same": "מספר פצועים"
-    }
-   },
-   "211921d363b1f165": {
-    "f1": {
-     "item_id": "211921d363b1f165",
-     "field": "f1",
-     "value": "בן 12 נהרג",
-     "quote": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו",
-     "same": "נער נהרג בתאונה"
-    },
-    "f2": {
-     "item_id": "211921d363b1f165",
-     "field": "f2",
-     "value": "חמישה נפצעו",
-     "quote": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו",
-     "same": "מספר פצועים"
-    }
-   },
-   "074c462408366895": {
-    "f1": {
-     "item_id": "074c462408366895",
-     "field": "f1",
-     "value": "בן 12 נהרג",
-     "quote": "נער בן 12 נהרג בתאונה בין רכב לשני קורקינטים חשמליים בקריית אתא, וארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש. שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
-     "same": "נער נהרג בתאונה"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false,
-   "f4": false
-  },
-  "outliers": {
-   "ea6911208932c44d": [],
-   "9436280a0a78724a": [],
-   "cdea057d33939304": [],
-   "89483181e42b9d51": [],
-   "6014dbb2dc65ecc3": [],
-   "dd5375dce2b46746": [],
-   "211921d363b1f165": [],
-   "074c462408366895": []
-  },
-  "in_headline": {
-   "ea6911208932c44d": [
-    "f1",
-    "f2",
-    "f3",
-    "f4"
-   ],
-   "9436280a0a78724a": [],
-   "cdea057d33939304": [
-    "f2"
-   ],
-   "89483181e42b9d51": [],
-   "6014dbb2dc65ecc3": [],
-   "dd5375dce2b46746": [],
-   "211921d363b1f165": [
-    "f1",
-    "f2"
-   ],
-   "074c462408366895": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "cdea057d33939304",
-    "field": "f1",
-    "value": "נער נהרג",
-    "quote": "רכב פגע בנערים על קורקינטים בקריית אתא: שניים במצב אנוש",
-    "same": "נער נהרג בתאונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "89483181e42b9d51",
-    "field": "f1",
-    "value": "נקבע מותו של בן ה-12",
-    "quote": "צוותי מד\"א פינו את הנפגעים, כבני 15, לבתי החולים רמב\"ם ובני ציון. נער נוסף נפצע באורח קשה ושניים באורח בינוני. בוחני תאונות הדרכים של המשטרה פתחו בחקירת נסיבות התאונה",
-    "same": "נער נהרג בתאונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "89483181e42b9d51",
-    "field": "f2",
-    "value": "נפגעים באורח קשה ושניים באורח בינוני",
-    "quote": "צוותי מד\"א פינו את הנפגעים, כבני 15, לבתי החולים רמב\"ם ובני ציון. נער נוסף נפצע באורח קשה ושניים באורח בינוני. בוחני תאונות הדרכים של המשטרה פתחו בחקירת נסיבות התאונה",
-    "same": "מספר פצועים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "6014dbb2dc65ecc3",
-    "field": "f1",
-    "value": "בן 12 נהרג",
-    "quote": "חמישה נערים כבני 15 נפצעו בתאונת דרכים קשה ברחוב העצמאות בקריית אתא, שבה היו מעורבים שני קורקינטים חשמליים ורכב פרטי. שניים מהם פונו במצב אנוש, נער נוסף במצב קשה ושניים במצב בינוני",
-    "same": "נער נהרג בתאונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "074c462408366895",
-    "field": "f2",
-    "value": "ארבעה נערים מאושפזים",
-    "quote": "נער בן 12 נהרג בתאונה בין רכב לשני קורקינטים חשמליים בקריית אתא, וארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש. שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
-    "same": "מספר פצועים",
-    "reason": "value_not_supported"
-   }
-  ],
   "check_status": "off"
  },
  "0b7d02a2aa": {
@@ -1405,8 +875,836 @@
   "dropped": [],
   "check_status": "off"
  },
- "6c2d8e8e12": {
-  "id": "6c2d8e8e12",
+ "08c572186b": {
+  "id": "08c572186b",
+  "items": [
+   {
+    "id": "ea6911208932c44d",
+    "source": "דבר",
+    "title": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו",
+    "summary": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ReW5Oa2pYczREZXFwdnV5bWlqcWIyV1UzYk00N1FsR0MzMElyQzA2ZHVORVcteG1hVmFaX29KeDRLWmFvVjZ3?oc=5",
+    "published": 1798144020.0,
+    "text": ""
+   },
+   {
+    "id": "9436280a0a78724a",
+    "source": "i24NEWS",
+    "title": "תאונה קשה בקריית אתא: רכב פגע בנערים שרכבו על קורקינט - בן 12 נהרג; ארבעה נפצעו אנוש וקשה",
+    "summary": "חמישה נערים פונו לבית החולים כשהם במצב קשה ואנוש • בהמשך נקבע מותו של נער בן 12 • הפראמדיקים שחזרו: \"ראינו שני נערים כשהם מחוסרי הכרה, שוכבים לצד הדרך, ללא דופק וללא נשימה • שלושה חשודים נעצרו",
+    "url": "https://www.i24news.tv/he/news/news/local/kiryat-ata-crash-two-teens-critical",
+    "published": 1798144100.0,
+    "text": ""
+   },
+   {
+    "id": "6014dbb2dc65ecc3",
+    "source": "כיפה",
+    "title": "תאונה קשה בקריית אתא: שני נערים במצב אנוש, שלושה נוספים נפצעו",
+    "summary": "חמישה נערים כבני 15 נפצעו בתאונת דרכים קשה ברחוב העצמאות בקריית אתא, שבה היו מעורבים שני קורקינטים חשמליים ורכב פרטי. שניים מהם פונו במצב אנוש, נער נוסף במצב קשה ושניים במצב בינוני",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239717-0/",
+    "published": 1798145820.0,
+    "text": ""
+   },
+   {
+    "id": "dd5375dce2b46746",
+    "source": "ערוץ 14",
+    "title": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה",
+    "summary": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVVjJ6cGJKTnRvbjFQTEhfZ1pldnFQelJZXzV0LXdrX2ZXNC1DcnVpWnhwek1Ra2xSb3I2bWJUdXFXWk5LRzhRUVN2UHdCdw?oc=5",
+    "published": 1798153324.0,
+    "text": ""
+   },
+   {
+    "id": "11e95bdb976a59dc",
+    "source": "ישראל היום",
+    "title": "נקבע מותו של בן 12 שנפצע בתאונה בקריית אתא",
+    "summary": "נקבע מותו של בן 12 שנפצע בתאונה בקריית אתא היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SVdlYXlWSmlqa19rQ2VKT2hPR1JhQ3M0bHJONk5wUmc2VlNHQkYwNGxwWWFYZ1c2TEJ1dlJNMVpDVy1uRG9UZkpuMExnbU51MXBaczJxOGZSc1B1QUNralJsemhPOFU?oc=5",
+    "published": 1798153353.0,
+    "text": ""
+   },
+   {
+    "id": "211921d363b1f165",
+    "source": "הארץ",
+    "title": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו",
+    "summary": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOemdjZGc3N0lZMFUzTklsT2RwYkhYRk5xOC0yTjNYYWxJZ3daRlppT2pRdVZNYzZ0eHl0V2FlY21kWmdPcEpkaFpnaGZJeGJEX1VPRFQ3QnFHVWduYkhNWVBlai01aVVrYUxGTjlVdEo5OVNoTnlUazlaSTFDbzZycFM4aDNNb09DTnk4Nmtnckl0X2F4bDNHbGF2aVF4WXEwNVByVw?oc=5",
+    "published": 1798177260.0,
+    "text": ""
+   },
+   {
+    "id": "05e3b56296872a91",
+    "source": "וואלה",
+    "title": "האסון בקריית אתא: הנהג חשוד שנהג תחת השפעת סמים",
+    "summary": "הנהג יובא הבוקר לדיון בהארכת מעצרו. ארבעה מהילדים שנפצעו בתאונה עדיין מאושפזים ברמב\"ם, בהם אחד במצב אנוש ואחד במצב קשה. מתחילת השנה נהרגו 30 בני אדם בתאונות במעורבות אופניים וקורקינטים חשמליים",
+    "url": "https://www.walla.co.il/news/israel/383967746",
+    "published": 1798183380.0,
+    "text": ""
+   },
+   {
+    "id": "074c462408366895",
+    "source": "מעריב",
+    "title": "אחרי מות בן ה-12: האזהרה להורים בעקבות התאונה",
+    "summary": "נער בן 12 נהרג בתאונה בין רכב לשני קורקינטים חשמליים בקריית אתא, וארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש. שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
+    "url": "https://www.maariv.co.il/news/israel/article-1402323",
+    "published": 1798184235.0,
+    "text": ""
+   }
+  ],
+  "title": "תאונת קורקינטים בקריית אתא: מותו של נער בן 12 וארבעה פצועים",
+  "section": "חדשות בארץ",
+  "latest": 1798184235.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "12-year-old killed"
+   },
+   {
+    "key": "f2",
+    "label": "5 children involved"
+   },
+   {
+    "key": "f3",
+    "label": "Location: Kiryat Ata"
+   },
+   {
+    "key": "f4",
+    "label": "3 suspects arrested"
+   }
+  ],
+  "table": {
+   "ea6911208932c44d": {
+    "f1": {
+     "item_id": "ea6911208932c44d",
+     "field": "f1",
+     "value": "בן 12 נהרג",
+     "quote": "בן 12 נהרג",
+     "same": "12-year-old killed"
+    },
+    "f2": {
+     "item_id": "ea6911208932c44d",
+     "field": "f2",
+     "value": "חמישה נערים נפצעו",
+     "quote": "חמישה נערים נפצעו",
+     "same": "5 children involved"
+    },
+    "f3": {
+     "item_id": "ea6911208932c44d",
+     "field": "f3",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "Kiryat Ata"
+    },
+    "f4": {
+     "item_id": "ea6911208932c44d",
+     "field": "f4",
+     "value": "שלושה חשודים נעצרו",
+     "quote": "שלושה חשודים נעצרו",
+     "same": "3 suspects arrested"
+    }
+   },
+   "9436280a0a78724a": {
+    "f1": {
+     "item_id": "9436280a0a78724a",
+     "field": "f1",
+     "value": "נקבע מותו של נער בן 12",
+     "quote": "נקבע מותו של נער בן 12",
+     "same": "12-year-old killed"
+    },
+    "f2": {
+     "item_id": "9436280a0a78724a",
+     "field": "f2",
+     "value": "חמישה נערים פונו",
+     "quote": "חמישה נערים פונו",
+     "same": "5 children involved"
+    },
+    "f3": {
+     "item_id": "9436280a0a78724a",
+     "field": "f3",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "Kiryat Ata"
+    },
+    "f4": {
+     "item_id": "9436280a0a78724a",
+     "field": "f4",
+     "value": "שלושה חשודים נעצרו",
+     "quote": "שלושה חשודים נעצרו",
+     "same": "3 suspects arrested"
+    }
+   },
+   "6014dbb2dc65ecc3": {
+    "f2": {
+     "item_id": "6014dbb2dc65ecc3",
+     "field": "f2",
+     "value": "חמישה נערים כבני 15 נפצעו",
+     "quote": "חמישה נערים כבני 15 נפצעו",
+     "same": "5 children involved"
+    },
+    "f3": {
+     "item_id": "6014dbb2dc65ecc3",
+     "field": "f3",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "Kiryat Ata"
+    }
+   },
+   "dd5375dce2b46746": {
+    "f1": {
+     "item_id": "dd5375dce2b46746",
+     "field": "f1",
+     "value": "נקבע מותו של בן 12",
+     "quote": "נקבע מותו של בן 12",
+     "same": "12-year-old killed"
+    }
+   },
+   "11e95bdb976a59dc": {
+    "f1": {
+     "item_id": "11e95bdb976a59dc",
+     "field": "f1",
+     "value": "נקבע מותו של בן 12",
+     "quote": "נקבע מותו של בן 12",
+     "same": "12-year-old killed"
+    },
+    "f3": {
+     "item_id": "11e95bdb976a59dc",
+     "field": "f3",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "Kiryat Ata"
+    }
+   },
+   "211921d363b1f165": {
+    "f2": {
+     "item_id": "211921d363b1f165",
+     "field": "f2",
+     "value": "חמישה נפצעו",
+     "quote": "חמישה נפצעו",
+     "same": "5 children involved"
+    }
+   },
+   "05e3b56296872a91": {
+    "f3": {
+     "item_id": "05e3b56296872a91",
+     "field": "f3",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "Kiryat Ata"
+    }
+   },
+   "074c462408366895": {
+    "f1": {
+     "item_id": "074c462408366895",
+     "field": "f1",
+     "value": "נער בן 12 נהרג",
+     "quote": "נער בן 12 נהרג",
+     "same": "12-year-old killed"
+    },
+    "f3": {
+     "item_id": "074c462408366895",
+     "field": "f3",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "Kiryat Ata"
+    },
+    "f4": {
+     "item_id": "074c462408366895",
+     "field": "f4",
+     "value": "שלושה חשודים נעצרו",
+     "quote": "שלושה חשודים נעצרו",
+     "same": "3 suspects arrested"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "ea6911208932c44d": [],
+   "9436280a0a78724a": [],
+   "6014dbb2dc65ecc3": [],
+   "dd5375dce2b46746": [],
+   "11e95bdb976a59dc": [],
+   "211921d363b1f165": [],
+   "05e3b56296872a91": [],
+   "074c462408366895": []
+  },
+  "in_headline": {
+   "ea6911208932c44d": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ],
+   "9436280a0a78724a": [
+    "f3"
+   ],
+   "6014dbb2dc65ecc3": [
+    "f3"
+   ],
+   "dd5375dce2b46746": [
+    "f1"
+   ],
+   "11e95bdb976a59dc": [
+    "f1",
+    "f3"
+   ],
+   "211921d363b1f165": [
+    "f2"
+   ],
+   "05e3b56296872a91": [
+    "f3"
+   ],
+   "074c462408366895": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "547508e3cd": {
+  "id": "547508e3cd",
+  "items": [
+   {
+    "id": "d4fa98e07c97d4dd",
+    "source": "ערוץ 7",
+    "title": "צעיר נעצר בחשד לפגיעה בנבחר ציבור; נאסר עליו לפגוש עורך דין",
+    "summary": "<p>שב\"כ עצר הלילה צעיר כבן 20 מיהודה ושומרון בחשד לניסיון לפגוע באישיות פוליטית בכירה, הנמנית עם סמלי השלטון ומאובטחת על ידי שב\"כ. </p><p>מעצרו של הצעיר הוארך בכעשרה ימים והוא מוחזק במתקן שב\"כ, ללא אפשרות להיפגש עם עורך דין. צו איסור פרסום הוטל על פרטי החקירה.</p>",
+    "url": "https://www.inn.co.il/flashes/1147850",
+    "published": 1798201560.0,
+    "text": ""
+   },
+   {
+    "id": "a17f2a4ae022f228",
+    "source": "הארץ",
+    "title": "שב\"כ עצר מתנחל כבן 20 בחשד שתכנן לפגוע באישיות פוליטית בכירה",
+    "summary": "שב\"כ עצר מתנחל כבן 20 בחשד שתכנן לפגוע באישיות פוליטית בכירה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmx4R1pEeWRPcHJfZlNrOExPR0VUV05xTk5QVllFaFV6c1E2amFlM2JLRkZpQVI0RXUwVEF2aE42dkwtUFYxN2hfYUZmZGdSM1NsTHR0NktlakdKMmUxOVAxRkx1LWRVV0hfb0F5Z0RwQ3NFTHNMckt0R0std0VIdHcxNTNuUGVITHZ1SklkM1k1ak9rclpMNnZpbmhVZTFRREZBYQ?oc=5",
+    "published": 1798203360.0,
+    "text": ""
+   },
+   {
+    "id": "8a48a18af8c50ef6",
+    "source": "ישראל היום",
+    "title": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור",
+    "summary": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvSndkMnhXanRPMjlFUjdhelhnTFkyWUJQNHhBS2s3TnpQeElyWXVBTHBCQmR3eXUxWWFEeXpQbld3VUo2MDBzU3Q0aXpkR2ZPRjZtaHMxQktZYnZqWXpkeHpzUmtXZXVDcUFJ?oc=5",
+    "published": 1798203872.0,
+    "text": ""
+   },
+   {
+    "id": "c23f29450f2ccc25",
+    "source": "סרוגים",
+    "title": "השב\"כ עצר תושב יו\"ש בחשד שתכנן לפגוע ב\"אישיות פוליטית בכירה\"",
+    "summary": "השב\"כ עצר צעיר בן 20, תושב יהודה ושומרון, בחשד שתכנן לפגוע ב\"אישיות פוליטית בכירה\". מעצרו במתקן שב\"כ הוארך ב-10 ימים, ונאסר עליו להיפגש עם עורך דין",
+    "url": "https://www.srugim.co.il/101019995-השבכ-עצר-תושב-יוש-בחשד-שתכנן-לפגוע",
+    "published": 1798204119.0,
+    "text": ""
+   },
+   {
+    "id": "4036094be8618ca5",
+    "source": "i24NEWS",
+    "title": "צעיר כבן 20 נחקר בשב\"כ בחשד לעבירה שעניינה \"פגיעה בדמות פוליטית בכירה\"",
+    "summary": "באופן חריג, נאסר על נעצור לפגוש בעורך דין, והוא עצור כעת במתקן שב\"כ עד לתאריך 3 בינואר • צו איסור פרסום הוטל על פרטי החקירה וכן על פרטי החשוד",
+    "url": "https://www.i24news.tv/he/news/news/criminal/man-20-questioned-by-shin-bet-threat-senior",
+    "published": 1798204872.0,
+    "text": ""
+   },
+   {
+    "id": "d458944c56064a77",
+    "source": "כיפה",
+    "title": "השב\"כ עצר צעיר מיו\"ש בחשד שתכנן לפגוע בדמות פוליטית בכירה",
+    "summary": "",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%9E%D7%91%D7%96%D7%A7%D7%99%D7%9D/1239751-0/",
+    "published": 1798206900.0,
+    "text": ""
+   },
+   {
+    "id": "dd266c0caed05c0b",
+    "source": "מעריב",
+    "title": "צעיר מהתנחלות בשומרון נעצר - חשד שתכנן לפגוע באישיות פוליטית בכירה",
+    "summary": "מתנחל בן כ-20 מהתנחלות בשומרון נעצר בחשד שתכנן לפגוע באישיות פוליטית בכירה, איסור פרסום הוטל על פרטי הפרשה | הטרור היהודי באיו\"ש ממשיך, והפעילים מייעדים כתובות ליאיר גולן",
+    "url": "https://www.maariv.co.il/news/military/article-1402435",
+    "published": 1798221380.0,
+    "text": ""
+   }
+  ],
+  "title": "שב\"כ עצר צעיר החשוד בניסיון לפגוע באישיות פוליטית בכירה",
+  "section": "ביטחון",
+  "latest": 1798221380.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "young man arrested"
+   },
+   {
+    "key": "f2",
+    "label": "suspected of harming political figure"
+   },
+   {
+    "key": "f4",
+    "label": "detention extended, lawyer visit prohibited"
+   }
+  ],
+  "table": {
+   "d4fa98e07c97d4dd": {
+    "f1": {
+     "item_id": "d4fa98e07c97d4dd",
+     "field": "f1",
+     "value": "צעיר כבן 20",
+     "quote": "צעיר כבן 20",
+     "same": "young man arrested"
+    },
+    "f2": {
+     "item_id": "d4fa98e07c97d4dd",
+     "field": "f2",
+     "value": "ניסיון לפגוע באישיות פוליטית בכירה",
+     "quote": "ניסיון לפגוע באישיות פוליטית בכירה",
+     "same": "suspected of harming political figure"
+    }
+   },
+   "a17f2a4ae022f228": {
+    "f1": {
+     "item_id": "a17f2a4ae022f228",
+     "field": "f1",
+     "value": "מתנחל כבן 20",
+     "quote": "מתנחל כבן 20",
+     "same": "young man arrested"
+    },
+    "f2": {
+     "item_id": "a17f2a4ae022f228",
+     "field": "f2",
+     "value": "אישיות פוליטית בכירה",
+     "quote": "אישיות פוליטית בכירה",
+     "same": "suspected of harming political figure"
+    }
+   },
+   "8a48a18af8c50ef6": {
+    "f1": {
+     "item_id": "8a48a18af8c50ef6",
+     "field": "f1",
+     "value": "צעיר",
+     "quote": "צעיר",
+     "same": "young man arrested"
+    },
+    "f2": {
+     "item_id": "8a48a18af8c50ef6",
+     "field": "f2",
+     "value": "נבחר ציבור",
+     "quote": "נבחר ציבור",
+     "same": "suspected of harming political figure"
+    }
+   },
+   "c23f29450f2ccc25": {
+    "f1": {
+     "item_id": "c23f29450f2ccc25",
+     "field": "f1",
+     "value": "צעיר בן 20",
+     "quote": "צעיר בן 20",
+     "same": "young man arrested"
+    },
+    "f2": {
+     "item_id": "c23f29450f2ccc25",
+     "field": "f2",
+     "value": "אישיות פוליטית בכירה",
+     "quote": "אישיות פוליטית בכירה",
+     "same": "suspected of harming political figure"
+    },
+    "f4": {
+     "item_id": "c23f29450f2ccc25",
+     "field": "f4",
+     "value": "מעצרו במתקן שב\"כ הוארך ב-10 ימים, ונאסר עליו להיפגש עם עורך דין",
+     "quote": "מעצרו במתקן שב\"כ הוארך ב-10 ימים, ונאסר עליו להיפגש עם עורך דין",
+     "same": "detention extended, lawyer visit prohibited"
+    }
+   },
+   "4036094be8618ca5": {},
+   "d458944c56064a77": {},
+   "dd266c0caed05c0b": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f4": false
+  },
+  "outliers": {
+   "d4fa98e07c97d4dd": [],
+   "a17f2a4ae022f228": [],
+   "8a48a18af8c50ef6": [],
+   "c23f29450f2ccc25": [],
+   "4036094be8618ca5": [],
+   "d458944c56064a77": [],
+   "dd266c0caed05c0b": []
+  },
+  "in_headline": {
+   "d4fa98e07c97d4dd": [],
+   "a17f2a4ae022f228": [
+    "f1",
+    "f2"
+   ],
+   "8a48a18af8c50ef6": [
+    "f1",
+    "f2"
+   ],
+   "c23f29450f2ccc25": [
+    "f2"
+   ],
+   "4036094be8618ca5": [],
+   "d458944c56064a77": [],
+   "dd266c0caed05c0b": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "i24NEWS",
+    "field": "f3",
+    "value": "שב\"כ",
+    "quote": "שב\"כ",
+    "same": "Shin Bet responsible",
+    "reason": "unknown_item_or_field"
+   },
+   {
+    "item_id": "a17f2a4ae022f228",
+    "field": "f3",
+    "value": "שב\"כ",
+    "quote": "שב\"כ",
+    "same": "Shin Bet responsible",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "8a48a18af8c50ef6",
+    "field": "f3",
+    "value": "שב\"כ",
+    "quote": "שב\"כ",
+    "same": "Shin Bet responsible",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "c23f29450f2ccc25",
+    "field": "f3",
+    "value": "שב\"כ",
+    "quote": "שב\"כ",
+    "same": "Shin Bet responsible",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "d4fa98e07c97d4dd",
+    "field": "f4",
+    "value": "מעצרו הוארך בכעשרה ימים",
+    "quote": "מעצרו הוארך בכעשרה ימים",
+    "same": "detention extended, lawyer visit prohibited",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "a17f2a4ae022f228",
+    "field": "f4",
+    "value": "מאובטחת על ידי שב\"כ",
+    "quote": "מאובטחת על ידי שב\"כ",
+    "same": "detention extended, lawyer visit prohibited",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "a5fd4d795a": {
+  "id": "a5fd4d795a",
+  "items": [
+   {
+    "id": "c65dfa7500b057f9",
+    "source": "i24NEWS",
+    "title": "רופא בסורוקה נעצר בחשד שהרעיל את אשתו; היא מאושפזת במצב קשה",
+    "summary": "האישה, העובדת כאחות בבית החולים, נמצאה בבית כשהיא מחוסרת הכרה • הרופא נעצר על ידי שוטרי תחנת באר שבע • מעצרו הוארך עד יום שני",
+    "url": "https://www.i24news.tv/he/news/news/criminal/soroka-doctor-arrested-poisoning-wife",
+    "published": 1798204437.0,
+    "text": ""
+   },
+   {
+    "id": "3920327b52c59fbf",
+    "source": "ישראל היום",
+    "title": "רופא מרדים בסורוקה נעצר בחשד שהרעיל את אשתו",
+    "summary": "רופא מרדים בסורוקה נעצר בחשד שהרעיל את אשתו היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81Vm02TWlJR3hiWml4Sk8yeVJQSXdSdUMzRHBvZHpnTG4wakhyTm1CVnBiVlBscmU5Nzl1V0JtSlZUQXhlUHc0eDVrSmhLVFVVNzRXWlRTdFNRVmw5TVpaRzhrVEUyVmhr?oc=5",
+    "published": 1798204479.0,
+    "text": ""
+   },
+   {
+    "id": "ade4e710bd265484",
+    "source": "ערוץ 14",
+    "title": "פרשה חמורה בדרום: רופא נעצר בחשד שהרעיל את בת זוגו בביתם",
+    "summary": "פרשה חמורה בדרום: רופא נעצר בחשד שהרעיל את בת זוגו בביתם C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SbkQzczdKNzg1ZEcxZUJiSEw2SjJYVURZY0t2UHdMTzRVb2FVTExXbzVjUFZEb0FQQnFpbENyN1Y5RkJ0OUNEc2p5Yy1PQQ?oc=5",
+    "published": 1798205476.0,
+    "text": ""
+   },
+   {
+    "id": "b4a79da754c5ef5d",
+    "source": "מעריב",
+    "title": "רופא מסורוקה נעצר בחשד שנתן לבת זוגו טיפול רשלני, מצבה קשה",
+    "summary": "רופא מבית החולים סורוקה נעצר בחשד לרשלנות רפואית בעקבות טיפול תרופתי שהעניק לבת זוגו בביתם. מבית החולים נמסר כי היא מאושפזת במחלקה לטיפול נמרץ כללי כשמצבה קשה",
+    "url": "https://www.maariv.co.il/news/law/article-1402401",
+    "published": 1798205530.0,
+    "text": ""
+   },
+   {
+    "id": "b8fecc78c19f6627",
+    "source": "ערוץ 7",
+    "title": "החשד להרעלה: בת זוגו של הרופא מאושפזת במצב קשה",
+    "summary": "<p>בית החולים סורוקה הודיע כי בת זוגו של הרופא המרדים שנעצר בחשד להרעלתה היא אחות העובדת בבית החולים. היא מאושפזת במחלקה לטיפול נמרץ כללי במצב קשה, לאחר שנמצאה בביתה מחוסרת הכרה.</p><p>\"אנו מייחלים להחלמתה המהירה של האחות ומלווים את משפחתה בשעה קשה זו\", נמסר מבית החולים.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1147855",
+    "published": 1798205656.0,
+    "text": ""
+   },
+   {
+    "id": "9f65c96911a5993b",
+    "source": "דבר",
+    "title": "רופא מסורוקה נעצר בחשד לרשלנות רפואית בטיפול בבת זוגו",
+    "summary": "רופא מסורוקה נעצר בחשד לרשלנות רפואית בטיפול בבת זוגו אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6RmJMYlRPRWxNZnhaWXQyQzlJeWJHZmYwa1hRelJEWWZPU21UaDBGYlY1NVN1RmcwREt1VVhFa0U0UzVfZXpj?oc=5",
+    "published": 1798205940.0,
+    "text": ""
+   },
+   {
+    "id": "3870c5f7c4a574c8",
+    "source": "וואלה",
+    "title": "מה קרה בביתה של האחות מסורוקה? בן זוגה הרופא נעצר",
+    "summary": "הרופא חשוד ברשלנות רפואית לאחר שעל פי החשד העניק לבת זוגו טיפול תרופתי בביתם בבאר שבע. היא מאושפזת במצב קשה בטיפול נמרץ, ומעצרו הוארך עד יום שני | פרסום ראשון",
+    "url": "https://www.walla.co.il/news/israel/383967777",
+    "published": 1798206270.0,
+    "text": ""
+   }
+  ],
+  "title": "רופא בסורוקה נעצר בחשד שהרעיל את אשתו",
+  "section": "חדשות בארץ",
+  "latest": 1798206270.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "doctor arrested"
+   },
+   {
+    "key": "f2",
+    "label": "wife poisoned, condition critical"
+   },
+   {
+    "key": "f3",
+    "label": "hospital: Soroka"
+   },
+   {
+    "key": "f4",
+    "label": "remand extended until Monday"
+   }
+  ],
+  "table": {
+   "c65dfa7500b057f9": {
+    "f1": {
+     "item_id": "c65dfa7500b057f9",
+     "field": "f1",
+     "value": "רופא",
+     "quote": "רופא",
+     "same": "doctor arrested"
+    },
+    "f3": {
+     "item_id": "c65dfa7500b057f9",
+     "field": "f3",
+     "value": "סורוקה",
+     "quote": "סורוקה",
+     "same": "hospital: Soroka"
+    },
+    "f4": {
+     "item_id": "c65dfa7500b057f9",
+     "field": "f4",
+     "value": "יום שני",
+     "quote": "יום שני",
+     "same": "remand extended until Monday"
+    }
+   },
+   "3920327b52c59fbf": {
+    "f1": {
+     "item_id": "3920327b52c59fbf",
+     "field": "f1",
+     "value": "רופא",
+     "quote": "רופא",
+     "same": "doctor arrested"
+    },
+    "f3": {
+     "item_id": "3920327b52c59fbf",
+     "field": "f3",
+     "value": "סורוקה",
+     "quote": "סורוקה",
+     "same": "hospital: Soroka"
+    }
+   },
+   "ade4e710bd265484": {
+    "f1": {
+     "item_id": "ade4e710bd265484",
+     "field": "f1",
+     "value": "רופא",
+     "quote": "רופא",
+     "same": "doctor arrested"
+    }
+   },
+   "b4a79da754c5ef5d": {
+    "f1": {
+     "item_id": "b4a79da754c5ef5d",
+     "field": "f1",
+     "value": "רופא",
+     "quote": "רופא",
+     "same": "doctor arrested"
+    },
+    "f2": {
+     "item_id": "b4a79da754c5ef5d",
+     "field": "f2",
+     "value": "מצבה קשה",
+     "quote": "מצבה קשה",
+     "same": "wife poisoned, condition critical"
+    },
+    "f3": {
+     "item_id": "b4a79da754c5ef5d",
+     "field": "f3",
+     "value": "בית החולים סורוקה",
+     "quote": "בית החולים סורוקה",
+     "same": "hospital: Soroka"
+    }
+   },
+   "b8fecc78c19f6627": {
+    "f1": {
+     "item_id": "b8fecc78c19f6627",
+     "field": "f1",
+     "value": "רופא",
+     "quote": "רופא",
+     "same": "doctor arrested"
+    },
+    "f2": {
+     "item_id": "b8fecc78c19f6627",
+     "field": "f2",
+     "value": "מאושפזת במחלקה לטיפול נמרץ כללי במצב קשה",
+     "quote": "מאושפזת במחלקה לטיפול נמרץ כללי במצב קשה",
+     "same": "wife poisoned, condition critical"
+    },
+    "f3": {
+     "item_id": "b8fecc78c19f6627",
+     "field": "f3",
+     "value": "בית החולים סורוקה",
+     "quote": "בית החולים סורוקה",
+     "same": "hospital: Soroka"
+    }
+   },
+   "9f65c96911a5993b": {},
+   "3870c5f7c4a574c8": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "c65dfa7500b057f9": [],
+   "3920327b52c59fbf": [],
+   "ade4e710bd265484": [],
+   "b4a79da754c5ef5d": [],
+   "b8fecc78c19f6627": [],
+   "9f65c96911a5993b": [],
+   "3870c5f7c4a574c8": []
+  },
+  "in_headline": {
+   "c65dfa7500b057f9": [
+    "f1",
+    "f3"
+   ],
+   "3920327b52c59fbf": [
+    "f1",
+    "f3"
+   ],
+   "ade4e710bd265484": [
+    "f1"
+   ],
+   "b4a79da754c5ef5d": [
+    "f1",
+    "f2"
+   ],
+   "b8fecc78c19f6627": [
+    "f1"
+   ],
+   "9f65c96911a5993b": [],
+   "3870c5f7c4a574c8": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "c65dfa7500b057f9",
+    "field": "f2",
+    "value": "אשתו מאושפזת במצב קשה",
+    "quote": "אשתו מאושפזת במצב קשה",
+    "same": "wife poisoned, condition critical",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "3920327b52c59fbf",
+    "field": "f2",
+    "value": "מאושפזת במצב קשה",
+    "quote": "מאושפזת במצב קשה",
+    "same": "wife poisoned, condition critical",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "ade4e710bd265484",
+    "field": "f2",
+    "value": "מאושפזת במחלקה לטיפול נמרץ כללי כשמצבה קשה",
+    "quote": "מאושפזת במחלקה לטיפול נמרץ כללי כשמצבה קשה",
+    "same": "wife poisoned, condition critical",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "ade4e710bd265484",
+    "field": "f3",
+    "value": "בית החולים סורוקה",
+    "quote": "בית החולים סורוקה",
+    "same": "hospital: Soroka",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "3920327b52c59fbf",
+    "field": "f4",
+    "value": "יום שני",
+    "quote": "יום שני",
+    "same": "remand extended until Monday",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "ade4e710bd265484",
+    "field": "f4",
+    "value": "מעצרו הוארך עד יום שני",
+    "quote": "מעצרו הוארך עד יום שני",
+    "same": "remand extended until Monday",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "b4a79da754c5ef5d",
+    "field": "f4",
+    "value": "מעצרו הוארך עד יום שני",
+    "quote": "מעצרו הוארך עד יום שני",
+    "same": "remand extended until Monday",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "b8fecc78c19f6627",
+    "field": "f4",
+    "value": "מעצרו הוארך עד יום שני",
+    "quote": "מעצרו הוארך עד יום שני",
+    "same": "remand extended until Monday",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "0f86502af9": {
+  "id": "0f86502af9",
   "items": [
    {
     "id": "4a4fda83f9371cd3",
@@ -1429,8 +1727,8 @@
    {
     "id": "5f8676c0f6271404",
     "source": "ישראל היום",
-    "title": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים | היום",
-    "summary": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים | היום היום",
+    "title": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים",
+    "summary": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים היום",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WN0R0M3RsODctSXp0QzVzdmRoMnJSbVFlMVRpVnpackk1WjVITDAyWVE5WDdIdTltZ3ZFY2RTai15WVRhWjJQMjgyanplWUtqcjFzZlBLUnE0S3ZmVGRQcFFRRm9UT3Q0?oc=5",
     "published": 1798188334.0,
     "text": ""
@@ -1472,112 +1770,196 @@
     "text": ""
    }
   ],
-  "title": "הנחיית מפכ\"ל על אכיפה נגד מתפרעים רעולי פנים",
+  "title": "מפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר בהפגנה הקרובה",
   "section": "ביטחון",
   "latest": 1798202400.0,
   "provider": "openrouter",
   "fields": [
    {
     "key": "f1",
-    "label": "אכיפה פלילית נגד רעולי פנים"
+    "label": "police chief directive"
    },
    {
     "key": "f2",
-    "label": "מועד ההפגנה הקרובה"
+    "label": "target: masked rioters"
    },
    {
     "key": "f3",
-    "label": "כוחות משטרה מתוגברים"
+    "label": "starting from upcoming protest"
+   },
+   {
+    "key": "f4",
+    "label": "legal tools for enforcement"
    }
   ],
   "table": {
-   "4a4fda83f9371cd3": {},
+   "4a4fda83f9371cd3": {
+    "f1": {
+     "item_id": "4a4fda83f9371cd3",
+     "field": "f1",
+     "value": "לקדם אכיפה פלילית",
+     "quote": "לקדם אכיפה פלילית",
+     "same": "police chief directive"
+    },
+    "f3": {
+     "item_id": "4a4fda83f9371cd3",
+     "field": "f3",
+     "value": "בהפגנה הקרובה",
+     "quote": "בהפגנה הקרובה",
+     "same": "starting from upcoming protest"
+    },
+    "f4": {
+     "item_id": "4a4fda83f9371cd3",
+     "field": "f4",
+     "value": "כל כלי או אמצעי",
+     "quote": "כל כלי או אמצעי",
+     "same": "legal tools for enforcement"
+    }
+   },
    "b12314276f6afc81": {
     "f1": {
      "item_id": "b12314276f6afc81",
      "field": "f1",
-     "value": "אכיפה פלילית נגד מתפרעים רעולי פנים",
-     "quote": "יממה לפני הפגנת הימין השלישית בקפלן, המפכ\"ל הורה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר ממוצאי שבת הקרוב | יותר מאלפיים שוטרים ייפרסו מחר בתל אביב",
-     "same": "אכיפה פלילית נגד רעולי פנים"
+     "value": "לקדם אכיפה פלילית",
+     "quote": "לקדם אכיפה פלילית",
+     "same": "police chief directive"
     },
     "f2": {
      "item_id": "b12314276f6afc81",
      "field": "f2",
-     "value": "הפגנת הימין השלישית",
-     "quote": "יממה לפני הפגנת הימין השלישית בקפלן, המפכ\"ל הורה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר ממוצאי שבת הקרוב | יותר מאלפיים שוטרים ייפרסו מחר בתל אביב",
-     "same": "מועד ההפגנה הקרובה"
+     "value": "מתפרעים רעולי פנים",
+     "quote": "מתפרעים רעולי פנים",
+     "same": "target: masked rioters"
     },
     "f3": {
      "item_id": "b12314276f6afc81",
      "field": "f3",
-     "value": "יותר מאלפיים שוטרים",
-     "quote": "יממה לפני הפגנת הימין השלישית בקפלן, המפכ\"ל הורה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר ממוצאי שבת הקרוב | יותר מאלפיים שוטרים ייפרסו מחר בתל אביב",
-     "same": "כוחות משטרה מתוגברים"
+     "value": "כבר מהמחאה הקרובה",
+     "quote": "כבר מהמחאה הקרובה",
+     "same": "starting from upcoming protest"
+    },
+    "f4": {
+     "item_id": "b12314276f6afc81",
+     "field": "f4",
+     "value": "אכיפה פלילית",
+     "quote": "אכיפה פלילית",
+     "same": "legal tools for enforcement"
     }
    },
    "5f8676c0f6271404": {
-    "f1": {
-     "item_id": "5f8676c0f6271404",
-     "field": "f1",
-     "value": "אכיפה פלילית נגד רעולי פנים",
-     "quote": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים | היום",
-     "same": "אכיפה פלילית נגד רעולי פנים"
-    },
     "f2": {
      "item_id": "5f8676c0f6271404",
      "field": "f2",
-     "value": "הפגנה הקרובה",
-     "quote": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים | היום",
-     "same": "מועד ההפגנה הקרובה"
+     "value": "רעולי פנים",
+     "quote": "רעולי פנים",
+     "same": "target: masked rioters"
+    },
+    "f3": {
+     "item_id": "5f8676c0f6271404",
+     "field": "f3",
+     "value": "בהפגנה הקרובה",
+     "quote": "בהפגנה הקרובה",
+     "same": "starting from upcoming protest"
+    },
+    "f4": {
+     "item_id": "5f8676c0f6271404",
+     "field": "f4",
+     "value": "אכיפה פלילית",
+     "quote": "אכיפה פלילית",
+     "same": "legal tools for enforcement"
     }
    },
    "2e7b937d69fc425d": {
     "f1": {
      "item_id": "2e7b937d69fc425d",
      "field": "f1",
-     "value": "נפעל כבר במסגרת המחאה הקרובה",
-     "quote": "\"נפעל כבר במסגרת המחאה הקרובה\": ההנחיה החדשה של מפכ\"ל המשטרה",
-     "same": "אכיפה פלילית נגד רעולי פנים"
+     "value": "לקדם כלי אכיפה פלילית",
+     "quote": "לקדם כלי אכיפה פלילית",
+     "same": "police chief directive"
     },
     "f2": {
      "item_id": "2e7b937d69fc425d",
      "field": "f2",
-     "value": "המחאה הקרובה",
-     "quote": "\"נפעל כבר במסגרת המחאה הקרובה\": ההנחיה החדשה של מפכ\"ל המשטרה",
-     "same": "מועד ההפגנה הקרובה"
+     "value": "מתפרעים רעולי פנים",
+     "quote": "מתפרעים רעולי פנים",
+     "same": "target: masked rioters"
+    },
+    "f3": {
+     "item_id": "2e7b937d69fc425d",
+     "field": "f3",
+     "value": "במסגרת המחאה הקרובה",
+     "quote": "במסגרת המחאה הקרובה",
+     "same": "starting from upcoming protest"
+    },
+    "f4": {
+     "item_id": "2e7b937d69fc425d",
+     "field": "f4",
+     "value": "כלי אכיפה פלילית",
+     "quote": "כלי אכיפה פלילית",
+     "same": "legal tools for enforcement"
     }
    },
    "3c48f7d228bb603e": {
     "f1": {
      "item_id": "3c48f7d228bb603e",
      "field": "f1",
-     "value": "אכיפה פלילית נגד מתפרעים רעולי פנים",
-     "quote": "מפכ\"ל המשטרה דני לוי הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים בהפגנות הימין - כבר מההפגנה הקרובה שתתקיים במוצ\"ש בתל אביב",
-     "same": "אכיפה פלילית נגד רעולי פנים"
+     "value": "לקדם אכיפה פלילית",
+     "quote": "לקדם אכיפה פלילית",
+     "same": "police chief directive"
+    },
+    "f2": {
+     "item_id": "3c48f7d228bb603e",
+     "field": "f2",
+     "value": "מתפרעים רעולי פנים",
+     "quote": "מתפרעים רעולי פנים",
+     "same": "target: masked rioters"
+    },
+    "f4": {
+     "item_id": "3c48f7d228bb603e",
+     "field": "f4",
+     "value": "אכיפה פלילית",
+     "quote": "אכיפה פלילית",
+     "same": "legal tools for enforcement"
     }
    },
-   "ede9a8c177e3bb30": {},
+   "ede9a8c177e3bb30": {
+    "f1": {
+     "item_id": "ede9a8c177e3bb30",
+     "field": "f1",
+     "value": "לקדם כלים לאכיפה פלילית",
+     "quote": "לקדם כלים לאכיפה פלילית",
+     "same": "police chief directive"
+    },
+    "f2": {
+     "item_id": "ede9a8c177e3bb30",
+     "field": "f2",
+     "value": "מתפרעים המסתירים את פניהם",
+     "quote": "מתפרעים המסתירים את פניהם",
+     "same": "target: masked rioters"
+    }
+   },
    "3a0537820f37355b": {
     "f1": {
      "item_id": "3a0537820f37355b",
      "field": "f1",
-     "value": "אכיפה פלילית נגד מתפרעים רעולי פנים",
-     "quote": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת אתר החדשות דבר",
-     "same": "אכיפה פלילית נגד רעולי פנים"
+     "value": "לקדם אכיפה פלילית",
+     "quote": "לקדם אכיפה פלילית",
+     "same": "police chief directive"
     },
-    "f2": {
+    "f3": {
      "item_id": "3a0537820f37355b",
-     "field": "f2",
-     "value": "מוצאי שבת",
-     "quote": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת אתר החדשות דבר",
-     "same": "מועד ההפגנה הקרובה"
+     "field": "f3",
+     "value": "כבר במוצאי שבת",
+     "quote": "כבר במוצאי שבת",
+     "same": "starting from upcoming protest"
     }
    }
   },
   "gaps": {
    "f1": false,
    "f2": false,
-   "f3": false
+   "f3": false,
+   "f4": false
   },
   "outliers": {
    "4a4fda83f9371cd3": [],
@@ -1589,61 +1971,622 @@
    "3a0537820f37355b": []
   },
   "in_headline": {
-   "4a4fda83f9371cd3": [],
-   "b12314276f6afc81": [],
-   "5f8676c0f6271404": [
+   "4a4fda83f9371cd3": [
     "f1",
-    "f2"
+    "f3"
+   ],
+   "b12314276f6afc81": [
+    "f3"
+   ],
+   "5f8676c0f6271404": [
+    "f2",
+    "f3",
+    "f4"
    ],
    "2e7b937d69fc425d": [
-    "f1",
-    "f2"
+    "f3"
    ],
    "3c48f7d228bb603e": [],
    "ede9a8c177e3bb30": [],
-   "3a0537820f37355b": []
+   "3a0537820f37355b": [
+    "f1",
+    "f3"
+   ]
   },
   "gap_count": 0,
   "dropped": [
    {
-    "item_id": "4a4fda83f9371cd3",
+    "item_id": "5f8676c0f6271404",
     "field": "f1",
-    "value": "אכיפה פלילית",
-    "quote": "במכתב ששלח ליו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, כתב רנ\"צ לוי כי הוא מברך על קידום של \"כל כלי או אמצעי לשמירה והגנה על שלום הציבור וביטחונו • לדבריו, \"משטרת ישראל תפעל בנחישות למיצוי הדין עם עבריינים ההופכים מחאה לגיטימית להתפרעות אלימה\"",
-    "same": "אכיפה פלילית נגד רעולי פנים",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "4a4fda83f9371cd3",
-    "field": "f4",
-    "value": "קידום אכיפה",
-    "quote": "במכתב ששלח ליו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, כתב רנ\"צ לוי כי הוא מברך על קידום של \"כל כלי או אמצעי לשמירה והגנה על שלום הציבור וביטחונו • לדבריו, \"משטרת ישראל תפעל בנחישות למיצוי הדין עם עבריינים ההופכים מחאה לגיטימית להתפרעות אלימה\"",
-    "same": "הנחיית המפכ\"ל",
-    "reason": "value_not_supported"
+    "value": "לקדם אכיפה פלילית",
+    "quote": "לקדם אכיפה פלילית",
+    "same": "police chief directive",
+    "reason": "quote_not_found"
    },
    {
     "item_id": "3c48f7d228bb603e",
-    "field": "f2",
-    "value": "הפגנה הקרובה במוצ\"ש",
-    "quote": "מפכ\"ל המשטרה דני לוי הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים בהפגנות הימין - כבר מההפגנה הקרובה שתתקיים במוצ\"ש בתל אביב",
-    "same": "מועד ההפגנה הקרובה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "ede9a8c177e3bb30",
-    "field": "f1",
-    "value": "אכיפה פלילית נגד מתפרעים רעולי פנים",
-    "quote": "בעקבות פנייתה של יו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, הנחה המפכ\"ל דני לוי לקדם כלים לאכיפה פלילית נגד מתפרעים המסתירים את פניהם. כהן ביקשה גם לבחון הטלת קנסות על הורים לקטינים המעורבים באלימות",
-    "same": "אכיפה פלילית נגד רעולי פנים",
-    "reason": "value_not_supported"
+    "field": "f3",
+    "value": "בהפגנה הקרובה",
+    "quote": "בהפגנה הקרובה",
+    "same": "starting from upcoming protest",
+    "reason": "quote_not_found"
    },
    {
     "item_id": "ede9a8c177e3bb30",
     "field": "f4",
-    "value": "הנחיית המפכ\"ל",
-    "quote": "בעקבות פנייתה של יו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, הנחה המפכ\"ל דני לוי לקדם כלים לאכיפה פלילית נגד מתפרעים המסתירים את פניהם. כהן ביקשה גם לבחון הטלת קנסות על הורים לקטינים המעורבים באלימות",
-    "same": "הנחיית המפכ\"ל",
-    "reason": "value_not_supported"
+    "value": "בחינת הטלת קנסות",
+    "quote": "בחינת הטלת קנסות",
+    "same": "legal tools for enforcement",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "3c29ef6bba": {
+  "id": "3c29ef6bba",
+  "items": [
+   {
+    "id": "67932cbab2b2fb48",
+    "source": "ערוץ 7",
+    "title": "הסתיימה פגישת העדכון בין איזנקוט לנתניהו",
+    "summary": "<p>ראש הממשלה גדי איזנקוט ויו\"ר האופוזיציה בנימין נתניהו סיימו את פגישת העדכון בעקבות ביקורו של איזנקוט בארצות הברית. המזכיר הצבאי נכח בפגישה לכל אורכה.</p>",
+    "url": "https://www.inn.co.il/flashes/1147826",
+    "published": 1798192380.0,
+    "text": ""
+   },
+   {
+    "id": "826795d908fd36a7",
+    "source": "סרוגים",
+    "title": "אחרי שעה וחצי: הסתיימה פגישת העדכון של איזנקוט לנתניהו",
+    "summary": "פגישת העדכון של ראש הממשלה גדי איזנקוט עם ראש האופוזיציה בנימין נתניהו הסתיימה אחרי כשעה וחצי. המזכיר הצבאי החדש של איזנקוט נכח בפגישה לכל אורכה",
+    "url": "https://www.srugim.co.il/101019990-אחרי-שעה-וחצי-הסתיימה-פגישת-העדכון-של",
+    "published": 1798192562.0,
+    "text": ""
+   },
+   {
+    "id": "416c147ed5191939",
+    "source": "ערוץ 14",
+    "title": "בתום שעה וחצי: הסתיימה פגישת העדכון של איזנקוט ונתניהו",
+    "summary": "בתום שעה וחצי: הסתיימה פגישת העדכון של איזנקוט ונתניהו C14",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41cTNQYnVUWGFmMnRtWW8tT2NnV2xkbUc2Q1BpRHBEYTFUS0l5T0hqM1NFU2Q5V1M1OUJuWW9YbzNxeHEwWnNESFc0V2p2M3Q2dkE?oc=5",
+    "published": 1798192879.0,
+    "text": ""
+   },
+   {
+    "id": "dc30a25a4fa6c2d8",
+    "source": "וואלה",
+    "title": "התוכנית לאיראן - והסיוע האמריקני: הפגישה בין איזנקוט לנתניהו",
+    "summary": "ראש הממשלה עדכן את יו\"ר האופוזיציה בעקבות ביקורו המדיני בארצות הברית, בפגישה שהתקיימה בנוכחות המזכיר הצבאי. המפגש נערך בצל חילופי ההאשמות בין השניים בסוגיית איראן והמחלוקת סביב עתיד הסיוע הביטחוני",
+    "url": "https://www.walla.co.il/news/politics/383967763",
+    "published": 1798193721.0,
+    "text": ""
+   },
+   {
+    "id": "e6270f2144714762",
+    "source": "ישראל היום",
+    "title": "במשך שעה וחצי: איזנקוט ונתניהו נפגשו לעדכון ביטחוני - איראן במוקד",
+    "summary": "במשך שעה וחצי: איזנקוט ונתניהו נפגשו לעדכון ביטחוני - איראן במוקד היום",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Y05MUmg4WmRkOFJSMzBEd1g0RHh0RDRVblhtZ2ZXV0VDZ3ZOaHJUeVVQdkZaNlVRX0xzVENQVXQzWllaTk5sazVZTmxRX2p3eUpmU2g5dDNpRkd3UFAwenpSUEJ3T2ZsMEpBQWdvMFo?oc=5",
+    "published": 1798194023.0,
+    "text": ""
+   },
+   {
+    "id": "f24e81afe98d38d5",
+    "source": "כיפה",
+    "title": "אחרי שעה וחצי: הסתיים העדכון הביטחוני בין נתניהו לאיזנקוט",
+    "summary": "",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%9E%D7%91%D7%96%D7%A7%D7%99%D7%9D/1239743-0/",
+    "published": 1798194060.0,
+    "text": ""
+   },
+   {
+    "id": "351d0f8c20b80a88",
+    "source": "דבר",
+    "title": "לראשונה מאז השבעת הממשלה: איזנקוט ונתניהו נועדו לפגישת עדכון מדיני-ביטחוני",
+    "summary": "לראשונה מאז השבעת הממשלה: איזנקוט ונתניהו נועדו לפגישת עדכון מדיני-ביטחוני אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JaW9xSmdULTBkSm9tT3Nwal9MVF9Ec1ZGdmRMa25YaUM4T2FBeUlYR25LNDFnaGUtUWxBVlQ2RDE1N1lxQUZB?oc=5",
+    "published": 1798195320.0,
+    "text": ""
+   }
+  ],
+  "title": "פגישת עדכון בין איזנקוט לנתניהו הסתיימה",
+  "section": "ביטחון",
+  "latest": 1798195320.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "meeting between Eisenkot and Netanyahu"
+   },
+   {
+    "key": "f2",
+    "label": "duration: about 90 minutes"
+   },
+   {
+    "key": "f3",
+    "label": "attendees: chief of military staff present"
+   },
+   {
+    "key": "f4",
+    "label": "topic: security update, Iran"
+   }
+  ],
+  "table": {
+   "67932cbab2b2fb48": {
+    "f3": {
+     "item_id": "67932cbab2b2fb48",
+     "field": "f3",
+     "value": "המזכיר הצבאי נכח",
+     "quote": "המזכיר הצבאי נכח",
+     "same": "attendees: chief of military staff present"
+    }
+   },
+   "826795d908fd36a7": {
+    "f1": {
+     "item_id": "826795d908fd36a7",
+     "field": "f1",
+     "value": "פגישת העדכון של איזנקוט לנתניהו",
+     "quote": "פגישת העדכון של איזנקוט לנתניהו",
+     "same": "meeting between Eisenkot and Netanyahu"
+    },
+    "f2": {
+     "item_id": "826795d908fd36a7",
+     "field": "f2",
+     "value": "אחרי כשעה וחצי",
+     "quote": "אחרי כשעה וחצי",
+     "same": "duration: about 90 minutes"
+    },
+    "f3": {
+     "item_id": "826795d908fd36a7",
+     "field": "f3",
+     "value": "המזכיר הצבאי החדש של איזנקוט נכח",
+     "quote": "המזכיר הצבאי החדש של איזנקוט נכח",
+     "same": "attendees: chief of military staff present"
+    }
+   },
+   "416c147ed5191939": {
+    "f1": {
+     "item_id": "416c147ed5191939",
+     "field": "f1",
+     "value": "פגישת העדכון של איזנקוט ונתניהו",
+     "quote": "פגישת העדכון של איזנקוט ונתניהו",
+     "same": "meeting between Eisenkot and Netanyahu"
+    },
+    "f2": {
+     "item_id": "416c147ed5191939",
+     "field": "f2",
+     "value": "בתום שעה וחצי",
+     "quote": "בתום שעה וחצי",
+     "same": "duration: about 90 minutes"
+    }
+   },
+   "dc30a25a4fa6c2d8": {
+    "f1": {
+     "item_id": "dc30a25a4fa6c2d8",
+     "field": "f1",
+     "value": "פגישה בין איזנקוט לנתניהו",
+     "quote": "פגישה בין איזנקוט לנתניהו",
+     "same": "meeting between Eisenkot and Netanyahu"
+    }
+   },
+   "e6270f2144714762": {
+    "f1": {
+     "item_id": "e6270f2144714762",
+     "field": "f1",
+     "value": "איזנקוט ונתניהו נפגשו",
+     "quote": "איזנקוט ונתניהו נפגשו",
+     "same": "meeting between Eisenkot and Netanyahu"
+    },
+    "f2": {
+     "item_id": "e6270f2144714762",
+     "field": "f2",
+     "value": "במשך שעה וחצי",
+     "quote": "במשך שעה וחצי",
+     "same": "duration: about 90 minutes"
+    },
+    "f4": {
+     "item_id": "e6270f2144714762",
+     "field": "f4",
+     "value": "איראן במוקד",
+     "quote": "איראן במוקד",
+     "same": "topic: security update, Iran"
+    }
+   },
+   "f24e81afe98d38d5": {
+    "f1": {
+     "item_id": "f24e81afe98d38d5",
+     "field": "f1",
+     "value": "הסתיים העדכון הביטחוני",
+     "quote": "הסתיים העדכון הביטחוני",
+     "same": "meeting between Eisenkot and Netanyahu"
+    },
+    "f2": {
+     "item_id": "f24e81afe98d38d5",
+     "field": "f2",
+     "value": "אחרי שעה וחצי",
+     "quote": "אחרי שעה וחצי",
+     "same": "duration: about 90 minutes"
+    }
+   },
+   "351d0f8c20b80a88": {
+    "f1": {
+     "item_id": "351d0f8c20b80a88",
+     "field": "f1",
+     "value": "איזנקוט ונתניהו נועדו",
+     "quote": "איזנקוט ונתניהו נועדו",
+     "same": "meeting between Eisenkot and Netanyahu"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "67932cbab2b2fb48": [],
+   "826795d908fd36a7": [],
+   "416c147ed5191939": [],
+   "dc30a25a4fa6c2d8": [],
+   "e6270f2144714762": [],
+   "f24e81afe98d38d5": [],
+   "351d0f8c20b80a88": []
+  },
+  "in_headline": {
+   "67932cbab2b2fb48": [],
+   "826795d908fd36a7": [
+    "f1"
+   ],
+   "416c147ed5191939": [
+    "f1",
+    "f2"
+   ],
+   "dc30a25a4fa6c2d8": [
+    "f1"
+   ],
+   "e6270f2144714762": [
+    "f1",
+    "f2",
+    "f4"
+   ],
+   "f24e81afe98d38d5": [
+    "f1",
+    "f2"
+   ],
+   "351d0f8c20b80a88": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "67932cbab2b2fb48",
+    "field": "f1",
+    "value": "פגישת עדכון בין איזנקוט לנתניהו",
+    "quote": "פגישת עדכון בין איזנקוט לנתניהו",
+    "same": "meeting between Eisenkot and Netanyahu",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "67932cbab2b2fb48",
+    "field": "f2",
+    "value": "אחרי כשעה וחצי",
+    "quote": "אחרי כשעה וחצי",
+    "same": "duration: about 90 minutes",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "dc30a25a4fa6c2d8",
+    "field": "f2",
+    "value": "בתום שעה וחצי",
+    "quote": "בתום שעה וחצי",
+    "same": "duration: about 90 minutes",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "351d0f8c20b80a88",
+    "field": "f2",
+    "value": "משך שעה וחצי",
+    "quote": "משך שעה וחצי",
+    "same": "duration: about 90 minutes",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "416c147ed5191939",
+    "field": "f3",
+    "value": "המזכיר הצבאי נכח",
+    "quote": "המזכיר הצבאי נכח",
+    "same": "attendees: chief of military staff present",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "dc30a25a4fa6c2d8",
+    "field": "f3",
+    "value": "המזכיר הצבאי נכח",
+    "quote": "המזכיר הצבאי נכח",
+    "same": "attendees: chief of military staff present",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "e6270f2144714762",
+    "field": "f3",
+    "value": "המזכיר הצבאי נכח",
+    "quote": "המזכיר הצבאי נכח",
+    "same": "attendees: chief of military staff present",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "f24e81afe98d38d5",
+    "field": "f3",
+    "value": "המזכיר הצבאי נכח",
+    "quote": "המזכיר הצבאי נכח",
+    "same": "attendees: chief of military staff present",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "dc30a25a4fa6c2d8",
+    "field": "f4",
+    "value": "איראן במוקד",
+    "quote": "איראן במוקד",
+    "same": "topic: security update, Iran",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "f24e81afe98d38d5",
+    "field": "f4",
+    "value": "עדכון ביטחוני - איראן במוקד",
+    "quote": "עדכון ביטחוני - איראן במוקד",
+    "same": "topic: security update, Iran",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "2151acd5c0": {
+  "id": "2151acd5c0",
+  "items": [
+   {
+    "id": "bf80484948acd428",
+    "source": "i24NEWS",
+    "title": "הקלה בחום בסופ\"ש ומהפך חורפי בתחילת השבוע: גשם, סופות רעמים ושלג בחרמון | התחזית",
+    "summary": "עדיין חם מהרגיל היום עם רוחות מזרחיות חזקות בצפון ובהרים • התקררות הדרגתית תחול לאורך הימים הקרובים - וביום שני החורף חוזר",
+    "url": "https://www.i24news.tv/he/news/weather/heat-eases-weekend-storms-snow-hermon",
+    "published": 1798171200.0,
+    "text": ""
+   },
+   {
+    "id": "55feba1e214532e0",
+    "source": "מעריב",
+    "title": "אחרי שיאי החום, המהפך בדרך | תחזית מזג האוויר",
+    "summary": "לאחר ימים של חום חריג, היום תחול ירידה קלה בטמפרטורות, אך מזג האוויר יישאר חם מהרגיל לעונה. מחר תורגש התקררות משמעותית, וייתכנו טפטופים עד גשם מקומי קל",
+    "url": "https://www.maariv.co.il/news/weather/article-1402256",
+    "published": 1798171238.0,
+    "text": ""
+   },
+   {
+    "id": "59d384020fb07b5f",
+    "source": "ערוץ 14",
+    "title": "החורף חוזר: ירידה בטמפרטורות וגשם מקומי בדרך",
+    "summary": "החורף חוזר: ירידה בטמפרטורות וגשם מקומי בדרך C14",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fWHh4M2lDTlVfa1ZTWVlVc3Y4WGJRRXRKRDhTbHQ4SDhrZkw1ZUQ0WTlDZHp0VFptYV94OTQyQ2ZCc0R1empxbnFsOVJOMnktQ253?oc=5",
+    "published": 1798171590.0,
+    "text": ""
+   },
+   {
+    "id": "70757e9e1e833225",
+    "source": "כיפה",
+    "title": "עם סופות רעמים: הגשם חוזר לשני אזורים מרכזיים | תחזית מזג אוויר",
+    "summary": "בשבת תחול ירידה ניכרת בטמפרטורות וייתכן גשם קל. ביום שני לקראת הצהריים יחל לרדת בצפון גשם מלווה בסופות רעמים שיתפשט בהדרגה למרכז. בחרמון יירד שלג",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%9E%D7%96%D7%92-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8/1239747-0/",
+    "published": 1798197600.0,
+    "text": ""
+   },
+   {
+    "id": "2e06d7ea9dc19212",
+    "source": "ישראל היום",
+    "title": "המהפך במזג האוויר: גשם, רוחות חזקות ושלג בחרמון",
+    "summary": "המהפך במזג האוויר: גשם, רוחות חזקות ושלג בחרמון היום",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ybGtFbllWUFotNWpQN0Y2Z1VTYUVvYUtIMmI2ZnFxT1BxOVd1VXZwY19LMldURk5pRHpDdDhqN2diWWloVUwyRlJxMHYzOWtpSElsRHBoNmx3dThmOXlLYVJQbXI?oc=5",
+    "published": 1798213228.0,
+    "text": ""
+   }
+  ],
+  "title": "הקלה בחום ומהפך חורפי בתחילת השבוע: גשם, סופות רעמים ושלג בחרמון",
+  "section": "חדשות",
+  "latest": 1798213228.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "weather change: cooler temperatures"
+   },
+   {
+    "key": "f2",
+    "label": "rain and thunderstorms expected"
+   },
+   {
+    "key": "f3",
+    "label": "snow at Hermon"
+   },
+   {
+    "key": "f4",
+    "label": "forecast details for coming days"
+   }
+  ],
+  "table": {
+   "bf80484948acd428": {
+    "f1": {
+     "item_id": "bf80484948acd428",
+     "field": "f1",
+     "value": "עדיין חם מהרגיל",
+     "quote": "עדיין חם מהרגיל",
+     "same": "weather change: cooler temperatures"
+    },
+    "f2": {
+     "item_id": "bf80484948acd428",
+     "field": "f2",
+     "value": "גשם, סופות רעמים ושלג",
+     "quote": "גשם, סופות רעמים ושלג",
+     "same": "rain and thunderstorms expected"
+    }
+   },
+   "55feba1e214532e0": {
+    "f1": {
+     "item_id": "55feba1e214532e0",
+     "field": "f1",
+     "value": "תחול ירידה קלה בטמפרטורות",
+     "quote": "תחול ירידה קלה בטמפרטורות",
+     "same": "weather change: cooler temperatures"
+    },
+    "f2": {
+     "item_id": "55feba1e214532e0",
+     "field": "f2",
+     "value": "ייתכנו טפטופים עד גשם מקומי קל",
+     "quote": "ייתכנו טפטופים עד גשם מקומי קל",
+     "same": "rain and thunderstorms expected"
+    }
+   },
+   "59d384020fb07b5f": {
+    "f1": {
+     "item_id": "59d384020fb07b5f",
+     "field": "f1",
+     "value": "ירידה בטמפרטורות",
+     "quote": "ירידה בטמפרטורות",
+     "same": "weather change: cooler temperatures"
+    },
+    "f2": {
+     "item_id": "59d384020fb07b5f",
+     "field": "f2",
+     "value": "גשם מקומי",
+     "quote": "גשם מקומי",
+     "same": "rain and thunderstorms expected"
+    },
+    "f4": {
+     "item_id": "59d384020fb07b5f",
+     "field": "f4",
+     "value": "החורף חוזר: ירידה בטמפרטורות וגשם מקומי בדרך",
+     "quote": "החורף חוזר: ירידה בטמפרטורות וגשם מקומי בדרך",
+     "same": "forecast details for coming days"
+    }
+   },
+   "70757e9e1e833225": {
+    "f1": {
+     "item_id": "70757e9e1e833225",
+     "field": "f1",
+     "value": "ירידה ניכרת בטמפרטורות",
+     "quote": "ירידה ניכרת בטמפרטורות",
+     "same": "weather change: cooler temperatures"
+    },
+    "f2": {
+     "item_id": "70757e9e1e833225",
+     "field": "f2",
+     "value": "ייתכן גשם קל",
+     "quote": "ייתכן גשם קל",
+     "same": "rain and thunderstorms expected"
+    },
+    "f3": {
+     "item_id": "70757e9e1e833225",
+     "field": "f3",
+     "value": "בחרמון יירד שלג",
+     "quote": "בחרמון יירד שלג",
+     "same": "snow at Hermon"
+    },
+    "f4": {
+     "item_id": "70757e9e1e833225",
+     "field": "f4",
+     "value": "בשבת תחול ירידה ניכרת בטמפרטורות וייתכן גשם קל",
+     "quote": "בשבת תחול ירידה ניכרת בטמפרטורות וייתכן גשם קל",
+     "same": "forecast details for coming days"
+    }
+   },
+   "2e06d7ea9dc19212": {
+    "f1": {
+     "item_id": "2e06d7ea9dc19212",
+     "field": "f1",
+     "value": "המהפך במזג האוויר",
+     "quote": "המהפך במזג האוויר",
+     "same": "weather change: cooler temperatures"
+    },
+    "f2": {
+     "item_id": "2e06d7ea9dc19212",
+     "field": "f2",
+     "value": "גשם, רוחות חזקות ושלג בחרמון",
+     "quote": "גשם, רוחות חזקות ושלג בחרמון",
+     "same": "rain and thunderstorms expected"
+    },
+    "f3": {
+     "item_id": "2e06d7ea9dc19212",
+     "field": "f3",
+     "value": "שלג בחרמון",
+     "quote": "שלג בחרמון",
+     "same": "snow at Hermon"
+    },
+    "f4": {
+     "item_id": "2e06d7ea9dc19212",
+     "field": "f4",
+     "value": "המהפך במזג האוויר: גשם, רוחות חזקות ושלג בחרמון",
+     "quote": "המהפך במזג האוויר: גשם, רוחות חזקות ושלג בחרמון",
+     "same": "forecast details for coming days"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "bf80484948acd428": [],
+   "55feba1e214532e0": [],
+   "59d384020fb07b5f": [],
+   "70757e9e1e833225": [],
+   "2e06d7ea9dc19212": []
+  },
+  "in_headline": {
+   "bf80484948acd428": [
+    "f2"
+   ],
+   "55feba1e214532e0": [],
+   "59d384020fb07b5f": [
+    "f1",
+    "f2",
+    "f4"
+   ],
+   "70757e9e1e833225": [],
+   "2e06d7ea9dc19212": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "bf80484948acd428",
+    "field": "f3",
+    "value": "בחרמון יירד שלג",
+    "quote": "בחרמון יירד שלג",
+    "same": "snow at Hermon",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "59d384020fb07b5f",
+    "field": "f3",
+    "value": "בחרמון יירד שלג",
+    "quote": "בחרמון יירד שלג",
+    "same": "snow at Hermon",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "55feba1e214532e0",
+    "field": "f4",
+    "value": "ביום שני החורף חוזר",
+    "quote": "ביום שני החורף חוזר",
+    "same": "forecast details for coming days",
+    "reason": "quote_not_found"
    }
   ],
   "check_status": "off"
