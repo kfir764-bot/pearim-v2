@@ -90,224 +90,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "0b7d02a2aa": {
-  "id": "0b7d02a2aa",
-  "items": [
-   {
-    "id": "0d2f88435bcece0f",
-    "source": "ישראל היום",
-    "title": "אליאב אליקשוילי הוא בן ה-12 הנער שנדרס למוות בקריית אתא; חברו במצב אנוש",
-    "summary": "אליאב אליקשוילי הוא בן ה-12 הנער שנדרס למוות בקריית אתא; חברו במצב אנוש היום",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MLWZWYTBJUFROZWNUdUMyZDV4NGpCOFNXQmhNT0pONFM1MEFnLWxVbHFFdjN3VHdiQ04xS3VoQXA2SzkwREg4Rkpta3p0dDdrenYwdlZ5OXZPT01aSERLRjJOazMwRWRL?oc=5",
-    "published": 1798182141.0,
-    "text": ""
-   },
-   {
-    "id": "d46b9eed75577a24",
-    "source": "ערוץ 7",
-    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונה בקריית אתא",
-    "summary": "<p>אליאב אליקשוילי, בן 12 מקריית אתא, הוא הילד שנדרס למוות בתאונת הדרכים הקשה שאירעה אמש בעיר.</p>",
-    "url": "https://www.inn.co.il/flashes/1147823",
-    "published": 1798190580.0,
-    "text": ""
-   },
-   {
-    "id": "1d17a561175808fa",
-    "source": "וואלה",
-    "title": "אליאב בן ה-12 נדרס למוות על קורקינט: אין מילים לתאר את הכאב",
-    "summary": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
-    "url": "https://www.walla.co.il/news/israel/383967755",
-    "published": 1798190934.0,
-    "text": ""
-   },
-   {
-    "id": "6c457cee282e6780",
-    "source": "ערוץ 14",
-    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס",
-    "summary": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ac2l3U2hoMFA4LUJBQzNjV1RubEp5andSUjBtMTZlcDMxZEJvNnEwZlowWWZYOFlMZFVhQThCa0xNLUkwMThwS2xHQmlOZw?oc=5",
-    "published": 1798191201.0,
-    "text": ""
-   },
-   {
-    "id": "836b1d4d32695705",
-    "source": "i24NEWS",
-    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא; הוארך מעצר הנהג, נבדק חשד שהיה תחת השפעת סמים",
-    "summary": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
-    "url": "https://www.i24news.tv/he/news/news/criminal/kiryat-ata-crash-driver-remand-extended-drugs",
-    "published": 1798191648.0,
-    "text": ""
-   },
-   {
-    "id": "aaa7b8df4d837c99",
-    "source": "דבר",
-    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים",
-    "summary": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3d2V6VHpCLWRSR3JBVEJyaktIaHJIYkdXNklLSUM4OGp0aWNlWWYzRVhic2t3YlRKYTVMVEVjdmlQWVpNak1V?oc=5",
-    "published": 1798193700.0,
-    "text": ""
-   }
-  ],
-  "title": "תאונת דרכים קטלנית בקריית אתא: מות אליאב אליקשוילי",
-  "section": "חדשות בארץ",
-  "latest": 1798193700.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "נער נהרג בתאונה"
-   },
-   {
-    "key": "f2",
-    "label": "מעצר החשוד"
-   },
-   {
-    "key": "f4",
-    "label": "חשד לשימוש בסמים"
-   }
-  ],
-  "table": {
-   "0d2f88435bcece0f": {
-    "f1": {
-     "item_id": "0d2f88435bcece0f",
-     "field": "f1",
-     "value": "בן ה-12 נהרג",
-     "quote": "אליאב אליקשוילי הוא בן ה-12 הנער שנדרס למוות בקריית אתא; חברו במצב אנוש",
-     "same": "נער נהרג בתאונה"
-    }
-   },
-   "d46b9eed75577a24": {
-    "f1": {
-     "item_id": "d46b9eed75577a24",
-     "field": "f1",
-     "value": "אליאב אליקשוילי בן ה-12 נהרג",
-     "quote": "אליאב אליקשוילי, בן 12 מקריית אתא, הוא הילד שנדרס למוות בתאונת הדרכים הקשה שאירעה אמש בעיר.",
-     "same": "נער נהרג בתאונה"
-    }
-   },
-   "1d17a561175808fa": {
-    "f2": {
-     "item_id": "1d17a561175808fa",
-     "field": "f2",
-     "value": "מעצרו של הנהג החשוד הוארך",
-     "quote": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
-     "same": "מעצר החשוד"
-    }
-   },
-   "6c457cee282e6780": {
-    "f1": {
-     "item_id": "6c457cee282e6780",
-     "field": "f1",
-     "value": "אליאב בן ה-12 נהרג",
-     "quote": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס C14",
-     "same": "נער נהרג בתאונה"
-    }
-   },
-   "836b1d4d32695705": {},
-   "aaa7b8df4d837c99": {
-    "f1": {
-     "item_id": "aaa7b8df4d837c99",
-     "field": "f1",
-     "value": "אליאב אליקשוילי בן ה-12 נהרג",
-     "quote": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים",
-     "same": "נער נהרג בתאונה"
-    },
-    "f4": {
-     "item_id": "aaa7b8df4d837c99",
-     "field": "f4",
-     "value": "חשוד שנהג בהשפעת סמים",
-     "quote": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים",
-     "same": "חשד לשימוש בסמים"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f4": false
-  },
-  "outliers": {
-   "0d2f88435bcece0f": [],
-   "d46b9eed75577a24": [],
-   "1d17a561175808fa": [],
-   "6c457cee282e6780": [],
-   "836b1d4d32695705": [],
-   "aaa7b8df4d837c99": []
-  },
-  "in_headline": {
-   "0d2f88435bcece0f": [
-    "f1"
-   ],
-   "d46b9eed75577a24": [],
-   "1d17a561175808fa": [],
-   "6c457cee282e6780": [],
-   "836b1d4d32695705": [],
-   "aaa7b8df4d837c99": [
-    "f1",
-    "f4"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "0d2f88435bcece0f",
-    "field": "f2",
-    "value": "מעצר החשוד",
-    "quote": "אליאב אליקשוילי הוא בן ה-12 הנער שנדרס למוות בקריית אתא; חברו במצב אנוש",
-    "same": "מעצר החשוד",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "d46b9eed75577a24",
-    "field": "f3",
-    "value": "ארבעה ילדים מאושפזים",
-    "quote": "<p>אליאב אליקשוילי, בן 12 מקריית אתא, הוא הילד שנדרס למוות בתאונת הדרכים הקשה שאירעה אמש בעיר.</p>",
-    "same": "מצב חבריו",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "1d17a561175808fa",
-    "field": "f1",
-    "value": "אליאב בן ה-12 נהרג",
-    "quote": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
-    "same": "נער נהרג בתאונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "1d17a561175808fa",
-    "field": "f3",
-    "value": "ארבעה ילדים מאושפזים",
-    "quote": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
-    "same": "מצב חבריו",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "6c457cee282e6780",
-    "field": "f2",
-    "value": "צו מעצר נגד הדורס",
-    "quote": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס C14",
-    "same": "מעצר החשוד",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "836b1d4d32695705",
-    "field": "f1",
-    "value": "אליאב בן ה-12 נהרג",
-    "quote": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
-    "same": "נער נהרג בתאונה",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "836b1d4d32695705",
-    "field": "f2",
-    "value": "שוחררו שני חשודים",
-    "quote": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
-    "same": "מעצר החשוד",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
  "b436004bfa": {
   "id": "b436004bfa",
   "items": [
@@ -387,507 +169,6 @@
     "reason": "value_not_supported"
    }
   ],
-  "check_status": "off"
- },
- "f5631a43fe": {
-  "id": "f5631a43fe",
-  "items": [
-   {
-    "id": "9ae71554c602fea8",
-    "source": "הארץ",
-    "title": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף",
-    "summary": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף הארץ",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbWFkQVZZcENmTmJwQVN1VlpMTHJxSkdqdXpWQlAwbVEtNTFUbDNlZDlBVXVsd0tyS3RncXgxbFVFMURuc25HLWRBck0tdkV1NnZRajhuTzJiNC1jekZWcXEzS3VDRU1Hd0JXNDl5UURlWERDYW9mMW5HOVMxbzdUYm5jWVFRRi1wdFNndUVkeERCcldqeEl5c2VsZFFmRVU5MlVSaEVqR05HSk0?oc=5",
-    "published": 1798178580.0,
-    "text": ""
-   },
-   {
-    "id": "b5284867c56c30f7",
-    "source": "ישראל היום",
-    "title": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף",
-    "summary": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף היום",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2OWNfSXZ4WkYwUExiSUV2WTlMUnRVZWVjLVhrR1pFcjM1MEo4eHlmSEtGU0cyVU5BNTcyYkN3bHJqTS1GcVhpWGhyNmJtejZnT1VUWHhoRnRQVzRqY1NXN05Cc3V3cW1uSVVJ?oc=5",
-    "published": 1798178781.0,
-    "text": ""
-   },
-   {
-    "id": "2ac38798fde0c4f9",
-    "source": "i24NEWS",
-    "title": "תחקיר צה\"ל קבע: תמיר נמרודי ז\"ל, שנחטף ב-7 באוקטובר, נהרג \"בסבירות גבוהה\" מאש צה\"ל",
-    "summary": "מממצאי התחקיר עולה כי בסבירות גבוהה תמיר ז\"ל נהרג כתוצאה מתקיפה אווירית של צה\"ל ב-9 באוקטובר 2023, במסגרת גל תקיפות נרחב ברצועת עזה, בעת שהוחזק במבנה במרחב חטיבת צפון הרצועה • הוא הושב לקבורה בישראל ב-14 באוקטובר 2025 במסגרת ההסכם",
-    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-finds-hostage-nimrodi-killed-by-idf-fire",
-    "published": 1798178797.0,
-    "text": ""
-   },
-   {
-    "id": "333493b3d613ae5d",
-    "source": "וואלה",
-    "title": "תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה ישראלית",
-    "summary": "ממצאי התחקיר שהוצגו למשפחתו של החייל החטוף מעלים כי הוא נהרג בסבירות גבוהה בתקיפה אווירית בצפון הרצועה, יומיים לאחר שנחטף בחיים בידי חמאס",
-    "url": "https://www.walla.co.il/news/military/383967739",
-    "published": 1798179480.0,
-    "text": ""
-   },
-   {
-    "id": "5ec82e4071782e19",
-    "source": "כיפה",
-    "title": "הממצאים הקשים נחשפים: כך נהרג תמיר נמרודי בשבי חמאס",
-    "summary": "תחקיר צה\"ל העלה כי בסבירות גבוהה סמ\"ר תמיר נמרודי ז\"ל נהרג בתקיפה ישראלית ברצועת עזה, יומיים לאחר חטיפתו. בעת התקיפה לא היה מידע על הימצאותו במבנה",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239724-0/",
-    "published": 1798179663.0,
-    "text": ""
-   },
-   {
-    "id": "0190c30b887e70ea",
-    "source": "מעריב",
-    "title": "הטרגדיה של תמיר נמרודי: הממצאים הקשים נחשפים לראשונה",
-    "summary": "תחקיר צה\"ל קובע כי בסבירות גבוהה תמיר נמרודי, שנחטף בחיים ב-7 באוקטובר, נהרג בתקיפה אווירית של צה\"ל יומיים לאחר מכן. בעת התקיפה לא היה מידע על הימצאות חטופים במבנה",
-    "url": "https://www.maariv.co.il/news/military/article-1402309",
-    "published": 1798180248.0,
-    "text": ""
-   },
-   {
-    "id": "249598fa02e40398",
-    "source": "דבר",
-    "title": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו",
-    "summary": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRM09PdVRwSE5tdjg3bHZJN2FQSFcxVzBTelB3MWxTZ2lMZmtQY1FJV2FPNEg5ODNrVzNxSWVnVnNYWTFzc2dz?oc=5",
-    "published": 1798182000.0,
-    "text": ""
-   }
-  ],
-  "title": "תחקיר צה\"ל על מות תמיר נמרודי",
-  "section": "ביטחון",
-  "latest": 1798182000.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "יומיים לאחר חטיפה"
-   },
-   {
-    "key": "f2",
-    "label": "תקיפה אווירית"
-   },
-   {
-    "key": "f3",
-    "label": "בסבירות גבוהה"
-   }
-  ],
-  "table": {
-   "9ae71554c602fea8": {
-    "f1": {
-     "item_id": "9ae71554c602fea8",
-     "field": "f1",
-     "value": "יומיים אחרי שנחטף",
-     "quote": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף",
-     "same": "יומיים לאחר חטיפה"
-    },
-    "f2": {
-     "item_id": "9ae71554c602fea8",
-     "field": "f2",
-     "value": "מתקיפה אווירית",
-     "quote": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף",
-     "same": "תקיפה אווירית"
-    }
-   },
-   "b5284867c56c30f7": {
-    "f1": {
-     "item_id": "b5284867c56c30f7",
-     "field": "f1",
-     "value": "יומיים אחרי שנחטף",
-     "quote": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף",
-     "same": "יומיים לאחר חטיפה"
-    },
-    "f2": {
-     "item_id": "b5284867c56c30f7",
-     "field": "f2",
-     "value": "תקיפה שלנו",
-     "quote": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף",
-     "same": "תקיפה אווירית"
-    }
-   },
-   "2ac38798fde0c4f9": {
-    "f2": {
-     "item_id": "2ac38798fde0c4f9",
-     "field": "f2",
-     "value": "מאש צה\"ל",
-     "quote": "תחקיר צה\"ל קבע: תמיר נמרודי ז\"ל, שנחטף ב-7 באוקטובר, נהרג \"בסבירות גבוהה\" מאש צה\"ל",
-     "same": "תקיפה אווירית"
-    },
-    "f3": {
-     "item_id": "2ac38798fde0c4f9",
-     "field": "f3",
-     "value": "בסבירות גבוהה",
-     "quote": "תחקיר צה\"ל קבע: תמיר נמרודי ז\"ל, שנחטף ב-7 באוקטובר, נהרג \"בסבירות גבוהה\" מאש צה\"ל",
-     "same": "בסבירות גבוהה"
-    }
-   },
-   "333493b3d613ae5d": {
-    "f2": {
-     "item_id": "333493b3d613ae5d",
-     "field": "f2",
-     "value": "תקיפה ישראלית",
-     "quote": "תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה ישראלית",
-     "same": "תקיפה אווירית"
-    }
-   },
-   "5ec82e4071782e19": {},
-   "0190c30b887e70ea": {},
-   "249598fa02e40398": {
-    "f1": {
-     "item_id": "249598fa02e40398",
-     "field": "f1",
-     "value": "יומיים לאחר חטיפתו",
-     "quote": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו",
-     "same": "יומיים לאחר חטיפה"
-    },
-    "f2": {
-     "item_id": "249598fa02e40398",
-     "field": "f2",
-     "value": "תקיפה של חיל האוויר",
-     "quote": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו",
-     "same": "תקיפה אווירית"
-    },
-    "f3": {
-     "item_id": "249598fa02e40398",
-     "field": "f3",
-     "value": "בסבירות גבוהה",
-     "quote": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו",
-     "same": "בסבירות גבוהה"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "9ae71554c602fea8": [],
-   "b5284867c56c30f7": [],
-   "2ac38798fde0c4f9": [],
-   "333493b3d613ae5d": [],
-   "5ec82e4071782e19": [],
-   "0190c30b887e70ea": [],
-   "249598fa02e40398": []
-  },
-  "in_headline": {
-   "9ae71554c602fea8": [
-    "f1",
-    "f2"
-   ],
-   "b5284867c56c30f7": [
-    "f1",
-    "f2"
-   ],
-   "2ac38798fde0c4f9": [
-    "f2",
-    "f3"
-   ],
-   "333493b3d613ae5d": [
-    "f2"
-   ],
-   "5ec82e4071782e19": [],
-   "0190c30b887e70ea": [],
-   "249598fa02e40398": [
-    "f1",
-    "f2",
-    "f3"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "08c572186b": {
-  "id": "08c572186b",
-  "items": [
-   {
-    "id": "ea6911208932c44d",
-    "source": "דבר",
-    "title": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו",
-    "summary": "בן 12 נהרג בתאונת קורקינטים בקריית אתא, חמישה נערים נפצעו ושלושה חשודים נעצרו אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ReW5Oa2pYczREZXFwdnV5bWlqcWIyV1UzYk00N1FsR0MzMElyQzA2ZHVORVcteG1hVmFaX29KeDRLWmFvVjZ3?oc=5",
-    "published": 1798144020.0,
-    "text": ""
-   },
-   {
-    "id": "9436280a0a78724a",
-    "source": "i24NEWS",
-    "title": "תאונה קשה בקריית אתא: רכב פגע בנערים שרכבו על קורקינט - בן 12 נהרג; ארבעה נפצעו אנוש וקשה",
-    "summary": "חמישה נערים פונו לבית החולים כשהם במצב קשה ואנוש • בהמשך נקבע מותו של נער בן 12 • הפראמדיקים שחזרו: \"ראינו שני נערים כשהם מחוסרי הכרה, שוכבים לצד הדרך, ללא דופק וללא נשימה • שלושה חשודים נעצרו",
-    "url": "https://www.i24news.tv/he/news/news/local/kiryat-ata-crash-two-teens-critical",
-    "published": 1798144100.0,
-    "text": ""
-   },
-   {
-    "id": "6014dbb2dc65ecc3",
-    "source": "כיפה",
-    "title": "תאונה קשה בקריית אתא: שני נערים במצב אנוש, שלושה נוספים נפצעו",
-    "summary": "חמישה נערים כבני 15 נפצעו בתאונת דרכים קשה ברחוב העצמאות בקריית אתא, שבה היו מעורבים שני קורקינטים חשמליים ורכב פרטי. שניים מהם פונו במצב אנוש, נער נוסף במצב קשה ושניים במצב בינוני",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239717-0/",
-    "published": 1798145820.0,
-    "text": ""
-   },
-   {
-    "id": "dd5375dce2b46746",
-    "source": "ערוץ 14",
-    "title": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה",
-    "summary": "נקבע מותו של בן 12; נער נוסף במצב אנוש ושלושה במצב קשה C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVVjJ6cGJKTnRvbjFQTEhfZ1pldnFQelJZXzV0LXdrX2ZXNC1DcnVpWnhwek1Ra2xSb3I2bWJUdXFXWk5LRzhRUVN2UHdCdw?oc=5",
-    "published": 1798153324.0,
-    "text": ""
-   },
-   {
-    "id": "11e95bdb976a59dc",
-    "source": "ישראל היום",
-    "title": "נקבע מותו של בן 12 שנפצע בתאונה בקריית אתא",
-    "summary": "נקבע מותו של בן 12 שנפצע בתאונה בקריית אתא היום",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SVdlYXlWSmlqa19rQ2VKT2hPR1JhQ3M0bHJONk5wUmc2VlNHQkYwNGxwWWFYZ1c2TEJ1dlJNMVpDVy1uRG9UZkpuMExnbU51MXBaczJxOGZSc1B1QUNralJsemhPOFU?oc=5",
-    "published": 1798153353.0,
-    "text": ""
-   },
-   {
-    "id": "211921d363b1f165",
-    "source": "הארץ",
-    "title": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו",
-    "summary": "בן 12 נהרג בתאונה בין מכונית לקורקינטים חשמליים בקריות, חמישה נפצעו הארץ",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOemdjZGc3N0lZMFUzTklsT2RwYkhYRk5xOC0yTjNYYWxJZ3daRlppT2pRdVZNYzZ0eHl0V2FlY21kWmdPcEpkaFpnaGZJeGJEX1VPRFQ3QnFHVWduYkhNWVBlai01aVVrYUxGTjlVdEo5OVNoTnlUazlaSTFDbzZycFM4aDNNb09DTnk4Nmtnckl0X2F4bDNHbGF2aVF4WXEwNVByVw?oc=5",
-    "published": 1798177260.0,
-    "text": ""
-   },
-   {
-    "id": "05e3b56296872a91",
-    "source": "וואלה",
-    "title": "האסון בקריית אתא: הנהג חשוד שנהג תחת השפעת סמים",
-    "summary": "הנהג יובא הבוקר לדיון בהארכת מעצרו. ארבעה מהילדים שנפצעו בתאונה עדיין מאושפזים ברמב\"ם, בהם אחד במצב אנוש ואחד במצב קשה. מתחילת השנה נהרגו 30 בני אדם בתאונות במעורבות אופניים וקורקינטים חשמליים",
-    "url": "https://www.walla.co.il/news/israel/383967746",
-    "published": 1798183380.0,
-    "text": ""
-   },
-   {
-    "id": "074c462408366895",
-    "source": "מעריב",
-    "title": "אחרי מות בן ה-12: האזהרה להורים בעקבות התאונה",
-    "summary": "נער בן 12 נהרג בתאונה בין רכב לשני קורקינטים חשמליים בקריית אתא, וארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש. שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
-    "url": "https://www.maariv.co.il/news/israel/article-1402323",
-    "published": 1798184235.0,
-    "text": ""
-   }
-  ],
-  "title": "תאונת קורקינטים בקריית אתא: מותו של נער בן 12 וארבעה פצועים",
-  "section": "חדשות בארץ",
-  "latest": 1798184235.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "12-year-old killed"
-   },
-   {
-    "key": "f2",
-    "label": "5 children involved"
-   },
-   {
-    "key": "f3",
-    "label": "Location: Kiryat Ata"
-   },
-   {
-    "key": "f4",
-    "label": "3 suspects arrested"
-   }
-  ],
-  "table": {
-   "ea6911208932c44d": {
-    "f1": {
-     "item_id": "ea6911208932c44d",
-     "field": "f1",
-     "value": "בן 12 נהרג",
-     "quote": "בן 12 נהרג",
-     "same": "12-year-old killed"
-    },
-    "f2": {
-     "item_id": "ea6911208932c44d",
-     "field": "f2",
-     "value": "חמישה נערים נפצעו",
-     "quote": "חמישה נערים נפצעו",
-     "same": "5 children involved"
-    },
-    "f3": {
-     "item_id": "ea6911208932c44d",
-     "field": "f3",
-     "value": "בקריית אתא",
-     "quote": "בקריית אתא",
-     "same": "Kiryat Ata"
-    },
-    "f4": {
-     "item_id": "ea6911208932c44d",
-     "field": "f4",
-     "value": "שלושה חשודים נעצרו",
-     "quote": "שלושה חשודים נעצרו",
-     "same": "3 suspects arrested"
-    }
-   },
-   "9436280a0a78724a": {
-    "f1": {
-     "item_id": "9436280a0a78724a",
-     "field": "f1",
-     "value": "נקבע מותו של נער בן 12",
-     "quote": "נקבע מותו של נער בן 12",
-     "same": "12-year-old killed"
-    },
-    "f2": {
-     "item_id": "9436280a0a78724a",
-     "field": "f2",
-     "value": "חמישה נערים פונו",
-     "quote": "חמישה נערים פונו",
-     "same": "5 children involved"
-    },
-    "f3": {
-     "item_id": "9436280a0a78724a",
-     "field": "f3",
-     "value": "בקריית אתא",
-     "quote": "בקריית אתא",
-     "same": "Kiryat Ata"
-    },
-    "f4": {
-     "item_id": "9436280a0a78724a",
-     "field": "f4",
-     "value": "שלושה חשודים נעצרו",
-     "quote": "שלושה חשודים נעצרו",
-     "same": "3 suspects arrested"
-    }
-   },
-   "6014dbb2dc65ecc3": {
-    "f2": {
-     "item_id": "6014dbb2dc65ecc3",
-     "field": "f2",
-     "value": "חמישה נערים כבני 15 נפצעו",
-     "quote": "חמישה נערים כבני 15 נפצעו",
-     "same": "5 children involved"
-    },
-    "f3": {
-     "item_id": "6014dbb2dc65ecc3",
-     "field": "f3",
-     "value": "בקריית אתא",
-     "quote": "בקריית אתא",
-     "same": "Kiryat Ata"
-    }
-   },
-   "dd5375dce2b46746": {
-    "f1": {
-     "item_id": "dd5375dce2b46746",
-     "field": "f1",
-     "value": "נקבע מותו של בן 12",
-     "quote": "נקבע מותו של בן 12",
-     "same": "12-year-old killed"
-    }
-   },
-   "11e95bdb976a59dc": {
-    "f1": {
-     "item_id": "11e95bdb976a59dc",
-     "field": "f1",
-     "value": "נקבע מותו של בן 12",
-     "quote": "נקבע מותו של בן 12",
-     "same": "12-year-old killed"
-    },
-    "f3": {
-     "item_id": "11e95bdb976a59dc",
-     "field": "f3",
-     "value": "בקריית אתא",
-     "quote": "בקריית אתא",
-     "same": "Kiryat Ata"
-    }
-   },
-   "211921d363b1f165": {
-    "f2": {
-     "item_id": "211921d363b1f165",
-     "field": "f2",
-     "value": "חמישה נפצעו",
-     "quote": "חמישה נפצעו",
-     "same": "5 children involved"
-    }
-   },
-   "05e3b56296872a91": {
-    "f3": {
-     "item_id": "05e3b56296872a91",
-     "field": "f3",
-     "value": "בקריית אתא",
-     "quote": "בקריית אתא",
-     "same": "Kiryat Ata"
-    }
-   },
-   "074c462408366895": {
-    "f1": {
-     "item_id": "074c462408366895",
-     "field": "f1",
-     "value": "נער בן 12 נהרג",
-     "quote": "נער בן 12 נהרג",
-     "same": "12-year-old killed"
-    },
-    "f3": {
-     "item_id": "074c462408366895",
-     "field": "f3",
-     "value": "בקריית אתא",
-     "quote": "בקריית אתא",
-     "same": "Kiryat Ata"
-    },
-    "f4": {
-     "item_id": "074c462408366895",
-     "field": "f4",
-     "value": "שלושה חשודים נעצרו",
-     "quote": "שלושה חשודים נעצרו",
-     "same": "3 suspects arrested"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false,
-   "f4": false
-  },
-  "outliers": {
-   "ea6911208932c44d": [],
-   "9436280a0a78724a": [],
-   "6014dbb2dc65ecc3": [],
-   "dd5375dce2b46746": [],
-   "11e95bdb976a59dc": [],
-   "211921d363b1f165": [],
-   "05e3b56296872a91": [],
-   "074c462408366895": []
-  },
-  "in_headline": {
-   "ea6911208932c44d": [
-    "f1",
-    "f2",
-    "f3",
-    "f4"
-   ],
-   "9436280a0a78724a": [
-    "f3"
-   ],
-   "6014dbb2dc65ecc3": [
-    "f3"
-   ],
-   "dd5375dce2b46746": [
-    "f1"
-   ],
-   "11e95bdb976a59dc": [
-    "f1",
-    "f3"
-   ],
-   "211921d363b1f165": [
-    "f2"
-   ],
-   "05e3b56296872a91": [
-    "f3"
-   ],
-   "074c462408366895": []
-  },
-  "gap_count": 0,
-  "dropped": [],
   "check_status": "off"
  },
  "547508e3cd": {
@@ -2394,6 +1675,1297 @@
   },
   "gap_count": 0,
   "dropped": [],
+  "check_status": "off"
+ },
+ "6f2593192d": {
+  "id": "6f2593192d",
+  "items": [
+   {
+    "id": "9ae71554c602fea8",
+    "source": "הארץ",
+    "title": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף",
+    "summary": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף הארץ",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbWFkQVZZcENmTmJwQVN1VlpMTHJxSkdqdXpWQlAwbVEtNTFUbDNlZDlBVXVsd0tyS3RncXgxbFVFMURuc25HLWRBck0tdkV1NnZRajhuTzJiNC1jekZWcXEzS3VDRU1Hd0JXNDl5UURlWERDYW9mMW5HOVMxbzdUYm5jWVFRRi1wdFNndUVkeERCcldqeEl5c2VsZFFmRVU5MlVSaEVqR05HSk0?oc=5",
+    "published": 1798178580.0,
+    "text": ""
+   },
+   {
+    "id": "b5284867c56c30f7",
+    "source": "ישראל היום",
+    "title": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף",
+    "summary": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2OWNfSXZ4WkYwUExiSUV2WTlMUnRVZWVjLVhrR1pFcjM1MEo4eHlmSEtGU0cyVU5BNTcyYkN3bHJqTS1GcVhpWGhyNmJtejZnT1VUWHhoRnRQVzRqY1NXN05Cc3V3cW1uSVVJ?oc=5",
+    "published": 1798178781.0,
+    "text": ""
+   },
+   {
+    "id": "2ac38798fde0c4f9",
+    "source": "i24NEWS",
+    "title": "תחקיר צה\"ל קבע: תמיר נמרודי ז\"ל, שנחטף ב-7 באוקטובר, נהרג \"בסבירות גבוהה\" מאש צה\"ל",
+    "summary": "מממצאי התחקיר עולה כי בסבירות גבוהה תמיר ז\"ל נהרג כתוצאה מתקיפה אווירית של צה\"ל ב-9 באוקטובר 2023, במסגרת גל תקיפות נרחב ברצועת עזה, בעת שהוחזק במבנה במרחב חטיבת צפון הרצועה • הוא הושב לקבורה בישראל ב-14 באוקטובר 2025 במסגרת ההסכם",
+    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-finds-hostage-nimrodi-killed-by-idf-fire",
+    "published": 1798178797.0,
+    "text": ""
+   },
+   {
+    "id": "5e742ffeff373b30",
+    "source": "ערוץ 14",
+    "title": "תחקיר צה\"ל חושף: כך נהרג תמיר נמרודי ז\"ל בשבי חמאס",
+    "summary": "תחקיר צה\"ל חושף: כך נהרג תמיר נמרודי ז\"ל בשבי חמאס C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1dE5fZmxsQTBpRWNWOWhWaDd1UTBKWEJmSWJINHUxTU85QjBaQVNqYmN0ZzBDbmZiTC1Lc1BBZk04Zlh5UER4VkE5V3YzUQ?oc=5",
+    "published": 1798178951.0,
+    "text": ""
+   },
+   {
+    "id": "333493b3d613ae5d",
+    "source": "וואלה",
+    "title": "תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה ישראלית",
+    "summary": "ממצאי התחקיר שהוצגו למשפחתו של החייל החטוף מעלים כי הוא נהרג בסבירות גבוהה בתקיפה אווירית בצפון הרצועה, יומיים לאחר שנחטף בחיים בידי חמאס",
+    "url": "https://www.walla.co.il/news/military/383967739",
+    "published": 1798179480.0,
+    "text": ""
+   },
+   {
+    "id": "5ec82e4071782e19",
+    "source": "כיפה",
+    "title": "הממצאים הקשים נחשפים: כך נהרג תמיר נמרודי בשבי חמאס",
+    "summary": "תחקיר צה\"ל העלה כי בסבירות גבוהה סמ\"ר תמיר נמרודי ז\"ל נהרג בתקיפה ישראלית ברצועת עזה, יומיים לאחר חטיפתו. בעת התקיפה לא היה מידע על הימצאותו במבנה",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239724-0/",
+    "published": 1798179663.0,
+    "text": ""
+   },
+   {
+    "id": "b64cb9be315f2f61",
+    "source": "סרוגים",
+    "title": "תחקיר קשה ומטלטל: כך נהרג סמ\"ר תמיר נמרודי בשבי חמאס",
+    "summary": "ממצאי התחקיר הצבאי הוצגו אתמול למשפחתו של הלוחם שנחטף ב-7 באוקטובר. הרמטכ\"ל קבע: \"אירוע קשה וטראגי שאירע בימים הראשונים למלחמה\"",
+    "url": "https://www.srugim.co.il/101019976-תחקיר-קשה-ומטלטל-כך-נהרג-סמר-תמיר-נמרודי",
+    "published": 1798180201.0,
+    "text": ""
+   },
+   {
+    "id": "0190c30b887e70ea",
+    "source": "מעריב",
+    "title": "הטרגדיה של תמיר נמרודי: הממצאים הקשים נחשפים לראשונה",
+    "summary": "תחקיר צה\"ל קובע כי בסבירות גבוהה תמיר נמרודי, שנחטף בחיים ב-7 באוקטובר, נהרג בתקיפה אווירית של צה\"ל יומיים לאחר מכן. בעת התקיפה לא היה מידע על הימצאות חטופים במבנה",
+    "url": "https://www.maariv.co.il/news/military/article-1402309",
+    "published": 1798180248.0,
+    "text": ""
+   },
+   {
+    "id": "249598fa02e40398",
+    "source": "דבר",
+    "title": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו",
+    "summary": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRM09PdVRwSE5tdjg3bHZJN2FQSFcxVzBTelB3MWxTZ2lMZmtQY1FJV2FPNEg5ODNrVzNxSWVnVnNYWTFzc2dz?oc=5",
+    "published": 1798182000.0,
+    "text": ""
+   }
+  ],
+  "title": "תחקיר צה\"ל: מות תמיר נמרודי",
+  "section": "ביטחון",
+  "latest": 1798182000.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תאריך חטיפה"
+   },
+   {
+    "key": "f2",
+    "label": "סיבת מוות"
+   },
+   {
+    "key": "f3",
+    "label": "זמן מוות"
+   },
+   {
+    "key": "f4",
+    "label": "הקשר תקיפה"
+   }
+  ],
+  "table": {
+   "9ae71554c602fea8": {
+    "f2": {
+     "item_id": "9ae71554c602fea8",
+     "field": "f2",
+     "value": "מתקיפה אווירית",
+     "quote": "נהרג מתקיפה אווירית",
+     "same": "אירוע_תקיפה"
+    },
+    "f3": {
+     "item_id": "9ae71554c602fea8",
+     "field": "f3",
+     "value": "יומיים אחרי שנחטף",
+     "quote": "יומיים אחרי שנחטף",
+     "same": "יומיים_אחר_חטיפה"
+    }
+   },
+   "b5284867c56c30f7": {
+    "f2": {
+     "item_id": "b5284867c56c30f7",
+     "field": "f2",
+     "value": "תקיפה שלנו",
+     "quote": "תקיפה שלנו",
+     "same": "אירוע_תקיפה"
+    },
+    "f3": {
+     "item_id": "b5284867c56c30f7",
+     "field": "f3",
+     "value": "יומיים אחרי שנחטף",
+     "quote": "יומיים אחרי שנחטף",
+     "same": "יומיים_אחר_חטיפה"
+    }
+   },
+   "2ac38798fde0c4f9": {
+    "f2": {
+     "item_id": "2ac38798fde0c4f9",
+     "field": "f2",
+     "value": "תקיפה אווירית של צה\"ל",
+     "quote": "תקיפה אווירית של צה\"ל",
+     "same": "אירוע_תקיפה"
+    }
+   },
+   "5e742ffeff373b30": {
+    "f2": {
+     "item_id": "5e742ffeff373b30",
+     "field": "f2",
+     "value": "בשבי חמאס",
+     "quote": "בשבי חמאס",
+     "same": "אירוע_בשבי"
+    }
+   },
+   "333493b3d613ae5d": {
+    "f2": {
+     "item_id": "333493b3d613ae5d",
+     "field": "f2",
+     "value": "תקיפה אווירית",
+     "quote": "תקיפה אווירית",
+     "same": "אירוע_תקיפה"
+    },
+    "f3": {
+     "item_id": "333493b3d613ae5d",
+     "field": "f3",
+     "value": "יומיים לאחר שנחטף",
+     "quote": "יומיים לאחר שנחטף",
+     "same": "יומיים_אחר_חטיפה"
+    }
+   },
+   "5ec82e4071782e19": {
+    "f2": {
+     "item_id": "5ec82e4071782e19",
+     "field": "f2",
+     "value": "תקיפה ישראלית",
+     "quote": "תקיפה ישראלית",
+     "same": "אירוע_תקיפה"
+    },
+    "f3": {
+     "item_id": "5ec82e4071782e19",
+     "field": "f3",
+     "value": "יומיים לאחר חטיפתו",
+     "quote": "יומיים לאחר חטיפתו",
+     "same": "יומיים_אחר_חטיפה"
+    },
+    "f4": {
+     "item_id": "5ec82e4071782e19",
+     "field": "f4",
+     "value": "לא היה מידע על הימצאותו במבנה",
+     "quote": "לא היה מידע על הימצאותו במבנה",
+     "same": "אין_מידע_על_הימצאות"
+    }
+   },
+   "b64cb9be315f2f61": {
+    "f1": {
+     "item_id": "b64cb9be315f2f61",
+     "field": "f1",
+     "value": "נחטף ב-7 באוקטובר",
+     "quote": "נחטף ב-7 באוקטובר",
+     "same": "חטיפה_ב-7_באוקטובר"
+    }
+   },
+   "0190c30b887e70ea": {
+    "f1": {
+     "item_id": "0190c30b887e70ea",
+     "field": "f1",
+     "value": "נחטף בחיים ב-7 באוקטובר",
+     "quote": "נחטף בחיים ב-7 באוקטובר",
+     "same": "חטיפה_ב-7_באוקטובר"
+    },
+    "f2": {
+     "item_id": "0190c30b887e70ea",
+     "field": "f2",
+     "value": "תקיפה אווירית של צה\"ל",
+     "quote": "תקיפה אווירית של צה\"ל",
+     "same": "אירוע_תקיפה"
+    },
+    "f3": {
+     "item_id": "0190c30b887e70ea",
+     "field": "f3",
+     "value": "יומיים לאחר מכן",
+     "quote": "יומיים לאחר מכן",
+     "same": "יומיים_אחר_חטיפה"
+    },
+    "f4": {
+     "item_id": "0190c30b887e70ea",
+     "field": "f4",
+     "value": "לא היה מידע על הימצאות חטופים במבנה",
+     "quote": "לא היה מידע על הימצאות חטופים במבנה",
+     "same": "אין_מידע_על_הימצאות"
+    }
+   },
+   "249598fa02e40398": {
+    "f2": {
+     "item_id": "249598fa02e40398",
+     "field": "f2",
+     "value": "תקיפה של חיל האוויר",
+     "quote": "תקיפה של חיל האוויר",
+     "same": "אירוע_תקיפה"
+    },
+    "f3": {
+     "item_id": "249598fa02e40398",
+     "field": "f3",
+     "value": "יומיים לאחר חטיפתו",
+     "quote": "יומיים לאחר חטיפתו",
+     "same": "יומיים_אחר_חטיפה"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": true,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "9ae71554c602fea8": [],
+   "b5284867c56c30f7": [],
+   "2ac38798fde0c4f9": [],
+   "5e742ffeff373b30": [
+    "f2"
+   ],
+   "333493b3d613ae5d": [],
+   "5ec82e4071782e19": [],
+   "b64cb9be315f2f61": [],
+   "0190c30b887e70ea": [],
+   "249598fa02e40398": []
+  },
+  "in_headline": {
+   "9ae71554c602fea8": [
+    "f2",
+    "f3"
+   ],
+   "b5284867c56c30f7": [
+    "f2",
+    "f3"
+   ],
+   "2ac38798fde0c4f9": [],
+   "5e742ffeff373b30": [
+    "f2"
+   ],
+   "333493b3d613ae5d": [],
+   "5ec82e4071782e19": [],
+   "b64cb9be315f2f61": [],
+   "0190c30b887e70ea": [],
+   "249598fa02e40398": [
+    "f2",
+    "f3"
+   ]
+  },
+  "gap_count": 1,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "61400d59eb": {
+  "id": "61400d59eb",
+  "items": [
+   {
+    "id": "0d2f88435bcece0f",
+    "source": "ישראל היום",
+    "title": "אליאב אליקשוילי הוא בן ה-12 הנער שנדרס למוות בקריית אתא; חברו במצב אנוש",
+    "summary": "אליאב אליקשוילי הוא בן ה-12 הנער שנדרס למוות בקריית אתא; חברו במצב אנוש היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MLWZWYTBJUFROZWNUdUMyZDV4NGpCOFNXQmhNT0pONFM1MEFnLWxVbHFFdjN3VHdiQ04xS3VoQXA2SzkwREg4Rkpta3p0dDdrenYwdlZ5OXZPT01aSERLRjJOazMwRWRL?oc=5",
+    "published": 1798182141.0,
+    "text": ""
+   },
+   {
+    "id": "074c462408366895",
+    "source": "מעריב",
+    "title": "אחרי מות בן ה-12: האזהרה להורים בעקבות התאונה",
+    "summary": "נער בן 12 נהרג בתאונה בין רכב לשני קורקינטים חשמליים בקריית אתא, וארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש. שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
+    "url": "https://www.maariv.co.il/news/israel/article-1402323",
+    "published": 1798184235.0,
+    "text": ""
+   },
+   {
+    "id": "d46b9eed75577a24",
+    "source": "ערוץ 7",
+    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונה בקריית אתא",
+    "summary": "<p>אליאב אליקשוילי, בן 12 מקריית אתא, הוא הילד שנדרס למוות בתאונת הדרכים הקשה שאירעה אמש בעיר.</p>",
+    "url": "https://www.inn.co.il/flashes/1147823",
+    "published": 1798190580.0,
+    "text": ""
+   },
+   {
+    "id": "1d17a561175808fa",
+    "source": "וואלה",
+    "title": "אליאב בן ה-12 נדרס למוות על קורקינט: אין מילים לתאר את הכאב",
+    "summary": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
+    "url": "https://www.walla.co.il/news/israel/383967755",
+    "published": 1798190934.0,
+    "text": ""
+   },
+   {
+    "id": "6c457cee282e6780",
+    "source": "ערוץ 14",
+    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס",
+    "summary": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ac2l3U2hoMFA4LUJBQzNjV1RubEp5andSUjBtMTZlcDMxZEJvNnEwZlowWWZYOFlMZFVhQThCa0xNLUkwMThwS2xHQmlOZw?oc=5",
+    "published": 1798191201.0,
+    "text": ""
+   },
+   {
+    "id": "836b1d4d32695705",
+    "source": "i24NEWS",
+    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא; הוארך מעצר הנהג, נבדק חשד שהיה תחת השפעת סמים",
+    "summary": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
+    "url": "https://www.i24news.tv/he/news/news/criminal/kiryat-ata-crash-driver-remand-extended-drugs",
+    "published": 1798191648.0,
+    "text": ""
+   },
+   {
+    "id": "aaa7b8df4d837c99",
+    "source": "דבר",
+    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים",
+    "summary": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3d2V6VHpCLWRSR3JBVEJyaktIaHJIYkdXNklLSUM4OGp0aWNlWWYzRVhic2t3YlRKYTVMVEVjdmlQWVpNak1V?oc=5",
+    "published": 1798193700.0,
+    "text": ""
+   }
+  ],
+  "title": "נער בן 12 נדרס למוות בקריית אתא",
+  "section": "חדשות בארץ",
+  "latest": 1798193700.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות הנער"
+   },
+   {
+    "key": "f2",
+    "label": "מצב חברו"
+   },
+   {
+    "key": "f3",
+    "label": "מקום התאונה"
+   },
+   {
+    "key": "f4",
+    "label": "חשד נהיגה תחת השפעה"
+   }
+  ],
+  "table": {
+   "0d2f88435bcece0f": {
+    "f1": {
+     "item_id": "0d2f88435bcece0f",
+     "field": "f1",
+     "value": "אליאב אליקשוילי",
+     "quote": "אליאב אליקשוילי",
+     "same": "שם_הנער"
+    }
+   },
+   "074c462408366895": {
+    "f2": {
+     "item_id": "074c462408366895",
+     "field": "f2",
+     "value": "ארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש",
+     "quote": "ארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש",
+     "same": "מצב_חברו"
+    }
+   },
+   "d46b9eed75577a24": {
+    "f3": {
+     "item_id": "d46b9eed75577a24",
+     "field": "f3",
+     "value": "קריית אתא",
+     "quote": "קריית אתא",
+     "same": "מקום_תאונה"
+    }
+   },
+   "1d17a561175808fa": {},
+   "6c457cee282e6780": {},
+   "836b1d4d32695705": {
+    "f4": {
+     "item_id": "836b1d4d32695705",
+     "field": "f4",
+     "value": "נבדק חשד שהיה תחת השפעת סמים",
+     "quote": "נבדק חשד שהיה תחת השפעת סמים",
+     "same": "חשד_סמים"
+    }
+   },
+   "aaa7b8df4d837c99": {
+    "f4": {
+     "item_id": "aaa7b8df4d837c99",
+     "field": "f4",
+     "value": "הנהג הפוגע חשוד שנהג בהשפעת סמים",
+     "quote": "הנהג הפוגע חשוד שנהג בהשפעת סמים",
+     "same": "חשד_סמים"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "0d2f88435bcece0f": [],
+   "074c462408366895": [],
+   "d46b9eed75577a24": [],
+   "1d17a561175808fa": [],
+   "6c457cee282e6780": [],
+   "836b1d4d32695705": [],
+   "aaa7b8df4d837c99": []
+  },
+  "in_headline": {
+   "0d2f88435bcece0f": [
+    "f1"
+   ],
+   "074c462408366895": [],
+   "d46b9eed75577a24": [
+    "f3"
+   ],
+   "1d17a561175808fa": [],
+   "6c457cee282e6780": [],
+   "836b1d4d32695705": [
+    "f4"
+   ],
+   "aaa7b8df4d837c99": [
+    "f4"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "d793a95a75": {
+  "id": "d793a95a75",
+  "items": [
+   {
+    "id": "a7f2db409598f5d5",
+    "source": "i24NEWS",
+    "title": "שרת התחבורה בעקבות כוונתה להדיח את יו\"ר הרכבת: \"תיבנה שדרת ניהול איכותית\"",
+    "summary": "קרן טרנר התייחסה לשיח הציבורי סביב רכבת ישראל: \"החברה כבר למעלה משנה בלי מנכ\"ל קבוע\" • בנוסף הבטיחה לשפר את השירות ואת תדירות הרכבות",
+    "url": "https://www.i24news.tv/he/news/news/transport/transport-minister-to-remove-railway-chairman",
+    "published": 1798198578.0,
+    "text": ""
+   },
+   {
+    "id": "f926a4f931082417",
+    "source": "ישראל היום",
+    "title": "שרת התחבורה טרנר: \"שומעת את השיח בתקשורת - זה מה שאני מתכננת לרכבת\"",
+    "summary": "שרת התחבורה טרנר: \"שומעת את השיח בתקשורת - זה מה שאני מתכננת לרכבת\" היום",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jVnlpdkkyQ3hxOXJRN1VYWjQtMm9TVHhyQ0hvR3lNY1RHckp2SUNLZUduZU02S084ZEdRV0tCQmdaNWdmLWRaUTI5d1NPbXVGeWtWNU5zQ2JLWWpsMmo1WTY3cGVUNnd0LW5Hdg?oc=5",
+    "published": 1798199004.0,
+    "text": ""
+   },
+   {
+    "id": "b8371460e057231c",
+    "source": "דבר",
+    "title": "טרנר: \"נשקיע בשיפור משמעותי של השירות ברכבת, בהגברת תדירות ובהרחבת שעות הפעילות\"",
+    "summary": "טרנר: \"נשקיע בשיפור משמעותי של השירות ברכבת, בהגברת תדירות ובהרחבת שעות הפעילות\" אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PaDR3QTBfV0RsZFdSNVpGSlFqbjRwanZHWEFZVExmSzZYQXRmU2x0OUVicDZ6Z1gtdHpKLTRBd3FDazk3ZnhN?oc=5",
+    "published": 1798200480.0,
+    "text": ""
+   },
+   {
+    "id": "7271d850eba87cc6",
+    "source": "סרוגים",
+    "title": "קרן טרנר בתגובה ראשונה לסערה סביבה",
+    "summary": "שרת התחבורה קרן טרנר התייחסה לראשונה לסערה סביב כוונתה להדיח את יו\"ר רכבת ישראל מתפקידו: \"הנה מה שאני מתכוונת לעשות כדי להחזיר את הרכבת לפסים, ומהר\"",
+    "url": "https://www.srugim.co.il/101019994-קרן-טרנר-בתגובה-ראשונה-לסערה-סביבה",
+    "published": 1798201175.0,
+    "text": ""
+   },
+   {
+    "id": "7abfe2c38fcf1f2e",
+    "source": "ערוץ 7",
+    "title": "שרת התחבורה: נגביר את תדירות הרכבות ונרחיב את שעות הפעילות",
+    "summary": "<p>שרת התחבורה קרן טרנר הציגה את תוכניתה לשינויים ברכבת ישראל, הכוללת מינוי דירקטוריון מנוסה, בחירת מנכ\"ל מקצועי ובניית שדרה ניהולית איכותית. טרנר ציינה כי החברה מתנהלת כבר למעלה משנה ללא מנכ\"ל קבוע וכי תפקידים בכירים אינם מאוישים, דבר הפוגע בתפקודה.</p><p>\"נשקיע בשיפור משמעותי של השירות לנוסעים, בהגברת תדירות הרכבות, בהרחבת שעות הפעילות ובשיפור האמינות וחוויית הנסיעה\", כתבה טרנר. לדבריה, חיזוק הרכבת ופיתוחה יהיו מהמשימות המרכזיות שלה, לנוכח חשיבותה בצמצום הפערים בין המרכז לפריפריה ובהפחתת העומס בכבישים.</p>",
+    "url": "https://www.inn.co.il/flashes/1147849",
+    "published": 1798201500.0,
+    "text": ""
+   }
+  ],
+  "title": "שרת התחבורה בעקבות כוונתה להדיח את יו\"ר הרכבת",
+  "section": "חדשות בארץ",
+  "latest": 1798201500.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תוכנית שיפור שירות"
+   },
+   {
+    "key": "f2",
+    "label": "מינוי דירקטוריון"
+   },
+   {
+    "key": "f4",
+    "label": "הגברת תדירות"
+   }
+  ],
+  "table": {
+   "a7f2db409598f5d5": {
+    "f1": {
+     "item_id": "a7f2db409598f5d5",
+     "field": "f1",
+     "value": "תיבנה שדרת ניהול איכותית",
+     "quote": "תיבנה שדרת ניהול איכותית",
+     "same": "תוכנית_שיפור"
+    }
+   },
+   "f926a4f931082417": {
+    "f1": {
+     "item_id": "f926a4f931082417",
+     "field": "f1",
+     "value": "שומעת את השיח בתקשורת - זה מה שאני מתכננת לרכבת",
+     "quote": "שומעת את השיח בתקשורת - זה מה שאני מתכננת לרכבת",
+     "same": "תוכנית_שיפור"
+    }
+   },
+   "b8371460e057231c": {
+    "f2": {
+     "item_id": "b8371460e057231c",
+     "field": "f2",
+     "value": "נשקיע בשיפור משמעותי של השירות ברכבת",
+     "quote": "נשקיע בשיפור משמעותי של השירות ברכבת",
+     "same": "מינוי_דירקטוריון"
+    }
+   },
+   "7271d850eba87cc6": {},
+   "7abfe2c38fcf1f2e": {
+    "f4": {
+     "item_id": "7abfe2c38fcf1f2e",
+     "field": "f4",
+     "value": "הגברת תדירות הרכבות",
+     "quote": "הגברת תדירות הרכבות",
+     "same": "הגברת_תדירות"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f4": false
+  },
+  "outliers": {
+   "a7f2db409598f5d5": [],
+   "f926a4f931082417": [],
+   "b8371460e057231c": [],
+   "7271d850eba87cc6": [],
+   "7abfe2c38fcf1f2e": []
+  },
+  "in_headline": {
+   "a7f2db409598f5d5": [
+    "f1"
+   ],
+   "f926a4f931082417": [
+    "f1"
+   ],
+   "b8371460e057231c": [
+    "f2"
+   ],
+   "7271d850eba87cc6": [],
+   "7abfe2c38fcf1f2e": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "7271d850eba87cc6",
+    "field": "f3",
+    "value": "החברה כבר למעלה משנה בלי מנכ\"ל קבוע",
+    "quote": "החברה כבר למעלה משנה בלי מנכ\"ל קבוע",
+    "same": "העדר_מנכ\"ל",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "c95b2c2fc6": {
+  "id": "c95b2c2fc6",
+  "items": [
+   {
+    "id": "25e90f4ce68200b7",
+    "source": "דבר",
+    "title": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה",
+    "summary": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1VXhzckVfTDkwM1lvazBwVjdDRnRVX05FZkVTbUdFMDNDTWlqWklBVU5ZeS1LckVTeTE3UFRVR09OTkZtZHlV?oc=5",
+    "published": 1798194540.0,
+    "text": ""
+   },
+   {
+    "id": "886969ccb956ba1b",
+    "source": "סרוגים",
+    "title": "באורך מאות מטרים: צה\"ל השמיד 5 מנהרות טרור של חיזבאללה בדרום לבנון",
+    "summary": "צה\"ל השמיד תשתית של חמישה תוואים תת-קרקעיים של חיזבאללה, שהוקמו בשטח סבוך ומורכב בעומק המרחב הבטחוני בדרום לבנון. במנהרות אותרו עשרות אמצעי לחימה שונים",
+    "url": "https://www.srugim.co.il/101019992-באורך-מאות-מטרים-צהל-השמיד-5-מנהרות-טרור",
+    "published": 1798199898.0,
+    "text": ""
+   },
+   {
+    "id": "80d2b036192d7a95",
+    "source": "ישראל היום",
+    "title": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה",
+    "summary": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wLTB0bGpaQzBmaV82VG1UdkM1R1NST2VkMEhidF9hUVQ0X0lYLTRNcnN1dnU5QzRnRkMtWTBLd3pDUU11b3VGNDhMRnZGSksxRHNhbWVMVVJ6bnV5Zi1DS2VqbkFYdXNIMU80?oc=5",
+    "published": 1798199972.0,
+    "text": ""
+   },
+   {
+    "id": "a5999e6f9578720d",
+    "source": "וואלה",
+    "title": "מבוך תת קרקעי: המבצע הרגיש נגד חיזבאללה",
+    "summary": "במבצע שנמשך שבועיים, השמידו כוחות צה\"ל חמישה תוואים תת-קרקעיים בדרום לבנון, שנבנו לאורך שנים וכללו חדרי שינה ותשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים נגד הכוחות",
+    "url": "https://www.walla.co.il/news/military/383967770",
+    "published": 1798200000.0,
+    "text": ""
+   },
+   {
+    "id": "fc291140cb762bce",
+    "source": "i24NEWS",
+    "title": "בעומק המרחב הביטחוני: צה\"ל השלים מבצע נגד תשתיות טרור תת-קרקעיות בדרום לבנון",
+    "summary": "המבצע התקיים צפונית למרחב זרעית, באזור ואדי זבקין, והוא נועד לגרוע תשתיות שארגון הטרור ביסס במשך שנים • במרכז המבצע עמדו חמישה אתרים תת-קרקעיים, שבתוכם היו חדרי שהייה ומטבחונים",
+    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-completes-lebanon-underground-infrastructure",
+    "published": 1798200000.0,
+    "text": ""
+   }
+  ],
+  "title": "צה\"ל השמיד תשתיות טרור תת-קרקעיות",
+  "section": "ביטחון",
+  "latest": 1798200000.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מספר תוואים תת-קרקעיים"
+   },
+   {
+    "key": "f3",
+    "label": "ממצאים במנהרות"
+   },
+   {
+    "key": "f4",
+    "label": "מיקום מבצעי"
+   }
+  ],
+  "table": {
+   "25e90f4ce68200b7": {
+    "f1": {
+     "item_id": "25e90f4ce68200b7",
+     "field": "f1",
+     "value": "חמישה תוואים תת-קרקעיים",
+     "quote": "חמישה תוואים תת-קרקעיים",
+     "same": "מספר_תוואים"
+    }
+   },
+   "886969ccb956ba1b": {
+    "f1": {
+     "item_id": "886969ccb956ba1b",
+     "field": "f1",
+     "value": "חמישה תוואים תת-קרקעיים",
+     "quote": "חמישה תוואים תת-קרקעיים",
+     "same": "מספר_תוואים"
+    },
+    "f4": {
+     "item_id": "886969ccb956ba1b",
+     "field": "f4",
+     "value": "דרום לבנון",
+     "quote": "דרום לבנון",
+     "same": "מיקום_מבצעי"
+    }
+   },
+   "80d2b036192d7a95": {
+    "f1": {
+     "item_id": "80d2b036192d7a95",
+     "field": "f1",
+     "value": "חמישה תוואים תת-קרקעיים",
+     "quote": "חמישה תוואים תת-קרקעיים",
+     "same": "מספר_תוואים"
+    },
+    "f3": {
+     "item_id": "80d2b036192d7a95",
+     "field": "f3",
+     "value": "חדרי שינה, עמדות ומטענים",
+     "quote": "חדרי שינה, עמדות ומטענים",
+     "same": "ממצאים_מנהרות"
+    }
+   },
+   "a5999e6f9578720d": {
+    "f1": {
+     "item_id": "a5999e6f9578720d",
+     "field": "f1",
+     "value": "חמישה תוואים תת-קרקעיים",
+     "quote": "חמישה תוואים תת-קרקעיים",
+     "same": "מספר_תוואים"
+    },
+    "f3": {
+     "item_id": "a5999e6f9578720d",
+     "field": "f3",
+     "value": "חדרי שינה ותשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים",
+     "quote": "חדרי שינה ותשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים",
+     "same": "ממצאים_מנהרות"
+    }
+   },
+   "fc291140cb762bce": {
+    "f1": {
+     "item_id": "fc291140cb762bce",
+     "field": "f1",
+     "value": "חמישה אתרים תת-קרקעיים",
+     "quote": "חמישה אתרים תת-קרקעיים",
+     "same": "מספר_תוואים"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "25e90f4ce68200b7": [],
+   "886969ccb956ba1b": [],
+   "80d2b036192d7a95": [],
+   "a5999e6f9578720d": [],
+   "fc291140cb762bce": []
+  },
+  "in_headline": {
+   "25e90f4ce68200b7": [
+    "f1"
+   ],
+   "886969ccb956ba1b": [
+    "f4"
+   ],
+   "80d2b036192d7a95": [
+    "f1",
+    "f3"
+   ],
+   "a5999e6f9578720d": [],
+   "fc291140cb762bce": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "886969ccb956ba1b",
+    "field": "f2",
+    "value": "תשתיות טרור של חיזבאללה",
+    "quote": "תשתיות של חיזבאללה",
+    "same": "מטרה_חיזבאללה",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "80d2b036192d7a95",
+    "field": "f2",
+    "value": "תשתיות חיזבאללה",
+    "quote": "תשתיות חיזבאללה",
+    "same": "מטרה_חיזבאללה",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "fc291140cb762bce",
+    "field": "f4",
+    "value": "צפונית למרחב זרעית, אזור ואדי זבקין",
+    "quote": "צפונית למרחב זרעית, אזור ואדי זבקין",
+    "same": "מיקום_מבצעי",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "ae5c92492a": {
+  "id": "ae5c92492a",
+  "items": [
+   {
+    "id": "c1098bdda8844234",
+    "source": "ישראל היום",
+    "title": "בפיגור 5:1 בגביע: אוהדי הפועל פתח תקווה פרצו - המשחק פוצץ",
+    "summary": "בפיגור 5:1 בגביע: אוהדי הפועל פתח תקווה פרצו - המשחק פוצץ היום",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKX3MzVExNVXdxVDBQNFpQYU14ZUtpSkg3SG94OG1LTzBFU0JIZlNUT3MwemFSWWc2NTZQa3ZXMEZ5bjlhcVQ4c0hFUXZXd1JfYnBvek9EYkh6UFhHUGNVX00zYjdpNVZYazlxcm9jazduZEI2QXc?oc=5",
+    "published": 1798205662.0,
+    "text": ""
+   },
+   {
+    "id": "a3ac398270f0b74d",
+    "source": "וואלה",
+    "title": "אוהדי הפועל פתח תקוה פרצו פעמיים לדשא, המשחק פוצץ",
+    "summary": "עשרות אוהדים לא עמדו בהשפלה במהלך ה-5:1 בגביע המדינה מול הפועל ראשון לציון מהליגה הלאומית וניסו להתעמת עם השחקנים, שלא עלו בחזרה לדשא",
+    "url": "https://sports.walla.co.il/item/3880640",
+    "published": 1798206959.0,
+    "text": ""
+   },
+   {
+    "id": "b36a235b9e759a30",
+    "source": "הארץ",
+    "title": "גביע: אוהדי הפועל פ\"ת פרצו למגרש בפיגור 5:1 מול ראשל\"צ, המשחק פוצץ",
+    "summary": "גביע: אוהדי הפועל פ\"ת פרצו למגרש בפיגור 5:1 מול ראשל\"צ, המשחק פוצץ הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLVdqSmhkZ01aYzgwc2pRUmxLNHV4YjN5eGlaQkd3eklVQV9rQ3ptM202c1RrRzVHdDIyb2ZFMURjTnp1RXI0ZHdMdndzem1ta1d3aXFkT2VIWXZfY2t1Njh6dUdVeEdFVW5qbmJRYkd4RldTR19PXzBrTkd0WC02b2dUa2VuVVBCOHdZSXNKUG5wRGdCT1dfTFJnRVdHZWJON3lTc3JHTQ?oc=5",
+    "published": 1798212420.0,
+    "text": ""
+   },
+   {
+    "id": "033cc345c6699a02",
+    "source": "i24NEWS",
+    "title": "כאוס בגביע המדינה: שלושה חשודים נעצרו בחשד למעורבות במהומות - המשחק פוצץ",
+    "summary": "במצב של 5:1 לזכות הפועל ראשון לציון, אוהדי הפועל פתח תקווה פרצו לכר הדשא ותקפו את שחקני קבוצתם • על פי הדיווחים, חלק מהמתפרעים גם נכנסו לחדרי ההלבשה, תקפו עובדי מועדון והשליכו כיסאות • תיעוד",
+    "url": "https://www.i24news.tv/he/news/sport/petah-tikva-fans-storm-pitch-state-cup-abandoned",
+    "published": 1798232100.0,
+    "text": ""
+   }
+  ],
+  "title": "אוהדי הפועל פתח תקווה פרצו למגרש",
+  "section": "חדשות",
+  "latest": 1798232100.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תוצאה במשחק"
+   },
+   {
+    "key": "f4",
+    "label": "גורל המשחק"
+   }
+  ],
+  "table": {
+   "c1098bdda8844234": {
+    "f1": {
+     "item_id": "c1098bdda8844234",
+     "field": "f1",
+     "value": "בפיגור 5:1",
+     "quote": "בפיגור 5:1",
+     "same": "תוצאה_משחק"
+    }
+   },
+   "a3ac398270f0b74d": {},
+   "b36a235b9e759a30": {},
+   "033cc345c6699a02": {
+    "f4": {
+     "item_id": "033cc345c6699a02",
+     "field": "f4",
+     "value": "המשחק פוצץ",
+     "quote": "המשחק פוצץ",
+     "same": "גורל_משחק"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f4": false
+  },
+  "outliers": {
+   "c1098bdda8844234": [],
+   "a3ac398270f0b74d": [],
+   "b36a235b9e759a30": [],
+   "033cc345c6699a02": []
+  },
+  "in_headline": {
+   "c1098bdda8844234": [
+    "f1"
+   ],
+   "a3ac398270f0b74d": [],
+   "b36a235b9e759a30": [],
+   "033cc345c6699a02": [
+    "f4"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "a3ac398270f0b74d",
+    "field": "f1",
+    "value": "5:1",
+    "quote": "5:1",
+    "same": "תוצאה_משחק",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "033cc345c6699a02",
+    "field": "f2",
+    "value": "הפועל פ\"ת מול הפועל ראשל\"צ",
+    "quote": "הפועל פ\"ת מול ראשל\"צ",
+    "same": "זהות_cgroups",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "b36a235b9e759a30",
+    "field": "f3",
+    "value": "פרצו פעמיים לדשא",
+    "quote": "פרצו פעמיים לדשא",
+    "same": "מהות_פריצה",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "5822ead46e": {
+  "id": "5822ead46e",
+  "items": [
+   {
+    "id": "b6f22c1d2baf4df9",
+    "source": "ערוץ 7",
+    "title": "ח\"כ יונתן שלו טוען: הותקפתי בידי פעיל ימין",
+    "summary": "<p>ח\"כ יונתן שלו טוען כי הותקף פיזית בידי פעיל ימין ביישוב אזור. </p><p>לטענת שלו, הפעיל ירק על רכבו, ניסה לבעוט בו ואף לפתוח בכוח את דלת הרכב. תלונה הוגשה למשטרה באמצעות קצין הכנסת.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1147853",
+    "published": 1798202696.0,
+    "text": ""
+   },
+   {
+    "id": "168b6fe94d0b9d7f",
+    "source": "ישראל היום",
+    "title": "יריקות, קללות וניסיון לפתוח את דלת הרכב: ח\"כ יונתן שלו הותקף",
+    "summary": "יריקות, קללות וניסיון לפתוח את דלת הרכב: ח\"כ יונתן שלו הותקף היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMXNUZzM4aXRQZ281MUg2eGhiLTNfSTZPTEh0a2NGVUs0TVdPcEN6aVNpeGJoWEZsVTBzZHo5UkphMVBadXJkTU9SOTNRel9zTWFsS1lXU1RfUzBDTXFRaDVxUENpYlVC?oc=5",
+    "published": 1798203504.0,
+    "text": ""
+   },
+   {
+    "id": "e34a11b019b76ee3",
+    "source": "וואלה",
+    "title": "פעיל ימין תקף פיזית את ח\"כ יונתן שלו: \"הולך עם ערבים\"",
+    "summary": "התוקף קילל את חבר הכנסת, ירק על רכבו, ניסה לבעוט בו ולפתוח את דלתו בכוח. התקרית מתרחשת על רקע איומים שהופנו כלפי שלו ובני משפחתו ברשתות החברתיות בימים האחרונים. תלונה הוגשה למשטרה באמצעות קצין הכנסת",
+    "url": "https://www.walla.co.il/news/politics/383967776",
+    "published": 1798205755.0,
+    "text": ""
+   },
+   {
+    "id": "835aa388da166a3d",
+    "source": "מעריב",
+    "title": "האיומים עלו מדרגה? יונתן שלו דיווח שהותקף על ידי פעיל ימין",
+    "summary": "ח\"כ יונתן שלו דיווח שהותקף על ידי פעיל ימין ביישוב אזור, שקילל אותו, ירק על רכבו, ניסה לבעוט בו וגם ניסה לפתוח את דלת הרכב בכוח. האירוע מצטרף לשורת איומים ארוכה על חבר הכנסת ומשפחתו",
+    "url": "https://www.maariv.co.il/news/law/article-1402415",
+    "published": 1798210159.0,
+    "text": ""
+   }
+  ],
+  "title": "תקיפת ח\"כ יונתן שלו",
+  "section": "פוליטיקה",
+  "latest": 1798210159.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות התוקף"
+   }
+  ],
+  "table": {
+   "b6f22c1d2baf4df9": {
+    "f1": {
+     "item_id": "b6f22c1d2baf4df9",
+     "field": "f1",
+     "value": "פעיל ימין",
+     "quote": "פעיל ימין",
+     "same": "תוקף"
+    }
+   },
+   "168b6fe94d0b9d7f": {},
+   "e34a11b019b76ee3": {},
+   "835aa388da166a3d": {}
+  },
+  "gaps": {
+   "f1": false
+  },
+  "outliers": {
+   "b6f22c1d2baf4df9": [],
+   "168b6fe94d0b9d7f": [],
+   "e34a11b019b76ee3": [],
+   "835aa388da166a3d": []
+  },
+  "in_headline": {
+   "b6f22c1d2baf4df9": [
+    "f1"
+   ],
+   "168b6fe94d0b9d7f": [],
+   "e34a11b019b76ee3": [],
+   "835aa388da166a3d": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "168b6fe94d0b9d7f",
+    "field": "f1",
+    "value": "פעיל ימין",
+    "quote": "פעיל ימין",
+    "same": "תוקף",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "e34a11b019b76ee3",
+    "field": "f2",
+    "value": "יריקות, קללות, ניסיון לפתוח דלת רכב",
+    "quote": "יריקות, קללות, ניסיון לפתוח דלת רכב",
+    "same": "מעשי_תוקף",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "835aa388da166a3d",
+    "field": "f3",
+    "value": "דיווח על תקיפה במשטרה באמצעות קצין הכנסת",
+    "quote": "דיווח שהותקף על ידי פעיל ימין",
+    "same": "תגובה_נפגע",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "168b6fe94d0b9d7f",
+    "field": "f4",
+    "value": "תלונה הוגשה למשטרה באמצעות קצין הכנסת",
+    "quote": "תלונה הוגשה למשטרה באמצעות קצין הכנסת",
+    "same": "טיפול_משטרתי",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "275382f3db": {
+  "id": "275382f3db",
+  "items": [
+   {
+    "id": "bb5fb0c2091cda99",
+    "source": "ישראל היום",
+    "title": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית",
+    "summary": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Od0pVMWdiTF9VeVFNc0M4a0lQZTdJNWpyVy1pRm42V19NOG9nRnhtZk9iVUZWX0VidzJwbGNQTFVJSXVtcXN1MEl6Z3NvZzhHenh5NkFUYmsxTmlzVXhteGF1MGNSbkk?oc=5",
+    "published": 1798205843.0,
+    "text": ""
+   },
+   {
+    "id": "f54f6d12ff85f8b6",
+    "source": "וואלה",
+    "title": "אחרי הפגישה: המסר המרומז של איזנקוט לנתניהו",
+    "summary": "ראש הממשלה התייחס להפגנות ולאלימות ברחובות, תוך הפניית ביקורת מרומזת לנתניהו. ביום ראשון יכנס דיון מיוחד בנושא",
+    "url": "https://www.walla.co.il/news/politics/383967778",
+    "published": 1798206318.0,
+    "text": ""
+   },
+   {
+    "id": "70dcbaca5d47a6a8",
+    "source": "דבר",
+    "title": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
+    "summary": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyMXMwSXBHQURMbzYzbXNXdEEwMzlGaVdVLU9BdkRKcHJqY1oydkhQTFFrMXA4Z2IyM2Y4NkFFdzZPYW5Ub2xV?oc=5",
+    "published": 1798209000.0,
+    "text": ""
+   }
+  ],
+  "title": "איזנקוט מקיים דיון על האלימות וההסתה בחברה הישראלית",
+  "section": "חדשות בארץ",
+  "latest": 1798209000.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות המקיים"
+   },
+   {
+    "key": "f2",
+    "label": "נושא הדיון"
+   },
+   {
+    "key": "f3",
+    "label": "מועד הדיון"
+   }
+  ],
+  "table": {
+   "bb5fb0c2091cda99": {
+    "f1": {
+     "item_id": "bb5fb0c2091cda99",
+     "field": "f1",
+     "value": "איזנקוט",
+     "quote": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
+     "same": "איזנקוט"
+    },
+    "f3": {
+     "item_id": "bb5fb0c2091cda99",
+     "field": "f3",
+     "value": "היום",
+     "quote": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
+     "same": "היום"
+    }
+   },
+   "f54f6d12ff85f8b6": {},
+   "70dcbaca5d47a6a8": {
+    "f1": {
+     "item_id": "70dcbaca5d47a6a8",
+     "field": "f1",
+     "value": "איזנקוט",
+     "quote": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
+     "same": "איזנקוט"
+    },
+    "f2": {
+     "item_id": "70dcbaca5d47a6a8",
+     "field": "f2",
+     "value": "תופעות האלימות וההסתה בחברה הישראלית",
+     "quote": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
+     "same": "אלימות והסתה בחברה הישראלית"
+    },
+    "f3": {
+     "item_id": "70dcbaca5d47a6a8",
+     "field": "f3",
+     "value": "יום ראשון",
+     "quote": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
+     "same": "יום ראשון"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "bb5fb0c2091cda99": [],
+   "f54f6d12ff85f8b6": [],
+   "70dcbaca5d47a6a8": []
+  },
+  "in_headline": {
+   "bb5fb0c2091cda99": [],
+   "f54f6d12ff85f8b6": [],
+   "70dcbaca5d47a6a8": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "bb5fb0c2091cda99",
+    "field": "f2",
+    "value": "אלימות והסתה בחברה הישראלית",
+    "quote": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
+    "same": "אלימות והסתה בחברה הישראלית",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "bc24c1aec6": {
+  "id": "bc24c1aec6",
+  "items": [
+   {
+    "id": "a58ed31ed512c8fb",
+    "source": "ישראל היום",
+    "title": "נעצר החשוד בתקיפת ח\"כ יונתן שלו באזור",
+    "summary": "נעצר החשוד בתקיפת ח\"כ יונתן שלו באזור היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFaGMwc3NDZG02MElvdDRIMTFSa3RrVklGMzNoSE1RV21uTmdGQnE5QjZfTlJhbEdJNlpDQjYwS1ZYNDg2SlZrR2JNaWNlcXFsS3ZxOEthVWdIWUhNOGNOUFR3RjlQUnc?oc=5",
+    "published": 1798215319.0,
+    "text": ""
+   },
+   {
+    "id": "a2657ab9ae982efa",
+    "source": "i24NEWS",
+    "title": "נעצר חשוד בתקיפת ח\"כ יונתן שלו ביישוב אזור",
+    "summary": "לדברי שלו, החשוד ירק על רכבו, ניסה לפתוח את הדלת ובעט בו • המשטרה איתרה אותו לפי לוחית הזיהוי של הרכב והוא מועבר לחקירה בחולון",
+    "url": "https://www.i24news.tv/he/news/news/criminal/suspect-arrested-assaulting-mk-yonatan-shalo",
+    "published": 1798219689.0,
+    "text": ""
+   },
+   {
+    "id": "bbbc7b7007b278e3",
+    "source": "וואלה",
+    "title": "ח\"כ יונתן שלו שובר שתיקה: \"שורפי אסמים. סומנתי כמטרה\"",
+    "summary": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
+    "url": "https://www.walla.co.il/news/politics/383967789",
+    "published": 1798221024.0,
+    "text": ""
+   }
+  ],
+  "title": "נעצר חשוד בתקיפת ח\"כ יונתן שלו באזור",
+  "section": "חדשות בארץ",
+  "latest": 1798221024.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מקום האירוע"
+   },
+   {
+    "key": "f2",
+    "label": "תוצאה מרכזית"
+   },
+   {
+    "key": "f3",
+    "label": "זהות המעורבים"
+   }
+  ],
+  "table": {
+   "a58ed31ed512c8fb": {
+    "f1": {
+     "item_id": "a58ed31ed512c8fb",
+     "field": "f1",
+     "value": "אזור",
+     "quote": "נעצר החשוד בתקיפת ח\"כ יונתן שלו באזור היום",
+     "same": "אזור"
+    },
+    "f2": {
+     "item_id": "a58ed31ed512c8fb",
+     "field": "f2",
+     "value": "נעצר החשוד",
+     "quote": "נעצר החשוד בתקיפת ח\"כ יונתן שלו באזור היום",
+     "same": "נעצר חשוד"
+    },
+    "f3": {
+     "item_id": "a58ed31ed512c8fb",
+     "field": "f3",
+     "value": "ח\"כ יונתן שלו",
+     "quote": "נעצר החשוד בתקיפת ח\"כ יונתן שלו באזור היום",
+     "same": "ח\"כ יונתן שלו"
+    }
+   },
+   "a2657ab9ae982efa": {},
+   "bbbc7b7007b278e3": {
+    "f1": {
+     "item_id": "bbbc7b7007b278e3",
+     "field": "f1",
+     "value": "אזור",
+     "quote": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
+     "same": "אזור"
+    },
+    "f2": {
+     "item_id": "bbbc7b7007b278e3",
+     "field": "f2",
+     "value": "נעצר חשוד",
+     "quote": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
+     "same": "נעצר חשוד"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "a58ed31ed512c8fb": [],
+   "a2657ab9ae982efa": [],
+   "bbbc7b7007b278e3": []
+  },
+  "in_headline": {
+   "a58ed31ed512c8fb": [],
+   "a2657ab9ae982efa": [],
+   "bbbc7b7007b278e3": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "bbbc7b7007b278e3",
+    "field": "f3",
+    "value": "ח\"כ יונתן שלו",
+    "quote": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
+    "same": "ח\"כ יונתן שלו",
+    "reason": "value_not_supported"
+   }
+  ],
   "check_status": "off"
  }
 }
