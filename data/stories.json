@@ -1,127 +1,4 @@
 {
- "275382f3db": {
-  "id": "275382f3db",
-  "items": [
-   {
-    "id": "bb5fb0c2091cda99",
-    "source": "ישראל היום",
-    "title": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית",
-    "summary": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Od0pVMWdiTF9VeVFNc0M4a0lQZTdJNWpyVy1pRm42V19NOG9nRnhtZk9iVUZWX0VidzJwbGNQTFVJSXVtcXN1MEl6Z3NvZzhHenh5NkFUYmsxTmlzVXhteGF1MGNSbkk?oc=5",
-    "published": 1798205843.0,
-    "text": ""
-   },
-   {
-    "id": "f54f6d12ff85f8b6",
-    "source": "וואלה",
-    "title": "אחרי הפגישה: המסר המרומז של איזנקוט לנתניהו",
-    "summary": "ראש הממשלה התייחס להפגנות ולאלימות ברחובות, תוך הפניית ביקורת מרומזת לנתניהו. ביום ראשון יכנס דיון מיוחד בנושא",
-    "url": "https://www.walla.co.il/news/politics/383967778",
-    "published": 1798206318.0,
-    "text": ""
-   },
-   {
-    "id": "70dcbaca5d47a6a8",
-    "source": "דבר",
-    "title": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
-    "summary": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyMXMwSXBHQURMbzYzbXNXdEEwMzlGaVdVLU9BdkRKcHJqY1oydkhQTFFrMXA4Z2IyM2Y4NkFFdzZPYW5Ub2xV?oc=5",
-    "published": 1798209000.0,
-    "text": ""
-   }
-  ],
-  "title": "איזנקוט מקיים דיון על האלימות וההסתה בחברה הישראלית",
-  "section": "חדשות בארץ",
-  "latest": 1798209000.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "זהות המקיים"
-   },
-   {
-    "key": "f2",
-    "label": "נושא הדיון"
-   },
-   {
-    "key": "f3",
-    "label": "מועד הדיון"
-   }
-  ],
-  "table": {
-   "bb5fb0c2091cda99": {
-    "f1": {
-     "item_id": "bb5fb0c2091cda99",
-     "field": "f1",
-     "value": "איזנקוט",
-     "quote": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
-     "same": "איזנקוט"
-    },
-    "f3": {
-     "item_id": "bb5fb0c2091cda99",
-     "field": "f3",
-     "value": "היום",
-     "quote": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
-     "same": "היום"
-    }
-   },
-   "f54f6d12ff85f8b6": {},
-   "70dcbaca5d47a6a8": {
-    "f1": {
-     "item_id": "70dcbaca5d47a6a8",
-     "field": "f1",
-     "value": "איזנקוט",
-     "quote": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
-     "same": "איזנקוט"
-    },
-    "f2": {
-     "item_id": "70dcbaca5d47a6a8",
-     "field": "f2",
-     "value": "תופעות האלימות וההסתה בחברה הישראלית",
-     "quote": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
-     "same": "אלימות והסתה בחברה הישראלית"
-    },
-    "f3": {
-     "item_id": "70dcbaca5d47a6a8",
-     "field": "f3",
-     "value": "יום ראשון",
-     "quote": "איזנקוט: אקיים ביום ראשון דיון מיוחד בנושא תופעות האלימות וההסתה בחברה הישראלית",
-     "same": "יום ראשון"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "bb5fb0c2091cda99": [],
-   "f54f6d12ff85f8b6": [],
-   "70dcbaca5d47a6a8": []
-  },
-  "in_headline": {
-   "bb5fb0c2091cda99": [],
-   "f54f6d12ff85f8b6": [],
-   "70dcbaca5d47a6a8": [
-    "f1",
-    "f2",
-    "f3"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "bb5fb0c2091cda99",
-    "field": "f2",
-    "value": "אלימות והסתה בחברה הישראלית",
-    "quote": "איזנקוט יקיים דיון מיוחד בנושא האלימות וההסתה בחברה הישראלית היום",
-    "same": "אלימות והסתה בחברה הישראלית",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
  "2a4accf4d7": {
   "id": "2a4accf4d7",
   "items": [
@@ -211,97 +88,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "11ca168c48": {
-  "id": "11ca168c48",
-  "items": [
-   {
-    "id": "ed4974d462873e79",
-    "source": "ישראל היום",
-    "title": "סגנו של גולן על רפורמת הנשק: \"נעשה מבצעי איסוף\" אם יידרש",
-    "summary": "סגנו של גולן על רפורמת הנשק: \"נעשה מבצעי איסוף\" אם יידרש היום",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LS0YtcVo2ai1kM0t6cDJRZ2k4T0gzNkZGaDhxT2NrQkdCLU4tXzU2UWl6OFYycWdMb19JRkVPUmI4NG9tMjFieFVyZi1iV3R5eFN3c2RDVG01am93Q3pzTTNUXzZVUnBFZ1lkUQ?oc=5",
-    "published": 1798289982.0,
-    "text": ""
-   },
-   {
-    "id": "e6fac0db71fd9e35",
-    "source": "i24NEWS",
-    "title": "סגן השר לביטחון פנים: \"אם נגיע למסקנה שרפורמת הנשק מסכנת את שלום הציבור נעשה מבצעי איסוף\"",
-    "summary": "נמרוד שפר התייחס במהלך אירוע \"שבת תרבות משען\" לאפשרות של שינוי ברפורמת הנשק של השר לשעבר איתמר בן גביר • \"במדינת ישראל יש קריאות לא שקטות, פומביות, לאנשים לבוא להפגנות עם נשק. לכן אני חושש ואני מודאג\"",
-    "url": "https://www.i24news.tv/he/news/news/local/deputy-minister-gun-reform-public-safety",
-    "published": 1798290518.0,
-    "text": ""
-   }
-  ],
-  "title": "התייחסות לרפורמת הנשק ואפשרות מבצעי איסוף",
-  "section": "ביטחון",
-  "latest": 1798290518.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "אפשרות מבצעי איסוף"
-   },
-   {
-    "key": "f2",
-    "label": "זהות הדובר"
-   }
-  ],
-  "table": {
-   "ed4974d462873e79": {
-    "f1": {
-     "item_id": "ed4974d462873e79",
-     "field": "f1",
-     "value": "מבצעי איסוף",
-     "quote": "נעשה מבצעי איסוף\" אם יידרש",
-     "same": "מבצעי איסוף"
-    },
-    "f2": {
-     "item_id": "ed4974d462873e79",
-     "field": "f2",
-     "value": "סגנו של גולן",
-     "quote": "סגנו של גולן",
-     "same": "סגנו של גולן"
-    }
-   },
-   "e6fac0db71fd9e35": {
-    "f1": {
-     "item_id": "e6fac0db71fd9e35",
-     "field": "f1",
-     "value": "מבצעי איסוף",
-     "quote": "אם נגיע למסקנה שרפורמת הנשק מסכנת את שלום הציבור נעשה מבצעי איסוף",
-     "same": "מבצעי איסוף"
-    },
-    "f2": {
-     "item_id": "e6fac0db71fd9e35",
-     "field": "f2",
-     "value": "נמרוד שפר",
-     "quote": "נמרוד שפר",
-     "same": "נמרוד שפר"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": true
-  },
-  "outliers": {
-   "ed4974d462873e79": [],
-   "e6fac0db71fd9e35": []
-  },
-  "in_headline": {
-   "ed4974d462873e79": [
-    "f1",
-    "f2"
-   ],
-   "e6fac0db71fd9e35": [
-    "f1"
-   ]
-  },
-  "gap_count": 1,
-  "dropped": [],
-  "check_status": "off"
- },
  "442697d5d1": {
   "id": "442697d5d1",
   "items": [
@@ -388,6 +174,222 @@
    ]
   },
   "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "b7967c5386": {
+  "id": "b7967c5386",
+  "items": [
+   {
+    "id": "bfd3e58c66fbec44",
+    "source": "מעריב",
+    "title": "לא רק קפלן – אלו מוקדי המחאה שצפויים הערב ברחבי הארץ",
+    "summary": "הפגנות נגד ממשלת איזנקוט מתוכננות הערב בתל אביב, בחיפה ובמוקדים נוספים ברחבי הארץ. לקראת המחאה המרכזית בקפלן יתוגברו כוחות המשטרה ותנועת הרכבות. אלו מוקדי ההפגנות והכבישים שייחסמו",
+    "url": "https://www.maariv.co.il/news/israel/article-1402508",
+    "published": 1798274634.0,
+    "text": ""
+   },
+   {
+    "id": "461a6734217a25b3",
+    "source": "הארץ",
+    "title": "הפגנות נגד הממשלה ייערכו בשורת מוקדים ברחבי הארץ; חסימות נרחבות בתל אביב",
+    "summary": "הפגנות נגד הממשלה ייערכו בשורת מוקדים ברחבי הארץ; חסימות נרחבות בתל אביב הארץ",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY09ueUNYWWxJNkNKeVlvWllVblV4eUZpZ25oVm10WVI4VFRDdl9jbEotR1hId2h4aUNxMVo3VnBpajZHX3FZcXJUYmVNSHRGNDNQQ2x1OGVObU9RSGsyZWpEWHlrVDFsZEcyempIa2tubUZoSEdXSkthZG9ZaDNHUmZ4RVBKYlVxcUxWeXVyMUszUXBxUXB1MERKWTU?oc=5",
+    "published": 1798293600.0,
+    "text": ""
+   }
+  ],
+  "title": "הפגנות נגד הממשלה במוקדים שונים ברחבי הארץ",
+  "section": "חדשות בארץ",
+  "latest": 1798293600.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "עובדות הפגנה"
+   }
+  ],
+  "table": {
+   "bfd3e58c66fbec44": {
+    "f1": {
+     "item_id": "bfd3e58c66fbec44",
+     "field": "f1",
+     "value": "נגד ממשלת איזנקוט",
+     "quote": "הפגנות נגד ממשלת איזנקוט מתוכננות הערב בתל אביב, בחיפה ובמוקדים נוספים ברחבי הארץ",
+     "same": "protests_against_government"
+    }
+   },
+   "461a6734217a25b3": {
+    "f1": {
+     "item_id": "461a6734217a25b3",
+     "field": "f1",
+     "value": "נגד הממשלה",
+     "quote": "הפגנות נגד הממשלה ייערכו בשורת מוקדים ברחבי הארץ",
+     "same": "protests_against_government"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false
+  },
+  "outliers": {
+   "bfd3e58c66fbec44": [],
+   "461a6734217a25b3": []
+  },
+  "in_headline": {
+   "bfd3e58c66fbec44": [],
+   "461a6734217a25b3": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "bfd3e58c66fbec44",
+    "field": "f1",
+    "value": "מוקדי ההפגנות והכבישים שייחסבו",
+    "quote": "אלו מוקדי ההפגנות והכבישים שייחסבו",
+    "same": "roadblocks_expected",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "196faaee94": {
+  "id": "196faaee94",
+  "items": [
+   {
+    "id": "ed4974d462873e79",
+    "source": "ישראל היום",
+    "title": "סגנו של גולן על רפורמת הנשק: \"נעשה מבצעי איסוף\" אם יידרש",
+    "summary": "סגנו של גולן על רפורמת הנשק: \"נעשה מבצעי איסוף\" אם יידרש היום",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LS0YtcVo2ai1kM0t6cDJRZ2k4T0gzNkZGaDhxT2NrQkdCLU4tXzU2UWl6OFYycWdMb19JRkVPUmI4NG9tMjFieFVyZi1iV3R5eFN3c2RDVG01am93Q3pzTTNUXzZVUnBFZ1lkUQ?oc=5",
+    "published": 1798289982.0,
+    "text": ""
+   },
+   {
+    "id": "e6fac0db71fd9e35",
+    "source": "i24NEWS",
+    "title": "סגן השר לביטחון פנים: \"אם נגיע למסקנה שרפורמת הנשק מסכנת את הציבור נעשה מבצעי איסוף\"",
+    "summary": "נמרוד שפר התייחס במהלך אירוע \"שבת תרבות משען\" לאפשרות של שינוי ברפורמת הנשק של השר לשעבר איתמר בן גביר • \"במדינת ישראל יש קריאות לא שקטות, פומביות, לאנשים לבוא להפגנות עם נשק. לכן אני חושש ואני מודאג\"",
+    "url": "https://www.i24news.tv/he/news/news/local/deputy-minister-gun-reform-public-safety",
+    "published": 1798292918.0,
+    "text": ""
+   }
+  ],
+  "title": "דיון ברפורמת הנשק",
+  "section": "ביטחון",
+  "latest": 1798292918.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "עובדות רפורמת נשק"
+   }
+  ],
+  "table": {
+   "ed4974d462873e79": {
+    "f1": {
+     "item_id": "ed4974d462873e79",
+     "field": "f1",
+     "value": "נעשה מבצעי איסוף",
+     "quote": "סגנו של גולן על רפורמת הנשק: \"נעשה מבצעי איסוף\" אם יידרש היום",
+     "same": "collection_operation"
+    }
+   },
+   "e6fac0db71fd9e35": {
+    "f1": {
+     "item_id": "e6fac0db71fd9e35",
+     "field": "f1",
+     "value": "קריאות לא שקטות, פומביות, לאנשים לבוא להפגנות עם נשק",
+     "quote": "במדינת ישראל יש קריאות לא שקטות, פומביות, לאנשים לבוא להפגנות עם נשק. לכן אני חושש ואני מודאג",
+     "same": "protest_weapon_concerns"
+    }
+   }
+  },
+  "gaps": {
+   "f1": true
+  },
+  "outliers": {
+   "ed4974d462873e79": [],
+   "e6fac0db71fd9e35": []
+  },
+  "in_headline": {
+   "ed4974d462873e79": [],
+   "e6fac0db71fd9e35": []
+  },
+  "gap_count": 1,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "a65e736bb9": {
+  "id": "a65e736bb9",
+  "items": [
+   {
+    "id": "b34756b3152794c9",
+    "source": "ישראל היום",
+    "title": "אוקראינה: רוסיה הפרה את הפסקת האש כ-7,400 פעמים",
+    "summary": "אוקראינה: רוסיה הפרה את הפסקת האש כ-7,400 פעמים היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xVml5d3RFN2JGQUpsX2lKdkdGbjMyN1I1VHNEOGRwcVMtX19WbWNsTUpsRGNKNEZsTE8wb3I4aUw4SGpNbWR4c2hPRDdnOU9YTjZESkJkZTZPRXJER2VlaEdDOGd5ZWs?oc=5",
+    "published": 1798267476.0,
+    "text": ""
+   },
+   {
+    "id": "475155efe114558d",
+    "source": "הארץ",
+    "title": "רוסיה תקפה את קייב בטילים בליסטיים מיד עם תום הפסקת האש לרגל חג המולד",
+    "summary": "רוסיה תקפה את קייב בטילים בליסטיים מיד עם תום הפסקת האש לרגל חג המולד הארץ",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTNfNURabTM0WXJwTmFGbEhrQVJDdjlFY1c3OTZJNXVGSnlVaUVhalNqVE5YaV82bVRPZE5GQ1gxcVJta3JUNEljOWw2aVRRd1dCYVRYaEl2dEdwbkZoNDBxOXZaUFMweDZ5cGxILWEtSEZXZVVsdjRDR25ucTdkekpGRlFaM2o4S19xcWJHamtjSUxfajNXRFVmd1pfemMweXJ5Z2JxTkJFU2F2UVdqUw?oc=5",
+    "published": 1798292220.0,
+    "text": ""
+   }
+  ],
+  "title": "דיווחים על הפסקת אש ברוסיה-אוקראינה",
+  "section": "עולם",
+  "latest": 1798292220.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "עובדות הפסקת אש"
+   }
+  ],
+  "table": {
+   "b34756b3152794c9": {
+    "f1": {
+     "item_id": "b34756b3152794c9",
+     "field": "f1",
+     "value": "כ-7,400 פעמים",
+     "quote": "אוקראינה: רוסיה הפרה את הפסקת האש כ-7,400 פעמים",
+     "same": "ceasefire_violations_count"
+    }
+   },
+   "475155efe114558d": {
+    "f1": {
+     "item_id": "475155efe114558d",
+     "field": "f1",
+     "value": "תקפה את קייב בטילים בליסטיים",
+     "quote": "רוסיה תקפה את קייב בטילים בליסטיים מיד עם תום הפסקת האש לרגל חג המולד",
+     "same": "missile_attack_kyiv"
+    }
+   }
+  },
+  "gaps": {
+   "f1": true
+  },
+  "outliers": {
+   "b34756b3152794c9": [],
+   "475155efe114558d": []
+  },
+  "in_headline": {
+   "b34756b3152794c9": [
+    "f1"
+   ],
+   "475155efe114558d": [
+    "f1"
+   ]
+  },
+  "gap_count": 1,
   "dropped": [],
   "check_status": "off"
  }
