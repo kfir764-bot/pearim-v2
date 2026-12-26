@@ -159,381 +159,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "d4f866bc3a": {
-  "id": "d4f866bc3a",
-  "items": [
-   {
-    "id": "dcde94f7398cbab0",
-    "source": "i24NEWS",
-    "title": "ילד בן 3 נפצע בינוני בערערה בנגב, החשד: נפגע מירי",
-    "summary": "חובשים ופרמדיקים העניקו לו טיפול רפואי בזירה לאחר שככל הנראה נפצע מרסיסים • במקביל, סלימאן אבו כוש בן ה-60 נורה למוות בכביש 80 הסמוך, אך בשלב זה אין קשר ידוע בין האירועים",
-    "url": "https://www.i24news.tv/he/news/news/criminal/child-injured-shooting-arara-negev",
-    "published": 1798292119.0,
-    "text": ""
-   },
-   {
-    "id": "268ab0fc04928ff2",
-    "source": "וואלה",
-    "title": "איש עסקים כבן 60 חוסל, בן 3 נפצע בינוני מירי",
-    "summary": "המשטרה פתחה בחקירת החשד לניסיון חיסול של איש עסקים מהמגזר הבדואי, כשעל פי החשד הראשוני הרקע הוא סכסוך פלילי בין משפחות. הילד ומשפחתו אינם מעורבים בסכסוך. נבדק הקשר בין שני האירועים",
-    "url": "https://www.walla.co.il/news/law/383967832",
-    "published": 1798295200.0,
-    "text": ""
-   },
-   {
-    "id": "c977461c2278b497",
-    "source": "הארץ",
-    "title": "בן 60 נורה למוות בערערה שבנגב; בן 3 במצב בינוני, ככל הנראה מירי",
-    "summary": "בן 60 נורה למוות בערערה שבנגב; בן 3 במצב בינוני, ככל הנראה מירי הארץ",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEl6UGxWX0RJVHZyMlhIWmMzWmNvbHZqZDlGc3lSSk9mZFhaWnFGMG92eXhOalpSdE4tVWZ3aGhKeE41Q1FZM3UyWnUydHB4NFpHU01qZnhzd2NsX2VETWhSUk5LYUptb1ZKbUhpRHlMOHloOHUtaDJfV1htaUNnTVVaTXlNaERuZEQtOHlETW5Cbl9yUWI0cA?oc=5",
-    "published": 1798295340.0,
-    "text": ""
-   },
-   {
-    "id": "ad273c3d8ac2cc9e",
-    "source": "ישראל היום",
-    "title": "ירי בשתי זירות בנגב: גבר נרצח ופעוט נפצע בינוני",
-    "summary": "גבר כבן 60 נרצח ופעוט כבן 3 נפצע באורח בינוני מירי באזור ערערה בנגב • המשטרה פתחה בחקירה ובסריקות אחר חשודים, ועל פי החשד הרקע לירי הוא סכסוך פלילי בין משפחות",
-    "url": "https://www.israelhayom.co.il/news/crime/article/22143522",
-    "published": 1798296076.0,
-    "text": ""
-   },
-   {
-    "id": "3d85cdbe7ebeb931",
-    "source": "דבר",
-    "title": "בן כ-60 נהרג מירי סמוך לערערה בנגב; ילד כבן 3 מהיישוב נפצע בינוני",
-    "summary": "בן כ-60 נהרג מירי סמוך לערערה בנגב; ילד כבן 3 מהיישוב נפצע בינוני אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jU1lyajVDTTBacEdPVDB3eUk3eEJmNGRBMFRyNXltMzBRME11Ujd6MDB6dndxNVp3aFBEN283QkxSOTdZOEp3?oc=5",
-    "published": 1798300080.0,
-    "text": ""
-   },
-   {
-    "id": "9561cdeba3bb03ae",
-    "source": "ערוץ 14",
-    "title": "ילד כבן 10 נפצע באורח קשה מירי בכפר כנא, המשטרה פתחה בחקירה",
-    "summary": "ילד כבן 10 נפצע באורח קשה מירי בכפר כנא, המשטרה פתחה בחקירה C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NM0NRV3M3YkZ4a0p4YXh1U2xYMDQ4YkNxX19naTFNeHdCYW1WQVVCOW5QeXFHRGlTem1IeTFwLWUwSnVXWVZJbk1ER1pnZw?oc=5",
-    "published": 1798308331.0,
-    "text": ""
-   }
-  ],
-  "title": "Shooting in Arara Negev: man killed, child moderately injured",
-  "section": "ביטחון",
-  "latest": 1798308331.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "deceased_man"
-   },
-   {
-    "key": "f2",
-    "label": "injured_child"
-   },
-   {
-    "key": "f3",
-    "label": "location_arara"
-   }
-  ],
-  "table": {
-   "dcde94f7398cbab0": {
-    "f1": {
-     "item_id": "dcde94f7398cbab0",
-     "field": "f1",
-     "value": "בן ה-60 נורה למוות",
-     "quote": "סלימאן אבו כוש בן ה-60 נורה למוות",
-     "same": "man_killed"
-    },
-    "f2": {
-     "item_id": "dcde94f7398cbab0",
-     "field": "f2",
-     "value": "ילד בן 3",
-     "quote": "ילד בן 3 נפצע בינוני",
-     "same": "child_injured"
-    },
-    "f3": {
-     "item_id": "dcde94f7398cbab0",
-     "field": "f3",
-     "value": "ערערה בנגב",
-     "quote": "בערערה בנגב",
-     "same": "location_arara"
-    }
-   },
-   "268ab0fc04928ff2": {
-    "f1": {
-     "item_id": "268ab0fc04928ff2",
-     "field": "f1",
-     "value": "כבן 60 חוסל",
-     "quote": "איש עסקים כבן 60 חוסל",
-     "same": "man_killed"
-    }
-   },
-   "c977461c2278b497": {
-    "f1": {
-     "item_id": "c977461c2278b497",
-     "field": "f1",
-     "value": "60 נורה למוות",
-     "quote": "בן 60 נורה למוות",
-     "same": "man_killed"
-    },
-    "f2": {
-     "item_id": "c977461c2278b497",
-     "field": "f2",
-     "value": "בן 3",
-     "quote": "בן 3 במצב בינוני, ככל הנראה מירי",
-     "same": "child_injured"
-    },
-    "f3": {
-     "item_id": "c977461c2278b497",
-     "field": "f3",
-     "value": "ערערה שבנגב",
-     "quote": "בערערה שבנגב",
-     "same": "location_arara"
-    }
-   },
-   "ad273c3d8ac2cc9e": {
-    "f1": {
-     "item_id": "ad273c3d8ac2cc9e",
-     "field": "f1",
-     "value": "כבן 60 נרצח",
-     "quote": "גבר כבן 60 נרצח",
-     "same": "man_killed"
-    },
-    "f2": {
-     "item_id": "ad273c3d8ac2cc9e",
-     "field": "f2",
-     "value": "כבן 3",
-     "quote": "פעוט כבן 3 נפצע באורח בינוני מירי",
-     "same": "child_injured"
-    },
-    "f3": {
-     "item_id": "ad273c3d8ac2cc9e",
-     "field": "f3",
-     "value": "ערערה בנגב",
-     "quote": "באזור ערערה בנגב",
-     "same": "location_arara"
-    }
-   },
-   "3d85cdbe7ebeb931": {
-    "f1": {
-     "item_id": "3d85cdbe7ebeb931",
-     "field": "f1",
-     "value": "כ-60 נהרג",
-     "quote": "בן כ-60 נהרג מירי",
-     "same": "man_killed"
-    },
-    "f2": {
-     "item_id": "3d85cdbe7ebeb931",
-     "field": "f2",
-     "value": "כבן 3",
-     "quote": "ילד כבן 3 מהיישוב נפצע בינוני",
-     "same": "child_injured"
-    },
-    "f3": {
-     "item_id": "3d85cdbe7ebeb931",
-     "field": "f3",
-     "value": "ערערה בנגב",
-     "quote": "סמוך לערערה בנגב",
-     "same": "location_arara"
-    }
-   },
-   "9561cdeba3bb03ae": {}
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "dcde94f7398cbab0": [],
-   "268ab0fc04928ff2": [],
-   "c977461c2278b497": [],
-   "ad273c3d8ac2cc9e": [],
-   "3d85cdbe7ebeb931": [],
-   "9561cdeba3bb03ae": []
-  },
-  "in_headline": {
-   "dcde94f7398cbab0": [
-    "f2",
-    "f3"
-   ],
-   "268ab0fc04928ff2": [
-    "f1"
-   ],
-   "c977461c2278b497": [
-    "f1",
-    "f2",
-    "f3"
-   ],
-   "ad273c3d8ac2cc9e": [],
-   "3d85cdbe7ebeb931": [
-    "f1",
-    "f2",
-    "f3"
-   ],
-   "9561cdeba3bb03ae": []
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "f2fe8b4a67": {
-  "id": "f2fe8b4a67",
-  "items": [
-   {
-    "id": "faea9b682ca9c7d2",
-    "source": "ישראל היום",
-    "title": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס",
-    "summary": "צה\"ל ושב\"כ תקפו ברצועת עזה את ראש מטה הגדה בחמאס, האחראי להכוונת פיגועים ביהודה ושומרון • דיווחים פלסטיניים: היעד הוא שכיב אל-עוויווי, ממשוחררי עסקת שליט שגורש לרצועה",
-    "url": "https://www.israelhayom.co.il/news/defense/article/22144487",
-    "published": 1798305980.0,
-    "text": ""
-   },
-   {
-    "id": "4463be7e82794e85",
-    "source": "הארץ",
-    "title": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית",
-    "summary": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית הארץ",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkxmTVo1SHd5bVhaVHRPNzhxNjN5am1JMS15TEtOZ2tlZmgzblVUMjEzc29DOWE3dkVkYUt3cUlFVGgzOUlPa2RHbVdDbkE5TXM5SHAwUWZQMkxPZGl0NTgzTE9VMXRVb0EybzdabFI3a0h4LU81eWVTQWNfVEVQQ1J0cDVfTG45ZHJJOWR1dWtwR3lONmZRVUcwVVhWaTg?oc=5",
-    "published": 1798306800.0,
-    "text": ""
-   },
-   {
-    "id": "17ee0f52c9c4a64d",
-    "source": "סרוגים",
-    "title": "צה\"ל ושב\"כ הודיעו על תקיפה בעזה: זה היעד שהותקף",
-    "summary": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה. היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
-    "url": "https://www.srugim.co.il/101020007-צהל-ושבכ-הודיעו-על-תקיפה-בעזה-זה-היעד",
-    "published": 1798307115.0,
-    "text": ""
-   },
-   {
-    "id": "6b8b0a982182f5d7",
-    "source": "מעריב",
-    "title": "צה\"ל ושב\"כ חיסלו את ראש מטה הגדה בחמאס עזה | צפו",
-    "summary": "התקיפה בוצעה בעת שהבכיר שהה בבית בעיר עזה. על פי הפרטים הראשוניים, הוא שימש בתפקיד מטה בכיר בזרוע הצבאית של חמאס. צה\"ל ושב\"כ צפויים למסור פרטים נוספים בהמשך",
-    "url": "https://www.maariv.co.il/news/military/article-1402643",
-    "published": 1798307640.0,
-    "text": ""
-   }
-  ],
-  "title": "IDF strikes Hamas West Bank chief in Gaza",
-  "section": "ביטחון",
-  "latest": 1798307640.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "strike_conducted"
-   },
-   {
-    "key": "f2",
-    "label": "target_senior_hamas"
-   },
-   {
-    "key": "f3",
-    "label": "location_gaza"
-   }
-  ],
-  "table": {
-   "faea9b682ca9c7d2": {
-    "f1": {
-     "item_id": "faea9b682ca9c7d2",
-     "field": "f1",
-     "value": "צה\"ל ושב\"כ תקפו",
-     "quote": "צה\"ל ושב\"כ תקפו ברצועת עזה",
-     "same": "strike_conducted"
-    },
-    "f2": {
-     "item_id": "faea9b682ca9c7d2",
-     "field": "f2",
-     "value": "ראש מטה הגדה בחמאס",
-     "quote": "ראש מטה הגדה בחמאס",
-     "same": "target_senior_hamas"
-    },
-    "f3": {
-     "item_id": "faea9b682ca9c7d2",
-     "field": "f3",
-     "value": "רצועת עזה",
-     "quote": "ברצועת עזה",
-     "same": "location_gaza"
-    }
-   },
-   "4463be7e82794e85": {
-    "f1": {
-     "item_id": "4463be7e82794e85",
-     "field": "f1",
-     "value": "צה\"ל: תקפנו",
-     "quote": "צה\"ל: תקפנו בכיר בחמאס",
-     "same": "strike_conducted"
-    },
-    "f2": {
-     "item_id": "4463be7e82794e85",
-     "field": "f2",
-     "value": "ראש מטה הגדה המערבית",
-     "quote": "היעד – ראש מטה הגדה המערבית",
-     "same": "target_senior_hamas"
-    }
-   },
-   "17ee0f52c9c4a64d": {
-    "f1": {
-     "item_id": "17ee0f52c9c4a64d",
-     "field": "f1",
-     "value": "צה\"ל ושב\"כ תקפו",
-     "quote": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה",
-     "same": "strike_conducted"
-    }
-   },
-   "6b8b0a982182f5d7": {
-    "f1": {
-     "item_id": "6b8b0a982182f5d7",
-     "field": "f1",
-     "value": "התקיפה בוצעה",
-     "quote": "התקיפה בוצעה בעת שהבכיר שהה בבית",
-     "same": "strike_conducted"
-    },
-    "f3": {
-     "item_id": "6b8b0a982182f5d7",
-     "field": "f3",
-     "value": "עיר עזה",
-     "quote": "בעיר עזה",
-     "same": "location_gaza"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "faea9b682ca9c7d2": [],
-   "4463be7e82794e85": [],
-   "17ee0f52c9c4a64d": [],
-   "6b8b0a982182f5d7": []
-  },
-  "in_headline": {
-   "faea9b682ca9c7d2": [],
-   "4463be7e82794e85": [
-    "f1",
-    "f2"
-   ],
-   "17ee0f52c9c4a64d": [],
-   "6b8b0a982182f5d7": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "17ee0f52c9c4a64d",
-    "field": "f2",
-    "value": "האחראי על הכוונת פיגועים",
-    "quote": "היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
-    "same": "target_role",
-    "reason": "value_not_supported"
-   }
-  ],
-  "check_status": "off"
- },
  "42c5e99f80": {
   "id": "42c5e99f80",
   "items": [
@@ -805,8 +430,800 @@
   ],
   "check_status": "off"
  },
- "519b0f9658": {
-  "id": "519b0f9658",
+ "537d352349": {
+  "id": "537d352349",
+  "items": [
+   {
+    "id": "c977461c2278b497",
+    "source": "הארץ",
+    "title": "בן 60 נורה למוות בערערה שבנגב; בן עשר נפצע קשה מירי בכפר כנא",
+    "summary": "בן 60 נורה למוות בערערה שבנגב; בן עשר נפצע קשה מירי בכפר כנא הארץ",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEl6UGxWX0RJVHZyMlhIWmMzWmNvbHZqZDlGc3lSSk9mZFhaWnFGMG92eXhOalpSdE4tVWZ3aGhKeE41Q1FZM3UyWnUydHB4NFpHU01qZnhzd2NsX2VETWhSUk5LYUptb1ZKbUhpRHlMOHloOHUtaDJfV1htaUNnTVVaTXlNaERuZEQtOHlETW5Cbl9yUWI0cA?oc=5",
+    "published": 1798295340.0,
+    "text": ""
+   },
+   {
+    "id": "87c816c61c682045",
+    "source": "מעריב",
+    "title": "שבת של אלימות: גבר נרצח בערערה בנגב, שני ילדים נפצעו מירי בדרום ובצפון",
+    "summary": "גבר כבן 60 נרצח וילד בן 3 נפצע בינוני בירי בערערה בנגב, על פי החשד על רקע סכסוך בין משפחות. במקרה נוסף, ילד בן 10 נפצע קשה מירי לעבר מבנה בכפר כנא. המשטרה פתחה בחקירת שני האירועים",
+    "url": "https://www.maariv.co.il/news/law/article-1402592",
+    "published": 1798295342.0,
+    "text": ""
+   },
+   {
+    "id": "f226b48fabbde548",
+    "source": "ישראל היום",
+    "title": "ירי בשתי זירות בנגב: גבר נרצח ופעוט נפצע בינוני",
+    "summary": "ירי בשתי זירות בנגב: גבר נרצח ופעוט נפצע בינוני היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84c3dTbGRGbGo0MUd1eDFVZXZfRHNnaVF4bjdjZ1BrNkxKazVwZW5OVmxIYlBac2lOcG5fei1QZDYzR2NmS1k5LUxFQmNxZWNIZ3pkRjlhZG8wdHNqcjhndnY3dGpZLUF3?oc=5",
+    "published": 1798296088.0,
+    "text": ""
+   },
+   {
+    "id": "3d85cdbe7ebeb931",
+    "source": "דבר",
+    "title": "סלימאן אבו כוש, בן כ-60, נהרג מירי סמוך לערערה בנגב; בן 3 מהיישוב נפצע בינוני",
+    "summary": "סלימאן אבו כוש, בן כ-60, נהרג מירי סמוך לערערה בנגב; בן 3 מהיישוב נפצע בינוני אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jU1lyajVDTTBacEdPVDB3eUk3eEJmNGRBMFRyNXltMzBRME11Ujd6MDB6dndxNVp3aFBEN283QkxSOTdZOEp3?oc=5",
+    "published": 1798300080.0,
+    "text": ""
+   },
+   {
+    "id": "ec288ed7d4514d79",
+    "source": "ערוץ 7",
+    "title": "בן 10 נפצע קשה מירי בכפר כנא",
+    "summary": "<p></p>",
+    "url": "https://www.inn.co.il/flashes/1147899",
+    "published": 1798308118.0,
+    "text": ""
+   },
+   {
+    "id": "9561cdeba3bb03ae",
+    "source": "ערוץ 14",
+    "title": "ילד כבן 10 נפצע באורח קשה מירי בכפר כנא, המשטרה פתחה בחקירה",
+    "summary": "ילד כבן 10 נפצע באורח קשה מירי בכפר כנא, המשטרה פתחה בחקירה C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NM0NRV3M3YkZ4a0p4YXh1U2xYMDQ4YkNxX19naTFNeHdCYW1WQVVCOW5QeXFHRGlTem1IeTFwLWUwSnVXWVZJbk1ER1pnZw?oc=5",
+    "published": 1798308331.0,
+    "text": ""
+   }
+  ],
+  "title": "תקרית ירי בנגב: גבר נרצח וילדים נפצעו קשה",
+  "section": "ביטחון",
+  "latest": 1798308331.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "גבר נרצח בערערה"
+   },
+   {
+    "key": "f2",
+    "label": "ילד בן 3 נפצע בינוני"
+   },
+   {
+    "key": "f3",
+    "label": "ילד בן 10 נפצע קשה בכפר כנא"
+   },
+   {
+    "key": "f4",
+    "label": "משטרה פתחה בחקירה"
+   }
+  ],
+  "table": {
+   "c977461c2278b497": {
+    "f1": {
+     "item_id": "c977461c2278b497",
+     "field": "f1",
+     "value": "בן 60 נורה למוות",
+     "quote": "בן 60 נורה למוות בערערה שבנגב",
+     "same": "גבר נרצח בערערה"
+    },
+    "f3": {
+     "item_id": "c977461c2278b497",
+     "field": "f3",
+     "value": "בן עשר נפצע קשה",
+     "quote": "בן עשר נפצע קשה מירי",
+     "same": "ילד בן 10 נפצע קשה בכפר כנא"
+    }
+   },
+   "87c816c61c682045": {
+    "f1": {
+     "item_id": "87c816c61c682045",
+     "field": "f1",
+     "value": "גבר כבן 60 נרצח",
+     "quote": "גבר כבן 60 נרצח",
+     "same": "גבר נרצח בערערה"
+    },
+    "f2": {
+     "item_id": "87c816c61c682045",
+     "field": "f2",
+     "value": "ילד בן 3 נפצע בינוני",
+     "quote": "ילד בן 3 נפצע בינוני",
+     "same": "ילד בן 3 נפצע בינוני"
+    },
+    "f3": {
+     "item_id": "87c816c61c682045",
+     "field": "f3",
+     "value": "ילד בן 10 נפצע קשה",
+     "quote": "ילד בן 10 נפצע קשה מירי לעבר מבנה בכפר כנא",
+     "same": "ילד בן 10 נפצע קשה בכפר כנא"
+    },
+    "f4": {
+     "item_id": "87c816c61c682045",
+     "field": "f4",
+     "value": "משטרה פתחה בחקירת שני האירועים",
+     "quote": "משטרה פתחה בחקירת שני האירועים",
+     "same": "משטרה פתחה בחקירה"
+    }
+   },
+   "f226b48fabbde548": {
+    "f1": {
+     "item_id": "f226b48fabbde548",
+     "field": "f1",
+     "value": "גבר נרצח",
+     "quote": "גבר נרצח",
+     "same": "גבר נרצח בערערה"
+    },
+    "f2": {
+     "item_id": "f226b48fabbde548",
+     "field": "f2",
+     "value": "פעוט נפצע בינוני",
+     "quote": "פעוט נפצע בינוני",
+     "same": "ילד בן 3 נפצע בינוני"
+    }
+   },
+   "3d85cdbe7ebeb931": {
+    "f1": {
+     "item_id": "3d85cdbe7ebeb931",
+     "field": "f1",
+     "value": "סלימאן אבו כוש, בן כ-60, נהרג",
+     "quote": "סלימאן אבו כוש, בן כ-60, נהרג מירי סמוך לערערה בנגב",
+     "same": "גבר נרצח בערערה"
+    },
+    "f2": {
+     "item_id": "3d85cdbe7ebeb931",
+     "field": "f2",
+     "value": "בן 3 מהיישוב נפצע בינוני",
+     "quote": "בן 3 מהיישוב נפצע בינוני",
+     "same": "ילד בן 3 נפצע בינוני"
+    }
+   },
+   "ec288ed7d4514d79": {
+    "f3": {
+     "item_id": "ec288ed7d4514d79",
+     "field": "f3",
+     "value": "בן 10 נפצע קשה",
+     "quote": "בן 10 נפצע קשה מירי בכפר כנא",
+     "same": "ילד בן 10 נפצע קשה בכפר כנא"
+    }
+   },
+   "9561cdeba3bb03ae": {
+    "f3": {
+     "item_id": "9561cdeba3bb03ae",
+     "field": "f3",
+     "value": "ילד כבן 10 נפצע באורח קשה",
+     "quote": "ילד כבן 10 נפצע באורח קשה מירי בכפר כנא",
+     "same": "ילד בן 10 נפצע קשה בכפר כנא"
+    },
+    "f4": {
+     "item_id": "9561cdeba3bb03ae",
+     "field": "f4",
+     "value": "המשטרה פתחה בחקירה",
+     "quote": "המשטרה פתחה בחקירה",
+     "same": "משטרה פתחה בחקירה"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "c977461c2278b497": [],
+   "87c816c61c682045": [],
+   "f226b48fabbde548": [],
+   "3d85cdbe7ebeb931": [],
+   "ec288ed7d4514d79": [],
+   "9561cdeba3bb03ae": []
+  },
+  "in_headline": {
+   "c977461c2278b497": [
+    "f1",
+    "f3"
+   ],
+   "87c816c61c682045": [],
+   "f226b48fabbde548": [
+    "f1",
+    "f2"
+   ],
+   "3d85cdbe7ebeb931": [
+    "f1",
+    "f2"
+   ],
+   "ec288ed7d4514d79": [
+    "f3"
+   ],
+   "9561cdeba3bb03ae": [
+    "f3",
+    "f4"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "a59528e86a": {
+  "id": "a59528e86a",
+  "items": [
+   {
+    "id": "b6805377b6bc9d7c",
+    "source": "ישראל היום",
+    "title": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס",
+    "summary": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NEw4em93eU90blZZWFRHZllLUXE0Q2o4VENrR3d1OVhqdENaNDBiejVXbERzSmdzOXhCR0FGM0hiLTY2TVJ3QnNsUGdVaUJzQmtMQlJnTGFwYTRIYUhpR1NkUTJZd0JfMGZZ?oc=5",
+    "published": 1798305984.0,
+    "text": ""
+   },
+   {
+    "id": "e291f0abf2c72207",
+    "source": "ערוץ 7",
+    "title": "דיווח | יעד התקיפה בעזה: ראש מטה בחמאס האחראי להכוונת פיגועים ביו\"ש",
+    "summary": "<p></p>",
+    "url": "https://www.inn.co.il/flashes/1147891",
+    "published": 1798306440.0,
+    "text": ""
+   },
+   {
+    "id": "4463be7e82794e85",
+    "source": "הארץ",
+    "title": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית",
+    "summary": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית הארץ",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkxmTVo1SHd5bVhaVHRPNzhxNjN5am1JMS15TEtOZ2tlZmgzblVUMjEzc29DOWE3dkVkYUt3cUlFVGgzOUlPa2RHbVdDbkE5TXM5SHAwUWZQMkxPZGl0NTgzTE9VMXRVb0EybzdabFI3a0h4LU81eWVTQWNfVEVQQ1J0cDVfTG45ZHJJOWR1dWtwR3lONmZRVUcwVVhWaTg?oc=5",
+    "published": 1798306800.0,
+    "text": ""
+   },
+   {
+    "id": "17ee0f52c9c4a64d",
+    "source": "סרוגים",
+    "title": "צה\"ל ושב\"כ הודיעו על תקיפה בעזה: זה היעד שהותקף",
+    "summary": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה. היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
+    "url": "https://www.srugim.co.il/101020007-צהל-ושבכ-הודיעו-על-תקיפה-בעזה-זה-היעד",
+    "published": 1798307115.0,
+    "text": ""
+   },
+   {
+    "id": "24d39de44255c62c",
+    "source": "i24NEWS",
+    "title": "צה\"ל ניסה לחסל בתקיפה בעזה בכיר חמאס האחראי על הכוונת פיגועים ביו\"ש",
+    "summary": "צה\"ל ניסה לחסל בעזה בכיר בחמאס האחראי על הכוונת פיגועים ביו\"ש • סביבת ליברמן על הדד-ליין לפירוק חמאס: \"זה לא אומר שנפתח במלחמה, אבל ישראל תהיה חופשייה לפעול\" • בלוני הברחה ממצרים נוטרלו",
+    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-02",
+    "published": 1798315004.0,
+    "text": ""
+   }
+  ],
+  "title": "תקיפה בעזה: חיסול בכיר חמאס האחראי על הכוונת פיגועים",
+  "section": "ביטחון",
+  "latest": 1798315004.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תקיפה בעזה בכיר חמאס"
+   },
+   {
+    "key": "f2",
+    "label": "ראש מטה הגדה המערבית בחמאס"
+   },
+   {
+    "key": "f3",
+    "label": "רצועת עזה"
+   }
+  ],
+  "table": {
+   "b6805377b6bc9d7c": {
+    "f1": {
+     "item_id": "b6805377b6bc9d7c",
+     "field": "f1",
+     "value": "צה\"ל תקף בעזה",
+     "quote": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס היום",
+     "same": "תקיפה בעזה בכיר חמאס"
+    },
+    "f2": {
+     "item_id": "b6805377b6bc9d7c",
+     "field": "f2",
+     "value": "ראש מטה הגדה של חמאס",
+     "quote": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס היום",
+     "same": "ראש מטה הגדה המערבית בחמאס"
+    },
+    "f3": {
+     "item_id": "b6805377b6bc9d7c",
+     "field": "f3",
+     "value": "בעזה",
+     "quote": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס היום",
+     "same": "רצועת עזה"
+    }
+   },
+   "e291f0abf2c72207": {
+    "f2": {
+     "item_id": "e291f0abf2c72207",
+     "field": "f2",
+     "value": "ראש מטה בחמאס",
+     "quote": "דיווח | יעד התקיפה בעזה: ראש מטה בחמאס האחראי להכוונת פיגועים ביו\"ש",
+     "same": "ראש מטה הגדה המערבית בחמאס"
+    }
+   },
+   "4463be7e82794e85": {
+    "f1": {
+     "item_id": "4463be7e82794e85",
+     "field": "f1",
+     "value": "תקפנו בכיר בחמאס",
+     "quote": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית",
+     "same": "תקיפה בעזה בכיר חמאס"
+    },
+    "f2": {
+     "item_id": "4463be7e82794e85",
+     "field": "f2",
+     "value": "ראש מטה הגדה המערבית",
+     "quote": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית",
+     "same": "ראש מטה הגדה המערבית בחמאס"
+    },
+    "f3": {
+     "item_id": "4463be7e82794e85",
+     "field": "f3",
+     "value": "רצועת עזה",
+     "quote": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית",
+     "same": "רצועת עזה"
+    }
+   },
+   "17ee0f52c9c4a64d": {
+    "f1": {
+     "item_id": "17ee0f52c9c4a64d",
+     "field": "f1",
+     "value": "צה\"ל ושב\"כ תקפו",
+     "quote": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה. היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
+     "same": "תקיפה בעזה בכיר חמאס"
+    },
+    "f3": {
+     "item_id": "17ee0f52c9c4a64d",
+     "field": "f3",
+     "value": "רצועת עזה",
+     "quote": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה. היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
+     "same": "רצועת עזה"
+    }
+   },
+   "24d39de44255c62c": {
+    "f1": {
+     "item_id": "24d39de44255c62c",
+     "field": "f1",
+     "value": "צה\"ל ניסה לחסל",
+     "quote": "צה\"ל ניסה לחסל בעזה בכיר בחמאס האחראי על הכוונת פיגועים ביו\"ש",
+     "same": "תקיפה בעזה בכיר חמאס"
+    },
+    "f3": {
+     "item_id": "24d39de44255c62c",
+     "field": "f3",
+     "value": "בעזה",
+     "quote": "צה\"ל ניסה לחסל בעזה בכיר בחמאס האחראי על הכוונת פיגועים ביו\"ש",
+     "same": "רצועת עזה"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "b6805377b6bc9d7c": [],
+   "e291f0abf2c72207": [],
+   "4463be7e82794e85": [],
+   "17ee0f52c9c4a64d": [],
+   "24d39de44255c62c": []
+  },
+  "in_headline": {
+   "b6805377b6bc9d7c": [],
+   "e291f0abf2c72207": [
+    "f2"
+   ],
+   "4463be7e82794e85": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "17ee0f52c9c4a64d": [],
+   "24d39de44255c62c": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "e291f0abf2c72207",
+    "field": "f1",
+    "value": "דיווח תקיפה בעזה",
+    "quote": "דיווח | יעד התקיפה בעזה: ראש מטה בחמאס האחראי להכוונת פיגועים ביו\"ש",
+    "same": "תקיפה בעזה בכיר חמאס",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "17ee0f52c9c4a64d",
+    "field": "f2",
+    "value": "האחראי על הכוונת פיגועים",
+    "quote": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה. היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
+    "same": "ראש מטה הגדה המערבית בחמאס",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "24d39de44255c62c",
+    "field": "f2",
+    "value": "בכיר חמאס האחראי על הכוונת פיגועים",
+    "quote": "צה\"ל ניסה לחסל בעזה בכיר בחמאס האחראי על הכוונת פיגועים ביו\"ש",
+    "same": "ראש מטה הגדה המערבית בחמאס",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "0f7774622e": {
+  "id": "0f7774622e",
+  "items": [
+   {
+    "id": "5e221b70cca110ad",
+    "source": "וואלה",
+    "title": "בדקה האחרונה: בני סכנין הדיחה את האלופה מהגביע",
+    "summary": "בדקה האחרונה: בני סכנין הדיחה את האלופה מהגביע",
+    "url": "https://sports.walla.co.il/item/3880680",
+    "published": 1798297020.0,
+    "text": ""
+   },
+   {
+    "id": "f10ef6a008b20ee2",
+    "source": "הארץ",
+    "title": "הפועל באר שבע הפסידה 2:1 לבני סכנין משער בתוספת הזמן והודחה מהגביע",
+    "summary": "הפועל באר שבע הפסידה 2:1 לבני סכנין משער בתוספת הזמן והודחה מהגביע הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXlkbUI3NU1xd1B5TlRxQW1iaXZTT2N6VlZhR01hcHVJRUJEQm9oMFl6NWVmSndDalpLNEFLVF9VelFPam96TC1JNWNaMnNEM0tsYVh2cDlMRkhmUWFmNDVycDRWWEpnTFA2cGxSMWd4MXhBaGZNTWl3VnN6bGpDbnQ0b0lCR3Y2RlhON296X0N4M2p6enNKMEdwalgyd1dMYUpTbVpGZw?oc=5",
+    "published": 1798297320.0,
+    "text": ""
+   },
+   {
+    "id": "1b8fb72fd7044df1",
+    "source": "i24NEWS",
+    "title": "עם שער בדקה ה-92: בני סכנין הדיחה את אלופת המדינה מהגביע",
+    "summary": "הפועל באר שבע ירדה מהמחצית הראשונה כשהיא מובילה 0:1 עם שער של ג'בון איסט, אך סכנין השוותה דקות לתוך המחצית השנייה • שער דרמטי של לואי חלף הכריע את המשחק - והדיח את האלופה",
+    "url": "https://www.i24news.tv/he/news/sport/bnei-sakhnin-knock-out-hapoel-beer-sheva-cup",
+    "published": 1798297975.0,
+    "text": ""
+   },
+   {
+    "id": "b298bacc223a0668",
+    "source": "ישראל היום",
+    "title": "הפועל באר שבע תזעזע: הרכש הענק מחפש קבוצה חדשה",
+    "summary": "האלופה במשבר אחרי ההדחה מגביע המדינה, והמאמן רן קוז'וך יכריע מי משחקני הסגל ישוחרר לאור המצב • זה מי שכבר מחפש קבוצה, ותמונת המצב בבירת הנגב",
+    "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22144407",
+    "published": 1798305360.0,
+    "text": ""
+   },
+   {
+    "id": "81c52486394508ef",
+    "source": "ערוץ 14",
+    "title": "סנסציה בגביע המדינה: בני סכנין הדיחה את הפועל באר שבע",
+    "summary": "סנסציה בגביע המדינה: בני סכנין הדיחה את הפועל באר שבע C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40c1RldGowN2d0X3piX2c3SWJDclNBRnQ4UjNPQnE1SGJfWjNiaFVpRXY2cWJlZXltb3FwS21KNk5lWDA1SXVIX1RTWkt3Zw?oc=5",
+    "published": 1798306551.0,
+    "text": ""
+   }
+  ],
+  "title": "הפועל באר שבע הפסידה לגביע המדינה",
+  "section": "חדשות",
+  "latest": 1798306551.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "בני סכנין הדיחה את האלופה"
+   },
+   {
+    "key": "f2",
+    "label": "שער בתוספת הזמן"
+   },
+   {
+    "key": "f3",
+    "label": "תוצאה 2:1"
+   }
+  ],
+  "table": {
+   "5e221b70cca110ad": {
+    "f1": {
+     "item_id": "5e221b70cca110ad",
+     "field": "f1",
+     "value": "בני סכנין הדיחה את האלופה",
+     "quote": "בדקה האחרונה: בני סכנין הדיחה את האלופה מהגביע",
+     "same": "בני סכנין הדיחה את האלופה"
+    }
+   },
+   "f10ef6a008b20ee2": {
+    "f1": {
+     "item_id": "f10ef6a008b20ee2",
+     "field": "f1",
+     "value": "הפועל באר שבע הפסידה",
+     "quote": "הפועל באר שבע הפסידה 2:1 לבני סכנין משער בתוספת הזמן והודחה מהגביע",
+     "same": "בני סכנין הדיחה את האלופה"
+    },
+    "f2": {
+     "item_id": "f10ef6a008b20ee2",
+     "field": "f2",
+     "value": "תוספת הזמן",
+     "quote": "הפועל באר שבע הפסידה 2:1 לבני סכנין משער בתוספת הזמן והודחה מהגביע",
+     "same": "שער בתוספת הזמן"
+    },
+    "f3": {
+     "item_id": "f10ef6a008b20ee2",
+     "field": "f3",
+     "value": "2:1",
+     "quote": "הפועל באר שבע הפסידה 2:1 לבני סכנין משער בתוספת הזמן והודחה מהגביע",
+     "same": "תוצאה 2:1"
+    }
+   },
+   "1b8fb72fd7044df1": {
+    "f1": {
+     "item_id": "1b8fb72fd7044df1",
+     "field": "f1",
+     "value": "בני סכנין הדיחה את אלופת המדינה",
+     "quote": "עם שער בדקה ה-92: בני סכנין הדיחה את אלופת המדינה מהגביע",
+     "same": "בני סכנין הדיחה את האלופה"
+    },
+    "f2": {
+     "item_id": "1b8fb72fd7044df1",
+     "field": "f2",
+     "value": "שער בדקה ה-92",
+     "quote": "עם שער בדקה ה-92: בני סכנין הדיחה את אלופת המדינה מהגביע",
+     "same": "שער בתוספת הזמן"
+    }
+   },
+   "b298bacc223a0668": {},
+   "81c52486394508ef": {
+    "f1": {
+     "item_id": "81c52486394508ef",
+     "field": "f1",
+     "value": "סנסציה בגביע",
+     "quote": "סנסציה בגביע המדינה: בני סכנין הדיחה את הפועל באר שבע",
+     "same": "בני סכנין הדיחה את האלופה"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "5e221b70cca110ad": [],
+   "f10ef6a008b20ee2": [],
+   "1b8fb72fd7044df1": [],
+   "b298bacc223a0668": [],
+   "81c52486394508ef": []
+  },
+  "in_headline": {
+   "5e221b70cca110ad": [
+    "f1"
+   ],
+   "f10ef6a008b20ee2": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "1b8fb72fd7044df1": [
+    "f1",
+    "f2"
+   ],
+   "b298bacc223a0668": [],
+   "81c52486394508ef": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "5e221b70cca110ad",
+    "field": "f2",
+    "value": "תוספת זמן",
+    "quote": "בדקה האחרונה: בני סכנין הדיחה את האלופה מהגביע",
+    "same": "שער בתוספת הזמן",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "1b8fb72fd7044df1",
+    "field": "f3",
+    "value": "0:1 ואחר כך 2:1",
+    "quote": "הפועל באר שבע ירדה מהמחצית הראשונה כשהיא מובילה 0:1 עם שער של ג'בון איסט, אך סכנין השוותה דקות לתוך המחצית השנייה • שער דרמטי של לואי חלף הכריע את המשחק - והדיח את האלופה",
+    "same": "תוצאה 2:1",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "b298bacc223a0668",
+    "field": "f1",
+    "value": "רכש ענק מחפש קבוצה",
+    "quote": "הפועל באר שבע תזעזע: הרכש הענק מחפש קבוצה חדשה",
+    "same": "בני סכנין הדיחה את האלופה",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "b092772260": {
+  "id": "b092772260",
+  "items": [
+   {
+    "id": "dfe465fe7eb7cec4",
+    "source": "ערוץ 14",
+    "title": "צעיר בן 28 נעצר בחשד לאיומים על חייו של יונתן שלו",
+    "summary": "צעיר בן 28 נעצר בחשד לאיומים על חייו של יונתן שלו C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUaGhkQm5Nc1pkM003NXhyMmJwbDVwQ3hlVE11WXRrczc3d1ZpVGtpa2VHNnZVVlBSQ19wbGh3VGlNN3c2dGJrcmxzNEpwQQ?oc=5",
+    "published": 1798299480.0,
+    "text": ""
+   },
+   {
+    "id": "23b43da93f175148",
+    "source": "וואלה",
+    "title": "גבר נעצר בחשד לתקיפת ח\"כ שלו, צעיר נוסף נעצר בחשד לאיומים",
+    "summary": "תושב קריית ביאליק בן 28 נעצר הערב בעקבות איומים שפרסם לכאורה ברשת החברתית. במקביל, המשטרה תבקש להאריך את מעצרו של חשוד בן 30 שנעצר אמש בעקבות תקיפת חבר הכנסת ביישוב אזור",
+    "url": "https://www.walla.co.il/news/politics/383967842",
+    "published": 1798299867.0,
+    "text": ""
+   },
+   {
+    "id": "6cbba8f580327890",
+    "source": "ישראל היום",
+    "title": "בתוך יממה: בן 28 נעצר בחשד שאיים על יונתן שלו; בן 30 חשוד שתקף את הח\"כ",
+    "summary": "בתוך יממה: בן 28 נעצר בחשד שאיים על יונתן שלו; בן 30 חשוד שתקף את הח\"כ היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GQnZCRUpZRWRLTXFLQnhqd2J0eEpsdzA0NkJKNDQ2TVhHTWg1eUdpSXdoTXQySENVU0lUWi1lYWFWQ1RuNXBraFNETEI4bERyNFNXT2RFM2d5NFg1cEIweV9jVzBSYU9N?oc=5",
+    "published": 1798300021.0,
+    "text": ""
+   },
+   {
+    "id": "3583444893d113c7",
+    "source": "i24NEWS",
+    "title": "יממה לאחר התקיפה: תושב קריית ביאליק נעצר בחשד לאיומים על חייו של ח\"כ יונתן שלו",
+    "summary": "ח\"כ שלו הגיב: \"מעולם לא העליתי בדעתי שבמדינה שעליה נלחמתי, אני ומשפחתי נהיה נתונים לאיומים על חיינו\" • בנוסף, בן 29 נעצר בחשד לאיומים על השר לביטחון פנים יאיר גולן",
+    "url": "https://www.i24news.tv/he/news/news/criminal/man-arrested-threatening-mk-yonatan-shelo",
+    "published": 1798300911.0,
+    "text": ""
+   },
+   {
+    "id": "5b447b23149286e9",
+    "source": "סרוגים",
+    "title": "האיומים נגד חה\"כ יונתן שלו: חשוד בן 28 נעצר בצפון",
+    "summary": "החשוד אותר והובא לחקירה בתחנת זבולון. החקירה נפתחה מיד עם הדיווח על איומים ברשת החברתית",
+    "url": "https://www.srugim.co.il/101020000-האיומים-נגד-יונתן-שלו-חשוד-בן-28-נעצר",
+    "published": 1798301523.0,
+    "text": ""
+   }
+  ],
+  "title": "אירועים סביב ח\"כ יונתן שלו",
+  "section": "ביטחון",
+  "latest": 1798301523.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "חשוד נעצר באיומים על חיי ח\"כ שלו"
+   },
+   {
+    "key": "f2",
+    "label": "חשוד נוסף נעצר בתקיפת ח\"כ שלו"
+   }
+  ],
+  "table": {
+   "dfe465fe7eb7cec4": {
+    "f1": {
+     "item_id": "dfe465fe7eb7cec4",
+     "field": "f1",
+     "value": "צעיר בן 28 נעצר בחשד לאיומים על חייו של יונתן שלו",
+     "quote": "צעיר בן 28 נעצר בחשד לאיומים על חייו של יונתן שלו C14",
+     "same": "חשוד נעצר באיומים על חיי ח\"כ שלו"
+    }
+   },
+   "23b43da93f175148": {},
+   "6cbba8f580327890": {
+    "f1": {
+     "item_id": "6cbba8f580327890",
+     "field": "f1",
+     "value": "בן 28 נעצר בחשד שאיים על יונתן שלו",
+     "quote": "בתוך יממה: בן 28 נעצר בחשד שאיים על יונתן שלו; בן 30 חשוד שתקף את הח\"כ",
+     "same": "חשוד נעצר באיומים על חיי ח\"כ שלו"
+    },
+    "f2": {
+     "item_id": "6cbba8f580327890",
+     "field": "f2",
+     "value": "בן 30 חשוד שתקף את הח\"כ",
+     "quote": "בתוך יממה: בן 28 נעצר בחשד שאיים על יונתן שלו; בן 30 חשוד שתקף את הח\"כ",
+     "same": "חשוד נוסף נעצר בתקיפת ח\"כ שלו"
+    }
+   },
+   "3583444893d113c7": {
+    "f1": {
+     "item_id": "3583444893d113c7",
+     "field": "f1",
+     "value": "תושב קריית ביאליק נעצר בחשד לאיומים",
+     "quote": "יממה לאחר התקיפה: תושב קריית ביאליק נעצר בחשד לאיומים על חייו של ח\"כ יונתן שלו",
+     "same": "חשוד נעצר באיומים על חיי ח\"כ שלו"
+    }
+   },
+   "5b447b23149286e9": {
+    "f1": {
+     "item_id": "5b447b23149286e9",
+     "field": "f1",
+     "value": "חשוד בן 28 נעצר בצפון",
+     "quote": "האיומים נגד חה\"כ יונתן שלו: חשוד בן 28 נעצר בצפון",
+     "same": "חשוד נעצר באיומים על חיי ח\"כ שלו"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "dfe465fe7eb7cec4": [],
+   "23b43da93f175148": [],
+   "6cbba8f580327890": [],
+   "3583444893d113c7": [],
+   "5b447b23149286e9": []
+  },
+  "in_headline": {
+   "dfe465fe7eb7cec4": [],
+   "23b43da93f175148": [],
+   "6cbba8f580327890": [
+    "f1",
+    "f2"
+   ],
+   "3583444893d113c7": [
+    "f1"
+   ],
+   "5b447b23149286e9": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "23b43da93f175148",
+    "field": "f1",
+    "value": "גבר נעצר בחשד לתקיפת ח\"כ שלו",
+    "quote": "תושב קריית ביאליק בן 28 נעצר הערב בעקבות איומים שפרסם לכאורה ברשת החברתית",
+    "same": "חשוד נעצר באיומים על חיי ח\"כ שלו",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "23b43da93f175148",
+    "field": "f2",
+    "value": "חשוד נוסף נעצר בתקיפת ח\"כ שלו",
+    "quote": "תושב קריית ביאליק בן 28 נעצר הערב בעקבות איומים שפרסם לכאורה ברשת החברתית. במקביל, המשטרה תבקש להאריך את מעצרו של חשוד בן 30 שנעצר אמש בעקבות תקיפת חבר הכנסת ביישוב אזור",
+    "same": "חשוד נוסף נעצר בתקיפת ח\"כ שלו",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "3583444893d113c7",
+    "field": "f3",
+    "value": "בן 29 נעצר בחשד לאיומים",
+    "quote": "יממה לאחר התקיפה: תושב קריית ביאליק נעצר בחשד לאיומים על חייו של ח\"כ יונתן שלו • בנוסף, בן 29 נעצר בחשד לאיומים על השר לביטחון פנים יאיר גולן",
+    "same": "חשוד נעצר באיומים על חיי ח\"כ שלו",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "5b447b23149286e9",
+    "field": "f3",
+    "value": "חקירה נפתחה מיד",
+    "quote": "האיומים נגד חה\"כ יונתן שלו: חשוד בן 28 נעצר בצפון",
+    "same": "חשוד נעצר באיומים על חיי ח\"כ שלו",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "4ded9c9612": {
+  "id": "4ded9c9612",
   "items": [
    {
     "id": "56f9e77e31ba23a7",
@@ -852,29 +1269,24 @@
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmb0x5MjU2dWdPS19vMEpzSGdZekxFaFVTWi1OWnc5QVdsRTVvdmo1NERsUUYtYkdmMDFkbjN6MV8zLUhjZjFzTEdaRQ?oc=5",
     "published": 1798298563.0,
     "text": ""
-   },
-   {
-    "id": "a3fd405bf4ed57d3",
-    "source": "i24NEWS",
-    "title": "היערכות שיא לחידוש הפגנת הימין בתל אביב, בלונים שחצו ממצרים נחתו בעוטף עזה | סיכום חדשות השבת",
-    "summary": "המשטרה הכפילה את סדר הכוחות שיטפל בהפגנה בתל אביב, שיכלול יותר מ-2,000 שוטרים • דיון חירום ייערך בנושא במל\"ל • האלימות במגזר הערבי: בן 3 נפצע בינוני מרסיסי ירי, בן 60 נרצח בערערה שבנגב • נעצר חשוד בתקיפת ח\"כ יונתן שלו ביישוב אזור",
-    "url": "https://www.i24news.tv/he/news/news/local/saturday-news-roundup-tel-aviv-protest-gaza",
-    "published": 1798298582.0,
-    "text": ""
    }
   ],
-  "title": "Balloon smuggling attempt from Egypt to Gaza",
+  "title": "בלוני הברחה ממצרים לעזה",
   "section": "ביטחון",
-  "latest": 1798298582.0,
+  "latest": 1798298563.0,
   "provider": "openrouter",
   "fields": [
    {
     "key": "f1",
-    "label": "balloons_found"
+    "label": "בלונים חצו ממצרים לעזה"
    },
    {
     "key": "f2",
-    "label": "origin_egypt"
+    "label": "נוטרלו על ידי כוחות הביטחון"
+   },
+   {
+    "key": "f3",
+    "label": "אזור נחל עוז"
    }
   ],
   "table": {
@@ -882,201 +1294,300 @@
     "f1": {
      "item_id": "56f9e77e31ba23a7",
      "field": "f1",
-     "value": "בלוני הברחה",
-     "quote": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז",
-     "same": "balloons_found"
+     "value": "בלוני הברחה ממצרים",
+     "quote": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז היום",
+     "same": "בלונים חצו ממצרים לעזה"
     },
-    "f2": {
+    "f3": {
      "item_id": "56f9e77e31ba23a7",
-     "field": "f2",
-     "value": "ממצרים",
-     "quote": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז",
-     "same": "origin_egypt"
+     "field": "f3",
+     "value": "נחל עוז",
+     "quote": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז היום",
+     "same": "אזור נחל עוז"
     }
    },
    "800f00420cf32016": {},
    "c975b59751af2f6e": {},
-   "0a4d4636e7388159": {},
-   "528ca7b1d87535c6": {},
-   "a3fd405bf4ed57d3": {}
+   "0a4d4636e7388159": {
+    "f2": {
+     "item_id": "0a4d4636e7388159",
+     "field": "f2",
+     "value": "נוטרלו על ידי צה\"ל",
+     "quote": "לאחר שבלוני הברחה חצו את הגבול עם מצרים ונוטרלו על ידי צה\"ל, בעוטף עזה שוב חוששים: \"חזרה לקונספציה שבה הדרג המדיני בוחר שתושבי העוטף יחיו לצד איום קיומי במקום להסירו\"",
+     "same": "נוטרלו על ידי כוחות הביטחון"
+    }
+   },
+   "528ca7b1d87535c6": {
+    "f1": {
+     "item_id": "528ca7b1d87535c6",
+     "field": "f1",
+     "value": "צה\"ל סיכל ניסיון הברחה",
+     "quote": "צה\"ל סיכל ניסיון הברחה ממצרים לעזה באמצעות בלונים",
+     "same": "בלונים חצו ממצרים לעזה"
+    },
+    "f2": {
+     "item_id": "528ca7b1d87535c6",
+     "field": "f2",
+     "value": "סיכל ניסיון הברחה",
+     "quote": "צה\"ל סיכל ניסיון הברחה ממצרים לעזה באמצעות בלונים",
+     "same": "נוטרלו על ידי כוחות הביטחון"
+    },
+    "f3": {
+     "item_id": "528ca7b1d87535c6",
+     "field": "f3",
+     "value": "ממצרים לעזה",
+     "quote": "צה\"ל סיכל ניסיון הברחה ממצרים לעזה באמצעות בלונים",
+     "same": "אזור נחל עוז"
+    }
+   }
   },
   "gaps": {
    "f1": false,
-   "f2": false
+   "f2": false,
+   "f3": false
   },
   "outliers": {
    "56f9e77e31ba23a7": [],
    "800f00420cf32016": [],
    "c975b59751af2f6e": [],
    "0a4d4636e7388159": [],
-   "528ca7b1d87535c6": [],
-   "a3fd405bf4ed57d3": []
+   "528ca7b1d87535c6": []
   },
   "in_headline": {
-   "56f9e77e31ba23a7": [
-    "f1",
-    "f2"
-   ],
+   "56f9e77e31ba23a7": [],
    "800f00420cf32016": [],
    "c975b59751af2f6e": [],
    "0a4d4636e7388159": [],
-   "528ca7b1d87535c6": [],
-   "a3fd405bf4ed57d3": []
+   "528ca7b1d87535c6": [
+    "f1",
+    "f2",
+    "f3"
+   ]
   },
   "gap_count": 0,
   "dropped": [
    {
+    "item_id": "56f9e77e31ba23a7",
+    "field": "f2",
+    "value": "נוטרלו על ידי כוחות הביטחון",
+    "quote": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז היום",
+    "same": "נוטרלו על ידי כוחות הביטחון",
+    "reason": "value_not_supported"
+   },
+   {
     "item_id": "800f00420cf32016",
     "field": "f1",
-    "value": "בלוני הברחה",
-    "quote": "ניסיון הברחה לעזה: בלונים חצו ממצרים ונוטרלו על ידי צה״ל",
-    "same": "balloons_found",
+    "value": "תצפיות זיהו בלונים",
+    "quote": "ניסיון הברחה לעזה: בלונים חצו ממצרים ונוטרלו על ידי צה\"ל",
+    "same": "בלונים חצו ממצרים לעזה",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "800f00420cf32016",
+    "field": "f2",
+    "value": "נוטרלו על ידי כוחות הביטחון",
+    "quote": "ניסיון הברחה לעזה: בלונים חצו ממצרים ונוטרלו על ידי צה\"ל",
+    "same": "נוטרלו על ידי כוחות הביטחון",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "800f00420cf32016",
+    "field": "f3",
+    "value": "אזור נחל עוז",
+    "quote": "ניסיון הברחה לעזה: בלונים חצו ממצרים ונוטרלו על ידי צה\"ל",
+    "same": "אזור נחל עוז",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "c975b59751af2f6e",
+    "field": "f1",
+    "value": "צה\"ל נוטרל בלונים",
+    "quote": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה בניסיון הברחה נוטרלו ע\"י כוחותינו",
+    "same": "בלונים חצו ממצרים לעזה",
     "reason": "value_not_supported"
    },
    {
     "item_id": "c975b59751af2f6e",
     "field": "f2",
-    "value": "מצרים לרצועת עזה",
-    "quote": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה נוטרלו",
-    "same": "origin_egypt",
-    "reason": "quote_not_found"
+    "value": "נוטרלו על ידי כוחותינו",
+    "quote": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה בניסיון הברחה נוטרלו ע\"י כוחותינו",
+    "same": "נוטרלו על ידי כוחות הביטחון",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "c975b59751af2f6e",
+    "field": "f3",
+    "value": "אזור עזה",
+    "quote": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה בניסיון הברחה נוטרלו ע\"י כוחותינו",
+    "same": "אזור נחל עוז",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "0a4d4636e7388159",
+    "field": "f1",
+    "value": "חששות מבלונים ממצרים",
+    "quote": "לאחר שבלוני הברחה חצו את הגבול עם מצרים ונוטרלו על ידי צה\"ל, בעוטף עזה שוב חוששים: \"חזרה לקונספציה שבה הדרג המדיני בוחר שתושבי העוטף יחיו לצד איום קיומי במקום להסירו\"",
+    "same": "בלונים חצו ממצרים לעזה",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "0a4d4636e7388159",
+    "field": "f3",
+    "value": "אזור עוטף עזה",
+    "quote": "לאחר שבלוני הברחה חצו את הגבול עם מצרים ונוטרלו על ידי צה\"ל, בעוטף עזה שוב חוששים: \"חזרה לקונספציה שבה הדרג המדיני בוחר שתושבי העוטף יחיו לצד איום קיומי במקום להסירו\"",
+    "same": "אזור נחל עוז",
+    "reason": "value_not_supported"
    }
   ],
   "check_status": "off"
  },
- "0fb6fe6250": {
-  "id": "0fb6fe6250",
+ "9a6c09b57b": {
+  "id": "9a6c09b57b",
   "items": [
    {
-    "id": "fcbb7768d058abdf",
+    "id": "56cca4cc3c81f247",
     "source": "וואלה",
-    "title": "רב הכותל ובני משפחתו הותקפו בגז פלפל בירושלים",
-    "summary": "הרב ובני משפחתו היו בדרכם מהכותל המערבי לביתם כשכמה חשודים תקפו אותם ברחוב שמואל הנביא. אחד מבני המשפחה נזקק לטיפול רפואי בשטח. המשטרה פתחה בחקירה ופועלת לאיתור החשודים שנמלטו מהמקום",
-    "url": "https://www.walla.co.il/news/law/383967860",
-    "published": 1798305511.0,
+    "title": "נהג אוטובוס ערבי הותקף במודיעין עילית, כמה חשודים נעצרו",
+    "summary": "השוטרים השתמשו באקדח טייזר במהלך המעצרים, והרקע לתקיפה נבדק. ארגון נהגי התחבורה הודיע על השבתת הקו שבו הותקף הנהג, והזהיר כי אם האלימות תימשך, שירות האוטובוסים במודיעין עילית יופסק לחלוטין",
+    "url": "https://www.walla.co.il/news/israel/383967871",
+    "published": 1798310798.0,
     "text": ""
    },
    {
-    "id": "ee24d12419d91d31",
+    "id": "170029a618d59d88",
     "source": "ערוץ 14",
-    "title": "בליל שבת: רב הכותל הותקף בגז מדמיע לעיני ילדיו בדרכו מהתפילה",
-    "summary": "בליל שבת: רב הכותל הותקף בגז מדמיע לעיני ילדיו בדרכו מהתפילה C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XVzZuaDhSWG1YVER2NmJuaVhFNDVTNDFEVHgzRnN0LUYwaTQzeXBFdVpZQ2FQQkNGYWJfUlFYUVRLQXVoVUxFcVNQMHFhdw?oc=5",
-    "published": 1798306215.0,
+    "title": "חשד לתקיפת נהג אוטובוס במודיעין עילית: המשטרה פתחה בחקירה",
+    "summary": "חשד לתקיפת נהג אוטובוס במודיעין עילית: המשטרה פתחה בחקירה C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqdDJ3QWl4X09RT2R5ZmlYbFFLR1M4YUFfcWYwQWJJVFJ2b3RoRUdsU1FIWjdyZkJoaW9jS3Jva0ppaUhGRmtYVW5ueVRKdw?oc=5",
+    "published": 1798313334.0,
     "text": ""
    },
    {
-    "id": "7d22ac77018e58e7",
+    "id": "b097a898a339b167",
+    "source": "דבר",
+    "title": "נהג אוטובוס ערבי הותקף במודיעין עילית, המשטרה סורקת אחר חשודים",
+    "summary": "נהג אוטובוס ערבי הותקף במודיעין עילית, המשטרה סורקת אחר חשודים אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RM3pPT3FCVGE2c1ZEeHZyZGNDNHBLNC1hb2dTd2ZhejhjSmpqSjVIWUd5UlNQTW43aU9ZSElGcTJzRF9Kaktn?oc=5",
+    "published": 1798314180.0,
+    "text": ""
+   },
+   {
+    "id": "708f3158e4732c1b",
     "source": "i24NEWS",
-    "title": "רב הכותל ומשפחתו הותקפו ורוססו בגז פלפל בירושלים, החשודים נמלטו",
-    "summary": "הרב שמואל רבינוביץ' ובני משפחתו הותקפו בליל שבת על ידי חרדים קיצוניים • החשודים נמלטו ואחד מבני משפחת הרב נזקק לטיפול רפואי בשטח • הרבנים הראשיים גינו את התקיפה",
-    "url": "https://www.i24news.tv/he/news/news/local/western-wall-rabbi-family-attacked-pepper-spray",
-    "published": 1798306269.0,
-    "text": ""
-   },
-   {
-    "id": "67f7b847a6517d5d",
-    "source": "כיפה",
-    "title": "רב הכותל הותקף בדרך לביתו: המשטרה פתחה בחקירה",
-    "summary": "הרב שמואל רבינוביץ' הותקף בליל שבת בדרכו מהכותל המערבי לביתו בירושלים, יחד עם בני משפחתו. החשודים ריססו לעברם גז פלפל ונמלטו מהמקום. דרעי: \"מעשה נבזי של פורעי חוק\"",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239758-0/",
-    "published": 1798306541.0,
-    "text": ""
-   },
-   {
-    "id": "33936b4bd6986d16",
-    "source": "ישראל היום",
-    "title": "בדרכו הביתה מתפילת ליל שבת: רב הכותל הותקף בגז פלפל",
-    "summary": "אחד מבני משפחתו של הרב שמואל רבינוביץ' נזקק לטיפול רפואי לאחר שרוסס בגז פלפל • לדברי גורמים המעורים בפרטים, התקיפה בוצעה כנקמה על פינוי חדרים בשליטת קיצוניים במתחם קבר הרשב\"י במירון",
-    "url": "https://www.israelhayom.co.il/news/crime/article/22144500",
-    "published": 1798307186.0,
+    "title": "גל האלימות כלפי נהגים ערבים: נהג מונית רוסס בגז פלפל בחיפה, נהג אוטובוס הותקף הערב",
+    "summary": "בתיעוד ממסוף התחבורה במודיעין עילית נראה נהג מוטח לקרקע בידי בחור ישיבה • נהג המונית בן ה-73 נפגע קל אמש וזומן היום למסור עדות נוספת, ובנהריה נעצר בן 18 בחשד לתקיפה - ממניע גזעני",
+    "url": "https://www.i24news.tv/he/news/news/criminal/haifa-taxi-driver-tear-gas-attack",
+    "published": 1798314327.0,
     "text": ""
    }
   ],
-  "title": "Rabbi Kotel attack with pepper spray",
+  "title": "תקיפת נהג אוטובוס במודיעין עילית",
   "section": "חדשות בארץ",
-  "latest": 1798307186.0,
+  "latest": 1798314327.0,
   "provider": "openrouter",
   "fields": [
    {
+    "key": "f1",
+    "label": "תקיפת נהג אוטובוס"
+   },
+   {
     "key": "f2",
-    "label": "victim_rabi"
+    "label": "חשודים נעצרו"
    }
   ],
   "table": {
-   "fcbb7768d058abdf": {
+   "56cca4cc3c81f247": {
+    "f1": {
+     "item_id": "56cca4cc3c81f247",
+     "field": "f1",
+     "value": "נהג אוטובוס ערבי הותקף",
+     "quote": "נהג אוטובוס ערבי הותקף במודיעין עילית, כמה חשודים נעצרו",
+     "same": "תקיפת נהג אוטובוס"
+    },
     "f2": {
-     "item_id": "fcbb7768d058abdf",
+     "item_id": "56cca4cc3c81f247",
      "field": "f2",
-     "value": "רב הכותל",
-     "quote": "רב הכותל ובני משפחתו הותקפו בגז פלפל בירושלים",
-     "same": "victim_rabi"
+     "value": "כמה חשודים נעצרו",
+     "quote": "נהג אוטובוס ערבי הותקף במודיעין עילית, כמה חשודים נעצרו",
+     "same": "חשודים נעצרו"
     }
    },
-   "ee24d12419d91d31": {},
-   "7d22ac77018e58e7": {},
-   "67f7b847a6517d5d": {},
-   "33936b4bd6986d16": {}
+   "170029a618d59d88": {
+    "f1": {
+     "item_id": "170029a618d59d88",
+     "field": "f1",
+     "value": "חשד לתקיפת נהג אוטובוס",
+     "quote": "חשד לתקיפת נהג אוטובוס במודיעין עילית: המשטרה פתחה בחקירה C14",
+     "same": "תקיפת נהג אוטובוס"
+    },
+    "f2": {
+     "item_id": "170029a618d59d88",
+     "field": "f2",
+     "value": "משטרה פתחה בחקירה",
+     "quote": "חשד לתקיפת נהג אוטובוס במודיעין עילית: המשטרה פתחה בחקירה C14",
+     "same": "חשודים נעצרו"
+    }
+   },
+   "b097a898a339b167": {
+    "f1": {
+     "item_id": "b097a898a339b167",
+     "field": "f1",
+     "value": "נהג אוטובוס ערבי הותקף",
+     "quote": "נהג אוטובוס ערבי הותקף במודיעין עילית, המשטרה סורקת אחר חשודים אתר החדשות דבר",
+     "same": "תקיפת נהג אוטובוס"
+    },
+    "f2": {
+     "item_id": "b097a898a339b167",
+     "field": "f2",
+     "value": "משטרה סורקת אחר חשודים",
+     "quote": "נהג אוטובוס ערבי הותקף במודיעין עילית, המשטרה סורקת אחר חשודים אתר החדשות דבר",
+     "same": "חשודים נעצרו"
+    }
+   },
+   "708f3158e4732c1b": {
+    "f2": {
+     "item_id": "708f3158e4732c1b",
+     "field": "f2",
+     "value": "נעצר בן 18 בחשד לתקיפה",
+     "quote": "בתיעוד ממסוף התחבורה במודיעין עילית נראה נהג מוטח לקרקע בידי בחור ישיבה • נהג המונית בן ה-73 נפגע קל אמש וזומן היום למסור עדות נוספת, ובנהריה נעצר בן 18 בחשד לתקיפה - ממניע גזעני",
+     "same": "חשודים נעצרו"
+    }
+   }
   },
   "gaps": {
+   "f1": false,
    "f2": false
   },
   "outliers": {
-   "fcbb7768d058abdf": [],
-   "ee24d12419d91d31": [],
-   "7d22ac77018e58e7": [],
-   "67f7b847a6517d5d": [],
-   "33936b4bd6986d16": []
+   "56cca4cc3c81f247": [],
+   "170029a618d59d88": [],
+   "b097a898a339b167": [],
+   "708f3158e4732c1b": []
   },
   "in_headline": {
-   "fcbb7768d058abdf": [
+   "56cca4cc3c81f247": [
+    "f1",
     "f2"
    ],
-   "ee24d12419d91d31": [],
-   "7d22ac77018e58e7": [],
-   "67f7b847a6517d5d": [],
-   "33936b4bd6986d16": []
+   "170029a618d59d88": [],
+   "b097a898a339b167": [],
+   "708f3158e4732c1b": []
   },
   "gap_count": 0,
   "dropped": [
    {
-    "item_id": "fcbb7768d058abdf",
-    "field": "f1",
-    "value": "תקיפה בגז פלפל",
-    "quote": "רב הכותל ובני משפחתו הותקפו בגז פלפל בירושלים",
-    "same": "attack_type",
+    "item_id": "56cca4cc3c81f247",
+    "field": "f3",
+    "value": "רקע נבדק",
+    "quote": "נהג אוטובוס ערבי הותקף במודיעין עילית, כמה חשודים נעצרו",
     "reason": "value_not_supported"
    },
    {
-    "item_id": "ee24d12419d91d31",
+    "item_id": "708f3158e4732c1b",
     "field": "f1",
-    "value": "תקיפה בגז מדמיע",
-    "quote": "בליל שבת: רב הכותל הותקף בגז מדמיע לעיני ילדיו",
-    "same": "attack_type",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "7d22ac77018e58e7",
-    "field": "f1",
-    "value": "תקיפה וריסוס בגז פלפל",
-    "quote": "רב הכותל ומשפחתו הותקפו ורוססו בגז פלפל בירושלים",
-    "same": "attack_type",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "67f7b847a6517d5d",
-    "field": "f1",
-    "value": "תקיפה בגז פלפל",
-    "quote": "רב הכותל הותקף בדרך לביתו: המשטרה פתחה בחקירה",
-    "same": "attack_type",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "33936b4bd6986d16",
-    "field": "f1",
-    "value": "תקיפה בגז פלפל",
-    "quote": "בדרכו הביתה מתפילת ליל שבת: רב הכותל הותקף בגז פלפל",
-    "same": "attack_type",
+    "value": "גל אלימות כלפי נהגים",
+    "quote": "בתיעוד ממסוף התחבורה במודיעין עילית נראה נהג מוטח לקרקע בידי בחור ישיבה • נהג המונית בן ה-73 נפגע קל אמש וזומן היום למסור עדות נוספת, ובנהריה נעצר בן 18 בחשד לתקיפה - ממניע גזעני",
+    "same": "תקיפת נהג אוטובוס",
     "reason": "value_not_supported"
    }
   ],
