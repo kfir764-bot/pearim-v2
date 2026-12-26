@@ -2362,197 +2362,6 @@
   ],
   "check_status": "off"
  },
- "bab0a98f2b": {
-  "id": "bab0a98f2b",
-  "items": [
-   {
-    "id": "648abfcf47d83015",
-    "source": "ישראל היום",
-    "title": "התאונה הקטלנית בקריית אתא: מעצר הנהג הוארך בשלושה ימים",
-    "summary": "התאונה הקטלנית בקריית אתא: מעצר הנהג הוארך בשלושה ימים היום",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpZ1hrSWNsNEpCTl84dXVXcUNsMl9PT1l3VlJQM2VlWE5QR1JWUnFKcHVKU2tMclE2U2w5aTd6OVZKY2t3eGN0ZDhQbU1tWGc1Wk51NUljSW9GbV8yXzlfdk1iVFBNZXM?oc=5",
-    "published": 1798188477.0,
-    "text": ""
-   },
-   {
-    "id": "d46b9eed75577a24",
-    "source": "ערוץ 7",
-    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונה בקריית אתא",
-    "summary": "<p>אליאב אליקשוילי, בן 12 מקריית אתא, הוא הילד שנדרס למוות בתאונת הדרכים הקשה שאירעה אמש בעיר.</p>",
-    "url": "https://www.inn.co.il/flashes/1147823",
-    "published": 1798190580.0,
-    "text": ""
-   },
-   {
-    "id": "1d17a561175808fa",
-    "source": "וואלה",
-    "title": "אליאב בן ה-12 נדרס למוות על קורקינט: אין מילים לתאר את הכאב",
-    "summary": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
-    "url": "https://www.walla.co.il/news/israel/383967755",
-    "published": 1798190934.0,
-    "text": ""
-   },
-   {
-    "id": "6c457cee282e6780",
-    "source": "ערוץ 14",
-    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס",
-    "summary": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ac2l3U2hoMFA4LUJBQzNjV1RubEp5andSUjBtMTZlcDMxZEJvNnEwZlowWWZYOFlMZFVhQThCa0xNLUkwMThwS2xHQmlOZw?oc=5",
-    "published": 1798191201.0,
-    "text": ""
-   },
-   {
-    "id": "836b1d4d32695705",
-    "source": "i24NEWS",
-    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא; הוארך מעצר הנהג, נבדק חשד שהיה תחת השפעת סמים",
-    "summary": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
-    "url": "https://www.i24news.tv/he/news/news/criminal/kiryat-ata-crash-driver-remand-extended-drugs",
-    "published": 1798191648.0,
-    "text": ""
-   },
-   {
-    "id": "aaa7b8df4d837c99",
-    "source": "דבר",
-    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים",
-    "summary": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3d2V6VHpCLWRSR3JBVEJyaktIaHJIYkdXNklLSUM4OGp0aWNlWWYzRVhic2t3YlRKYTVMVEVjdmlQWVpNak1V?oc=5",
-    "published": 1798193700.0,
-    "text": ""
-   }
-  ],
-  "title": "תאונה קטלנית בקריית אתא: נהרג ילד בן 12",
-  "section": "ביטחון",
-  "latest": 1798193700.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "זהות הילד ההרוג"
-   },
-   {
-    "key": "f4",
-    "label": "חשד לשימוש בסמים"
-   }
-  ],
-  "table": {
-   "648abfcf47d83015": {},
-   "d46b9eed75577a24": {
-    "f1": {
-     "item_id": "d46b9eed75577a24",
-     "field": "f1",
-     "value": "אליאב אליקשוילי, בן 12 מקריית אתא",
-     "quote": "אליאב אליקשוילי, בן 12 מקריית אתא",
-     "same": "אליאב אליקשוילי בן ה-12"
-    }
-   },
-   "1d17a561175808fa": {
-    "f1": {
-     "item_id": "1d17a561175808fa",
-     "field": "f1",
-     "value": "אליאב אליקשוילי יובא היום למנוחות",
-     "quote": "אליאב אליקשוילי יובא היום למנוחות",
-     "same": "אליאב אליקשוילי בן ה-12"
-    }
-   },
-   "6c457cee282e6780": {
-    "f1": {
-     "item_id": "6c457cee282e6780",
-     "field": "f1",
-     "value": "אליאב בן ה-12 נהרג בתאונה",
-     "quote": "אליאב בן ה-12 נהרג בתאונה",
-     "same": "אליאב אליקשוילי בן ה-12"
-    }
-   },
-   "836b1d4d32695705": {
-    "f4": {
-     "item_id": "836b1d4d32695705",
-     "field": "f4",
-     "value": "חשד שהיה תחת השפעת סמים",
-     "quote": "נבדק חשד שהיה תחת השפעת סמים",
-     "same": "חשד לשימוש בסמים"
-    }
-   },
-   "aaa7b8df4d837c99": {
-    "f4": {
-     "item_id": "aaa7b8df4d837c99",
-     "field": "f4",
-     "value": "חשוד שנהג בהשפעת סמים",
-     "quote": "חשוד שנהג בהשפעת סמים",
-     "same": "חשד לשימוש בסמים"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f4": false
-  },
-  "outliers": {
-   "648abfcf47d83015": [],
-   "d46b9eed75577a24": [],
-   "1d17a561175808fa": [],
-   "6c457cee282e6780": [],
-   "836b1d4d32695705": [],
-   "aaa7b8df4d837c99": []
-  },
-  "in_headline": {
-   "648abfcf47d83015": [],
-   "d46b9eed75577a24": [],
-   "1d17a561175808fa": [],
-   "6c457cee282e6780": [
-    "f1"
-   ],
-   "836b1d4d32695705": [
-    "f4"
-   ],
-   "aaa7b8df4d837c99": [
-    "f4"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "648abfcf47d83015",
-    "field": "f1",
-    "value": "אליאב אליקשוילי בן ה-12",
-    "quote": "אליאב אליקשוילי בן ה-12",
-    "same": "אליאב אליקשוילי בן ה-12",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "836b1d4d32695705",
-    "field": "f2",
-    "value": "מעצר הנהג הוארך בשלושה ימים",
-    "quote": "מעצר הנהג הוארך בשלושה ימים",
-    "same": "מעצר הנהג הוארך בשלושה ימים",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "aaa7b8df4d837c99",
-    "field": "f2",
-    "value": "מעצר הנהג הוארך בשלושה ימים",
-    "quote": "מעצר הנהג הוארך בשלושה ימים",
-    "same": "מעצר הנהג הוארך בשלושה ימים",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "648abfcf47d83015",
-    "field": "f3",
-    "value": "ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה",
-    "quote": "ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה",
-    "same": "ארבעה פצועים",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "d46b9eed75577a24",
-    "field": "f3",
-    "value": "ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש",
-    "quote": "ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש",
-    "same": "ארבעה פצועים",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
  "5980e0207f": {
   "id": "5980e0207f",
   "items": [
@@ -2658,122 +2467,6 @@
     "value": "לא תמשיך במתכונתה",
     "quote": "לא תמשיך במתכונתה",
     "same": "מעמד הרפורמה",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
- "5705546c3b": {
-  "id": "5705546c3b",
-  "items": [
-   {
-    "id": "786113791d10586c",
-    "source": "ישראל היום",
-    "title": "מאות עובדים בדרך הביתה, ועד עובדי בנק הפועלים מאיים: ״לא ניתן לזה יד״",
-    "summary": "מאות עובדים בדרך הביתה, ועד עובדי בנק הפועלים מאיים: ״לא ניתן לזה יד״ היום",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BeGVZUWxTZHpmS2dwWnhJUTVWY2RJeThidXBQZjJhSnlLTEppbnJvUTJVY2U3RTllSVFMZ2NxYW02SnYtMzFBYVQzUzAzSEl1WVFrMjlhRmdhM2t1ZnkwaVM3RUVjQQ?oc=5",
-    "published": 1798187825.0,
-    "text": ""
-   },
-   {
-    "id": "c1564381e559322d",
-    "source": "i24NEWS",
-    "title": "תוכנית ההתייעלות של בנק הפועלים מתרחבת: 1450 עובדים יפרשו מרצון עד סוף 2028; הוועד מאיים בשביתה",
-    "summary": "הבנק הודיע כי היקף תוכנית ההתייעלות הנוכחית תתרחב ל-850 עובדים • תוכנית נוספת תחל בשנה הבאה ותכלול 600 עובדים • סך החיסכון בשתי התוכניות: 700 מיליון שקל - בין היתר הודות להטמעת בינה מלאכותית • ועד העובדים מבהיר: \"לא ניתן יד לפיטורי עובדים. לא עכשיו, לא מחר ולא בשום שלב\"",
-    "url": "https://www.i24news.tv/he/news/economic/bank-hapoalim-efficiency-plan-1450-employees",
-    "published": 1798188217.0,
-    "text": ""
-   },
-   {
-    "id": "0eef8c136a282485",
-    "source": "גלובס",
-    "title": "נעילה שלילית בתל אביב: מניות השבבים והביטוח נחלשו, פועלים ונקסט ויז'ן עלו",
-    "summary": "מדד ת\"א 35 איבד כ־0.8% ות\"א 90 ננעל ללא שינוי • השקל מתחזק משמעותית מול הדולר ויורד ל-3.28 שקלים לדולר • בנק הפועלים צפוי לפטר מאות עובדים במסגרת תוכנית התייעלות • קמטק וטאואר בלטו לשלילה • משק אנרגיה השלימה עסקה עם קבוצת הפניקס • לרגל חג המולד לא יתקיים היום מסחר בוול סטריט ובבורסות המרכזיות באירופה",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001568954",
-    "published": 1798200960.0,
-    "text": ""
-   }
-  ],
-  "title": "תוכנית התייעלות בבנק הפועלים",
-  "section": "כלכלה",
-  "latest": 1798200960.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "מספר עובדים שיפרשו"
-   },
-   {
-    "key": "f2",
-    "label": "תוכנית נוספת"
-   },
-   {
-    "key": "f3",
-    "label": "סך החיסכון"
-   }
-  ],
-  "table": {
-   "786113791d10586c": {
-    "f1": {
-     "item_id": "786113791d10586c",
-     "field": "f1",
-     "value": "מאות עובדים בדרך הביתה",
-     "quote": "מאות עובדים בדרך הביתה, ועד עובדי בנק הפועלים מאיים: \"לא ניתן לזה יד\"",
-     "same": "מאות עובדים"
-    }
-   },
-   "c1564381e559322d": {
-    "f1": {
-     "item_id": "c1564381e559322d",
-     "field": "f1",
-     "value": "1450 עובדים יפרשו מרצון עד סוף 2028",
-     "quote": "תוכנית ההתייעלות של בנק הפועלים מתרחבת: 1450 עובדים יפרשו מרצון עד סוף 2028; הוועד מאיים בשביתה",
-     "same": "מאות עובדים"
-    },
-    "f2": {
-     "item_id": "c1564381e559322d",
-     "field": "f2",
-     "value": "תוכנית נוספת תחל בשנה הבאה ותכלול 600 עובדים",
-     "quote": "תוכנית נוספת תחל בשנה הבאה ותכלול 600 עובדים",
-     "same": "תוכנית נוספת"
-    },
-    "f3": {
-     "item_id": "c1564381e559322d",
-     "field": "f3",
-     "value": "700 מיליון שקל",
-     "quote": "סך החיסכון בשתי התוכניות: 700 מיליון שקל - בין היתר הודות להטמעת בינה מלאכותית",
-     "same": "סך החיסכון"
-    }
-   },
-   "0eef8c136a282485": {}
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false
-  },
-  "outliers": {
-   "786113791d10586c": [],
-   "c1564381e559322d": [],
-   "0eef8c136a282485": []
-  },
-  "in_headline": {
-   "786113791d10586c": [
-    "f1"
-   ],
-   "c1564381e559322d": [
-    "f1"
-   ],
-   "0eef8c136a282485": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "0eef8c136a282485",
-    "field": "f4",
-    "value": "לא ניתן יד לפיטורי עובדים",
-    "quote": "לא ניתן יד לפיטורי עובדים. לא עכשיו, לא מחר ולא בשום שלב",
-    "same": "מאבק הוועד",
     "reason": "quote_not_found"
    }
   ],
@@ -2909,6 +2602,859 @@
     "f1",
     "f2",
     "f3"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "29e9e2ef75": {
+  "id": "29e9e2ef75",
+  "items": [
+   {
+    "id": "b6f22c1d2baf4df9",
+    "source": "ערוץ 7",
+    "title": "ח\"כ יונתן שלו טוען: הותקפתי בידי פעיל ימין",
+    "summary": "<p>ח\"כ יונתן שלו טוען כי הותקף פיזית בידי פעיל ימין ביישוב אזור. </p><p>לטענת שלו, הפעיל ירק על רכבו, ניסה לבעוט בו ואף לפתוח בכוח את דלת הרכב. תלונה הוגשה למשטרה באמצעות קצין הכנסת.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1147853",
+    "published": 1798202696.0,
+    "text": ""
+   },
+   {
+    "id": "835aa388da166a3d",
+    "source": "מעריב",
+    "title": "האיומים עלו מדרגה? יונתן שלו דיווח שהותקף על ידי פעיל ימין",
+    "summary": "ח\"כ יונתן שלו דיווח שהותקף על ידי פעיל ימין ביישוב אזור, שקילל אותו, ירק על רכבו, ניסה לבעוט בו וגם ניסה לפתוח את דלת הרכב בכוח. האירוע מצטרף לשורת איומים ארוכה על חבר הכנסת ומשפחתו",
+    "url": "https://www.maariv.co.il/news/law/article-1402415",
+    "published": 1798210159.0,
+    "text": ""
+   },
+   {
+    "id": "a58ed31ed512c8fb",
+    "source": "ישראל היום",
+    "title": "נעצר החשוד בתקיפת ח\"כ יונתן שלו באזור",
+    "summary": "נעצר החשוד בתקיפת ח\"כ יונתן שלו באזור היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFaGMwc3NDZG02MElvdDRIMTFSa3RrVklGMzNoSE1RV21uTmdGQnE5QjZfTlJhbEdJNlpDQjYwS1ZYNDg2SlZrR2JNaWNlcXFsS3ZxOEthVWdIWUhNOGNOUFR3RjlQUnc?oc=5",
+    "published": 1798215319.0,
+    "text": ""
+   },
+   {
+    "id": "a2657ab9ae982efa",
+    "source": "i24NEWS",
+    "title": "נעצר חשוד בתקיפת ח\"כ יונתן שלו ביישוב אזור",
+    "summary": "לדברי שלו, החשוד ירק על רכבו, ניסה לפתוח את הדלת ובעט בו • המשטרה איתרה אותו לפי לוחית הזיהוי של הרכב והוא מועבר לחקירה בחולון",
+    "url": "https://www.i24news.tv/he/news/news/criminal/suspect-arrested-assaulting-mk-yonatan-shalo",
+    "published": 1798219689.0,
+    "text": ""
+   },
+   {
+    "id": "bbbc7b7007b278e3",
+    "source": "וואלה",
+    "title": "ח\"כ יונתן שלו שובר שתיקה: \"שורפי אסמים. סומנתי כמטרה\"",
+    "summary": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
+    "url": "https://www.walla.co.il/news/politics/383967789",
+    "published": 1798221024.0,
+    "text": ""
+   }
+  ],
+  "title": "תקיפת ח״כ יונתן שלו ביישוב אזור",
+  "section": "ביטחון",
+  "latest": 1798221024.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות חבר הכנסת"
+   },
+   {
+    "key": "f2",
+    "label": "מקום האירוע"
+   },
+   {
+    "key": "f3",
+    "label": "עצירת החשוד"
+   }
+  ],
+  "table": {
+   "b6f22c1d2baf4df9": {
+    "f1": {
+     "item_id": "b6f22c1d2baf4df9",
+     "field": "f1",
+     "value": "ח״כ יונתן שלו",
+     "quote": "ח״כ יונתן שלו",
+     "same": "ח״כ יונתן שלו"
+    },
+    "f2": {
+     "item_id": "b6f22c1d2baf4df9",
+     "field": "f2",
+     "value": "ביישוב אזור",
+     "quote": "ביישוב אזור",
+     "same": "אזור"
+    }
+   },
+   "835aa388da166a3d": {
+    "f1": {
+     "item_id": "835aa388da166a3d",
+     "field": "f1",
+     "value": "ח״כ יונתן שלו",
+     "quote": "ח״כ יונתן שלו",
+     "same": "ח״כ יונתן שלו"
+    },
+    "f2": {
+     "item_id": "835aa388da166a3d",
+     "field": "f2",
+     "value": "ביישוב אזור",
+     "quote": "ביישוב אזור",
+     "same": "אזור"
+    }
+   },
+   "a58ed31ed512c8fb": {
+    "f1": {
+     "item_id": "a58ed31ed512c8fb",
+     "field": "f1",
+     "value": "ח״כ יונתן שלו",
+     "quote": "ח״כ יונתן שלו",
+     "same": "ח״כ יונתן שלו"
+    },
+    "f2": {
+     "item_id": "a58ed31ed512c8fb",
+     "field": "f2",
+     "value": "באזור",
+     "quote": "באזור",
+     "same": "אזור"
+    },
+    "f3": {
+     "item_id": "a58ed31ed512c8fb",
+     "field": "f3",
+     "value": "נעצר החשוד",
+     "quote": "נעצר החשוד",
+     "same": "נעצר החשוד"
+    }
+   },
+   "a2657ab9ae982efa": {
+    "f3": {
+     "item_id": "a2657ab9ae982efa",
+     "field": "f3",
+     "value": "מועבר לחקירה",
+     "quote": "הוא מועבר לחקירה בחולון",
+     "same": "נעצר החשוד"
+    }
+   },
+   "bbbc7b7007b278e3": {
+    "f2": {
+     "item_id": "bbbc7b7007b278e3",
+     "field": "f2",
+     "value": "ביישוב אזור",
+     "quote": "ביישוב אזור",
+     "same": "אזור"
+    },
+    "f3": {
+     "item_id": "bbbc7b7007b278e3",
+     "field": "f3",
+     "value": "נעצר חשוד",
+     "quote": "הערב נעצר חשוד בתקיפתו",
+     "same": "נעצר החשוד"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "b6f22c1d2baf4df9": [],
+   "835aa388da166a3d": [],
+   "a58ed31ed512c8fb": [],
+   "a2657ab9ae982efa": [],
+   "bbbc7b7007b278e3": []
+  },
+  "in_headline": {
+   "b6f22c1d2baf4df9": [
+    "f1"
+   ],
+   "835aa388da166a3d": [],
+   "a58ed31ed512c8fb": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "a2657ab9ae982efa": [],
+   "bbbc7b7007b278e3": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "31c7e02776": {
+  "id": "31c7e02776",
+  "items": [
+   {
+    "id": "24d39de44255c62c",
+    "source": "i24NEWS",
+    "title": "בלונים חצו ממצרים לישראל בניסיון הברחה לרצועת עזה, כוחות הביטחון ניטרלו אותם",
+    "summary": "הבלונים נחתו בגזרת נחל עוז, חבלנים הוזעקו למקום וטיפלו בפריטים • במועצת השלום לעזה מכחישים את הטענות על פגישה בין ג׳ארד קושנר לחליל אל חיה • חדשות בזמן אמת, כל העדכונים",
+    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-02",
+    "published": 1798271069.0,
+    "text": ""
+   },
+   {
+    "id": "56f9e77e31ba23a7",
+    "source": "ישראל היום",
+    "title": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז",
+    "summary": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oM1psMjFVUTFUbEVwWVRuaHBPUWphLUFQeUp2Y2cyUXVXMnlMaVZPNElQWXhiVjFNcHd5MlQ3cVdsaFU3UWJzVGZON2NEUzllY1MxUHBuX1llY1BLaHpXSWdYUTlyUVhvMGU0?oc=5",
+    "published": 1798272793.0,
+    "text": ""
+   },
+   {
+    "id": "800f00420cf32016",
+    "source": "וואלה",
+    "title": "ניסיון הברחה לעזה: בלונים חצו ממצרים ונוטרלו על ידי צה״ל",
+    "summary": "תצפיות צה\"ל זיהו הבוקר כמה בלונים שחצו את הגבול ונחתו באזור נחל עוז, שם ניטרלו אותם כוחות הביטחון. בחודשים האחרונים מתרחב השימוש בבלונים להברחת סמים ואמצעי לחימה, במשקלים של יותר מ-100 קילוגרמים",
+    "url": "https://www.walla.co.il/news/military/383967815",
+    "published": 1798273910.0,
+    "text": ""
+   },
+   {
+    "id": "c975b59751af2f6e",
+    "source": "דבר",
+    "title": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה בניסיון הברחה נוטרלו ע\"י כוחותינו",
+    "summary": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה בניסיון הברחה נוטרלו ע\"י כוחותינו אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92bXEwSVltOVdFd21RQ1N0NUZmcWJjbTRYZVdvNndvZ28yQThOUzdDclpsZDMyLThLcFFOTFU4eV8wMWtzTmtn?oc=5",
+    "published": 1798275840.0,
+    "text": ""
+   }
+  ],
+  "title": "בלוני הברחה ממצרים לנחל עוז",
+  "section": "ביטחון",
+  "latest": 1798275840.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מקום האירוע"
+   },
+   {
+    "key": "f2",
+    "label": "תוצאה"
+   }
+  ],
+  "table": {
+   "24d39de44255c62c": {
+    "f1": {
+     "item_id": "24d39de44255c62c",
+     "field": "f1",
+     "value": "נחל עוז",
+     "quote": "נחל עוז",
+     "same": "נחל עוז"
+    },
+    "f2": {
+     "item_id": "24d39de44255c62c",
+     "field": "f2",
+     "value": "טיפלו",
+     "quote": "טיפלו בפריטים",
+     "same": "טיפול"
+    }
+   },
+   "56f9e77e31ba23a7": {
+    "f1": {
+     "item_id": "56f9e77e31ba23a7",
+     "field": "f1",
+     "value": "בנחל עוז",
+     "quote": "בנחל עוז",
+     "same": "נחל עוז"
+    }
+   },
+   "800f00420cf32016": {
+    "f1": {
+     "item_id": "800f00420cf32016",
+     "field": "f1",
+     "value": "אזור נחל עוז",
+     "quote": "אזור נחל עוז",
+     "same": "נחל עוז"
+    },
+    "f2": {
+     "item_id": "800f00420cf32016",
+     "field": "f2",
+     "value": "ניטרלו אותם",
+     "quote": "ניטרלו אותם",
+     "same": "טיפול"
+    }
+   },
+   "c975b59751af2f6e": {
+    "f2": {
+     "item_id": "c975b59751af2f6e",
+     "field": "f2",
+     "value": "נוטרלו",
+     "quote": "נוטרלו",
+     "same": "טיפול"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "24d39de44255c62c": [],
+   "56f9e77e31ba23a7": [],
+   "800f00420cf32016": [],
+   "c975b59751af2f6e": []
+  },
+  "in_headline": {
+   "24d39de44255c62c": [],
+   "56f9e77e31ba23a7": [
+    "f1"
+   ],
+   "800f00420cf32016": [],
+   "c975b59751af2f6e": [
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "aa3bdcf8f6": {
+  "id": "aa3bdcf8f6",
+  "items": [
+   {
+    "id": "1d17a561175808fa",
+    "source": "וואלה",
+    "title": "אליאב בן ה-12 נדרס למוות על קורקינט: אין מילים לתאר את הכאב",
+    "summary": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
+    "url": "https://www.walla.co.il/news/israel/383967755",
+    "published": 1798190934.0,
+    "text": ""
+   },
+   {
+    "id": "6c457cee282e6780",
+    "source": "ערוץ 14",
+    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס",
+    "summary": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ac2l3U2hoMFA4LUJBQzNjV1RubEp5andSUjBtMTZlcDMxZEJvNnEwZlowWWZYOFlMZFVhQThCa0xNLUkwMThwS2xHQmlOZw?oc=5",
+    "published": 1798191201.0,
+    "text": ""
+   },
+   {
+    "id": "836b1d4d32695705",
+    "source": "i24NEWS",
+    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא; הוארך מעצר הנהג, נבדק חשד שהיה תחת השפעת סמים",
+    "summary": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
+    "url": "https://www.i24news.tv/he/news/news/criminal/kiryat-ata-crash-driver-remand-extended-drugs",
+    "published": 1798191648.0,
+    "text": ""
+   },
+   {
+    "id": "aaa7b8df4d837c99",
+    "source": "דבר",
+    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים",
+    "summary": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3d2V6VHpCLWRSR3JBVEJyaktIaHJIYkdXNklLSUM4OGp0aWNlWWYzRVhic2t3YlRKYTVMVEVjdmlQWVpNak1V?oc=5",
+    "published": 1798193700.0,
+    "text": ""
+   }
+  ],
+  "title": "תאונת קטלנית: אליאב בן ה-12 נהרג",
+  "section": "חדשות בארץ",
+  "latest": 1798193700.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות הקורבן"
+   },
+   {
+    "key": "f2",
+    "label": "מקום התאונה"
+   },
+   {
+    "key": "f3",
+    "label": "תוצאה"
+   }
+  ],
+  "table": {
+   "1d17a561175808fa": {
+    "f1": {
+     "item_id": "1d17a561175808fa",
+     "field": "f1",
+     "value": "אליאב אליקשוילי",
+     "quote": "אליאב אליקשוילי",
+     "same": "אליאב אליקשוילי"
+    },
+    "f3": {
+     "item_id": "1d17a561175808fa",
+     "field": "f3",
+     "value": "נהרג",
+     "quote": "נהרג",
+     "same": "נהרג"
+    }
+   },
+   "6c457cee282e6780": {
+    "f1": {
+     "item_id": "6c457cee282e6780",
+     "field": "f1",
+     "value": "אליאב בן ה-12",
+     "quote": "אליאב בן ה-12",
+     "same": "אליאב בן ה-12"
+    },
+    "f2": {
+     "item_id": "6c457cee282e6780",
+     "field": "f2",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "קריית אתא"
+    },
+    "f3": {
+     "item_id": "6c457cee282e6780",
+     "field": "f3",
+     "value": "נהרג",
+     "quote": "נהרג",
+     "same": "נהרג"
+    }
+   },
+   "836b1d4d32695705": {
+    "f1": {
+     "item_id": "836b1d4d32695705",
+     "field": "f1",
+     "value": "אליאב בן ה-12",
+     "quote": "אליאב בן ה-12",
+     "same": "אליאב בן ה-12"
+    },
+    "f2": {
+     "item_id": "836b1d4d32695705",
+     "field": "f2",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "קריית אתא"
+    },
+    "f3": {
+     "item_id": "836b1d4d32695705",
+     "field": "f3",
+     "value": "נהרג",
+     "quote": "נהרג",
+     "same": "נהרג"
+    }
+   },
+   "aaa7b8df4d837c99": {
+    "f1": {
+     "item_id": "aaa7b8df4d837c99",
+     "field": "f1",
+     "value": "אליאב אליקשוילי בן ה-12",
+     "quote": "אליאב אליקשוילי בן ה-12",
+     "same": "אליאב בן ה-12"
+    },
+    "f2": {
+     "item_id": "aaa7b8df4d837c99",
+     "field": "f2",
+     "value": "בקריית אתא",
+     "quote": "בקריית אתא",
+     "same": "קריית אתא"
+    },
+    "f3": {
+     "item_id": "aaa7b8df4d837c99",
+     "field": "f3",
+     "value": "נהרג",
+     "quote": "נהרג",
+     "same": "נהרג"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "1d17a561175808fa": [],
+   "6c457cee282e6780": [],
+   "836b1d4d32695705": [],
+   "aaa7b8df4d837c99": []
+  },
+  "in_headline": {
+   "1d17a561175808fa": [],
+   "6c457cee282e6780": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "836b1d4d32695705": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "aaa7b8df4d837c99": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "347fbdde07": {
+  "id": "347fbdde07",
+  "items": [
+   {
+    "id": "3c48f7d228bb603e",
+    "source": "סרוגים",
+    "title": "כבר ממחר: ההנחייה הדרמטית של המפכ\"ל להפגנת הימין",
+    "summary": "מפכ\"ל המשטרה דני לוי הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים בהפגנות הימין - כבר מההפגנה הקרובה שתתקיים במוצ\"ש בתל אביב",
+    "url": "https://www.srugim.co.il/101019988-כבר-ממחר-ההנחייה-הדרמטית-של-המפכל-להפגנת",
+    "published": 1798191013.0,
+    "text": ""
+   },
+   {
+    "id": "ede9a8c177e3bb30",
+    "source": "וואלה",
+    "title": "מסיר את הכפפות: ההפתעה שמכין המפכ\"ל למתפרעים",
+    "summary": "בעקבות פנייתה של יו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, הנחה המפכ\"ל דני לוי לקדם כלים לאכיפה פלילית נגד מתפרעים המסתירים את פניהם. כהן ביקשה גם לבחון הטלת קנסות על הורים לקטינים המעורבים באלימות",
+    "url": "https://www.walla.co.il/news/israel/383967753",
+    "published": 1798194780.0,
+    "text": ""
+   },
+   {
+    "id": "3a0537820f37355b",
+    "source": "דבר",
+    "title": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת",
+    "summary": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BRVNpemNRUjBnV2lkVXV2MGVNQjdVTXRZd3ZqeW5fZS14NlVPM1dybHlLSlozdUpFZF9IT1VGcWxkYVJlOVhB?oc=5",
+    "published": 1798202400.0,
+    "text": ""
+   }
+  ],
+  "title": "הנחיית המפכ״ל לאכיפה נגד מתפרעים",
+  "section": "ביטחון",
+  "latest": 1798202400.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "הנחיית המפכ״ל"
+   },
+   {
+    "key": "f2",
+    "label": "מועד האכיפה"
+   }
+  ],
+  "table": {
+   "3c48f7d228bb603e": {
+    "f1": {
+     "item_id": "3c48f7d228bb603e",
+     "field": "f1",
+     "value": "אכיפה פלילית נגד מתפרעים",
+     "quote": "אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "same": "אכיפה פלילית נגד מתפרעים"
+    }
+   },
+   "ede9a8c177e3bb30": {
+    "f1": {
+     "item_id": "ede9a8c177e3bb30",
+     "field": "f1",
+     "value": "אכיפה פלילית נגד מתפרעים",
+     "quote": "אכיפה פלילית נגד מתפרעים המסתירים את פניהם",
+     "same": "אכיפה פלילית נגד מתפרעים"
+    }
+   },
+   "3a0537820f37355b": {
+    "f1": {
+     "item_id": "3a0537820f37355b",
+     "field": "f1",
+     "value": "אכיפה פלילית נגד מתפרעים",
+     "quote": "אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "same": "אכיפה פלילית נגד מתפרעים"
+    },
+    "f2": {
+     "item_id": "3a0537820f37355b",
+     "field": "f2",
+     "value": "כבר במוצאי שבת",
+     "quote": "כבר במוצאי שבת",
+     "same": "מוצאי שבת"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "3c48f7d228bb603e": [],
+   "ede9a8c177e3bb30": [],
+   "3a0537820f37355b": []
+  },
+  "in_headline": {
+   "3c48f7d228bb603e": [],
+   "ede9a8c177e3bb30": [],
+   "3a0537820f37355b": [
+    "f1",
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "ede9a8c177e3bb30",
+    "field": "f3",
+    "value": "קנסות על הורים",
+    "quote": "טילת קנסות על הורים לקטינים המעורבים באלימות",
+    "same": "קנסות על הורים",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "f1c4807f73": {
+  "id": "f1c4807f73",
+  "items": [
+   {
+    "id": "d7275f9612ebe62f",
+    "source": "זמן ישראל",
+    "title": "איזנקוט יכנס דיון עם המל\"ל ושרת החינוך בעקבות התקיפות הגזעניות במחאות",
+    "summary": "איזנקוט יכנס דיון עם המל\"ל ושרת החינוך בעקבות התקיפות הגזעניות במחאות זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBId2lwSERQcE1vcWF1cHBHam9TQVBmLVZ5cTFIbW1ocFItaGR5UHA2bWZIbTNZR2x4WkltQzRDQ2pyUlRkUlNhUEpoaw?oc=5",
+    "published": 1798209494.0,
+    "text": ""
+   },
+   {
+    "id": "1ab283d57ecebaa9",
+    "source": "i24NEWS",
+    "title": "בעקבות ההסלמה באירועי האלימות: דיון חירום יתקיים במל\"ל",
+    "summary": "בעקבות פנייתו של השר יאיר גולן לראש הממשלה איזנקוט, יתקיים מחר דיון חירום במסגרת המל״ל להתמודדות עם ההסלמה באירועי האלימות ברחבי הארץ • בין המשתתפים: שרי הבט״פ, המשפטים, החינוך, נציגים ממערך ההסברה וראשי מערכת הביטחון",
+    "url": "https://www.i24news.tv/he/news/news/local/national-security-council-emergency-discussion",
+    "published": 1798272038.0,
+    "text": ""
+   }
+  ],
+  "title": "דיון חירום בעקבות תקיפות גזעניות",
+  "section": "ביטחון",
+  "latest": 1798272038.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f2",
+    "label": "פרטי הדיון"
+   }
+  ],
+  "table": {
+   "d7275f9612ebe62f": {
+    "f2": {
+     "item_id": "d7275f9612ebe62f",
+     "field": "f2",
+     "value": "איזנקוט יכנס דיון",
+     "quote": "איזנקוט יכנס דיון עם המל״ל ושרת החינוך",
+     "same": "דיון במל״ל"
+    }
+   },
+   "1ab283d57ecebaa9": {
+    "f2": {
+     "item_id": "1ab283d57ecebaa9",
+     "field": "f2",
+     "value": "דיון חירום במסגרת המל״ל",
+     "quote": "יתקיים מחר דיון חירום במסגרת המל״ל",
+     "same": "דיון במל״ל"
+    }
+   }
+  },
+  "gaps": {
+   "f2": false
+  },
+  "outliers": {
+   "d7275f9612ebe62f": [],
+   "1ab283d57ecebaa9": []
+  },
+  "in_headline": {
+   "d7275f9612ebe62f": [
+    "f2"
+   ],
+   "1ab283d57ecebaa9": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "d7275f9612ebe62f",
+    "field": "f1",
+    "value": "תקיפות גזעניות",
+    "quote": "תקיפות גזעניות במחאות",
+    "same": "תקיפות גזעניות",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "2a4accf4d7": {
+  "id": "2a4accf4d7",
+  "items": [
+   {
+    "id": "c49a5f7faffc8c18",
+    "source": "ישראל היום",
+    "title": "אסון בחג המולד: 14 בני אדם נספו בשריפה בבית אבות בברזיל",
+    "summary": "אסון בחג המולד: 14 בני אדם נספו בשריפה בבית אבות בברזיל היום",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YLTExUFNJVklFQkF6c2MwTGowZmh5MVJEaXlpOWlXTzlTa2ZpTG96M3dNcXlpX1FzUlhod2FVMTJhQzkxbVBlZGZUZjRWSDJxVHRvLV81eF9BMXRLZ2pQVE8tVVJyQ2FuOTdrQXR3V1pKM3AxeGc0?oc=5",
+    "published": 1798256184.0,
+    "text": ""
+   },
+   {
+    "id": "87892b91b10b67a3",
+    "source": "i24NEWS",
+    "title": "טרגדיה בחג המולד: 14 בני אדם נספו בשריפה בבית אבות בברזיל",
+    "summary": "לפחות 14 בני אדם נהרגו בשריפה שפרצה בבית אבות בעיירה פורטו בלו שבדרום ברזיל, כך מסרו גורמים רשמיים מקומיים • סיבת השריפה אינה ברורה בשלב זה • על פי דיווח באתר החדשות הברזילאי O Globo, כל הקורבנות באסון הם קשישים",
+    "url": "https://www.i24news.tv/he/news/international/south-america/christmas-fire-brazil-nursing-home-14-dead",
+    "published": 1798269228.0,
+    "text": ""
+   }
+  ],
+  "title": "שריפה בבית אבות בברזיל",
+  "section": "עולם",
+  "latest": 1798269228.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "deaths",
+    "label": "מספר הרוגים"
+   },
+   {
+    "key": "location",
+    "label": "מיקום"
+   }
+  ],
+  "table": {
+   "c49a5f7faffc8c18": {
+    "deaths": {
+     "item_id": "c49a5f7faffc8c18",
+     "field": "deaths",
+     "value": "14 בני אדם",
+     "quote": "14 בני אדם נספו בשריפה",
+     "same": "14 הרוגים"
+    },
+    "location": {
+     "item_id": "c49a5f7faffc8c18",
+     "field": "location",
+     "value": "בברזיל",
+     "quote": "בבית אבות בברזיל",
+     "same": "ברזיל"
+    }
+   },
+   "87892b91b10b67a3": {
+    "deaths": {
+     "item_id": "87892b91b10b67a3",
+     "field": "deaths",
+     "value": "לפחות 14 בני אדם",
+     "quote": "לפחות 14 בני אדם נהרגו",
+     "same": "14 הרוגים"
+    },
+    "location": {
+     "item_id": "87892b91b10b67a3",
+     "field": "location",
+     "value": "בעיירה פורטו בלו שבדרום ברזיל",
+     "quote": "בבית אבות בעיירה פורטו בלו שבדרום ברזיל",
+     "same": "ברזיל"
+    }
+   }
+  },
+  "gaps": {
+   "deaths": false,
+   "location": false
+  },
+  "outliers": {
+   "c49a5f7faffc8c18": [],
+   "87892b91b10b67a3": []
+  },
+  "in_headline": {
+   "c49a5f7faffc8c18": [
+    "deaths",
+    "location"
+   ],
+   "87892b91b10b67a3": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "48db0a6bc4": {
+  "id": "48db0a6bc4",
+  "items": [
+   {
+    "id": "ada217374b3e83c6",
+    "source": "מעריב",
+    "title": "150 מטרים מתחת לאדמה: התשתית של חיזבאללה שנחשפה בלבנון",
+    "summary": "בתום מבצע שנמשך כשבועיים ותוכנן במשך חודשים, השמיד צה\"ל חמש מנהרות של חיזבאללה בדרום לבנון, שבהן נמצאו חדרי מנוחה, מטבח ומחסני תחמושת. במקביל, בצבא נערכים לנסיגת יוניפי\"ל",
+    "url": "https://www.maariv.co.il/news/military/article-1402384",
+    "published": 1798199978.0,
+    "text": ""
+   },
+   {
+    "id": "c799cfbc9eab2de4",
+    "source": "זמן ישראל",
+    "title": "צה\"ל: כוחותינו השמידו חמש מנהרות בשטח שבשליטת ישראל בדרום לבנון",
+    "summary": "צה\"ל: כוחותינו השמידו חמש מנהרות בשטח שבשליטת ישראל בדרום לבנון זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91bnhmemtqU3VYa2xvd20tUmxzNjd3MVVhVTMwSzJoOUpiaEF5eHotU21zSE1Bc1NBOU5JS1ljX3h5cVZqY2h3ODhiNA?oc=5",
+    "published": 1798261244.0,
+    "text": ""
+   }
+  ],
+  "title": "השמדת מנהרות חיזבאללה בדרום לבנון",
+  "section": "ביטחון",
+  "latest": 1798261244.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "tunnels_count",
+    "label": "מספר מנהרות שהושמדו"
+   },
+   {
+    "key": "location",
+    "label": "מיקום"
+   }
+  ],
+  "table": {
+   "ada217374b3e83c6": {
+    "tunnels_count": {
+     "item_id": "ada217374b3e83c6",
+     "field": "tunnels_count",
+     "value": "חמש מנהרות",
+     "quote": "השמיד צה\"ל חמש מנהרות",
+     "same": "5 מנהרות"
+    },
+    "location": {
+     "item_id": "ada217374b3e83c6",
+     "field": "location",
+     "value": "בדרום לבנון",
+     "quote": "של חיזבאללה בדרום לבנון",
+     "same": "דרום לבנון"
+    }
+   },
+   "c799cfbc9eab2de4": {
+    "tunnels_count": {
+     "item_id": "c799cfbc9eab2de4",
+     "field": "tunnels_count",
+     "value": "חמש מנהרות",
+     "quote": "השמידו חמש מנהרות",
+     "same": "5 מנהרות"
+    },
+    "location": {
+     "item_id": "c799cfbc9eab2de4",
+     "field": "location",
+     "value": "בדרום לבנון",
+     "quote": "בשטח שבשליטת ישראל בדרום לבנון",
+     "same": "דרום לבנון"
+    }
+   }
+  },
+  "gaps": {
+   "tunnels_count": false,
+   "location": false
+  },
+  "outliers": {
+   "ada217374b3e83c6": [],
+   "c799cfbc9eab2de4": []
+  },
+  "in_headline": {
+   "ada217374b3e83c6": [],
+   "c799cfbc9eab2de4": [
+    "tunnels_count",
+    "location"
    ]
   },
   "gap_count": 0,
