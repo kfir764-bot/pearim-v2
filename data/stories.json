@@ -158,5 +158,928 @@
   "gap_count": 1,
   "dropped": [],
   "check_status": "off"
+ },
+ "d4f866bc3a": {
+  "id": "d4f866bc3a",
+  "items": [
+   {
+    "id": "dcde94f7398cbab0",
+    "source": "i24NEWS",
+    "title": "ילד בן 3 נפצע בינוני בערערה בנגב, החשד: נפגע מירי",
+    "summary": "חובשים ופרמדיקים העניקו לו טיפול רפואי בזירה לאחר שככל הנראה נפצע מרסיסים • במקביל, סלימאן אבו כוש בן ה-60 נורה למוות בכביש 80 הסמוך, אך בשלב זה אין קשר ידוע בין האירועים",
+    "url": "https://www.i24news.tv/he/news/news/criminal/child-injured-shooting-arara-negev",
+    "published": 1798292119.0,
+    "text": ""
+   },
+   {
+    "id": "268ab0fc04928ff2",
+    "source": "וואלה",
+    "title": "איש עסקים כבן 60 חוסל, בן 3 נפצע בינוני מירי",
+    "summary": "המשטרה פתחה בחקירת החשד לניסיון חיסול של איש עסקים מהמגזר הבדואי, כשעל פי החשד הראשוני הרקע הוא סכסוך פלילי בין משפחות. הילד ומשפחתו אינם מעורבים בסכסוך. נבדק הקשר בין שני האירועים",
+    "url": "https://www.walla.co.il/news/law/383967832",
+    "published": 1798295200.0,
+    "text": ""
+   },
+   {
+    "id": "c977461c2278b497",
+    "source": "הארץ",
+    "title": "בן 60 נורה למוות בערערה שבנגב; בן 3 במצב בינוני, ככל הנראה מירי",
+    "summary": "בן 60 נורה למוות בערערה שבנגב; בן 3 במצב בינוני, ככל הנראה מירי הארץ",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEl6UGxWX0RJVHZyMlhIWmMzWmNvbHZqZDlGc3lSSk9mZFhaWnFGMG92eXhOalpSdE4tVWZ3aGhKeE41Q1FZM3UyWnUydHB4NFpHU01qZnhzd2NsX2VETWhSUk5LYUptb1ZKbUhpRHlMOHloOHUtaDJfV1htaUNnTVVaTXlNaERuZEQtOHlETW5Cbl9yUWI0cA?oc=5",
+    "published": 1798295340.0,
+    "text": ""
+   },
+   {
+    "id": "ad273c3d8ac2cc9e",
+    "source": "ישראל היום",
+    "title": "ירי בשתי זירות בנגב: גבר נרצח ופעוט נפצע בינוני",
+    "summary": "גבר כבן 60 נרצח ופעוט כבן 3 נפצע באורח בינוני מירי באזור ערערה בנגב • המשטרה פתחה בחקירה ובסריקות אחר חשודים, ועל פי החשד הרקע לירי הוא סכסוך פלילי בין משפחות",
+    "url": "https://www.israelhayom.co.il/news/crime/article/22143522",
+    "published": 1798296076.0,
+    "text": ""
+   },
+   {
+    "id": "3d85cdbe7ebeb931",
+    "source": "דבר",
+    "title": "בן כ-60 נהרג מירי סמוך לערערה בנגב; ילד כבן 3 מהיישוב נפצע בינוני",
+    "summary": "בן כ-60 נהרג מירי סמוך לערערה בנגב; ילד כבן 3 מהיישוב נפצע בינוני אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jU1lyajVDTTBacEdPVDB3eUk3eEJmNGRBMFRyNXltMzBRME11Ujd6MDB6dndxNVp3aFBEN283QkxSOTdZOEp3?oc=5",
+    "published": 1798300080.0,
+    "text": ""
+   },
+   {
+    "id": "9561cdeba3bb03ae",
+    "source": "ערוץ 14",
+    "title": "ילד כבן 10 נפצע באורח קשה מירי בכפר כנא, המשטרה פתחה בחקירה",
+    "summary": "ילד כבן 10 נפצע באורח קשה מירי בכפר כנא, המשטרה פתחה בחקירה C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NM0NRV3M3YkZ4a0p4YXh1U2xYMDQ4YkNxX19naTFNeHdCYW1WQVVCOW5QeXFHRGlTem1IeTFwLWUwSnVXWVZJbk1ER1pnZw?oc=5",
+    "published": 1798308331.0,
+    "text": ""
+   }
+  ],
+  "title": "Shooting in Arara Negev: man killed, child moderately injured",
+  "section": "ביטחון",
+  "latest": 1798308331.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "deceased_man"
+   },
+   {
+    "key": "f2",
+    "label": "injured_child"
+   },
+   {
+    "key": "f3",
+    "label": "location_arara"
+   }
+  ],
+  "table": {
+   "dcde94f7398cbab0": {
+    "f1": {
+     "item_id": "dcde94f7398cbab0",
+     "field": "f1",
+     "value": "בן ה-60 נורה למוות",
+     "quote": "סלימאן אבו כוש בן ה-60 נורה למוות",
+     "same": "man_killed"
+    },
+    "f2": {
+     "item_id": "dcde94f7398cbab0",
+     "field": "f2",
+     "value": "ילד בן 3",
+     "quote": "ילד בן 3 נפצע בינוני",
+     "same": "child_injured"
+    },
+    "f3": {
+     "item_id": "dcde94f7398cbab0",
+     "field": "f3",
+     "value": "ערערה בנגב",
+     "quote": "בערערה בנגב",
+     "same": "location_arara"
+    }
+   },
+   "268ab0fc04928ff2": {
+    "f1": {
+     "item_id": "268ab0fc04928ff2",
+     "field": "f1",
+     "value": "כבן 60 חוסל",
+     "quote": "איש עסקים כבן 60 חוסל",
+     "same": "man_killed"
+    }
+   },
+   "c977461c2278b497": {
+    "f1": {
+     "item_id": "c977461c2278b497",
+     "field": "f1",
+     "value": "60 נורה למוות",
+     "quote": "בן 60 נורה למוות",
+     "same": "man_killed"
+    },
+    "f2": {
+     "item_id": "c977461c2278b497",
+     "field": "f2",
+     "value": "בן 3",
+     "quote": "בן 3 במצב בינוני, ככל הנראה מירי",
+     "same": "child_injured"
+    },
+    "f3": {
+     "item_id": "c977461c2278b497",
+     "field": "f3",
+     "value": "ערערה שבנגב",
+     "quote": "בערערה שבנגב",
+     "same": "location_arara"
+    }
+   },
+   "ad273c3d8ac2cc9e": {
+    "f1": {
+     "item_id": "ad273c3d8ac2cc9e",
+     "field": "f1",
+     "value": "כבן 60 נרצח",
+     "quote": "גבר כבן 60 נרצח",
+     "same": "man_killed"
+    },
+    "f2": {
+     "item_id": "ad273c3d8ac2cc9e",
+     "field": "f2",
+     "value": "כבן 3",
+     "quote": "פעוט כבן 3 נפצע באורח בינוני מירי",
+     "same": "child_injured"
+    },
+    "f3": {
+     "item_id": "ad273c3d8ac2cc9e",
+     "field": "f3",
+     "value": "ערערה בנגב",
+     "quote": "באזור ערערה בנגב",
+     "same": "location_arara"
+    }
+   },
+   "3d85cdbe7ebeb931": {
+    "f1": {
+     "item_id": "3d85cdbe7ebeb931",
+     "field": "f1",
+     "value": "כ-60 נהרג",
+     "quote": "בן כ-60 נהרג מירי",
+     "same": "man_killed"
+    },
+    "f2": {
+     "item_id": "3d85cdbe7ebeb931",
+     "field": "f2",
+     "value": "כבן 3",
+     "quote": "ילד כבן 3 מהיישוב נפצע בינוני",
+     "same": "child_injured"
+    },
+    "f3": {
+     "item_id": "3d85cdbe7ebeb931",
+     "field": "f3",
+     "value": "ערערה בנגב",
+     "quote": "סמוך לערערה בנגב",
+     "same": "location_arara"
+    }
+   },
+   "9561cdeba3bb03ae": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "dcde94f7398cbab0": [],
+   "268ab0fc04928ff2": [],
+   "c977461c2278b497": [],
+   "ad273c3d8ac2cc9e": [],
+   "3d85cdbe7ebeb931": [],
+   "9561cdeba3bb03ae": []
+  },
+  "in_headline": {
+   "dcde94f7398cbab0": [
+    "f2",
+    "f3"
+   ],
+   "268ab0fc04928ff2": [
+    "f1"
+   ],
+   "c977461c2278b497": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "ad273c3d8ac2cc9e": [],
+   "3d85cdbe7ebeb931": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "9561cdeba3bb03ae": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "f2fe8b4a67": {
+  "id": "f2fe8b4a67",
+  "items": [
+   {
+    "id": "faea9b682ca9c7d2",
+    "source": "ישראל היום",
+    "title": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס",
+    "summary": "צה\"ל ושב\"כ תקפו ברצועת עזה את ראש מטה הגדה בחמאס, האחראי להכוונת פיגועים ביהודה ושומרון • דיווחים פלסטיניים: היעד הוא שכיב אל-עוויווי, ממשוחררי עסקת שליט שגורש לרצועה",
+    "url": "https://www.israelhayom.co.il/news/defense/article/22144487",
+    "published": 1798305980.0,
+    "text": ""
+   },
+   {
+    "id": "4463be7e82794e85",
+    "source": "הארץ",
+    "title": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית",
+    "summary": "צה\"ל: תקפנו בכיר בחמאס ברצועת עזה; היעד – ראש מטה הגדה המערבית הארץ",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkxmTVo1SHd5bVhaVHRPNzhxNjN5am1JMS15TEtOZ2tlZmgzblVUMjEzc29DOWE3dkVkYUt3cUlFVGgzOUlPa2RHbVdDbkE5TXM5SHAwUWZQMkxPZGl0NTgzTE9VMXRVb0EybzdabFI3a0h4LU81eWVTQWNfVEVQQ1J0cDVfTG45ZHJJOWR1dWtwR3lONmZRVUcwVVhWaTg?oc=5",
+    "published": 1798306800.0,
+    "text": ""
+   },
+   {
+    "id": "17ee0f52c9c4a64d",
+    "source": "סרוגים",
+    "title": "צה\"ל ושב\"כ הודיעו על תקיפה בעזה: זה היעד שהותקף",
+    "summary": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה. היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
+    "url": "https://www.srugim.co.il/101020007-צהל-ושבכ-הודיעו-על-תקיפה-בעזה-זה-היעד",
+    "published": 1798307115.0,
+    "text": ""
+   },
+   {
+    "id": "6b8b0a982182f5d7",
+    "source": "מעריב",
+    "title": "צה\"ל ושב\"כ חיסלו את ראש מטה הגדה בחמאס עזה | צפו",
+    "summary": "התקיפה בוצעה בעת שהבכיר שהה בבית בעיר עזה. על פי הפרטים הראשוניים, הוא שימש בתפקיד מטה בכיר בזרוע הצבאית של חמאס. צה\"ל ושב\"כ צפויים למסור פרטים נוספים בהמשך",
+    "url": "https://www.maariv.co.il/news/military/article-1402643",
+    "published": 1798307640.0,
+    "text": ""
+   }
+  ],
+  "title": "IDF strikes Hamas West Bank chief in Gaza",
+  "section": "ביטחון",
+  "latest": 1798307640.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "strike_conducted"
+   },
+   {
+    "key": "f2",
+    "label": "target_senior_hamas"
+   },
+   {
+    "key": "f3",
+    "label": "location_gaza"
+   }
+  ],
+  "table": {
+   "faea9b682ca9c7d2": {
+    "f1": {
+     "item_id": "faea9b682ca9c7d2",
+     "field": "f1",
+     "value": "צה\"ל ושב\"כ תקפו",
+     "quote": "צה\"ל ושב\"כ תקפו ברצועת עזה",
+     "same": "strike_conducted"
+    },
+    "f2": {
+     "item_id": "faea9b682ca9c7d2",
+     "field": "f2",
+     "value": "ראש מטה הגדה בחמאס",
+     "quote": "ראש מטה הגדה בחמאס",
+     "same": "target_senior_hamas"
+    },
+    "f3": {
+     "item_id": "faea9b682ca9c7d2",
+     "field": "f3",
+     "value": "רצועת עזה",
+     "quote": "ברצועת עזה",
+     "same": "location_gaza"
+    }
+   },
+   "4463be7e82794e85": {
+    "f1": {
+     "item_id": "4463be7e82794e85",
+     "field": "f1",
+     "value": "צה\"ל: תקפנו",
+     "quote": "צה\"ל: תקפנו בכיר בחמאס",
+     "same": "strike_conducted"
+    },
+    "f2": {
+     "item_id": "4463be7e82794e85",
+     "field": "f2",
+     "value": "ראש מטה הגדה המערבית",
+     "quote": "היעד – ראש מטה הגדה המערבית",
+     "same": "target_senior_hamas"
+    }
+   },
+   "17ee0f52c9c4a64d": {
+    "f1": {
+     "item_id": "17ee0f52c9c4a64d",
+     "field": "f1",
+     "value": "צה\"ל ושב\"כ תקפו",
+     "quote": "צה\"ל ושב\"כ תקפו בשבת ברצועת עזה",
+     "same": "strike_conducted"
+    }
+   },
+   "6b8b0a982182f5d7": {
+    "f1": {
+     "item_id": "6b8b0a982182f5d7",
+     "field": "f1",
+     "value": "התקיפה בוצעה",
+     "quote": "התקיפה בוצעה בעת שהבכיר שהה בבית",
+     "same": "strike_conducted"
+    },
+    "f3": {
+     "item_id": "6b8b0a982182f5d7",
+     "field": "f3",
+     "value": "עיר עזה",
+     "quote": "בעיר עזה",
+     "same": "location_gaza"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "faea9b682ca9c7d2": [],
+   "4463be7e82794e85": [],
+   "17ee0f52c9c4a64d": [],
+   "6b8b0a982182f5d7": []
+  },
+  "in_headline": {
+   "faea9b682ca9c7d2": [],
+   "4463be7e82794e85": [
+    "f1",
+    "f2"
+   ],
+   "17ee0f52c9c4a64d": [],
+   "6b8b0a982182f5d7": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "17ee0f52c9c4a64d",
+    "field": "f2",
+    "value": "האחראי על הכוונת פיגועים",
+    "quote": "היעד: האחראי על הכוונת הפיגועים ביהודה ושומרון",
+    "same": "target_role",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "42c5e99f80": {
+  "id": "42c5e99f80",
+  "items": [
+   {
+    "id": "7be778a2a6f74c53",
+    "source": "הארץ",
+    "title": "תחזית מזג האוויר: ירידה בטמפרטורות והיתכנות לגשם קל",
+    "summary": "תחזית מזג האוויר: ירידה בטמפרטורות והיתכנות לגשם קל הארץ",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVdOaDg1VXI5WXA3Qm01R0pFQzhGRkRoNFlRRVltUWt6TDZJY1lsd0tjOWJ2NkVUZWZwNVhGdEU1bW5rRU4xMVZWdWR1d0hyU2pRcWZpUS1DcE5RVjEweG13UF9aRjN0Tk9FOVZGTXhINkFCaVhQNUF4Nk5DR0wyUEZ0ME1iZ0FNaUw3RVFiQVM3OUgzbGtJenVpXzktdw?oc=5",
+    "published": 1798255620.0,
+    "text": ""
+   },
+   {
+    "id": "9ff96de8b52b2d38",
+    "source": "וואלה",
+    "title": "מזג האוויר משנה כיוון: כך ייראו הימים הקרובים | תחזית",
+    "summary": "בשבת תורגש התקררות אך הטמפרטורות עדיין יהיו גבוהות מהרגיל. בראשון הירידה תימשך, ובשני צפויים גשמים בצפון ובהמשך במרכז, סופות רעמים, רוחות עזות ושלג בחרמון. חשש מהצפות בחוף הצפוני ומסופות חול בדרום",
+    "url": "https://www.walla.co.il/news/israel/383967805",
+    "published": 1798257533.0,
+    "text": ""
+   },
+   {
+    "id": "5e57d89613843be2",
+    "source": "ישראל היום",
+    "title": "התחזית: ירידה ניכרת בטמפרטורות, ייתכן גשם קל",
+    "summary": "התחזית: ירידה ניכרת בטמפרטורות, ייתכן גשם קל היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jME1yVERxMWh4SDIxcWRUQ2xYVWtFUFJlWVQ3WXc3UmYwb0ZLTHp5WmVQcWI2ckpseW1Ga3NZNmxLLUJRamlUTUdCNTBQS05reXhvT202SlUtS1ZHTjBhV24tVFN3NWs?oc=5",
+    "published": 1798261122.0,
+    "text": ""
+   },
+   {
+    "id": "0b61340d5c8c8138",
+    "source": "דבר",
+    "title": "מזג האוויר: ירידה בטמפרטורות וגשם מקומי קל בצפון ובמרכז",
+    "summary": "מזג האוויר: ירידה בטמפרטורות וגשם מקומי קל בצפון ובמרכז אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jSjdEekZDX0ExMEd2SVRDSkRFeE11RXJlY3d0ZWE4eW54cWw1aEZSV3h4VjZOUG4tRnBFWmdMd0ZkcXg5YTk0?oc=5",
+    "published": 1798263060.0,
+    "text": ""
+   },
+   {
+    "id": "5d38434b14792e3a",
+    "source": "סרוגים",
+    "title": "גשום וסוער; רוחות, שלג והצפות. תחזית מזג אוויר",
+    "summary": "מזג אוויר השבוע יחזור להיות חורפי. תחול ירידה ניכרת בטמפ' ויירדו גשמים מלווים ברוחות חזקות ורעמים. בחרמון ירד שלג. תחזית מזג אוויר",
+    "url": "https://www.srugim.co.il/101020001-גשום-וסוער-רוחות-שלג-והצפות-תחזית-מזג",
+    "published": 1798302365.0,
+    "text": ""
+   },
+   {
+    "id": "f2ac41f4df6984b9",
+    "source": "מעריב",
+    "title": "אפשר כבר להכין את המטריות: המהפך הגדול בדרך | תחזית מזג האוויר",
+    "summary": "מחר תחול ירידה קלה בטמפרטורות, ובשני יתחזקו הגשמים ויתפשטו למרכז, עם רוחות חזקות ושלג בחרמון. בשלישי יימשכו הגשמים עד צפון הנגב וקיים חשש להצפות, וברביעי הגשם ייפסק בהדרגה",
+    "url": "https://www.maariv.co.il/news/weather/article-1402615",
+    "published": 1798303632.0,
+    "text": ""
+   }
+  ],
+  "title": "Weather forecast: temperature drop, rain possible",
+  "section": "חדשות בארץ",
+  "latest": 1798303632.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "temp_drop"
+   },
+   {
+    "key": "f2",
+    "label": "rain_possible"
+   },
+   {
+    "key": "f3",
+    "label": "snow_hermon"
+   }
+  ],
+  "table": {
+   "7be778a2a6f74c53": {
+    "f1": {
+     "item_id": "7be778a2a6f74c53",
+     "field": "f1",
+     "value": "ירידה בטמפרטורות",
+     "quote": "תחזית מזג האוויר: ירידה בטמפרטורות והיתכנות לגשם קל",
+     "same": "temp_drop"
+    },
+    "f2": {
+     "item_id": "7be778a2a6f74c53",
+     "field": "f2",
+     "value": "היתכנות לגשם",
+     "quote": "היתכנות לגשם קל",
+     "same": "rain_possible"
+    }
+   },
+   "9ff96de8b52b2d38": {
+    "f3": {
+     "item_id": "9ff96de8b52b2d38",
+     "field": "f3",
+     "value": "שלג בחרמון",
+     "quote": "סופות רעמים, רוחות עזות ושלג בחרמון",
+     "same": "snow_hermon"
+    }
+   },
+   "5e57d89613843be2": {},
+   "0b61340d5c8c8138": {},
+   "5d38434b14792e3a": {},
+   "f2ac41f4df6984b9": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "7be778a2a6f74c53": [],
+   "9ff96de8b52b2d38": [],
+   "5e57d89613843be2": [],
+   "0b61340d5c8c8138": [],
+   "5d38434b14792e3a": [],
+   "f2ac41f4df6984b9": []
+  },
+  "in_headline": {
+   "7be778a2a6f74c53": [
+    "f1",
+    "f2"
+   ],
+   "9ff96de8b52b2d38": [],
+   "5e57d89613843be2": [],
+   "0b61340d5c8c8138": [],
+   "5d38434b14792e3a": [],
+   "f2ac41f4df6984b9": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "789f2294ca": {
+  "id": "789f2294ca",
+  "items": [
+   {
+    "id": "c882673cae553b12",
+    "source": "i24NEWS",
+    "title": "בגיל 82: הלך לעולמו אהרון גולדפינגר, מחלוצי הטלוויזיה הישראלית",
+    "summary": "גולדפינגר נמנה עם צוות ההקמה של הערוץ הראשון ועמד מאחורי שידור מצעד יום העצמאות ב-1968 והאירוויזיון בירושלים • בהודעה על מותו נכתב כי \"עבודתו הייתה חלק בלתי נפרד מרגעים רבים שנצרבו בזיכרון הקולקטיבי\"",
+    "url": "https://www.i24news.tv/he/news/culture/aharon-goldfinger-death",
+    "published": 1798297216.0,
+    "text": ""
+   },
+   {
+    "id": "1d26b4c6d1dde909",
+    "source": "ישראל היום",
+    "title": "בגיל 82: ממקימי הערוץ הראשון אהרון גולדפינגר הלך לעולמו",
+    "summary": "בגיל 82: ממקימי הערוץ הראשון אהרון גולדפינגר הלך לעולמו היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pOGNmMTBpOFUzdHo5THRJY2VWVTVSNkZ2cGVSTGZ6SzNNMEdINV8ydnRPSjFQNXBNR2RtZUVnRUdkc3dCMXNoNGJSWVc1V1BTU09Ib3pJLTE4WVhxS0lrSVNwSDBBX01N?oc=5",
+    "published": 1798298953.0,
+    "text": ""
+   },
+   {
+    "id": "5e7ad75cae3faceb",
+    "source": "סרוגים",
+    "title": "בגיל 82: הלך לעולמו אהרון גולדפינגר, ממייסדי הטלוויזיה הישראלית",
+    "summary": "איש הטלוויזיה המוערך הפיק את 'סיבה למסיבה', 'פופוליטיקה' ו'המטה המרכזי' בערוץ הראשון",
+    "url": "https://www.srugim.co.il/101019997-בגיל-82-הלך-לעולמו-ארהלה-גולדפינגר",
+    "published": 1798299643.0,
+    "text": ""
+   },
+   {
+    "id": "e95d89c326cef44a",
+    "source": "וואלה",
+    "title": "ממייסדי הטלוויזיה הישראלית: אהרון גולדפינגר הלך לעולמו",
+    "summary": "גולדפינגר, ממקימי הטלוויזיה הישראלית, הפיק תוכניות מכוננות, מ\"סיבה למסיבה\" ו\"שעה טובה\" ועד \"פופוליטיקה\" ו\"המטה המרכזי\", וליווה מקרוב אירועים היסטוריים, מביקור סאדאת ועד האירוויזיון",
+    "url": "https://www.walla.co.il/entertainment/tv/383967843",
+    "published": 1798299876.0,
+    "text": ""
+   },
+   {
+    "id": "65e31a34ce9ba200",
+    "source": "ערוץ 14",
+    "title": "מחלוצי הטלוויזיה הישראלית: אהרל'ה גולדפינגר הלך לעולמו",
+    "summary": "מחלוצי הטלוויזיה הישראלית: אהרל'ה גולדפינגר הלך לעולמו C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByYkVNUm1Pbjh4T0ZzZTZQQ3Z5V1pnX2pWTHk0X2FycnZMZWdpOG50Z1k0Sl9vbVZJZ3g1NEhQUE1yNDJ4SlUzN192bUNMdw?oc=5",
+    "published": 1798300286.0,
+    "text": ""
+   },
+   {
+    "id": "a094b0b4db7938d5",
+    "source": "הארץ",
+    "title": "המפיק ואיש הטלוויזיה אהרון גולדפינגר (\"פופוליטיקה\") מת בגיל 82",
+    "summary": "המפיק ואיש הטלוויזיה אהרון גולדפינגר (\"פופוליטיקה\") מת בגיל 82 הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGJnNlRxWWdSdHY2bk5HMVBJZnMwbkhsbl9ZM3JiZnMwcFJ0SUlGVVpxbXN2SGprZUlXM0k2djhhRkg3Zm1mYnJBMjA0bzR5SjBzWVB2MWZRa1ExdmpiOFl0bmR1MnNOc1lpQmFfQXNxMjNkSHVWUWhmSHNmZFc1aUF5UkVlMUUySTJsS3Z6cHl2VHpXMDhNTVRXUU9OWWlJOEtwbVJR?oc=5",
+    "published": 1798300740.0,
+    "text": ""
+   }
+  ],
+  "title": "Aaron Goldfinger, TV pioneer, dies at 82",
+  "section": "אחר",
+  "latest": 1798300740.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "deceased_age"
+   }
+  ],
+  "table": {
+   "c882673cae553b12": {
+    "f1": {
+     "item_id": "c882673cae553b12",
+     "field": "f1",
+     "value": "גיל 82",
+     "quote": "בגיל 82: הלך לעולמו אהרון גולדפינגר, מחלוצי הטלוויזיה הישראלית",
+     "same": "deceased_age"
+    }
+   },
+   "1d26b4c6d1dde909": {
+    "f1": {
+     "item_id": "1d26b4c6d1dde909",
+     "field": "f1",
+     "value": "גיל 82",
+     "quote": "בגיל 82: ממקימי הערוץ הראשון אהרון גולדפינגר הלך לעולמו",
+     "same": "deceased_age"
+    }
+   },
+   "5e7ad75cae3faceb": {},
+   "e95d89c326cef44a": {},
+   "65e31a34ce9ba200": {},
+   "a094b0b4db7938d5": {}
+  },
+  "gaps": {
+   "f1": false
+  },
+  "outliers": {
+   "c882673cae553b12": [],
+   "1d26b4c6d1dde909": [],
+   "5e7ad75cae3faceb": [],
+   "e95d89c326cef44a": [],
+   "65e31a34ce9ba200": [],
+   "a094b0b4db7938d5": []
+  },
+  "in_headline": {
+   "c882673cae553b12": [
+    "f1"
+   ],
+   "1d26b4c6d1dde909": [
+    "f1"
+   ],
+   "5e7ad75cae3faceb": [],
+   "e95d89c326cef44a": [],
+   "65e31a34ce9ba200": [],
+   "a094b0b4db7938d5": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "c882673cae553b12",
+    "field": "f2",
+    "value": "מצעד יום העצמאות 1968",
+    "quote": "גולדפינגר נמנה עם צוות ההקמה של הערוץ הראשון ועמד מאחורי שידור מצעד יום העצמאות ב-1968",
+    "same": "notable_works",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "5e7ad75cae3faceb",
+    "field": "f2",
+    "value": "סיבה למסיבה, פופוליטיקה, המטה המרכזי",
+    "quote": "איש הטלוויזיה המוערך הפיק את 'סיבה למסיבה', 'פופוליטיקה' ו'המטה המרכזי' בערוץ הראשון",
+    "same": "notable_works",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "519b0f9658": {
+  "id": "519b0f9658",
+  "items": [
+   {
+    "id": "56f9e77e31ba23a7",
+    "source": "ישראל היום",
+    "title": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז",
+    "summary": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oM1psMjFVUTFUbEVwWVRuaHBPUWphLUFQeUp2Y2cyUXVXMnlMaVZPNElQWXhiVjFNcHd5MlQ3cVdsaFU3UWJzVGZON2NEUzllY1MxUHBuX1llY1BLaHpXSWdYUTlyUVhvMGU0?oc=5",
+    "published": 1798272793.0,
+    "text": ""
+   },
+   {
+    "id": "800f00420cf32016",
+    "source": "וואלה",
+    "title": "ניסיון הברחה לעזה: בלונים חצו ממצרים ונוטרלו על ידי צה״ל",
+    "summary": "תצפיות צה\"ל זיהו הבוקר כמה בלונים שחצו את הגבול ונחתו באזור נחל עוז, שם ניטרלו אותם כוחות הביטחון. בחודשים האחרונים מתרחב השימוש בבלונים להברחת סמים ואמצעי לחימה, במשקלים של יותר מ-100 קילוגרמים",
+    "url": "https://www.walla.co.il/news/military/383967815",
+    "published": 1798273910.0,
+    "text": ""
+   },
+   {
+    "id": "c975b59751af2f6e",
+    "source": "דבר",
+    "title": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה בניסיון הברחה נוטרלו ע\"י כוחותינו",
+    "summary": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה בניסיון הברחה נוטרלו ע\"י כוחותינו אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92bXEwSVltOVdFd21RQ1N0NUZmcWJjbTRYZVdvNndvZ28yQThOUzdDclpsZDMyLThLcFFOTFU4eV8wMWtzTmtn?oc=5",
+    "published": 1798275840.0,
+    "text": ""
+   },
+   {
+    "id": "0a4d4636e7388159",
+    "source": "מעריב",
+    "title": "\"מחר זה מטענים ממולכדים\": בעוטף עזה חוששים מהבלונים ממצרים",
+    "summary": "לאחר שבלוני הברחה חצו את הגבול עם מצרים ונוטרלו על ידי צה\"ל, בעוטף עזה שוב חוששים: \"חזרה לקונספציה שבה הדרג המדיני בוחר שתושבי העוטף יחיו לצד איום קיומי במקום להסירו\"",
+    "url": "https://www.maariv.co.il/news/military/article-1402552",
+    "published": 1798282752.0,
+    "text": ""
+   },
+   {
+    "id": "528ca7b1d87535c6",
+    "source": "זמן ישראל",
+    "title": "צה\"ל סיכל ניסיון הברחה ממצרים לעזה באמצעות בלונים",
+    "summary": "צה\"ל סיכל ניסיון הברחה ממצרים לעזה באמצעות בלונים זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmb0x5MjU2dWdPS19vMEpzSGdZekxFaFVTWi1OWnc5QVdsRTVvdmo1NERsUUYtYkdmMDFkbjN6MV8zLUhjZjFzTEdaRQ?oc=5",
+    "published": 1798298563.0,
+    "text": ""
+   },
+   {
+    "id": "a3fd405bf4ed57d3",
+    "source": "i24NEWS",
+    "title": "היערכות שיא לחידוש הפגנת הימין בתל אביב, בלונים שחצו ממצרים נחתו בעוטף עזה | סיכום חדשות השבת",
+    "summary": "המשטרה הכפילה את סדר הכוחות שיטפל בהפגנה בתל אביב, שיכלול יותר מ-2,000 שוטרים • דיון חירום ייערך בנושא במל\"ל • האלימות במגזר הערבי: בן 3 נפצע בינוני מרסיסי ירי, בן 60 נרצח בערערה שבנגב • נעצר חשוד בתקיפת ח\"כ יונתן שלו ביישוב אזור",
+    "url": "https://www.i24news.tv/he/news/news/local/saturday-news-roundup-tel-aviv-protest-gaza",
+    "published": 1798298582.0,
+    "text": ""
+   }
+  ],
+  "title": "Balloon smuggling attempt from Egypt to Gaza",
+  "section": "ביטחון",
+  "latest": 1798298582.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "balloons_found"
+   },
+   {
+    "key": "f2",
+    "label": "origin_egypt"
+   }
+  ],
+  "table": {
+   "56f9e77e31ba23a7": {
+    "f1": {
+     "item_id": "56f9e77e31ba23a7",
+     "field": "f1",
+     "value": "בלוני הברחה",
+     "quote": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז",
+     "same": "balloons_found"
+    },
+    "f2": {
+     "item_id": "56f9e77e31ba23a7",
+     "field": "f2",
+     "value": "ממצרים",
+     "quote": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז",
+     "same": "origin_egypt"
+    }
+   },
+   "800f00420cf32016": {},
+   "c975b59751af2f6e": {},
+   "0a4d4636e7388159": {},
+   "528ca7b1d87535c6": {},
+   "a3fd405bf4ed57d3": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "56f9e77e31ba23a7": [],
+   "800f00420cf32016": [],
+   "c975b59751af2f6e": [],
+   "0a4d4636e7388159": [],
+   "528ca7b1d87535c6": [],
+   "a3fd405bf4ed57d3": []
+  },
+  "in_headline": {
+   "56f9e77e31ba23a7": [
+    "f1",
+    "f2"
+   ],
+   "800f00420cf32016": [],
+   "c975b59751af2f6e": [],
+   "0a4d4636e7388159": [],
+   "528ca7b1d87535c6": [],
+   "a3fd405bf4ed57d3": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "800f00420cf32016",
+    "field": "f1",
+    "value": "בלוני הברחה",
+    "quote": "ניסיון הברחה לעזה: בלונים חצו ממצרים ונוטרלו על ידי צה״ל",
+    "same": "balloons_found",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "c975b59751af2f6e",
+    "field": "f2",
+    "value": "מצרים לרצועת עזה",
+    "quote": "צה\"ל: בלונים שחצו ממצרים לרצועת עזה נוטרלו",
+    "same": "origin_egypt",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "0fb6fe6250": {
+  "id": "0fb6fe6250",
+  "items": [
+   {
+    "id": "fcbb7768d058abdf",
+    "source": "וואלה",
+    "title": "רב הכותל ובני משפחתו הותקפו בגז פלפל בירושלים",
+    "summary": "הרב ובני משפחתו היו בדרכם מהכותל המערבי לביתם כשכמה חשודים תקפו אותם ברחוב שמואל הנביא. אחד מבני המשפחה נזקק לטיפול רפואי בשטח. המשטרה פתחה בחקירה ופועלת לאיתור החשודים שנמלטו מהמקום",
+    "url": "https://www.walla.co.il/news/law/383967860",
+    "published": 1798305511.0,
+    "text": ""
+   },
+   {
+    "id": "ee24d12419d91d31",
+    "source": "ערוץ 14",
+    "title": "בליל שבת: רב הכותל הותקף בגז מדמיע לעיני ילדיו בדרכו מהתפילה",
+    "summary": "בליל שבת: רב הכותל הותקף בגז מדמיע לעיני ילדיו בדרכו מהתפילה C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XVzZuaDhSWG1YVER2NmJuaVhFNDVTNDFEVHgzRnN0LUYwaTQzeXBFdVpZQ2FQQkNGYWJfUlFYUVRLQXVoVUxFcVNQMHFhdw?oc=5",
+    "published": 1798306215.0,
+    "text": ""
+   },
+   {
+    "id": "7d22ac77018e58e7",
+    "source": "i24NEWS",
+    "title": "רב הכותל ומשפחתו הותקפו ורוססו בגז פלפל בירושלים, החשודים נמלטו",
+    "summary": "הרב שמואל רבינוביץ' ובני משפחתו הותקפו בליל שבת על ידי חרדים קיצוניים • החשודים נמלטו ואחד מבני משפחת הרב נזקק לטיפול רפואי בשטח • הרבנים הראשיים גינו את התקיפה",
+    "url": "https://www.i24news.tv/he/news/news/local/western-wall-rabbi-family-attacked-pepper-spray",
+    "published": 1798306269.0,
+    "text": ""
+   },
+   {
+    "id": "67f7b847a6517d5d",
+    "source": "כיפה",
+    "title": "רב הכותל הותקף בדרך לביתו: המשטרה פתחה בחקירה",
+    "summary": "הרב שמואל רבינוביץ' הותקף בליל שבת בדרכו מהכותל המערבי לביתו בירושלים, יחד עם בני משפחתו. החשודים ריססו לעברם גז פלפל ונמלטו מהמקום. דרעי: \"מעשה נבזי של פורעי חוק\"",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239758-0/",
+    "published": 1798306541.0,
+    "text": ""
+   },
+   {
+    "id": "33936b4bd6986d16",
+    "source": "ישראל היום",
+    "title": "בדרכו הביתה מתפילת ליל שבת: רב הכותל הותקף בגז פלפל",
+    "summary": "אחד מבני משפחתו של הרב שמואל רבינוביץ' נזקק לטיפול רפואי לאחר שרוסס בגז פלפל • לדברי גורמים המעורים בפרטים, התקיפה בוצעה כנקמה על פינוי חדרים בשליטת קיצוניים במתחם קבר הרשב\"י במירון",
+    "url": "https://www.israelhayom.co.il/news/crime/article/22144500",
+    "published": 1798307186.0,
+    "text": ""
+   }
+  ],
+  "title": "Rabbi Kotel attack with pepper spray",
+  "section": "חדשות בארץ",
+  "latest": 1798307186.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f2",
+    "label": "victim_rabi"
+   }
+  ],
+  "table": {
+   "fcbb7768d058abdf": {
+    "f2": {
+     "item_id": "fcbb7768d058abdf",
+     "field": "f2",
+     "value": "רב הכותל",
+     "quote": "רב הכותל ובני משפחתו הותקפו בגז פלפל בירושלים",
+     "same": "victim_rabi"
+    }
+   },
+   "ee24d12419d91d31": {},
+   "7d22ac77018e58e7": {},
+   "67f7b847a6517d5d": {},
+   "33936b4bd6986d16": {}
+  },
+  "gaps": {
+   "f2": false
+  },
+  "outliers": {
+   "fcbb7768d058abdf": [],
+   "ee24d12419d91d31": [],
+   "7d22ac77018e58e7": [],
+   "67f7b847a6517d5d": [],
+   "33936b4bd6986d16": []
+  },
+  "in_headline": {
+   "fcbb7768d058abdf": [
+    "f2"
+   ],
+   "ee24d12419d91d31": [],
+   "7d22ac77018e58e7": [],
+   "67f7b847a6517d5d": [],
+   "33936b4bd6986d16": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "fcbb7768d058abdf",
+    "field": "f1",
+    "value": "תקיפה בגז פלפל",
+    "quote": "רב הכותל ובני משפחתו הותקפו בגז פלפל בירושלים",
+    "same": "attack_type",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "ee24d12419d91d31",
+    "field": "f1",
+    "value": "תקיפה בגז מדמיע",
+    "quote": "בליל שבת: רב הכותל הותקף בגז מדמיע לעיני ילדיו",
+    "same": "attack_type",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "7d22ac77018e58e7",
+    "field": "f1",
+    "value": "תקיפה וריסוס בגז פלפל",
+    "quote": "רב הכותל ומשפחתו הותקפו ורוססו בגז פלפל בירושלים",
+    "same": "attack_type",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "67f7b847a6517d5d",
+    "field": "f1",
+    "value": "תקיפה בגז פלפל",
+    "quote": "רב הכותל הותקף בדרך לביתו: המשטרה פתחה בחקירה",
+    "same": "attack_type",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "33936b4bd6986d16",
+    "field": "f1",
+    "value": "תקיפה בגז פלפל",
+    "quote": "בדרכו הביתה מתפילת ליל שבת: רב הכותל הותקף בגז פלפל",
+    "same": "attack_type",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
  }
 }
