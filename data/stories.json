@@ -757,196 +757,6 @@
   ],
   "check_status": "off"
  },
- "c95b2c2fc6": {
-  "id": "c95b2c2fc6",
-  "items": [
-   {
-    "id": "25e90f4ce68200b7",
-    "source": "דבר",
-    "title": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה",
-    "summary": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1VXhzckVfTDkwM1lvazBwVjdDRnRVX05FZkVTbUdFMDNDTWlqWklBVU5ZeS1LckVTeTE3UFRVR09OTkZtZHlV?oc=5",
-    "published": 1798194540.0,
-    "text": ""
-   },
-   {
-    "id": "886969ccb956ba1b",
-    "source": "סרוגים",
-    "title": "באורך מאות מטרים: צה\"ל השמיד 5 מנהרות טרור של חיזבאללה בדרום לבנון",
-    "summary": "צה\"ל השמיד תשתית של חמישה תוואים תת-קרקעיים של חיזבאללה, שהוקמו בשטח סבוך ומורכב בעומק המרחב הבטחוני בדרום לבנון. במנהרות אותרו עשרות אמצעי לחימה שונים",
-    "url": "https://www.srugim.co.il/101019992-באורך-מאות-מטרים-צהל-השמיד-5-מנהרות-טרור",
-    "published": 1798199898.0,
-    "text": ""
-   },
-   {
-    "id": "80d2b036192d7a95",
-    "source": "ישראל היום",
-    "title": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה",
-    "summary": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה היום",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wLTB0bGpaQzBmaV82VG1UdkM1R1NST2VkMEhidF9hUVQ0X0lYLTRNcnN1dnU5QzRnRkMtWTBLd3pDUU11b3VGNDhMRnZGSksxRHNhbWVMVVJ6bnV5Zi1DS2VqbkFYdXNIMU80?oc=5",
-    "published": 1798199972.0,
-    "text": ""
-   },
-   {
-    "id": "a5999e6f9578720d",
-    "source": "וואלה",
-    "title": "מבוך תת קרקעי: המבצע הרגיש נגד חיזבאללה",
-    "summary": "במבצע שנמשך שבועיים, השמידו כוחות צה\"ל חמישה תוואים תת-קרקעיים בדרום לבנון, שנבנו לאורך שנים וכללו חדרי שינה ותשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים נגד הכוחות",
-    "url": "https://www.walla.co.il/news/military/383967770",
-    "published": 1798200000.0,
-    "text": ""
-   },
-   {
-    "id": "fc291140cb762bce",
-    "source": "i24NEWS",
-    "title": "בעומק המרחב הביטחוני: צה\"ל השלים מבצע נגד תשתיות טרור תת-קרקעיות בדרום לבנון",
-    "summary": "המבצע התקיים צפונית למרחב זרעית, באזור ואדי זבקין, והוא נועד לגרוע תשתיות שארגון הטרור ביסס במשך שנים • במרכז המבצע עמדו חמישה אתרים תת-קרקעיים, שבתוכם היו חדרי שהייה ומטבחונים",
-    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-completes-lebanon-underground-infrastructure",
-    "published": 1798200000.0,
-    "text": ""
-   }
-  ],
-  "title": "צה\"ל השמיד תשתיות טרור תת-קרקעיות",
-  "section": "ביטחון",
-  "latest": 1798200000.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "מספר תוואים תת-קרקעיים"
-   },
-   {
-    "key": "f3",
-    "label": "ממצאים במנהרות"
-   },
-   {
-    "key": "f4",
-    "label": "מיקום מבצעי"
-   }
-  ],
-  "table": {
-   "25e90f4ce68200b7": {
-    "f1": {
-     "item_id": "25e90f4ce68200b7",
-     "field": "f1",
-     "value": "חמישה תוואים תת-קרקעיים",
-     "quote": "חמישה תוואים תת-קרקעיים",
-     "same": "מספר_תוואים"
-    }
-   },
-   "886969ccb956ba1b": {
-    "f1": {
-     "item_id": "886969ccb956ba1b",
-     "field": "f1",
-     "value": "חמישה תוואים תת-קרקעיים",
-     "quote": "חמישה תוואים תת-קרקעיים",
-     "same": "מספר_תוואים"
-    },
-    "f4": {
-     "item_id": "886969ccb956ba1b",
-     "field": "f4",
-     "value": "דרום לבנון",
-     "quote": "דרום לבנון",
-     "same": "מיקום_מבצעי"
-    }
-   },
-   "80d2b036192d7a95": {
-    "f1": {
-     "item_id": "80d2b036192d7a95",
-     "field": "f1",
-     "value": "חמישה תוואים תת-קרקעיים",
-     "quote": "חמישה תוואים תת-קרקעיים",
-     "same": "מספר_תוואים"
-    },
-    "f3": {
-     "item_id": "80d2b036192d7a95",
-     "field": "f3",
-     "value": "חדרי שינה, עמדות ומטענים",
-     "quote": "חדרי שינה, עמדות ומטענים",
-     "same": "ממצאים_מנהרות"
-    }
-   },
-   "a5999e6f9578720d": {
-    "f1": {
-     "item_id": "a5999e6f9578720d",
-     "field": "f1",
-     "value": "חמישה תוואים תת-קרקעיים",
-     "quote": "חמישה תוואים תת-קרקעיים",
-     "same": "מספר_תוואים"
-    },
-    "f3": {
-     "item_id": "a5999e6f9578720d",
-     "field": "f3",
-     "value": "חדרי שינה ותשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים",
-     "quote": "חדרי שינה ותשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים",
-     "same": "ממצאים_מנהרות"
-    }
-   },
-   "fc291140cb762bce": {
-    "f1": {
-     "item_id": "fc291140cb762bce",
-     "field": "f1",
-     "value": "חמישה אתרים תת-קרקעיים",
-     "quote": "חמישה אתרים תת-קרקעיים",
-     "same": "מספר_תוואים"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f3": false,
-   "f4": false
-  },
-  "outliers": {
-   "25e90f4ce68200b7": [],
-   "886969ccb956ba1b": [],
-   "80d2b036192d7a95": [],
-   "a5999e6f9578720d": [],
-   "fc291140cb762bce": []
-  },
-  "in_headline": {
-   "25e90f4ce68200b7": [
-    "f1"
-   ],
-   "886969ccb956ba1b": [
-    "f4"
-   ],
-   "80d2b036192d7a95": [
-    "f1",
-    "f3"
-   ],
-   "a5999e6f9578720d": [],
-   "fc291140cb762bce": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "886969ccb956ba1b",
-    "field": "f2",
-    "value": "תשתיות טרור של חיזבאללה",
-    "quote": "תשתיות של חיזבאללה",
-    "same": "מטרה_חיזבאללה",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "80d2b036192d7a95",
-    "field": "f2",
-    "value": "תשתיות חיזבאללה",
-    "quote": "תשתיות חיזבאללה",
-    "same": "מטרה_חיזבאללה",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "fc291140cb762bce",
-    "field": "f4",
-    "value": "צפונית למרחב זרעית, אזור ואדי זבקין",
-    "quote": "צפונית למרחב זרעית, אזור ואדי זבקין",
-    "same": "מיקום_מבצעי",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
  "5822ead46e": {
   "id": "5822ead46e",
   "items": [
@@ -1869,6 +1679,1676 @@
     "value": "תושב באקה אל-גרבייה",
     "quote": "המשטרה: תושב באקה אל־גרבייה נעצר בחשד שאיים על חברת כנסת",
     "same": "arrestee_identity",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "a6f126714d": {
+  "id": "a6f126714d",
+  "items": [
+   {
+    "id": "d4fa98e07c97d4dd",
+    "source": "ערוץ 7",
+    "title": "צעיר נעצר בחשד לפגיעה בנבחר ציבור; נאסר עליו לפגוש עורך דין",
+    "summary": "<p>שב\"כ עצר הלילה צעיר כבן 20 מיהודה ושומרון בחשד לניסיון לפגוע באישיות פוליטית בכירה, הנמנית עם סמלי השלטון ומאובטחת על ידי שב\"כ. </p><p>מעצרו של הצעיר הוארך בכעשרה ימים והוא מוחזק במתקן שב\"כ, ללא אפשרות להיפגש עם עורך דין. צו איסור פרסום הוטל על פרטי החקירה.</p>",
+    "url": "https://www.inn.co.il/flashes/1147850",
+    "published": 1798201560.0,
+    "text": ""
+   },
+   {
+    "id": "a17f2a4ae022f228",
+    "source": "הארץ",
+    "title": "שב\"כ עצר מתנחל כבן 20 בחשד שתכנן לפגוע באישיות פוליטית בכירה",
+    "summary": "שב\"כ עצר מתנחל כבן 20 בחשד שתכנן לפגוע באישיות פוליטית בכירה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmx4R1pEeWRPcHJfZlNrOExPR0VUV05xTk5QVllFaFV6c1E2amFlM2JLRkZpQVI0RXUwVEF2aE42dkwtUFYxN2hfYUZmZGdSM1NsTHR0NktlakdKMmUxOVAxRkx1LWRVV0hfb0F5Z0RwQ3NFTHNMckt0R0std0VIdHcxNTNuUGVITHZ1SklkM1k1ak9rclpMNnZpbmhVZTFRREZBYQ?oc=5",
+    "published": 1798203360.0,
+    "text": ""
+   },
+   {
+    "id": "8a48a18af8c50ef6",
+    "source": "ישראל היום",
+    "title": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור",
+    "summary": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvSndkMnhXanRPMjlFUjdhelhnTFkyWUJQNHhBS2s3TnpQeElyWXVBTHBCQmR3eXUxWWFEeXpQbld3VUo2MDBzU3Q0aXpkR2ZPRjZtaHMxQktZYnZqWXpkeHpzUmtXZXVDcUFJ?oc=5",
+    "published": 1798203872.0,
+    "text": ""
+   },
+   {
+    "id": "c23f29450f2ccc25",
+    "source": "סרוגים",
+    "title": "השב\"כ עצר תושב יו\"ש בחשד שתכנן לפגוע ב\"אישיות פוליטית בכירה\"",
+    "summary": "השב\"כ עצר צעיר בן 20, תושב יהודה ושומרון, בחשד שתכנן לפגוע ב\"אישיות פוליטית בכירה\". מעצרו במתקן שב\"כ הוארך ב-10 ימים, ונאסר עליו להיפגש עם עורך דין",
+    "url": "https://www.srugim.co.il/101019995-השבכ-עצר-תושב-יוש-בחשד-שתכנן-לפגוע",
+    "published": 1798204119.0,
+    "text": ""
+   },
+   {
+    "id": "6ef47c6bf19511b6",
+    "source": "זמן ישראל",
+    "title": "בן 20 נעצר בחשד לניסיון פגיעה בנבחר ציבור",
+    "summary": "בן 20 נעצר בחשד לניסיון פגיעה בנבחר ציבור זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sNF9UYjRIbVZMSGJKSzJZUjBMc3FlYmZCVDJERUFqTHlOWTduc1lkdDBScHJEUFhZWkJBOVc5NnA5a21sYnJkYVVXdw?oc=5",
+    "published": 1798204450.0,
+    "text": ""
+   },
+   {
+    "id": "4036094be8618ca5",
+    "source": "i24NEWS",
+    "title": "צעיר כבן 20 נחקר בשב\"כ בחשד לעבירה שעניינה \"פגיעה בדמות פוליטית בכירה\"",
+    "summary": "באופן חריג, נאסר על נעצור לפגוש בעורך דין, והוא עצור כעת במתקן שב\"כ עד לתאריך 3 בינואר • צו איסור פרסום הוטל על פרטי החקירה וכן על פרטי החשוד",
+    "url": "https://www.i24news.tv/he/news/news/criminal/man-20-questioned-by-shin-bet-threat-senior",
+    "published": 1798204872.0,
+    "text": ""
+   },
+   {
+    "id": "dd266c0caed05c0b",
+    "source": "מעריב",
+    "title": "צעיר מהתנחלות בשומרון נעצר - חשד שתכנן לפגוע באישיות פוליטית בכירה",
+    "summary": "מתנחל בן כ-20 מהתנחלות בשומרון נעצר בחשד שתכנן לפגוע באישיות פוליטית בכירה, איסור פרסום הוטל על פרטי הפרשה | הטרור היהודי באיו\"ש ממשיך, והפעילים מייעדים כתובות ליאיר גולן",
+    "url": "https://www.maariv.co.il/news/military/article-1402435",
+    "published": 1798221380.0,
+    "text": ""
+   }
+  ],
+  "title": "שב\"כ עצר צעיר החשוד בפגיעה באישיות פוליטית בכירה",
+  "section": "ביטחון",
+  "latest": 1798221380.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "גיל החשוד"
+   },
+   {
+    "key": "f2",
+    "label": "חשד לפגיעה באישיות פוליטית"
+   },
+   {
+    "key": "f3",
+    "label": "הארכת מעצר"
+   },
+   {
+    "key": "f4",
+    "label": "מניעת פגישה עם עורך דין"
+   }
+  ],
+  "table": {
+   "d4fa98e07c97d4dd": {
+    "f1": {
+     "item_id": "d4fa98e07c97d4dd",
+     "field": "f1",
+     "value": "צעיר כבן 20",
+     "quote": "צעיר כבן 20",
+     "same": "age_20"
+    },
+    "f2": {
+     "item_id": "d4fa98e07c97d4dd",
+     "field": "f2",
+     "value": "חשד לניסיון לפגוע באישיות פוליטית בכירה",
+     "quote": "חשד לניסיון לפגוע באישיות פוליטית בכירה",
+     "same": "harm_political"
+    },
+    "f3": {
+     "item_id": "d4fa98e07c97d4dd",
+     "field": "f3",
+     "value": "מעצרו של הצעיר הוארך בכעשרה ימים",
+     "quote": "מעצרו של הצעיר הוארך בכעשרה ימים",
+     "same": "detention_10d"
+    },
+    "f4": {
+     "item_id": "d4fa98e07c97d4dd",
+     "field": "f4",
+     "value": "ללא אפשרות להיפגש עם עורך דין",
+     "quote": "ללא אפשרות להיפגש עם עורך דין",
+     "same": "no_lawyer"
+    }
+   },
+   "a17f2a4ae022f228": {
+    "f1": {
+     "item_id": "a17f2a4ae022f228",
+     "field": "f1",
+     "value": "מתנחל כבן 20",
+     "quote": "מתנחל כבן 20",
+     "same": "age_20"
+    },
+    "f2": {
+     "item_id": "a17f2a4ae022f228",
+     "field": "f2",
+     "value": "חשד שתכנן לפגוע באישיות פוליטית בכירה",
+     "quote": "חשד שתכנן לפגוע באישיות פוליטית בכירה",
+     "same": "harm_political"
+    }
+   },
+   "8a48a18af8c50ef6": {
+    "f2": {
+     "item_id": "8a48a18af8c50ef6",
+     "field": "f2",
+     "value": "חשד לפגיעה בנבחר ציבור",
+     "quote": "חשד לפגיעה בנבחר ציבור",
+     "same": "harm_political"
+    }
+   },
+   "c23f29450f2ccc25": {
+    "f1": {
+     "item_id": "c23f29450f2ccc25",
+     "field": "f1",
+     "value": "צעיר בן 20",
+     "quote": "צעיר בן 20",
+     "same": "age_20"
+    },
+    "f2": {
+     "item_id": "c23f29450f2ccc25",
+     "field": "f2",
+     "value": "תכנן לפגוע ב\"אישיות פוליטית בכירה\"",
+     "quote": "תכנן לפגוע ב\"אישיות פוליטית בכירה\"",
+     "same": "harm_political"
+    },
+    "f3": {
+     "item_id": "c23f29450f2ccc25",
+     "field": "f3",
+     "value": "מעצרו במתקן שב\"כ הוארך ב-10 ימים",
+     "quote": "מעצרו במתקן שב\"כ הוארך ב-10 ימים",
+     "same": "detention_10d"
+    },
+    "f4": {
+     "item_id": "c23f29450f2ccc25",
+     "field": "f4",
+     "value": "ונאסר עליו להיפגש עם עורך דין",
+     "quote": "ונאסר עליו להיפגש עם עורך דין",
+     "same": "no_lawyer"
+    }
+   },
+   "6ef47c6bf19511b6": {
+    "f1": {
+     "item_id": "6ef47c6bf19511b6",
+     "field": "f1",
+     "value": "בן 20",
+     "quote": "בן 20",
+     "same": "age_20"
+    },
+    "f2": {
+     "item_id": "6ef47c6bf19511b6",
+     "field": "f2",
+     "value": "חשד לניסיון פגיעה בנבחר ציבור",
+     "quote": "חשד לניסיון פגיעה בנבחר ציבור",
+     "same": "harm_political"
+    }
+   },
+   "4036094be8618ca5": {
+    "f4": {
+     "item_id": "4036094be8618ca5",
+     "field": "f4",
+     "value": "נאסר על נעצור לפגוש בעורך דין",
+     "quote": "נאסר על נעצור לפגוש בעורך דין",
+     "same": "no_lawyer"
+    }
+   },
+   "dd266c0caed05c0b": {
+    "f1": {
+     "item_id": "dd266c0caed05c0b",
+     "field": "f1",
+     "value": "בן כ-20",
+     "quote": "בן כ-20",
+     "same": "age_20"
+    },
+    "f2": {
+     "item_id": "dd266c0caed05c0b",
+     "field": "f2",
+     "value": "חשד שתכנן לפגוע באישיות פוליטית בכירה",
+     "quote": "חשד שתכנן לפגוע באישיות פוליטית בכירה",
+     "same": "harm_political"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "d4fa98e07c97d4dd": [],
+   "a17f2a4ae022f228": [],
+   "8a48a18af8c50ef6": [],
+   "c23f29450f2ccc25": [],
+   "6ef47c6bf19511b6": [],
+   "4036094be8618ca5": [],
+   "dd266c0caed05c0b": []
+  },
+  "in_headline": {
+   "d4fa98e07c97d4dd": [],
+   "a17f2a4ae022f228": [
+    "f1",
+    "f2"
+   ],
+   "8a48a18af8c50ef6": [
+    "f2"
+   ],
+   "c23f29450f2ccc25": [
+    "f2"
+   ],
+   "6ef47c6bf19511b6": [
+    "f1",
+    "f2"
+   ],
+   "4036094be8618ca5": [],
+   "dd266c0caed05c0b": [
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "a6580435e3": {
+  "id": "a6580435e3",
+  "items": [
+   {
+    "id": "4a4fda83f9371cd3",
+    "source": "i24NEWS",
+    "title": "כבר בהפגנה הקרובה במוצ\"ש: המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
+    "summary": "במכתב ששלח ליו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, כתב רנ\"צ לוי כי הוא מברך על קידום של \"כל כלי או אמצעי לשמירה והגנה על שלום הציבור וביטחונו • לדבריו, \"משטרת ישראל תפעל בנחישות למיצוי הדין עם עבריינים ההופכים מחאה לגיטימית להתפרעות אלימה\"",
+    "url": "https://www.i24news.tv/he/news/news/politics/police-chief-orders-action-against-masked-rioters",
+    "published": 1798186759.0,
+    "text": ""
+   },
+   {
+    "id": "b1be61095d99c0bf",
+    "source": "זמן ישראל",
+    "title": "המפכ\"ל: המשטרה תפעל מחר נגד מתפרעים המסתירים את פניהם",
+    "summary": "המפכ\"ל: המשטרה תפעל מחר נגד מתפרעים המסתירים את פניהם זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDc0s1aWx2anFsbkNDbE1HYkx0M1pRMTIwU3M0YzhDM0l4YjVTS2pmZHc5cElhQ2RhdGZuTHk5WnBnUDM3bENESnBfRQ?oc=5",
+    "published": 1798188331.0,
+    "text": ""
+   },
+   {
+    "id": "5f8676c0f6271404",
+    "source": "ישראל היום",
+    "title": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים",
+    "summary": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WN0R0M3RsODctSXp0QzVzdmRoMnJSbVFlMVRpVnpackk1WjVITDAyWVE5WDdIdTltZ3ZFY2RTai15WVRhWjJQMjgyanplWUtqcjFzZlBLUnE0S3ZmVGRQcFFRRm9UT3Q0?oc=5",
+    "published": 1798188334.0,
+    "text": ""
+   },
+   {
+    "id": "2e7b937d69fc425d",
+    "source": "מעריב",
+    "title": "\"נפעל כבר במסגרת המחאה הקרובה\": ההנחיה החדשה של מפכ\"ל המשטרה",
+    "summary": "המפכ\"ל דני לוי הנחה לקדם כלי אכיפה פלילית נגד מתפרעים רעולי פנים כבר במחאה הקרובה בקפלן, אלא שפעילי ימין מזהירים מפני אכיפה בררנית ופגיעה בחופש המחאה. המשטרה נערכת בכוחות מתוגברים",
+    "url": "https://www.maariv.co.il/news/politics/article-1402340",
+    "published": 1798188470.0,
+    "text": ""
+   },
+   {
+    "id": "3c48f7d228bb603e",
+    "source": "סרוגים",
+    "title": "כבר ממחר: ההנחייה הדרמטית של המפכ\"ל להפגנת הימין",
+    "summary": "מפכ\"ל המשטרה דני לוי הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים בהפגנות הימין - כבר מההפגנה הקרובה שתתקיים במוצ\"ש בתל אביב",
+    "url": "https://www.srugim.co.il/101019988-כבר-ממחר-ההנחייה-הדרמטית-של-המפכל-להפגנת",
+    "published": 1798191013.0,
+    "text": ""
+   },
+   {
+    "id": "ede9a8c177e3bb30",
+    "source": "וואלה",
+    "title": "מסיר את הכפפות: ההפתעה שמכין המפכ\"ל למתפרעים",
+    "summary": "בעקבות פנייתה של יו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, הנחה המפכ\"ל דני לוי לקדם כלים לאכיפה פלילית נגד מתפרעים המסתירים את פניהם. כהן ביקשה גם לבחון הטלת קנסות על הורים לקטינים המעורבים באלימות",
+    "url": "https://www.walla.co.il/news/israel/383967753",
+    "published": 1798194780.0,
+    "text": ""
+   },
+   {
+    "id": "edf1473d041b8c53",
+    "source": "כיפה",
+    "title": "בן גביר מאתגר את המפכ\"ל: \"דין טייבה כדין תל אביב\"",
+    "summary": "אחרי שהמפכ\"ל הורה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים בקפלן, השר לשעבר דורש לעצור את רעולי הפנים שתועדו בטייבה. \"אני מצפה מהמפכ\"ל למעשים, לא להצהרות\"",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239748-0/",
+    "published": 1798197852.0,
+    "text": ""
+   },
+   {
+    "id": "3a0537820f37355b",
+    "source": "דבר",
+    "title": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת",
+    "summary": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BRVNpemNRUjBnV2lkVXV2MGVNQjdVTXRZd3ZqeW5fZS14NlVPM1dybHlLSlozdUpFZF9IT1VGcWxkYVJlOVhB?oc=5",
+    "published": 1798202400.0,
+    "text": ""
+   }
+  ],
+  "title": "המפכ\"ל הנחה לקדם אכיפה נגד מתפרעים רעולי פנים בהפגנה הקרובה",
+  "section": "ביטחון",
+  "latest": 1798202400.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "הנחיה נגד רעולי פנים"
+   },
+   {
+    "key": "f2",
+    "label": "מועד הפגנה"
+   },
+   {
+    "key": "f3",
+    "label": "אמצעי אכיפה"
+   },
+   {
+    "key": "f4",
+    "label": "אזהרות בררנות"
+   }
+  ],
+  "table": {
+   "4a4fda83f9371cd3": {
+    "f1": {
+     "item_id": "4a4fda83f9371cd3",
+     "field": "f1",
+     "value": "לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "quote": "לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "same": "enforce_against_face_cover"
+    },
+    "f2": {
+     "item_id": "4a4fda83f9371cd3",
+     "field": "f2",
+     "value": "בהפגנה הקרובה במוצ\"ש",
+     "quote": "בהפגנה הקרובה במוצ\"ש",
+     "same": "protest_next_saturday"
+    }
+   },
+   "b1be61095d99c0bf": {
+    "f1": {
+     "item_id": "b1be61095d99c0bf",
+     "field": "f1",
+     "value": "תפעל מחר נגד מתפרעים המסתירים את פניהם",
+     "quote": "תפעל מחר נגד מתפרעים המסתירים את פניהם",
+     "same": "enforce_against_face_cover"
+    }
+   },
+   "5f8676c0f6271404": {
+    "f1": {
+     "item_id": "5f8676c0f6271404",
+     "field": "f1",
+     "value": "מקדם אכיפה פלילית נגד רעולי פנים",
+     "quote": "מקדם אכיפה פלילית נגד רעולי פנים",
+     "same": "enforce_against_face_cover"
+    }
+   },
+   "2e7b937d69fc425d": {
+    "f1": {
+     "item_id": "2e7b937d69fc425d",
+     "field": "f1",
+     "value": "לקדם כלי אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "quote": "לקדם כלי אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "same": "enforce_against_face_cover"
+    },
+    "f3": {
+     "item_id": "2e7b937d69fc425d",
+     "field": "f3",
+     "value": "אלא שפעילי ימין מזהירים מפני אכיפה בררנית",
+     "quote": "אלא שפעילי ימין מזהירים מפני אכיפה בררנית",
+     "same": "warn_selective_enforcement"
+    }
+   },
+   "3c48f7d228bb603e": {
+    "f1": {
+     "item_id": "3c48f7d228bb603e",
+     "field": "f1",
+     "value": "לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "quote": "לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "same": "enforce_against_face_cover"
+    },
+    "f2": {
+     "item_id": "3c48f7d228bb603e",
+     "field": "f2",
+     "value": "כבר ממחר: ההנחייה הדרמטית של המפכ\"ל להפגנת הימין",
+     "quote": "כבר ממחר: ההנחייה הדרמטית של המפכ\"ל להפגנת הימין",
+     "same": "protest_next_saturday"
+    }
+   },
+   "ede9a8c177e3bb30": {
+    "f1": {
+     "item_id": "ede9a8c177e3bb30",
+     "field": "f1",
+     "value": "לקדם כלים לאכיפה פלילית נגד מתפרעים המסתירים את פניהם",
+     "quote": "לקדם כלים לאכיפה פלילית נגד מתפרעים המסתירים את פניהם",
+     "same": "enforce_against_face_cover"
+    },
+    "f4": {
+     "item_id": "ede9a8c177e3bb30",
+     "field": "f4",
+     "value": "כהן ביקשה גם לבחון הטלת קנסות על הורים לקטינים המעורבים באלימות",
+     "quote": "כהן ביקשה גם לבחון הטלת קנסות על הורים לקטינים המעורבים באלימות",
+     "same": "warn_selective_enforcement"
+    }
+   },
+   "edf1473d041b8c53": {},
+   "3a0537820f37355b": {
+    "f1": {
+     "item_id": "3a0537820f37355b",
+     "field": "f1",
+     "value": "לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "quote": "לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
+     "same": "enforce_against_face_cover"
+    },
+    "f2": {
+     "item_id": "3a0537820f37355b",
+     "field": "f2",
+     "value": "כבר במוצאי שבת",
+     "quote": "כבר במוצאי שבת",
+     "same": "protest_next_saturday"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "4a4fda83f9371cd3": [],
+   "b1be61095d99c0bf": [],
+   "5f8676c0f6271404": [],
+   "2e7b937d69fc425d": [],
+   "3c48f7d228bb603e": [],
+   "ede9a8c177e3bb30": [],
+   "edf1473d041b8c53": [],
+   "3a0537820f37355b": []
+  },
+  "in_headline": {
+   "4a4fda83f9371cd3": [
+    "f1",
+    "f2"
+   ],
+   "b1be61095d99c0bf": [
+    "f1"
+   ],
+   "5f8676c0f6271404": [
+    "f1"
+   ],
+   "2e7b937d69fc425d": [],
+   "3c48f7d228bb603e": [
+    "f2"
+   ],
+   "ede9a8c177e3bb30": [],
+   "edf1473d041b8c53": [],
+   "3a0537820f37355b": [
+    "f1",
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "b1be61095d99c0bf",
+    "field": "f2",
+    "value": "מחר",
+    "quote": "מחר",
+    "same": "protest_next_saturday",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "c425efc4d8": {
+  "id": "c425efc4d8",
+  "items": [
+   {
+    "id": "074c462408366895",
+    "source": "מעריב",
+    "title": "אחרי מות בן ה-12: האזהרה להורים בעקבות התאונה",
+    "summary": "נער בן 12 נהרג בתאונה בין רכב לשני קורקינטים חשמליים בקריית אתא, וארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש. שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
+    "url": "https://www.maariv.co.il/news/israel/article-1402323",
+    "published": 1798184235.0,
+    "text": ""
+   },
+   {
+    "id": "648abfcf47d83015",
+    "source": "ישראל היום",
+    "title": "התאונה הקטלנית בקריית אתא: מעצר הנהג הוארך בשלושה ימים",
+    "summary": "התאונה הקטלנית בקריית אתא: מעצר הנהג הוארך בשלושה ימים היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpZ1hrSWNsNEpCTl84dXVXcUNsMl9PT1l3VlJQM2VlWE5QR1JWUnFKcHVKU2tMclE2U2w5aTd6OVZKY2t3eGN0ZDhQbU1tWGc1Wk51NUljSW9GbV8yXzlfdk1iVFBNZXM?oc=5",
+    "published": 1798188477.0,
+    "text": ""
+   },
+   {
+    "id": "d46b9eed75577a24",
+    "source": "ערוץ 7",
+    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונה בקריית אתא",
+    "summary": "<p>אליאב אליקשוילי, בן 12 מקריית אתא, הוא הילד שנדרס למוות בתאונת הדרכים הקשה שאירעה אמש בעיר.</p>",
+    "url": "https://www.inn.co.il/flashes/1147823",
+    "published": 1798190580.0,
+    "text": ""
+   },
+   {
+    "id": "1d17a561175808fa",
+    "source": "וואלה",
+    "title": "אליאב בן ה-12 נדרס למוות על קורקינט: אין מילים לתאר את הכאב",
+    "summary": "אליאב אליקשוילי יובא היום למנוחות לאחר שנהרג בתאונת הדרכים הקטלנית. ארבעה ילדים עדיין מאושפזים ברמב\"ם, אחד מהם במצב אנוש. מעצרו של הנהג החשוד הוארך בשלושה ימים",
+    "url": "https://www.walla.co.il/news/israel/383967755",
+    "published": 1798190934.0,
+    "text": ""
+   },
+   {
+    "id": "6c457cee282e6780",
+    "source": "ערוץ 14",
+    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס",
+    "summary": "אליאב בן ה-12 נהרג בתאונה בקריית אתא, צו מעצר הוגש נגד הדורס C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ac2l3U2hoMFA4LUJBQzNjV1RubEp5andSUjBtMTZlcDMxZEJvNnEwZlowWWZYOFlMZFVhQThCa0xNLUkwMThwS2xHQmlOZw?oc=5",
+    "published": 1798191201.0,
+    "text": ""
+   },
+   {
+    "id": "836b1d4d32695705",
+    "source": "i24NEWS",
+    "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא; הוארך מעצר הנהג, נבדק חשד שהיה תחת השפעת סמים",
+    "summary": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
+    "url": "https://www.i24news.tv/he/news/news/criminal/kiryat-ata-crash-driver-remand-extended-drugs",
+    "published": 1798191648.0,
+    "text": ""
+   },
+   {
+    "id": "aaa7b8df4d837c99",
+    "source": "דבר",
+    "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים",
+    "summary": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא, הנהג הפוגע חשוד שנהג בהשפעת סמים אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3d2V6VHpCLWRSR3JBVEJyaktIaHJIYkdXNklLSUM4OGp0aWNlWWYzRVhic2t3YlRKYTVMVEVjdmlQWVpNak1V?oc=5",
+    "published": 1798193700.0,
+    "text": ""
+   }
+  ],
+  "title": "אליאב אליקשוילי בן ה-12 נהרג בתאונת דרכים בקריית אתא",
+  "section": "חדשות בארץ",
+  "latest": 1798193700.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות הילד שנהרג"
+   },
+   {
+    "key": "f2",
+    "label": "סוג התאונה ומעורבים"
+   },
+   {
+    "key": "f3",
+    "label": "מצב הפצועים"
+   },
+   {
+    "key": "f4",
+    "label": "מעצר הנהג והחשד"
+   }
+  ],
+  "table": {
+   "074c462408366895": {
+    "f1": {
+     "item_id": "074c462408366895",
+     "field": "f1",
+     "value": "נער בן 12 נהרג",
+     "quote": "נער בן 12 נהרג",
+     "same": "child_dead_12"
+    },
+    "f2": {
+     "item_id": "074c462408366895",
+     "field": "f2",
+     "value": "בתאונה בין רכב לשני קורקינטים חשמליים",
+     "quote": "בתאונה בין רכב לשני קורקינטים חשמליים",
+     "same": "accident_vehicle_scooters"
+    },
+    "f3": {
+     "item_id": "074c462408366895",
+     "field": "f3",
+     "value": "ארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש",
+     "quote": "ארבעה נערים נוספים מאושפזים, אחד מהם במצב אנוש",
+     "same": "four_injured_one_critical"
+    },
+    "f4": {
+     "item_id": "074c462408366895",
+     "field": "f4",
+     "value": "שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
+     "quote": "שלושה חשודים נעצרו, בהם הנהג בן ה-34 המוכר למשטרה",
+     "same": "three_suspects_arrested_driver_34"
+    }
+   },
+   "648abfcf47d83015": {
+    "f4": {
+     "item_id": "648abfcf47d83015",
+     "field": "f4",
+     "value": "מעצר הנהג הוארך בשלושה ימים",
+     "quote": "מעצר הנהג הוארך בשלושה ימים",
+     "same": "three_suspects_arrested_driver_34"
+    }
+   },
+   "d46b9eed75577a24": {
+    "f1": {
+     "item_id": "d46b9eed75577a24",
+     "field": "f1",
+     "value": "אליאב אליקשוילי בן ה-12 נהרג",
+     "quote": "אליאב אליקשוילי בן ה-12 נהרג",
+     "same": "child_dead_12"
+    }
+   },
+   "1d17a561175808fa": {
+    "f1": {
+     "item_id": "1d17a561175808fa",
+     "field": "f1",
+     "value": "אליאב בן ה-12 נדרס למוות",
+     "quote": "אליאב בן ה-12 נדרס למוות",
+     "same": "child_dead_12"
+    }
+   },
+   "6c457cee282e6780": {
+    "f1": {
+     "item_id": "6c457cee282e6780",
+     "field": "f1",
+     "value": "אליאב בן ה-12 נהרג בתאונה",
+     "quote": "אליאב בן ה-12 נהרג בתאונה",
+     "same": "child_dead_12"
+    }
+   },
+   "836b1d4d32695705": {
+    "f1": {
+     "item_id": "836b1d4d32695705",
+     "field": "f1",
+     "value": "אליאב בן ה-12 נהרג בתאונה",
+     "quote": "אליאב בן ה-12 נהרג בתאונה",
+     "same": "child_dead_12"
+    },
+    "f3": {
+     "item_id": "836b1d4d32695705",
+     "field": "f3",
+     "value": "ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה",
+     "quote": "ארבעה פצועים עדיין מאושפזים בבי\"ח רמב\"ם - אחד במצב אנוש ואחד במצב קשה",
+     "same": "four_injured_one_critical_one_severe"
+    }
+   },
+   "aaa7b8df4d837c99": {
+    "f1": {
+     "item_id": "aaa7b8df4d837c99",
+     "field": "f1",
+     "value": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים",
+     "quote": "אליאב אליקשוילי בן ה-12 נהרג בתאונת הדרכים בקריית אתא",
+     "same": "child_dead_12"
+    },
+    "f4": {
+     "item_id": "aaa7b8df4d837c99",
+     "field": "f4",
+     "value": "הנהג הפוגע חשוד שנהג בהשפעת סמים",
+     "quote": "הנהג הפוגע חשוד שנהג בהשפעת סמים",
+     "same": "driver_suspected_drugs"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": true
+  },
+  "outliers": {
+   "074c462408366895": [],
+   "648abfcf47d83015": [],
+   "d46b9eed75577a24": [],
+   "1d17a561175808fa": [],
+   "6c457cee282e6780": [],
+   "836b1d4d32695705": [],
+   "aaa7b8df4d837c99": [
+    "f4"
+   ]
+  },
+  "in_headline": {
+   "074c462408366895": [],
+   "648abfcf47d83015": [
+    "f4"
+   ],
+   "d46b9eed75577a24": [
+    "f1"
+   ],
+   "1d17a561175808fa": [
+    "f1"
+   ],
+   "6c457cee282e6780": [
+    "f1"
+   ],
+   "836b1d4d32695705": [
+    "f1"
+   ],
+   "aaa7b8df4d837c99": [
+    "f1",
+    "f4"
+   ]
+  },
+  "gap_count": 1,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "39976bed60": {
+  "id": "39976bed60",
+  "items": [
+   {
+    "id": "70757e9e1e833225",
+    "source": "כיפה",
+    "title": "עם סופות רעמים: הגשם חוזר לשני אזורים מרכזיים | תחזית מזג אוויר",
+    "summary": "בשבת תחול ירידה ניכרת בטמפרטורות וייתכן גשם קל. ביום שני לקראת הצהריים יחל לרדת בצפון גשם מלווה בסופות רעמים שיתפשט בהדרגה למרכז. בחרמון יירד שלג",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%9E%D7%96%D7%92-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8/1239747-0/",
+    "published": 1798197600.0,
+    "text": ""
+   },
+   {
+    "id": "19ced974f5aefeae",
+    "source": "ישראל היום",
+    "title": "משיאי חום היסטוריים לשלג בחרמון: המהפך מתחיל היום | תחזית מזג האוויר",
+    "summary": "משיאי חום היסטוריים לשלג בחרמון: המהפך מתחיל היום | תחזית מזג האוויר היום",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XZ2VVd1FsSmt1QzlBZG1CMVpqbmk4VlBIU1ZjVnZIOFNKMDQ5eVBBU0RrUHhhaU8tNE9NNWRPOUZGRlMxY1hXMHJHMFBUZnZYa1doU05UV1dXeTRFR0V0c0wtYWs?oc=5",
+    "published": 1798255020.0,
+    "text": ""
+   },
+   {
+    "id": "7be778a2a6f74c53",
+    "source": "הארץ",
+    "title": "תחזית מזג האוויר: ירידה בטמפרטורות והיתכנות לגשם קל",
+    "summary": "תחזית מזג האוויר: ירידה בטמפרטורות והיתכנות לגשם קל הארץ",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVdOaDg1VXI5WXA3Qm01R0pFQzhGRkRoNFlRRVltUWt6TDZJY1lsd0tjOWJ2NkVUZWZwNVhGdEU1bW5rRU4xMVZWdWR1d0hyU2pRcWZpUS1DcE5RVjEweG13UF9aRjN0Tk9FOVZGTXhINkFCaVhQNUF4Nk5DR0wyUEZ0ME1iZ0FNaUw3RVFiQVM3OUgzbGtJenVpXzktdw?oc=5",
+    "published": 1798255620.0,
+    "text": ""
+   },
+   {
+    "id": "9ff96de8b52b2d38",
+    "source": "וואלה",
+    "title": "מזג האוויר משנה כיוון: כך ייראו הימים הקרובים | תחזית",
+    "summary": "בשבת תורגש התקררות אך הטמפרטורות עדיין יהיו גבוהות מהרגיל. בראשון הירידה תימשך, ובשני צפויים גשמים בצפון ובהמשך במרכז, סופות רעמים, רוחות עזות ושלג בחרמון. חשש מהצפות בחוף הצפוני ומסופות חול בדרום",
+    "url": "https://www.walla.co.il/news/israel/383967805",
+    "published": 1798257533.0,
+    "text": ""
+   },
+   {
+    "id": "075f7bd6c981a8f6",
+    "source": "מעריב",
+    "title": "שיאי החום לדצמבר נשברו - היום מתחיל המהפך | תחזית מזג האוויר",
+    "summary": "לאחר הימים החמים, שבמהלכם נשברו שיאי חום לסוף דצמבר - מגיע מהפך במזג האוויר בדמות ירידה בטמפרטורות, רוחות וגשמים. בהמשך השבוע ייתכנו הצפות עירוניות מקומיות",
+    "url": "https://www.maariv.co.il/news/weather/article-1402426",
+    "published": 1798257638.0,
+    "text": ""
+   },
+   {
+    "id": "0b61340d5c8c8138",
+    "source": "דבר",
+    "title": "מזג האוויר: ירידה בטמפרטורות וגשם מקומי קל בצפון ובמרכז",
+    "summary": "מזג האוויר: ירידה בטמפרטורות וגשם מקומי קל בצפון ובמרכז אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jSjdEekZDX0ExMEd2SVRDSkRFeE11RXJlY3d0ZWE4eW54cWw1aEZSV3h4VjZOUG4tRnBFWmdMd0ZkcXg5YTk0?oc=5",
+    "published": 1798263060.0,
+    "text": ""
+   }
+  ],
+  "title": "מזג האוויר: גשם, סופות רעמים ושלג בחרמון צפוי",
+  "section": "חדשות בארץ",
+  "latest": 1798263060.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תחזית מזג אוויר עיקרית"
+   },
+   {
+    "key": "f2",
+    "label": "תאריכים ואזורים"
+   },
+   {
+    "key": "f3",
+    "label": "סוגי תנאי מזג אוויר"
+   }
+  ],
+  "table": {
+   "70757e9e1e833225": {
+    "f1": {
+     "item_id": "70757e9e1e833225",
+     "field": "f1",
+     "value": "ירידה ניכרת בטמפרטורות וייתכן גשם קל",
+     "quote": "ירידה ניכרת בטמפרטורות וייתכן גשם קל",
+     "same": "weather_forecast_main"
+    },
+    "f2": {
+     "item_id": "70757e9e1e833225",
+     "field": "f2",
+     "value": "בשבת תחול ירידה ניכרת בטמפרטורות",
+     "quote": "בשבת תחול ירידה ניכרת בטמפרטורות",
+     "same": "weather_forecast_main"
+    },
+    "f3": {
+     "item_id": "70757e9e1e833225",
+     "field": "f3",
+     "value": "ייתכן גשם קל",
+     "quote": "ייתכן גשם קל",
+     "same": "weather_forecast_main"
+    }
+   },
+   "19ced974f5aefeae": {
+    "f1": {
+     "item_id": "19ced974f5aefeae",
+     "field": "f1",
+     "value": "משיאי חום היסטוריים לשלג בחרמון: המהפך מתחיל היום",
+     "quote": "משיאי חום היסטוריים לשלג בחרמון: המהפך מתחיל היום",
+     "same": "weather_forecast_main"
+    },
+    "f2": {
+     "item_id": "19ced974f5aefeae",
+     "field": "f2",
+     "value": "שלג בחרמון",
+     "quote": "שלג בחרמון",
+     "same": "weather_forecast_main"
+    }
+   },
+   "7be778a2a6f74c53": {
+    "f1": {
+     "item_id": "7be778a2a6f74c53",
+     "field": "f1",
+     "value": "ירידה בטמפרטורות והיתכנות לגשם קל",
+     "quote": "ירידה בטמפרטורות והיתכנות לגשם קל",
+     "same": "weather_forecast_main"
+    }
+   },
+   "9ff96de8b52b2d38": {
+    "f1": {
+     "item_id": "9ff96de8b52b2d38",
+     "field": "f1",
+     "value": "בשבת תורגש התקררות אך הטמפרטורות עדיין יהיו גבוהות מהרגיל",
+     "quote": "בשבת תורגש התקררות אך הטמפרטורות עדיין יהיו גבוהות מהרגיל",
+     "same": "weather_forecast_main"
+    },
+    "f2": {
+     "item_id": "9ff96de8b52b2d38",
+     "field": "f2",
+     "value": "גשמים בצפון ובהמשך במרכז, סופות רעמים, רוחות עזות ושלג בחרמון",
+     "quote": "גשמים בצפון ובהמשך במרכז, סופות רעמים, רוחות עזות ושלג בחרמון",
+     "same": "weather_forecast_main"
+    }
+   },
+   "075f7bd6c981a8f6": {
+    "f1": {
+     "item_id": "075f7bd6c981a8f6",
+     "field": "f1",
+     "value": "לאחר הימים החמים, שבמהלכם נשברו שיאי חום לסוף דצמבר",
+     "quote": "לאחר הימים החמים, שבמהלכם נשברו שיאי חום לסוף דצמבר",
+     "same": "weather_forecast_main"
+    },
+    "f3": {
+     "item_id": "075f7bd6c981a8f6",
+     "field": "f3",
+     "value": "ירידה בטמפרטורות, רוחות וגשמים",
+     "quote": "ירידה בטמפרטורות, רוחות וגשמים",
+     "same": "weather_forecast_main"
+    }
+   },
+   "0b61340d5c8c8138": {
+    "f1": {
+     "item_id": "0b61340d5c8c8138",
+     "field": "f1",
+     "value": "ירידה בטמפרטורות וגשם מקומי קל בצפון ובמרכז",
+     "quote": "ירידה בטמפרטורות וגשם מקומי קל בצפון ובמרכז",
+     "same": "weather_forecast_main"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "70757e9e1e833225": [],
+   "19ced974f5aefeae": [],
+   "7be778a2a6f74c53": [],
+   "9ff96de8b52b2d38": [],
+   "075f7bd6c981a8f6": [],
+   "0b61340d5c8c8138": []
+  },
+  "in_headline": {
+   "70757e9e1e833225": [],
+   "19ced974f5aefeae": [
+    "f1",
+    "f2"
+   ],
+   "7be778a2a6f74c53": [
+    "f1"
+   ],
+   "9ff96de8b52b2d38": [],
+   "075f7bd6c981a8f6": [],
+   "0b61340d5c8c8138": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "f98004c247": {
+  "id": "f98004c247",
+  "items": [
+   {
+    "id": "a3ac398270f0b74d",
+    "source": "וואלה",
+    "title": "אוהדי הפועל פתח תקוה פרצו פעמיים לדשא, המשחק פוצץ",
+    "summary": "עשרות אוהדים לא עמדו בהשפלה במהלך ה-5:1 בגביע המדינה מול הפועל ראשון לציון מהליגה הלאומית וניסו להתעמת עם השחקנים, שלא עלו בחזרה לדשא",
+    "url": "https://sports.walla.co.il/item/3880640",
+    "published": 1798206959.0,
+    "text": ""
+   },
+   {
+    "id": "7fb8069c89baf908",
+    "source": "ישראל היום",
+    "title": "כולל בליגת העל: העונש הצפוי להפועל פתח תקווה על פיצוץ משחק הגביע",
+    "summary": "כולל בליגת העל: העונש הצפוי להפועל פתח תקווה על פיצוץ משחק הגביע היום",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uOVVlTUVVdVVaZUVWSHp4alllaVRJdmJjUVl5c1EzbVItbVpfVVF1WExXSkxLY1FkZlp3WXVsRktzYmFzY1lxVFIwbXh5YjZyLUdiS20zS19PNS02Q2M0amJqWTUzM0UwQ2V3LXYxTklGRW5iZ3c?oc=5",
+    "published": 1798208836.0,
+    "text": ""
+   },
+   {
+    "id": "b36a235b9e759a30",
+    "source": "הארץ",
+    "title": "גביע: אוהדי הפועל פ\"ת פרצו למגרש בפיגור 5:1 מול ראשל\"צ, המשחק פוצץ",
+    "summary": "גביע: אוהדי הפועל פ\"ת פרצו למגרש בפיגור 5:1 מול ראשל\"צ, המשחק פוצץ הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLVdqSmhkZ01aYzgwc2pRUmxLNHV4YjN5eGlaQkd3eklVQV9rQ3ptM202c1RrRzVHdDIyb2ZFMURjTnp1RXI0ZHdMdndzem1ta1d3aXFkT2VIWXZfY2t1Njh6dUdVeEdFVW5qbmJRYkd4RldTR19PXzBrTkd0WC02b2dUa2VuVVBCOHdZSXNKUG5wRGdCT1dfTFJnRVdHZWJON3lTc3JHTQ?oc=5",
+    "published": 1798212420.0,
+    "text": ""
+   },
+   {
+    "id": "033cc345c6699a02",
+    "source": "i24NEWS",
+    "title": "כאוס בגביע המדינה: שלושה חשודים נעצרו בחשד למעורבות במהומות - המשחק פוצץ",
+    "summary": "במצב של 5:1 לזכות הפועל ראשון לציון, אוהדי הפועל פתח תקווה פרצו לכר הדשא ותקפו את שחקני קבוצתם • על פי הדיווחים, חלק מהמתפרעים גם נכנסו לחדרי ההלבשה, תקפו עובדי מועדון והשליכו כיסאות • תיעוד",
+    "url": "https://www.i24news.tv/he/news/sport/petah-tikva-fans-storm-pitch-state-cup-abandoned",
+    "published": 1798232100.0,
+    "text": ""
+   },
+   {
+    "id": "b6cb870f01d62f19",
+    "source": "ערוץ 14",
+    "title": "הפועל פתח תקווה נגד מכבי חיפה - מאזן עימותים",
+    "summary": "הפועל פתח תקווה נגד מכבי חיפה - מאזן עימותים C14",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VQzdKcjUtd2ZtNEZpbDUzMUJDQjYxbDA2em5GMU9XdnIyMkRXV2pSREIyanhVaWFCUEhVcEhpbXdfazVUX1BhQ2FJMnlEdHpLMUUwTFdVWi1meDBPVmVfNDU0WXM1Y01ha3ZxYXBubk1mSnhSLXkxOVdDRQ?oc=5",
+    "published": 1798247884.0,
+    "text": ""
+   }
+  ],
+  "title": "אוהדי הפועל פתח תקוה פרצו פעמיים לדשא והמשחק פוצץ",
+  "section": "חדשות",
+  "latest": 1798247884.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות הקבוצות והמצב"
+   },
+   {
+    "key": "f2",
+    "label": "מהות הפריצה והנזק"
+   },
+   {
+    "key": "f3",
+    "label": "תוצאת המשחק והעונש הצפוי"
+   }
+  ],
+  "table": {
+   "a3ac398270f0b74d": {
+    "f1": {
+     "item_id": "a3ac398270f0b74d",
+     "field": "f1",
+     "value": "אוהדי הפועל פתח תקוה פרצו פעמיים לדשא",
+     "quote": "אוהדי הפועל פתח תקוה פרצו פעמיים לדשא",
+     "same": "fans_storm_field"
+    },
+    "f2": {
+     "item_id": "a3ac398270f0b74d",
+     "field": "f2",
+     "value": "במהלך ה-5:1 בגביע המדינה מול הפועל ראשון לציון מהליגה הלאומית",
+     "quote": "במהלך ה-5:1 בגביע המדינה מול הפועל ראשון לציון מהליגה הלאומית",
+     "same": "fans_storm_field"
+    }
+   },
+   "7fb8069c89baf908": {
+    "f3": {
+     "item_id": "7fb8069c89baf908",
+     "field": "f3",
+     "value": "העונש הצפוי להפועל פתח תקווה על פיצוץ משחק הגביע",
+     "quote": "העונש הצפוי להפועל פתח תקווה על פיצוץ משחק הגביע",
+     "same": "punishment_expected_pt"
+    }
+   },
+   "b36a235b9e759a30": {
+    "f1": {
+     "item_id": "b36a235b9e759a30",
+     "field": "f1",
+     "value": "גביע: אוהדי הפועל פ\"ת פרצו למגרש בפיגור 5:1 מול ראשל\"צ, המשחק פוצץ",
+     "quote": "גביע: אוהדי הפועל פ\"ת פרצו למגרש בפיגור 5:1 מול ראשל\"צ, המשחק פוצץ",
+     "same": "fans_storm_field"
+    }
+   },
+   "033cc345c6699a02": {
+    "f1": {
+     "item_id": "033cc345c6699a02",
+     "field": "f1",
+     "value": "במצב של 5:1 לזכות הפועל ראשון לציון, אוהדי הפועל פתח תקווה פרצו לכר הדשא",
+     "quote": "במצב של 5:1 לזכות הפועל ראשון לציון, אוהדי הפועל פתח תקווה פרצו לכר הדשא",
+     "same": "fans_storm_field"
+    },
+    "f3": {
+     "item_id": "033cc345c6699a02",
+     "field": "f3",
+     "value": "תיעוד",
+     "quote": "תיעוד",
+     "same": "punishment_expected_pt"
+    }
+   },
+   "b6cb870f01d62f19": {
+    "f1": {
+     "item_id": "b6cb870f01d62f19",
+     "field": "f1",
+     "value": "הפועל פתח תקווה נגד מכבי חיפה - מאזן עימותים",
+     "quote": "הפועל פתח תקווה נגד מכבי חיפה - מאזן עימותים",
+     "same": "fans_storm_field"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "a3ac398270f0b74d": [],
+   "7fb8069c89baf908": [],
+   "b36a235b9e759a30": [],
+   "033cc345c6699a02": [],
+   "b6cb870f01d62f19": []
+  },
+  "in_headline": {
+   "a3ac398270f0b74d": [
+    "f1"
+   ],
+   "7fb8069c89baf908": [
+    "f3"
+   ],
+   "b36a235b9e759a30": [
+    "f1"
+   ],
+   "033cc345c6699a02": [],
+   "b6cb870f01d62f19": [
+    "f1"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "51a6913afd": {
+  "id": "51a6913afd",
+  "items": [
+   {
+    "id": "25e90f4ce68200b7",
+    "source": "דבר",
+    "title": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה",
+    "summary": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1VXhzckVfTDkwM1lvazBwVjdDRnRVX05FZkVTbUdFMDNDTWlqWklBVU5ZeS1LckVTeTE3UFRVR09OTkZtZHlV?oc=5",
+    "published": 1798194540.0,
+    "text": ""
+   },
+   {
+    "id": "886969ccb956ba1b",
+    "source": "סרוגים",
+    "title": "באורך מאות מטרים: צה\"ל השמיד 5 מנהרות טרור של חיזבאללה בדרום לבנון",
+    "summary": "צה\"ל השמיד תשתית של חמישה תוואים תת-קרקעיים של חיזבאללה, שהוקמו בשטח סבוך ומורכב בעומק המרחב הבטחוני בדרום לבנון. במנהרות אותרו עשרות אמצעי לחימה שונים",
+    "url": "https://www.srugim.co.il/101019992-באורך-מאות-מטרים-צהל-השמיד-5-מנהרות-טרור",
+    "published": 1798199898.0,
+    "text": ""
+   },
+   {
+    "id": "80d2b036192d7a95",
+    "source": "ישראל היום",
+    "title": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה",
+    "summary": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה היום",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wLTB0bGpaQzBmaV82VG1UdkM1R1NST2VkMEhidF9hUVQ0X0lYLTRNcnN1dnU5QzRnRkMtWTBLd3pDUU11b3VGNDhMRnZGSksxRHNhbWVMVVJ6bnV5Zi1DS2VqbkFYdXNIMU80?oc=5",
+    "published": 1798199972.0,
+    "text": ""
+   },
+   {
+    "id": "a5999e6f9578720d",
+    "source": "וואלה",
+    "title": "מבוך תת קרקעי: המבצע הרגיש נגד חיזבאללה",
+    "summary": "במבצע שנמשך שבועיים, השמידו כוחות צה\"ל חמישה תוואים תת-קרקעיים בדרום לבנון, שנבנו לאורך שנים וכללו חדרי שינה ותשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים נגד הכוחות",
+    "url": "https://www.walla.co.il/news/military/383967770",
+    "published": 1798200000.0,
+    "text": ""
+   },
+   {
+    "id": "e41bfa83bce407a1",
+    "source": "גלובס",
+    "title": "השב\"כ \"נכנס לתמונה\": יתערב בטיפול בגל ההסתה כלפי ערבים",
+    "summary": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון • המסר הסיני לישראל ולארה\"ב: רוצים להשתתף בשיקום עזה • צה\"ל והשב\"כ חיסלו 3 מחבלי חמאס ברצועת עזה, בהם מחבל שפשט לקיבוץ בארי • תחקיר צה\"ל: החטוף תמיר נמרודי ז\"ל ככל הנראה נהרג מתקיפה אווירית ישראלית • טראמפ: \"האנשים שאומרים שהמתקפה על איראן הייתה טעות - טיפשים\" • עדכונים שוטפים",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001569034",
+    "published": 1798231800.0,
+    "text": ""
+   }
+  ],
+  "title": "צה\"ל השמיד תשתית תת-קרקעית של חיזבאללה וחמאס",
+  "section": "ביטחון",
+  "latest": 1798231800.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תקיפות וחיסולים"
+   },
+   {
+    "key": "f2",
+    "label": "מטרות ותוצאות"
+   },
+   {
+    "key": "f3",
+    "label": "גורמים מעורבים"
+   },
+   {
+    "key": "f4",
+    "label": "הערות נוספות"
+   }
+  ],
+  "table": {
+   "25e90f4ce68200b7": {
+    "f1": {
+     "item_id": "25e90f4ce68200b7",
+     "field": "f1",
+     "value": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה",
+     "quote": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון ושני אתרים לייצור נשק בעזה",
+     "same": "idf_strikes_5_tunnels_2_sites"
+    },
+    "f3": {
+     "item_id": "25e90f4ce68200b7",
+     "field": "f3",
+     "value": "אתרים לייצור נשק בעזה",
+     "quote": "אתרים לייצור נשק בעזה",
+     "same": "targets_gaza"
+    }
+   },
+   "886969ccb956ba1b": {
+    "f1": {
+     "item_id": "886969ccb956ba1b",
+     "field": "f1",
+     "value": "צה\"ל השמיד תשתית של חמישה תוואים תת-קרקעיים של חיזבאללה",
+     "quote": "צה\"ל השמיד תשתית של חמישה תוואים תת-קרקעיים של חיזבאללה",
+     "same": "idf_strikes_5_tunnels_2_sites"
+    },
+    "f2": {
+     "item_id": "886969ccb956ba1b",
+     "field": "f2",
+     "value": "במנהרות אותרו עשרות אמצעי לחימה שונים",
+     "quote": "במנהרות אותרו עשרות אמצעי לחימה שונים",
+     "same": "tunnels_found_weapons"
+    }
+   },
+   "80d2b036192d7a95": {
+    "f1": {
+     "item_id": "80d2b036192d7a95",
+     "field": "f1",
+     "value": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה",
+     "quote": "חדרי שינה, עמדות ומטענים: צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה",
+     "same": "idf_strikes_5_tunnels_2_sites"
+    },
+    "f2": {
+     "item_id": "80d2b036192d7a95",
+     "field": "f2",
+     "value": "חדרי שינה, עמדות ומטענים",
+     "quote": "חדרי שינה, עמדות ומטענים",
+     "same": "tunnels_found_weapons"
+    }
+   },
+   "a5999e6f9578720d": {
+    "f1": {
+     "item_id": "a5999e6f9578720d",
+     "field": "f1",
+     "value": "במבצע שנמשך שבועיים, השמידו כוחות צה\"ל חמישה תוואים תת-קרקעיים בדרום לבנון",
+     "quote": "במבצע שנמשך שבועיים, השמידו כוחות צה\"ל חמישה תוואים תת-קרקעיים בדרום לבנון",
+     "same": "idf_strikes_5_tunnels_2_sites"
+    },
+    "f2": {
+     "item_id": "a5999e6f9578720d",
+     "field": "f2",
+     "value": "תשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים נגד הכוחות",
+     "quote": "תשתיות שנועדו לשמש מחסה ונקודת מוצא למארבים נגד הכוחות",
+     "same": "tunnels_found_weapons"
+    }
+   },
+   "e41bfa83bce407a1": {
+    "f3": {
+     "item_id": "e41bfa83bce407a1",
+     "field": "f3",
+     "value": "חיסלו 3 מחבלי חמאס ברצועת עזה, בהם מחבל שפשט לקיבוץ בארי",
+     "quote": "חיסלו 3 מחבלי חמאס ברצועת עזה, בהם מחבל שפשט לקיבוץ בארי",
+     "same": "targets_gaza"
+    },
+    "f4": {
+     "item_id": "e41bfa83bce407a1",
+     "field": "f4",
+     "value": "תחקיר צה\"ל: החטוף תמיר נמרודי ז\"ל ככל הנראה נהרג מתקיפה אווירית ישראלית",
+     "quote": "תחקיר צה\"ל: החטוף תמיר נמרודי ז\"ל ככל הנראה נהרג מתקיפה אווירית ישראלית",
+     "same": "additional_info"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "25e90f4ce68200b7": [],
+   "886969ccb956ba1b": [],
+   "80d2b036192d7a95": [],
+   "a5999e6f9578720d": [],
+   "e41bfa83bce407a1": []
+  },
+  "in_headline": {
+   "25e90f4ce68200b7": [
+    "f1",
+    "f3"
+   ],
+   "886969ccb956ba1b": [],
+   "80d2b036192d7a95": [
+    "f1",
+    "f2"
+   ],
+   "a5999e6f9578720d": [],
+   "e41bfa83bce407a1": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "e41bfa83bce407a1",
+    "field": "f1",
+    "value": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון • ... צה\"ל והשב\"כ חיסלו 3 מחבלי חמאס ברצועת עזה",
+    "quote": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון • ... צה\"ל והשב\"כ חיסלו 3 מחבלי חמאס ברצועת עזה",
+    "same": "idf_strikes_5_tunnels_2_sites",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "b436004bfa": {
+  "id": "b436004bfa",
+  "items": [
+   {
+    "id": "d10cbf0afbb75f07",
+    "source": "ערוץ 14",
+    "title": "סגירת חשבון בעזה: מחבלי הנוח'בה שפשטו לישראל חוסלו",
+    "summary": "סגירת חשבון בעזה: מחבלי הנוח'בה שפשטו לישראל חוסלו C14",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84ZFBsUWIxdmkzRDFXZTJ0TjJ1YkxmNTJXRmppS29OMUpvN1Fqa3otSzQ4RDBNNzk0eVRmX0lPcV9iWEtSa2Y1WF9FWHZmQQ?oc=5",
+    "published": 1798182655.0,
+    "text": ""
+   },
+   {
+    "id": "50767d591aac21ce",
+    "source": "ישראל היום",
+    "title": "שלושה מחבלי חמאס חוסלו בעזה: אחד מהם פשט על בארי ב-7 באוקטובר",
+    "summary": "זיאד צאלחי עמד בראש חולייה שפשטה לקיבוץ, ומואמן אבו עאבד היה סגן מפקד מחלקת נוח'בה • המחוסל השלישי, יוסף תאיה, שימש מפקד מחלקה בזרוע הצבאית • בצה\"ל ובשב\"כ מסרו: פעלו לשיקום חמאס, \"תוך הפרה שיטתית של הסכם הפסקת האש\"",
+    "url": "https://www.israelhayom.co.il/news/defense/article/22139202",
+    "published": 1798183191.0,
+    "text": ""
+   },
+   {
+    "id": "94a2709ea30a2709",
+    "source": "כיפה",
+    "title": "צה\"ל: חיסלנו שלושה מחבלי חמאס ברצועה, שניים מהם השתתפו ב-7 באוקטובר",
+    "summary": "",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%9E%D7%91%D7%96%D7%A7%D7%99%D7%9D/1239726-0/",
+    "published": 1798183611.0,
+    "text": ""
+   },
+   {
+    "id": "ce3e9659b4435959",
+    "source": "דבר",
+    "title": "דובר צה\"ל: חוסלו שלושה מחבלי חמאס, בהם ראש חוליה שפשט לבארי ב-7 באוקטובר",
+    "summary": "דובר צה\"ל: חוסלו שלושה מחבלי חמאס, בהם ראש חוליה שפשט לבארי ב-7 באוקטובר אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tdEVFX29Nc0dtWEJGeE1vd2JqSXE0UWg2aDktZk15MmUzU3VUUDdEMklnV25aa19RaGtUNXprcEJyUnZjekpF?oc=5",
+    "published": 1798185240.0,
+    "text": ""
+   }
+  ],
+  "title": "חיסול מחבלים ברצועת עזה",
+  "section": "ביטחון",
+  "latest": 1798185240.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "Number killed"
+   },
+   {
+    "key": "f2",
+    "label": "Infiltration on Oct 7"
+   },
+   {
+    "key": "f3",
+    "label": "Names of killed"
+   },
+   {
+    "key": "f4",
+    "label": "Ceasefire/quote"
+   }
+  ],
+  "table": {
+   "d10cbf0afbb75f07": {},
+   "50767d591aac21ce": {
+    "f1": {
+     "item_id": "50767d591aac21ce",
+     "field": "f1",
+     "value": "המחוסל השלישי",
+     "quote": "זיאד צאלחי עמד בראש חולייה שפשטה לקיבוץ, ומואמן אבו עאבד היה סגן מפקד מחלקת נוח'בה • המחוסל השלישי, יוסף תאיה, שימש מפקד מחלקה בזרוע הצבאית • בצה\"ל ובשב\"כ מסרו: פעלו לשיקום חמאס, \"תוך הפרה שיטתית של הסכם הפסקת האש\"",
+     "same": "3 killed"
+    },
+    "f3": {
+     "item_id": "50767d591aac21ce",
+     "field": "f3",
+     "value": "זיאד צאלחי",
+     "quote": "זיאד צאלחי עמד בראש חולייה שפשטה לקיבוץ, ומואמן אבו עאבד היה סגן מפקד מחלקת נוח'בה • המחוסל השלישי, יוסף תאיה, שימש מפקד מחלקה בזרוע הצבאית • בצה\"ל ובשב\"כ מסרו: פעלו לשיקום חמאס, \"תוך הפרה שיטתית של הסכם הפסקת האש\"",
+     "same": "killed names"
+    },
+    "f4": {
+     "item_id": "50767d591aac21ce",
+     "field": "f4",
+     "value": "הפרה שיטתית של הסכם הפסקת האש",
+     "quote": "זיאד צאלחי עמד בראש חולייה שפשטה לקיבוץ, ומואמן אבו עאבד היה סגן מפקד מחלקת נוח'בה • המחוסל השלישי, יוסף תאיה, שימש מפקד מחלקה בזרוע הצבאית • בצה\"ל ובשב\"כ מסרו: פעלו לשיקום חמאס, \"תוך הפרה שיטתית של הסכם הפסקת האש\"",
+     "same": "ceasefire breach quote"
+    }
+   },
+   "94a2709ea30a2709": {},
+   "ce3e9659b4435959": {
+    "f1": {
+     "item_id": "ce3e9659b4435959",
+     "field": "f1",
+     "value": "שלושה מחבלי חמאס",
+     "quote": "דובר צה\"ל: חוסלו שלושה מחבלי חמאס, בהם ראש חוליה שפשט לבארי ב-7 באוקטובר אתר החדשות דבר",
+     "same": "3 killed"
+    },
+    "f2": {
+     "item_id": "ce3e9659b4435959",
+     "field": "f2",
+     "value": "ראש חוליה שפשט לבארי ב-7 באוקטובר",
+     "quote": "דובר צה\"ל: חוסלו שלושה מחבלי חמאס, בהם ראש חוליה שפשט לבארי ב-7 באוקטובר אתר החדשות דבר",
+     "same": "7 Oct infiltration"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "d10cbf0afbb75f07": [],
+   "50767d591aac21ce": [],
+   "94a2709ea30a2709": [],
+   "ce3e9659b4435959": []
+  },
+  "in_headline": {
+   "d10cbf0afbb75f07": [],
+   "50767d591aac21ce": [],
+   "94a2709ea30a2709": [],
+   "ce3e9659b4435959": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "6ee55a8264": {
+  "id": "6ee55a8264",
+  "items": [
+   {
+    "id": "0d974a6cd199e254",
+    "source": "ישראל היום",
+    "title": "כחודש לאחר תקיפת עובדי חברת החשמל ביו\"ש: נעצר חשוד במעשה",
+    "summary": "כחודש לאחר תקיפת עובדי חברת החשמל ביו\"ש: נעצר חשוד במעשה היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMMTlMTHFuVFNqekdZOVFDWFRsVUhxRHhhX3lxN3AwdDF1SXVMLUg2TnN1eXlDY0Y1bWlIRXdiNlh5a1EzenVrSjlOS2t6dFEtaVpVLWNaWG5jM1p3NUFBOUZMSVhDWHNW?oc=5",
+    "published": 1798199403.0,
+    "text": ""
+   },
+   {
+    "id": "8c185efe6c3fb821",
+    "source": "מעריב",
+    "title": "שניים נעצרו בחשד לתקיפת עובדי חברת החשמל ולניסיון גניבת בעלי חיים ביו\"ש",
+    "summary": "חוקרי ימ\"ר ש\"י התחקו אחר חשודים בשתי פרשות נפרדות, האחת של תקיפת עובדי חשמל והשנייה של ניסיון גניבת בעלי חיים וגרימת נזק. השניים ביקשו להשתחרר, אך ערריהם נדחו",
+    "url": "https://www.maariv.co.il/news/law/article-1402387",
+    "published": 1798200363.0,
+    "text": ""
+   },
+   {
+    "id": "4f1850f43b6e3162",
+    "source": "דבר",
+    "title": "שניים נעצרו בחשד לפשיעה לאומנית, אחד מהם מעורב בתקיפת עובדי חברת החשמל",
+    "summary": "שניים נעצרו בחשד לפשיעה לאומנית, אחד מהם מעורב בתקיפת עובדי חברת החשמל אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VOVlRMTJWeHpUcDVWcHg0UncyNnptYXNvRmpBVDhMZ1dmU3BRQ05vTks0OGtSQXNnaUVhSFNLSFdiVGNoNVlZ?oc=5",
+    "published": 1798207440.0,
+    "text": ""
+   }
+  ],
+  "title": "עצורים בחשד לתקיפת עובדי חברת החשמל ביו\"ש",
+  "section": "ביטחון",
+  "latest": 1798207440.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "Number of arrested suspects"
+   },
+   {
+    "key": "f3",
+    "label": "Suspicion of nationalist crime"
+   }
+  ],
+  "table": {
+   "0d974a6cd199e254": {
+    "f1": {
+     "item_id": "0d974a6cd199e254",
+     "field": "f1",
+     "value": "חשוד במעשה",
+     "quote": "כחודש לאחר תקיפת עובדי חברת החשמל ביו\"ש: נעצר חשוד במעשה היום",
+     "same": "1 arrested"
+    }
+   },
+   "8c185efe6c3fb821": {},
+   "4f1850f43b6e3162": {
+    "f1": {
+     "item_id": "4f1850f43b6e3162",
+     "field": "f1",
+     "value": "שניים נעצרו",
+     "quote": "שניים נעצרו בחשד לפשיעה לאומנית, אחד מהם מעורב בתקיפת עובדי חברת החשמל אתר החדשות דבר",
+     "same": "2 arrested"
+    },
+    "f3": {
+     "item_id": "4f1850f43b6e3162",
+     "field": "f3",
+     "value": "חשד לפשיעה לאומנית",
+     "quote": "שניים נעצרו בחשד לפשיעה לאומנית, אחד מהם מעורב בתקיפת עובדי חברת החשמל אתר החדשות דבר",
+     "same": "nationalist suspicion"
+    }
+   }
+  },
+  "gaps": {
+   "f1": true,
+   "f3": false
+  },
+  "outliers": {
+   "0d974a6cd199e254": [],
+   "8c185efe6c3fb821": [],
+   "4f1850f43b6e3162": []
+  },
+  "in_headline": {
+   "0d974a6cd199e254": [],
+   "8c185efe6c3fb821": [],
+   "4f1850f43b6e3162": []
+  },
+  "gap_count": 1,
+  "dropped": [
+   {
+    "item_id": "8c185efe6c3fb821",
+    "field": "f1",
+    "value": "שניים נעצרו",
+    "quote": "חוקרי ימ\"ר ש\"י התחקה אחר חשודים בשתי פרשות נפרדות, האחת של תקיפת עובדי חשמל והשנייה של ניסיון גניבת בעלי חיים וגרימת נזק. השניים ביקשו להשתחרר, אך ערריהם נדחו",
+    "same": "2 arrested",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "8c185efe6c3fb821",
+    "field": "f2",
+    "value": "ניסיון גניבת בעלי חיים",
+    "quote": "חוקרי ימ\"ר ש\"י התחקה אחר חשודים בשתי פרשות נפרדות, האחת של תקיפת עובדי חשמל והשנייה של ניסיון גניבת בעלי חיים וגרימת נזק. השניים ביקשו להשתחרר, אך ערריהם נדחו",
+    "same": "animal theft",
+    "reason": "quote_not_found"
+   }
+  ],
+  "check_status": "off"
+ },
+ "b928132dee": {
+  "id": "b928132dee",
+  "items": [
+   {
+    "id": "6fcfb6b1558f5473",
+    "source": "ישראל היום",
+    "title": "לקראת ההפגנה: במשטרה מתגברים כוחות משמעותית - מפת החסימות המלאה",
+    "summary": "על רקע ההתפרעויות האלימות בשבוע שעבר, המשטרה נערכת לאבטחת המחאה במוצאי השבת בצומת קפלן בתל אביב • החל מהשעה 17:30 ייחסמו צירים מרכזיים בעיר, בהם העליות למחלף השלום, וייתכן דילול תנועה בנתיבי איילון",
+    "url": "https://www.israelhayom.co.il/news/local/article/22139525",
+    "published": 1798186677.0,
+    "text": ""
+   },
+   {
+    "id": "8f3b3f52dc2b5838",
+    "source": "סרוגים",
+    "title": "כבישים ורחובות ייחסמו, רכבים יגררו: המשטרה נערכת לאירוע הענק",
+    "summary": "משטרת ישראל אישרה את קיום ההפגנה במוצאי שבת בתל אביב ונערכת בכוחות מתוגברים, כולל אפשרות לדילול תנועה בנתיבי איילון",
+    "url": "https://www.srugim.co.il/101019985-כבישים-ורחובות-ייחסמו-רכבים-יגררו-המשטרה",
+    "published": 1798188098.0,
+    "text": ""
+   },
+   {
+    "id": "005c017daa40a9a1",
+    "source": "דבר",
+    "title": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת",
+    "summary": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tUTJudEdGZWwzcEdkTTVmaHExRTFMXzFJWkJHTjNWRTBtX3FKYU5qVFM4anNKdnVlY2tuZ0lPTTBWdGxHREpB?oc=5",
+    "published": 1798206300.0,
+    "text": ""
+   }
+  ],
+  "title": "משטרת ישראל נערכת להפגנה בצומת קפלן",
+  "section": "ביטחון",
+  "latest": 1798206300.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "Protest date/time"
+   },
+   {
+    "key": "f2",
+    "label": "Location"
+   },
+   {
+    "key": "f3",
+    "label": "Police reinforcement"
+   },
+   {
+    "key": "f4",
+    "label": "Road closures/traffic impact"
+   }
+  ],
+  "table": {
+   "6fcfb6b1558f5473": {
+    "f1": {
+     "item_id": "6fcfb6b1558f5473",
+     "field": "f1",
+     "value": "מוצאי השבת",
+     "quote": "על רקע ההתפרעויות האלימות בשבוע שעבר, המשטרה נערכת לאבטחת המחאה במוצאי השבת בצומת קפלן בתל אביב • החל מהשעה 17:30 ייחסמו צירים מרכזיים בעיר, בהם העליות למחלף השלום, וייתכן דילול תנועה בנתיבי איילון",
+     "same": "Saturday night"
+    },
+    "f2": {
+     "item_id": "6fcfb6b1558f5473",
+     "field": "f2",
+     "value": "צומת קפלן בתל אביב",
+     "quote": "על רקע ההתפרעויות האלימות בשבוע שעבר, המשטרה נערכת לאבטחת המחאה במוצאי השבת בצומת קפלן בתל אביב • החל מהשעה 17:30 ייחסמו צירים מרכזיים בעיר, בהם העליות למחלף השלום, וייתכן דילול תנועה בנתיבי איילון",
+     "same": "Chatzon Kaplan"
+    },
+    "f4": {
+     "item_id": "6fcfb6b1558f5473",
+     "field": "f4",
+     "value": "החל מהשעה 17:30 ייחסמו צירים מרכזיים... וייתכן דילול תנועה בנתיבי איילון",
+     "quote": "על רקע ההתפרעויות האלימות בשבוע שעבר, המשטרה נערכת לאבטחת המחאה במוצאי השבת בצומת קפלן בתל אביב • החל מהשעה 17:30 ייחסמו צירים מרכזיים בעיר, בהם העליות למחלף השלום, וייתכן דילול תנועה בנתיבי איילון",
+     "same": "road closures 17:30"
+    }
+   },
+   "8f3b3f52dc2b5838": {
+    "f1": {
+     "item_id": "8f3b3f52dc2b5838",
+     "field": "f1",
+     "value": "מוצאי שבת",
+     "quote": "משטרת ישראל אישרה את קיום ההפגנה במוצאי שבת בתל אביב ונערכת בכוחות מתוגברים, כולל אפשרות לדילול תנועה בנתיבי איילון",
+     "same": "Saturday night"
+    },
+    "f3": {
+     "item_id": "8f3b3f52dc2b5838",
+     "field": "f3",
+     "value": "כוחות מתוגברים",
+     "quote": "משטרת ישראל אישרה את קיום ההפגנה במוצאי שבת בתל אביב ונערכת בכוחות מתוגברים, כולל אפשרות לדילול תנועה בנתיבי איילון",
+     "same": "reinforced forces"
+    }
+   },
+   "005c017daa40a9a1": {
+    "f1": {
+     "item_id": "005c017daa40a9a1",
+     "field": "f1",
+     "value": "מוצאי שבת",
+     "quote": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת אתר החדשות דבר",
+     "same": "Saturday night"
+    },
+    "f2": {
+     "item_id": "005c017daa40a9a1",
+     "field": "f2",
+     "value": "צומת קפלן",
+     "quote": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת אתר החדשות דבר",
+     "same": "Chatzon Kaplan"
+    },
+    "f3": {
+     "item_id": "005c017daa40a9a1",
+     "field": "f3",
+     "value": "כוחות מתוגברים",
+     "quote": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת אתר החדשות דבר",
+     "same": "reinforced forces"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false,
+   "f4": false
+  },
+  "outliers": {
+   "6fcfb6b1558f5473": [],
+   "8f3b3f52dc2b5838": [],
+   "005c017daa40a9a1": []
+  },
+  "in_headline": {
+   "6fcfb6b1558f5473": [],
+   "8f3b3f52dc2b5838": [],
+   "005c017daa40a9a1": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "8f3b3f52dc2b5838",
+    "field": "f4",
+    "value": "כבישים ורחובות ייחסמו, רכבים יגררו: אפשרות לדילול תנועה בנתיבי איילון",
+    "quote": "משטרת ישראל אישרה את קיום ההפגנה במוצאי שבת בתל אביב ונערכת בכוחות מתוגברים, כולל אפשרות לדילול תנועה בנתיבי איילון",
+    "same": "road closures towing traffic thinning",
     "reason": "value_not_supported"
    }
   ],
