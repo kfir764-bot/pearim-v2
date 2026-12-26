@@ -1,340 +1,4 @@
 {
- "aa95c2c0bd": {
-  "id": "aa95c2c0bd",
-  "items": [
-   {
-    "id": "3dfb121886b46b32",
-    "source": "זמן ישראל",
-    "title": "טראמפ: \"אם איראן לא תתנהג יפה, היא לא תישאר כאן זמן רב\"",
-    "summary": "טראמפ: \"אם איראן לא תתנהג יפה, היא לא תישאר כאן זמן רב\" זמן ישראל",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mcW4ycEszMDR0MEJ6MUdoSWtUZTM5NDJLMlpOYVc1Q29PbHpDX2c4TGQ2VU53V0pvSmVzS3BaS2tNc2dhLUd0akI4RQ?oc=5",
-    "published": 1798174683.0,
-    "text": ""
-   },
-   {
-    "id": "ddb7e695b7708691",
-    "source": "ישראל היום",
-    "title": "שיחות עם ילדים על סנטה קלאוס ואיומים על איראן: מופע חג המולד של טראמפ",
-    "summary": "בשיחות ערב חג המולד עם ילדים ואנשי צבא שיגר הנשיא האמריקני מסר מאיים לטהרן וטען כי ארצות הברית נמצאת \"בתהליך של ניצחון אדיר\" באיראן • עוד מנה כ\"אחד מהישגיו המרכזיים\" את ההוראה על הפשיטה שהדיחה את נשיא ונצואלה ניקולס מדורו • בשיחות גם התבלבל וטען כי הוא בבית הלבן ולא באחוזת מאר-א-לאגו, רמז שביקר באנטארקטיקה וקידם את חברת השעונים שבבעלותו ואת הופעת האורח שלו ב\"שכחו אותי בבית 2\"",
-    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22138745",
-    "published": 1798175690.0,
-    "text": ""
-   },
-   {
-    "id": "4bf5889576f84f5e",
-    "source": "דבר",
-    "title": "טראמפ איים על איראן בערב חג המולד: \"אם היא לא תתנהג יפה, היא לא תהיה כאן בקרוב\"",
-    "summary": "טראמפ איים על איראן בערב חג המולד: \"אם היא לא תתנהג יפה, היא לא תהיה כאן בקרוב\" אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fOTFxSEszWkJCY2pRUF9wVXNCS0w4b2ZLVTFZRjJFcy1TZWI3NHFKVGJfVFhqZVdCR215cEppNkROMWZzdG9B?oc=5",
-    "published": 1798183020.0,
-    "text": ""
-   }
-  ],
-  "title": "טראמפ הזהיר את איראן בערב חג המולד",
-  "section": "ביטחון",
-  "latest": 1798183020.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "אמירה על איראן"
-   }
-  ],
-  "table": {
-   "3dfb121886b46b32": {
-    "f1": {
-     "item_id": "3dfb121886b46b32",
-     "field": "f1",
-     "value": "לא תישאר כאן זמן רב",
-     "quote": "טראמפ: \"אם איראן לא תתנהג יפה, היא לא תישאר כאן זמן רב\"",
-     "same": "אמירה על איראן"
-    }
-   },
-   "ddb7e695b7708691": {
-    "f1": {
-     "item_id": "ddb7e695b7708691",
-     "field": "f1",
-     "value": "מאיים לטהרן",
-     "quote": "מסר מאיים לטהרן",
-     "same": "אמירה על איראן"
-    }
-   },
-   "4bf5889576f84f5e": {
-    "f1": {
-     "item_id": "4bf5889576f84f5e",
-     "field": "f1",
-     "value": "לא תהיה כאן בקרוב",
-     "quote": "אם היא לא תתנהג יפה, היא לא תהיה כאן בקרוב",
-     "same": "אמירה על איראן"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "3dfb121886b46b32": [],
-   "ddb7e695b7708691": [],
-   "4bf5889576f84f5e": []
-  },
-  "in_headline": {
-   "3dfb121886b46b32": [
-    "f1"
-   ],
-   "ddb7e695b7708691": [],
-   "4bf5889576f84f5e": [
-    "f1"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
- "547508e3cd": {
-  "id": "547508e3cd",
-  "items": [
-   {
-    "id": "d4fa98e07c97d4dd",
-    "source": "ערוץ 7",
-    "title": "צעיר נעצר בחשד לפגיעה בנבחר ציבור; נאסר עליו לפגוש עורך דין",
-    "summary": "<p>שב\"כ עצר הלילה צעיר כבן 20 מיהודה ושומרון בחשד לניסיון לפגוע באישיות פוליטית בכירה, הנמנית עם סמלי השלטון ומאובטחת על ידי שב\"כ. </p><p>מעצרו של הצעיר הוארך בכעשרה ימים והוא מוחזק במתקן שב\"כ, ללא אפשרות להיפגש עם עורך דין. צו איסור פרסום הוטל על פרטי החקירה.</p>",
-    "url": "https://www.inn.co.il/flashes/1147850",
-    "published": 1798201560.0,
-    "text": ""
-   },
-   {
-    "id": "a17f2a4ae022f228",
-    "source": "הארץ",
-    "title": "שב\"כ עצר מתנחל כבן 20 בחשד שתכנן לפגוע באישיות פוליטית בכירה",
-    "summary": "שב\"כ עצר מתנחל כבן 20 בחשד שתכנן לפגוע באישיות פוליטית בכירה הארץ",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmx4R1pEeWRPcHJfZlNrOExPR0VUV05xTk5QVllFaFV6c1E2amFlM2JLRkZpQVI0RXUwVEF2aE42dkwtUFYxN2hfYUZmZGdSM1NsTHR0NktlakdKMmUxOVAxRkx1LWRVV0hfb0F5Z0RwQ3NFTHNMckt0R0std0VIdHcxNTNuUGVITHZ1SklkM1k1ak9rclpMNnZpbmhVZTFRREZBYQ?oc=5",
-    "published": 1798203360.0,
-    "text": ""
-   },
-   {
-    "id": "8a48a18af8c50ef6",
-    "source": "ישראל היום",
-    "title": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור",
-    "summary": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור היום",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvSndkMnhXanRPMjlFUjdhelhnTFkyWUJQNHhBS2s3TnpQeElyWXVBTHBCQmR3eXUxWWFEeXpQbld3VUo2MDBzU3Q0aXpkR2ZPRjZtaHMxQktZYnZqWXpkeHpzUmtXZXVDcUFJ?oc=5",
-    "published": 1798203872.0,
-    "text": ""
-   },
-   {
-    "id": "c23f29450f2ccc25",
-    "source": "סרוגים",
-    "title": "השב\"כ עצר תושב יו\"ש בחשד שתכנן לפגוע ב\"אישיות פוליטית בכירה\"",
-    "summary": "השב\"כ עצר צעיר בן 20, תושב יהודה ושומרון, בחשד שתכנן לפגוע ב\"אישיות פוליטית בכירה\". מעצרו במתקן שב\"כ הוארך ב-10 ימים, ונאסר עליו להיפגש עם עורך דין",
-    "url": "https://www.srugim.co.il/101019995-השבכ-עצר-תושב-יוש-בחשד-שתכנן-לפגוע",
-    "published": 1798204119.0,
-    "text": ""
-   },
-   {
-    "id": "4036094be8618ca5",
-    "source": "i24NEWS",
-    "title": "צעיר כבן 20 נחקר בשב\"כ בחשד לעבירה שעניינה \"פגיעה בדמות פוליטית בכירה\"",
-    "summary": "באופן חריג, נאסר על נעצור לפגוש בעורך דין, והוא עצור כעת במתקן שב\"כ עד לתאריך 3 בינואר • צו איסור פרסום הוטל על פרטי החקירה וכן על פרטי החשוד",
-    "url": "https://www.i24news.tv/he/news/news/criminal/man-20-questioned-by-shin-bet-threat-senior",
-    "published": 1798204872.0,
-    "text": ""
-   },
-   {
-    "id": "d458944c56064a77",
-    "source": "כיפה",
-    "title": "השב\"כ עצר צעיר מיו\"ש בחשד שתכנן לפגוע בדמות פוליטית בכירה",
-    "summary": "",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%9E%D7%91%D7%96%D7%A7%D7%99%D7%9D/1239751-0/",
-    "published": 1798206900.0,
-    "text": ""
-   },
-   {
-    "id": "dd266c0caed05c0b",
-    "source": "מעריב",
-    "title": "צעיר מהתנחלות בשומרון נעצר - חשד שתכנן לפגוע באישיות פוליטית בכירה",
-    "summary": "מתנחל בן כ-20 מהתנחלות בשומרון נעצר בחשד שתכנן לפגוע באישיות פוליטית בכירה, איסור פרסום הוטל על פרטי הפרשה | הטרור היהודי באיו\"ש ממשיך, והפעילים מייעדים כתובות ליאיר גולן",
-    "url": "https://www.maariv.co.il/news/military/article-1402435",
-    "published": 1798221380.0,
-    "text": ""
-   }
-  ],
-  "title": "שב\"כ עצר צעיר החשוד בניסיון לפגוע באישיות פוליטית בכירה",
-  "section": "ביטחון",
-  "latest": 1798221380.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "young man arrested"
-   },
-   {
-    "key": "f2",
-    "label": "suspected of harming political figure"
-   },
-   {
-    "key": "f4",
-    "label": "detention extended, lawyer visit prohibited"
-   }
-  ],
-  "table": {
-   "d4fa98e07c97d4dd": {
-    "f1": {
-     "item_id": "d4fa98e07c97d4dd",
-     "field": "f1",
-     "value": "צעיר כבן 20",
-     "quote": "צעיר כבן 20",
-     "same": "young man arrested"
-    },
-    "f2": {
-     "item_id": "d4fa98e07c97d4dd",
-     "field": "f2",
-     "value": "ניסיון לפגוע באישיות פוליטית בכירה",
-     "quote": "ניסיון לפגוע באישיות פוליטית בכירה",
-     "same": "suspected of harming political figure"
-    }
-   },
-   "a17f2a4ae022f228": {
-    "f1": {
-     "item_id": "a17f2a4ae022f228",
-     "field": "f1",
-     "value": "מתנחל כבן 20",
-     "quote": "מתנחל כבן 20",
-     "same": "young man arrested"
-    },
-    "f2": {
-     "item_id": "a17f2a4ae022f228",
-     "field": "f2",
-     "value": "אישיות פוליטית בכירה",
-     "quote": "אישיות פוליטית בכירה",
-     "same": "suspected of harming political figure"
-    }
-   },
-   "8a48a18af8c50ef6": {
-    "f1": {
-     "item_id": "8a48a18af8c50ef6",
-     "field": "f1",
-     "value": "צעיר",
-     "quote": "צעיר",
-     "same": "young man arrested"
-    },
-    "f2": {
-     "item_id": "8a48a18af8c50ef6",
-     "field": "f2",
-     "value": "נבחר ציבור",
-     "quote": "נבחר ציבור",
-     "same": "suspected of harming political figure"
-    }
-   },
-   "c23f29450f2ccc25": {
-    "f1": {
-     "item_id": "c23f29450f2ccc25",
-     "field": "f1",
-     "value": "צעיר בן 20",
-     "quote": "צעיר בן 20",
-     "same": "young man arrested"
-    },
-    "f2": {
-     "item_id": "c23f29450f2ccc25",
-     "field": "f2",
-     "value": "אישיות פוליטית בכירה",
-     "quote": "אישיות פוליטית בכירה",
-     "same": "suspected of harming political figure"
-    },
-    "f4": {
-     "item_id": "c23f29450f2ccc25",
-     "field": "f4",
-     "value": "מעצרו במתקן שב\"כ הוארך ב-10 ימים, ונאסר עליו להיפגש עם עורך דין",
-     "quote": "מעצרו במתקן שב\"כ הוארך ב-10 ימים, ונאסר עליו להיפגש עם עורך דין",
-     "same": "detention extended, lawyer visit prohibited"
-    }
-   },
-   "4036094be8618ca5": {},
-   "d458944c56064a77": {},
-   "dd266c0caed05c0b": {}
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f4": false
-  },
-  "outliers": {
-   "d4fa98e07c97d4dd": [],
-   "a17f2a4ae022f228": [],
-   "8a48a18af8c50ef6": [],
-   "c23f29450f2ccc25": [],
-   "4036094be8618ca5": [],
-   "d458944c56064a77": [],
-   "dd266c0caed05c0b": []
-  },
-  "in_headline": {
-   "d4fa98e07c97d4dd": [],
-   "a17f2a4ae022f228": [
-    "f1",
-    "f2"
-   ],
-   "8a48a18af8c50ef6": [
-    "f1",
-    "f2"
-   ],
-   "c23f29450f2ccc25": [
-    "f2"
-   ],
-   "4036094be8618ca5": [],
-   "d458944c56064a77": [],
-   "dd266c0caed05c0b": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "i24NEWS",
-    "field": "f3",
-    "value": "שב\"כ",
-    "quote": "שב\"כ",
-    "same": "Shin Bet responsible",
-    "reason": "unknown_item_or_field"
-   },
-   {
-    "item_id": "a17f2a4ae022f228",
-    "field": "f3",
-    "value": "שב\"כ",
-    "quote": "שב\"כ",
-    "same": "Shin Bet responsible",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "8a48a18af8c50ef6",
-    "field": "f3",
-    "value": "שב\"כ",
-    "quote": "שב\"כ",
-    "same": "Shin Bet responsible",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "c23f29450f2ccc25",
-    "field": "f3",
-    "value": "שב\"כ",
-    "quote": "שב\"כ",
-    "same": "Shin Bet responsible",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "d4fa98e07c97d4dd",
-    "field": "f4",
-    "value": "מעצרו הוארך בכעשרה ימים",
-    "quote": "מעצרו הוארך בכעשרה ימים",
-    "same": "detention extended, lawyer visit prohibited",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "a17f2a4ae022f228",
-    "field": "f4",
-    "value": "מאובטחת על ידי שב\"כ",
-    "quote": "מאובטחת על ידי שב\"כ",
-    "same": "detention extended, lawyer visit prohibited",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
  "a5fd4d795a": {
   "id": "a5fd4d795a",
   "items": [
@@ -623,325 +287,6 @@
     "value": "מעצרו הוארך עד יום שני",
     "quote": "מעצרו הוארך עד יום שני",
     "same": "remand extended until Monday",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
- "0f86502af9": {
-  "id": "0f86502af9",
-  "items": [
-   {
-    "id": "4a4fda83f9371cd3",
-    "source": "i24NEWS",
-    "title": "כבר בהפגנה הקרובה במוצ\"ש: המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים",
-    "summary": "במכתב ששלח ליו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, כתב רנ\"צ לוי כי הוא מברך על קידום של \"כל כלי או אמצעי לשמירה והגנה על שלום הציבור וביטחונו • לדבריו, \"משטרת ישראל תפעל בנחישות למיצוי הדין עם עבריינים ההופכים מחאה לגיטימית להתפרעות אלימה\"",
-    "url": "https://www.i24news.tv/he/news/news/politics/police-chief-orders-action-against-masked-rioters",
-    "published": 1798186759.0,
-    "text": ""
-   },
-   {
-    "id": "b12314276f6afc81",
-    "source": "כיפה",
-    "title": "ההחלטה של המפכ\"ל על הפגנת הימין: \"כבר מהמחאה הקרובה\"",
-    "summary": "יממה לפני הפגנת הימין השלישית בקפלן, המפכ\"ל הורה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר ממוצאי שבת הקרוב | יותר מאלפיים שוטרים ייפרסו מחר בתל אביב",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239734-0/",
-    "published": 1798188120.0,
-    "text": ""
-   },
-   {
-    "id": "5f8676c0f6271404",
-    "source": "ישראל היום",
-    "title": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים",
-    "summary": "כבר בהפגנה הקרובה: המפכ\"ל מקדם אכיפה פלילית נגד רעולי פנים היום",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WN0R0M3RsODctSXp0QzVzdmRoMnJSbVFlMVRpVnpackk1WjVITDAyWVE5WDdIdTltZ3ZFY2RTai15WVRhWjJQMjgyanplWUtqcjFzZlBLUnE0S3ZmVGRQcFFRRm9UT3Q0?oc=5",
-    "published": 1798188334.0,
-    "text": ""
-   },
-   {
-    "id": "2e7b937d69fc425d",
-    "source": "מעריב",
-    "title": "\"נפעל כבר במסגרת המחאה הקרובה\": ההנחיה החדשה של מפכ\"ל המשטרה",
-    "summary": "המפכ\"ל דני לוי הנחה לקדם כלי אכיפה פלילית נגד מתפרעים רעולי פנים כבר במחאה הקרובה בקפלן, אלא שפעילי ימין מזהירים מפני אכיפה בררנית ופגיעה בחופש המחאה. המשטרה נערכת בכוחות מתוגברים",
-    "url": "https://www.maariv.co.il/news/politics/article-1402340",
-    "published": 1798188470.0,
-    "text": ""
-   },
-   {
-    "id": "3c48f7d228bb603e",
-    "source": "סרוגים",
-    "title": "כבר ממחר: ההנחייה הדרמטית של המפכ\"ל להפגנת הימין",
-    "summary": "מפכ\"ל המשטרה דני לוי הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים בהפגנות הימין - כבר מההפגנה הקרובה שתתקיים במוצ\"ש בתל אביב",
-    "url": "https://www.srugim.co.il/101019988-כבר-ממחר-ההנחייה-הדרמטית-של-המפכל-להפגנת",
-    "published": 1798191013.0,
-    "text": ""
-   },
-   {
-    "id": "ede9a8c177e3bb30",
-    "source": "וואלה",
-    "title": "מסיר את הכפפות: ההפתעה שמכין המפכ\"ל למתפרעים",
-    "summary": "בעקבות פנייתה של יו\"ר הוועדה לביטחון לאומי, ח\"כ מירב כהן, הנחה המפכ\"ל דני לוי לקדם כלים לאכיפה פלילית נגד מתפרעים המסתירים את פניהם. כהן ביקשה גם לבחון הטלת קנסות על הורים לקטינים המעורבים באלימות",
-    "url": "https://www.walla.co.il/news/israel/383967753",
-    "published": 1798194780.0,
-    "text": ""
-   },
-   {
-    "id": "3a0537820f37355b",
-    "source": "דבר",
-    "title": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת",
-    "summary": "המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר במוצאי שבת אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BRVNpemNRUjBnV2lkVXV2MGVNQjdVTXRZd3ZqeW5fZS14NlVPM1dybHlLSlozdUpFZF9IT1VGcWxkYVJlOVhB?oc=5",
-    "published": 1798202400.0,
-    "text": ""
-   }
-  ],
-  "title": "מפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים כבר בהפגנה הקרובה",
-  "section": "ביטחון",
-  "latest": 1798202400.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "police chief directive"
-   },
-   {
-    "key": "f2",
-    "label": "target: masked rioters"
-   },
-   {
-    "key": "f3",
-    "label": "starting from upcoming protest"
-   },
-   {
-    "key": "f4",
-    "label": "legal tools for enforcement"
-   }
-  ],
-  "table": {
-   "4a4fda83f9371cd3": {
-    "f1": {
-     "item_id": "4a4fda83f9371cd3",
-     "field": "f1",
-     "value": "לקדם אכיפה פלילית",
-     "quote": "לקדם אכיפה פלילית",
-     "same": "police chief directive"
-    },
-    "f3": {
-     "item_id": "4a4fda83f9371cd3",
-     "field": "f3",
-     "value": "בהפגנה הקרובה",
-     "quote": "בהפגנה הקרובה",
-     "same": "starting from upcoming protest"
-    },
-    "f4": {
-     "item_id": "4a4fda83f9371cd3",
-     "field": "f4",
-     "value": "כל כלי או אמצעי",
-     "quote": "כל כלי או אמצעי",
-     "same": "legal tools for enforcement"
-    }
-   },
-   "b12314276f6afc81": {
-    "f1": {
-     "item_id": "b12314276f6afc81",
-     "field": "f1",
-     "value": "לקדם אכיפה פלילית",
-     "quote": "לקדם אכיפה פלילית",
-     "same": "police chief directive"
-    },
-    "f2": {
-     "item_id": "b12314276f6afc81",
-     "field": "f2",
-     "value": "מתפרעים רעולי פנים",
-     "quote": "מתפרעים רעולי פנים",
-     "same": "target: masked rioters"
-    },
-    "f3": {
-     "item_id": "b12314276f6afc81",
-     "field": "f3",
-     "value": "כבר מהמחאה הקרובה",
-     "quote": "כבר מהמחאה הקרובה",
-     "same": "starting from upcoming protest"
-    },
-    "f4": {
-     "item_id": "b12314276f6afc81",
-     "field": "f4",
-     "value": "אכיפה פלילית",
-     "quote": "אכיפה פלילית",
-     "same": "legal tools for enforcement"
-    }
-   },
-   "5f8676c0f6271404": {
-    "f2": {
-     "item_id": "5f8676c0f6271404",
-     "field": "f2",
-     "value": "רעולי פנים",
-     "quote": "רעולי פנים",
-     "same": "target: masked rioters"
-    },
-    "f3": {
-     "item_id": "5f8676c0f6271404",
-     "field": "f3",
-     "value": "בהפגנה הקרובה",
-     "quote": "בהפגנה הקרובה",
-     "same": "starting from upcoming protest"
-    },
-    "f4": {
-     "item_id": "5f8676c0f6271404",
-     "field": "f4",
-     "value": "אכיפה פלילית",
-     "quote": "אכיפה פלילית",
-     "same": "legal tools for enforcement"
-    }
-   },
-   "2e7b937d69fc425d": {
-    "f1": {
-     "item_id": "2e7b937d69fc425d",
-     "field": "f1",
-     "value": "לקדם כלי אכיפה פלילית",
-     "quote": "לקדם כלי אכיפה פלילית",
-     "same": "police chief directive"
-    },
-    "f2": {
-     "item_id": "2e7b937d69fc425d",
-     "field": "f2",
-     "value": "מתפרעים רעולי פנים",
-     "quote": "מתפרעים רעולי פנים",
-     "same": "target: masked rioters"
-    },
-    "f3": {
-     "item_id": "2e7b937d69fc425d",
-     "field": "f3",
-     "value": "במסגרת המחאה הקרובה",
-     "quote": "במסגרת המחאה הקרובה",
-     "same": "starting from upcoming protest"
-    },
-    "f4": {
-     "item_id": "2e7b937d69fc425d",
-     "field": "f4",
-     "value": "כלי אכיפה פלילית",
-     "quote": "כלי אכיפה פלילית",
-     "same": "legal tools for enforcement"
-    }
-   },
-   "3c48f7d228bb603e": {
-    "f1": {
-     "item_id": "3c48f7d228bb603e",
-     "field": "f1",
-     "value": "לקדם אכיפה פלילית",
-     "quote": "לקדם אכיפה פלילית",
-     "same": "police chief directive"
-    },
-    "f2": {
-     "item_id": "3c48f7d228bb603e",
-     "field": "f2",
-     "value": "מתפרעים רעולי פנים",
-     "quote": "מתפרעים רעולי פנים",
-     "same": "target: masked rioters"
-    },
-    "f4": {
-     "item_id": "3c48f7d228bb603e",
-     "field": "f4",
-     "value": "אכיפה פלילית",
-     "quote": "אכיפה פלילית",
-     "same": "legal tools for enforcement"
-    }
-   },
-   "ede9a8c177e3bb30": {
-    "f1": {
-     "item_id": "ede9a8c177e3bb30",
-     "field": "f1",
-     "value": "לקדם כלים לאכיפה פלילית",
-     "quote": "לקדם כלים לאכיפה פלילית",
-     "same": "police chief directive"
-    },
-    "f2": {
-     "item_id": "ede9a8c177e3bb30",
-     "field": "f2",
-     "value": "מתפרעים המסתירים את פניהם",
-     "quote": "מתפרעים המסתירים את פניהם",
-     "same": "target: masked rioters"
-    }
-   },
-   "3a0537820f37355b": {
-    "f1": {
-     "item_id": "3a0537820f37355b",
-     "field": "f1",
-     "value": "לקדם אכיפה פלילית",
-     "quote": "לקדם אכיפה פלילית",
-     "same": "police chief directive"
-    },
-    "f3": {
-     "item_id": "3a0537820f37355b",
-     "field": "f3",
-     "value": "כבר במוצאי שבת",
-     "quote": "כבר במוצאי שבת",
-     "same": "starting from upcoming protest"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false,
-   "f3": false,
-   "f4": false
-  },
-  "outliers": {
-   "4a4fda83f9371cd3": [],
-   "b12314276f6afc81": [],
-   "5f8676c0f6271404": [],
-   "2e7b937d69fc425d": [],
-   "3c48f7d228bb603e": [],
-   "ede9a8c177e3bb30": [],
-   "3a0537820f37355b": []
-  },
-  "in_headline": {
-   "4a4fda83f9371cd3": [
-    "f1",
-    "f3"
-   ],
-   "b12314276f6afc81": [
-    "f3"
-   ],
-   "5f8676c0f6271404": [
-    "f2",
-    "f3",
-    "f4"
-   ],
-   "2e7b937d69fc425d": [
-    "f3"
-   ],
-   "3c48f7d228bb603e": [],
-   "ede9a8c177e3bb30": [],
-   "3a0537820f37355b": [
-    "f1",
-    "f3"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "5f8676c0f6271404",
-    "field": "f1",
-    "value": "לקדם אכיפה פלילית",
-    "quote": "לקדם אכיפה פלילית",
-    "same": "police chief directive",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "3c48f7d228bb603e",
-    "field": "f3",
-    "value": "בהפגנה הקרובה",
-    "quote": "בהפגנה הקרובה",
-    "same": "starting from upcoming protest",
-    "reason": "quote_not_found"
-   },
-   {
-    "item_id": "ede9a8c177e3bb30",
-    "field": "f4",
-    "value": "בחינת הטלת קנסות",
-    "quote": "בחינת הטלת קנסות",
-    "same": "legal tools for enforcement",
     "reason": "quote_not_found"
    }
   ],
@@ -1266,304 +611,6 @@
     "reason": "quote_not_found"
    }
   ],
-  "check_status": "off"
- },
- "6f2593192d": {
-  "id": "6f2593192d",
-  "items": [
-   {
-    "id": "9ae71554c602fea8",
-    "source": "הארץ",
-    "title": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף",
-    "summary": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג מתקיפה אווירית יומיים אחרי שנחטף הארץ",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbWFkQVZZcENmTmJwQVN1VlpMTHJxSkdqdXpWQlAwbVEtNTFUbDNlZDlBVXVsd0tyS3RncXgxbFVFMURuc25HLWRBck0tdkV1NnZRajhuTzJiNC1jekZWcXEzS3VDRU1Hd0JXNDl5UURlWERDYW9mMW5HOVMxbzdUYm5jWVFRRi1wdFNndUVkeERCcldqeEl5c2VsZFFmRVU5MlVSaEVqR05HSk0?oc=5",
-    "published": 1798178580.0,
-    "text": ""
-   },
-   {
-    "id": "b5284867c56c30f7",
-    "source": "ישראל היום",
-    "title": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף",
-    "summary": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף היום",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2OWNfSXZ4WkYwUExiSUV2WTlMUnRVZWVjLVhrR1pFcjM1MEo4eHlmSEtGU0cyVU5BNTcyYkN3bHJqTS1GcVhpWGhyNmJtejZnT1VUWHhoRnRQVzRqY1NXN05Cc3V3cW1uSVVJ?oc=5",
-    "published": 1798178781.0,
-    "text": ""
-   },
-   {
-    "id": "2ac38798fde0c4f9",
-    "source": "i24NEWS",
-    "title": "תחקיר צה\"ל קבע: תמיר נמרודי ז\"ל, שנחטף ב-7 באוקטובר, נהרג \"בסבירות גבוהה\" מאש צה\"ל",
-    "summary": "מממצאי התחקיר עולה כי בסבירות גבוהה תמיר ז\"ל נהרג כתוצאה מתקיפה אווירית של צה\"ל ב-9 באוקטובר 2023, במסגרת גל תקיפות נרחב ברצועת עזה, בעת שהוחזק במבנה במרחב חטיבת צפון הרצועה • הוא הושב לקבורה בישראל ב-14 באוקטובר 2025 במסגרת ההסכם",
-    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-finds-hostage-nimrodi-killed-by-idf-fire",
-    "published": 1798178797.0,
-    "text": ""
-   },
-   {
-    "id": "5e742ffeff373b30",
-    "source": "ערוץ 14",
-    "title": "תחקיר צה\"ל חושף: כך נהרג תמיר נמרודי ז\"ל בשבי חמאס",
-    "summary": "תחקיר צה\"ל חושף: כך נהרג תמיר נמרודי ז\"ל בשבי חמאס C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1dE5fZmxsQTBpRWNWOWhWaDd1UTBKWEJmSWJINHUxTU85QjBaQVNqYmN0ZzBDbmZiTC1Lc1BBZk04Zlh5UER4VkE5V3YzUQ?oc=5",
-    "published": 1798178951.0,
-    "text": ""
-   },
-   {
-    "id": "333493b3d613ae5d",
-    "source": "וואלה",
-    "title": "תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה ישראלית",
-    "summary": "ממצאי התחקיר שהוצגו למשפחתו של החייל החטוף מעלים כי הוא נהרג בסבירות גבוהה בתקיפה אווירית בצפון הרצועה, יומיים לאחר שנחטף בחיים בידי חמאס",
-    "url": "https://www.walla.co.il/news/military/383967739",
-    "published": 1798179480.0,
-    "text": ""
-   },
-   {
-    "id": "5ec82e4071782e19",
-    "source": "כיפה",
-    "title": "הממצאים הקשים נחשפים: כך נהרג תמיר נמרודי בשבי חמאס",
-    "summary": "תחקיר צה\"ל העלה כי בסבירות גבוהה סמ\"ר תמיר נמרודי ז\"ל נהרג בתקיפה ישראלית ברצועת עזה, יומיים לאחר חטיפתו. בעת התקיפה לא היה מידע על הימצאותו במבנה",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239724-0/",
-    "published": 1798179663.0,
-    "text": ""
-   },
-   {
-    "id": "b64cb9be315f2f61",
-    "source": "סרוגים",
-    "title": "תחקיר קשה ומטלטל: כך נהרג סמ\"ר תמיר נמרודי בשבי חמאס",
-    "summary": "ממצאי התחקיר הצבאי הוצגו אתמול למשפחתו של הלוחם שנחטף ב-7 באוקטובר. הרמטכ\"ל קבע: \"אירוע קשה וטראגי שאירע בימים הראשונים למלחמה\"",
-    "url": "https://www.srugim.co.il/101019976-תחקיר-קשה-ומטלטל-כך-נהרג-סמר-תמיר-נמרודי",
-    "published": 1798180201.0,
-    "text": ""
-   },
-   {
-    "id": "0190c30b887e70ea",
-    "source": "מעריב",
-    "title": "הטרגדיה של תמיר נמרודי: הממצאים הקשים נחשפים לראשונה",
-    "summary": "תחקיר צה\"ל קובע כי בסבירות גבוהה תמיר נמרודי, שנחטף בחיים ב-7 באוקטובר, נהרג בתקיפה אווירית של צה\"ל יומיים לאחר מכן. בעת התקיפה לא היה מידע על הימצאות חטופים במבנה",
-    "url": "https://www.maariv.co.il/news/military/article-1402309",
-    "published": 1798180248.0,
-    "text": ""
-   },
-   {
-    "id": "249598fa02e40398",
-    "source": "דבר",
-    "title": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו",
-    "summary": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRM09PdVRwSE5tdjg3bHZJN2FQSFcxVzBTelB3MWxTZ2lMZmtQY1FJV2FPNEg5ODNrVzNxSWVnVnNYWTFzc2dz?oc=5",
-    "published": 1798182000.0,
-    "text": ""
-   }
-  ],
-  "title": "תחקיר צה\"ל: מות תמיר נמרודי",
-  "section": "ביטחון",
-  "latest": 1798182000.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "תאריך חטיפה"
-   },
-   {
-    "key": "f2",
-    "label": "סיבת מוות"
-   },
-   {
-    "key": "f3",
-    "label": "זמן מוות"
-   },
-   {
-    "key": "f4",
-    "label": "הקשר תקיפה"
-   }
-  ],
-  "table": {
-   "9ae71554c602fea8": {
-    "f2": {
-     "item_id": "9ae71554c602fea8",
-     "field": "f2",
-     "value": "מתקיפה אווירית",
-     "quote": "נהרג מתקיפה אווירית",
-     "same": "אירוע_תקיפה"
-    },
-    "f3": {
-     "item_id": "9ae71554c602fea8",
-     "field": "f3",
-     "value": "יומיים אחרי שנחטף",
-     "quote": "יומיים אחרי שנחטף",
-     "same": "יומיים_אחר_חטיפה"
-    }
-   },
-   "b5284867c56c30f7": {
-    "f2": {
-     "item_id": "b5284867c56c30f7",
-     "field": "f2",
-     "value": "תקיפה שלנו",
-     "quote": "תקיפה שלנו",
-     "same": "אירוע_תקיפה"
-    },
-    "f3": {
-     "item_id": "b5284867c56c30f7",
-     "field": "f3",
-     "value": "יומיים אחרי שנחטף",
-     "quote": "יומיים אחרי שנחטף",
-     "same": "יומיים_אחר_חטיפה"
-    }
-   },
-   "2ac38798fde0c4f9": {
-    "f2": {
-     "item_id": "2ac38798fde0c4f9",
-     "field": "f2",
-     "value": "תקיפה אווירית של צה\"ל",
-     "quote": "תקיפה אווירית של צה\"ל",
-     "same": "אירוע_תקיפה"
-    }
-   },
-   "5e742ffeff373b30": {
-    "f2": {
-     "item_id": "5e742ffeff373b30",
-     "field": "f2",
-     "value": "בשבי חמאס",
-     "quote": "בשבי חמאס",
-     "same": "אירוע_בשבי"
-    }
-   },
-   "333493b3d613ae5d": {
-    "f2": {
-     "item_id": "333493b3d613ae5d",
-     "field": "f2",
-     "value": "תקיפה אווירית",
-     "quote": "תקיפה אווירית",
-     "same": "אירוע_תקיפה"
-    },
-    "f3": {
-     "item_id": "333493b3d613ae5d",
-     "field": "f3",
-     "value": "יומיים לאחר שנחטף",
-     "quote": "יומיים לאחר שנחטף",
-     "same": "יומיים_אחר_חטיפה"
-    }
-   },
-   "5ec82e4071782e19": {
-    "f2": {
-     "item_id": "5ec82e4071782e19",
-     "field": "f2",
-     "value": "תקיפה ישראלית",
-     "quote": "תקיפה ישראלית",
-     "same": "אירוע_תקיפה"
-    },
-    "f3": {
-     "item_id": "5ec82e4071782e19",
-     "field": "f3",
-     "value": "יומיים לאחר חטיפתו",
-     "quote": "יומיים לאחר חטיפתו",
-     "same": "יומיים_אחר_חטיפה"
-    },
-    "f4": {
-     "item_id": "5ec82e4071782e19",
-     "field": "f4",
-     "value": "לא היה מידע על הימצאותו במבנה",
-     "quote": "לא היה מידע על הימצאותו במבנה",
-     "same": "אין_מידע_על_הימצאות"
-    }
-   },
-   "b64cb9be315f2f61": {
-    "f1": {
-     "item_id": "b64cb9be315f2f61",
-     "field": "f1",
-     "value": "נחטף ב-7 באוקטובר",
-     "quote": "נחטף ב-7 באוקטובר",
-     "same": "חטיפה_ב-7_באוקטובר"
-    }
-   },
-   "0190c30b887e70ea": {
-    "f1": {
-     "item_id": "0190c30b887e70ea",
-     "field": "f1",
-     "value": "נחטף בחיים ב-7 באוקטובר",
-     "quote": "נחטף בחיים ב-7 באוקטובר",
-     "same": "חטיפה_ב-7_באוקטובר"
-    },
-    "f2": {
-     "item_id": "0190c30b887e70ea",
-     "field": "f2",
-     "value": "תקיפה אווירית של צה\"ל",
-     "quote": "תקיפה אווירית של צה\"ל",
-     "same": "אירוע_תקיפה"
-    },
-    "f3": {
-     "item_id": "0190c30b887e70ea",
-     "field": "f3",
-     "value": "יומיים לאחר מכן",
-     "quote": "יומיים לאחר מכן",
-     "same": "יומיים_אחר_חטיפה"
-    },
-    "f4": {
-     "item_id": "0190c30b887e70ea",
-     "field": "f4",
-     "value": "לא היה מידע על הימצאות חטופים במבנה",
-     "quote": "לא היה מידע על הימצאות חטופים במבנה",
-     "same": "אין_מידע_על_הימצאות"
-    }
-   },
-   "249598fa02e40398": {
-    "f2": {
-     "item_id": "249598fa02e40398",
-     "field": "f2",
-     "value": "תקיפה של חיל האוויר",
-     "quote": "תקיפה של חיל האוויר",
-     "same": "אירוע_תקיפה"
-    },
-    "f3": {
-     "item_id": "249598fa02e40398",
-     "field": "f3",
-     "value": "יומיים לאחר חטיפתו",
-     "quote": "יומיים לאחר חטיפתו",
-     "same": "יומיים_אחר_חטיפה"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": true,
-   "f3": false,
-   "f4": false
-  },
-  "outliers": {
-   "9ae71554c602fea8": [],
-   "b5284867c56c30f7": [],
-   "2ac38798fde0c4f9": [],
-   "5e742ffeff373b30": [
-    "f2"
-   ],
-   "333493b3d613ae5d": [],
-   "5ec82e4071782e19": [],
-   "b64cb9be315f2f61": [],
-   "0190c30b887e70ea": [],
-   "249598fa02e40398": []
-  },
-  "in_headline": {
-   "9ae71554c602fea8": [
-    "f2",
-    "f3"
-   ],
-   "b5284867c56c30f7": [
-    "f2",
-    "f3"
-   ],
-   "2ac38798fde0c4f9": [],
-   "5e742ffeff373b30": [
-    "f2"
-   ],
-   "333493b3d613ae5d": [],
-   "5ec82e4071782e19": [],
-   "b64cb9be315f2f61": [],
-   "0190c30b887e70ea": [],
-   "249598fa02e40398": [
-    "f2",
-    "f3"
-   ]
-  },
-  "gap_count": 1,
-  "dropped": [],
   "check_status": "off"
  },
  "d793a95a75": {
@@ -2255,6 +1302,573 @@
     "value": "ח\"כ יונתן שלו",
     "quote": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
     "same": "ח\"כ יונתן שלו",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "5703720799": {
+  "id": "5703720799",
+  "items": [
+   {
+    "id": "c05feef430aca9bf",
+    "source": "הארץ",
+    "title": "נשיא פינלנד: יירטנו ביום רביעי טיל רוסי בשטח האווירי שלנו",
+    "summary": "נשיא פינלנד: יירטנו ביום רביעי טיל רוסי בשטח האווירי שלנו הארץ",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMk45WmNzVnZtNHJKb1FpNUJ2b2dOeFN1OHJnTVVFQkdMVGl4SU9ZQnBZOVViSXNtT3UwQ2Rma0tmNnk4ZW10WGdtQjREaFpjM3ZHQVBhUUstM2VlaUlpVXhoWVZFWDFKUE1mNWlqZGxkcVhma3hkR05lTDBuTnE3QmM3Qlc1SldfTXpsY2xodGQ1RnpYbzJaaG5vVnF4cTNqbDh4Sw?oc=5",
+    "published": 1798195860.0,
+    "text": ""
+   },
+   {
+    "id": "b62cb3c296d3925b",
+    "source": "ערוץ 7",
+    "title": "נשיא פינלנד: ככל הנראה יירטנו טיל שיוט רוסי",
+    "summary": "<p>נשיא פינלנד אלכסנדר סטוב הודיע כי העצם האווירי שיירטו השבוע כוחות ההגנה האווירית של ארצו היה ככל הנראה טיל שיוט רוסי. </p><p>סטוב הבהיר כי אין בסיס להניח שהטיל שוגר במכוון לעבר פינלנד.</p><p></p>",
+    "url": "https://www.inn.co.il/flashes/1147851",
+    "published": 1798201664.0,
+    "text": ""
+   },
+   {
+    "id": "12e11a8590cdf470",
+    "source": "וואלה",
+    "title": "פינלנד מאשימה: טיל שיוט רוסי חדר לשטחנו - ויורט",
+    "summary": "פינלנד הודיעה כי העצם המעופף שהפילה השבוע היה ככל הנראה טיל שיוט רוסי שנשא חומר נפץ. נשיא המדינה החברה בנאט\"ו הבהיר כי למרות חומרת התקרית, אין בסיס להניח שמדובר בתקיפה מכוונת נגד ארצו",
+    "url": "https://www.walla.co.il/news/world/383967772",
+    "published": 1798202460.0,
+    "text": ""
+   },
+   {
+    "id": "67778545111e5a40",
+    "source": "מעריב",
+    "title": "אחרי היירוט החריג בשמי פינלנד - התגלה מה באמת נפל בשטחה",
+    "summary": "נשיא פינלנד הודיע כי העצם הבלתי מאויש שיורט השבוע בשמי ארצו היה כנראה טיל שיוט חמוש רוסי מסוג Kh-101. ברוסיה נמנעים להגיב על הידיעה וטוענים כי העצם \"יכול היה להגיע מכל מקום\"",
+    "url": "https://www.maariv.co.il/news/world/article-1402407",
+    "published": 1798206777.0,
+    "text": ""
+   },
+   {
+    "id": "343ce84fa3d00429",
+    "source": "ישראל היום",
+    "title": "בתוך יומיים: שתי תקריות מעוררות חשש מהסלמה בין רוסיה לנאט\"ו",
+    "summary": "פינלנד הודיעה כי הטיל שיירטה ביום רביעי סמוך למחסן תחמושת צבאי היה ככל הנראה טיל שיוט רוסי שנשא חומר נפץ • שעות לאחר מכן דיווחה על חשד לחדירת מטוס צבאי רוסי לשטחה • נשיא פינלנד הזהיר: \"הסיכון להסלמה בלתי מכוונת הוא ממשי\"",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22142382",
+    "published": 1798244747.0,
+    "text": ""
+   }
+  ],
+  "title": "אירוע יירוט בשמי פינלנד",
+  "section": "ביטחון",
+  "latest": 1798244747.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זיהוי כטיל רוסי"
+   },
+   {
+    "key": "f2",
+    "label": "יירוט על ידי כוחות פינלנד"
+   }
+  ],
+  "table": {
+   "c05feef430aca9bf": {
+    "f1": {
+     "item_id": "c05feef430aca9bf",
+     "field": "f1",
+     "value": "טיל רוסי",
+     "quote": "נשיא פינלנד: יירטנו ביום רביעי טיל רוסי בשטח האווירי שלנו",
+     "same": "russian_missile"
+    },
+    "f2": {
+     "item_id": "c05feef430aca9bf",
+     "field": "f2",
+     "value": "יירטנו",
+     "quote": "נשיא פינלנד: יירטנו ביום רביעי טיל רוסי בשטח האווירי שלנו",
+     "same": "intercepted"
+    }
+   },
+   "b62cb3c296d3925b": {
+    "f1": {
+     "item_id": "b62cb3c296d3925b",
+     "field": "f1",
+     "value": "טיל שיוט רוסי",
+     "quote": "נשיא פינלנד: ככל הנראה יירטנו טיל שיוט רוסי",
+     "same": "russian_missile"
+    }
+   },
+   "12e11a8590cdf470": {
+    "f1": {
+     "item_id": "12e11a8590cdf470",
+     "field": "f1",
+     "value": "טיל שיוט רוסי",
+     "quote": "פינלנד מאשימה: טיל שיוט רוסי חדר לשטחנו - ויורט",
+     "same": "russian_missile"
+    }
+   },
+   "67778545111e5a40": {},
+   "343ce84fa3d00429": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "c05feef430aca9bf": [],
+   "b62cb3c296d3925b": [],
+   "12e11a8590cdf470": [],
+   "67778545111e5a40": [],
+   "343ce84fa3d00429": []
+  },
+  "in_headline": {
+   "c05feef430aca9bf": [
+    "f1",
+    "f2"
+   ],
+   "b62cb3c296d3925b": [
+    "f1"
+   ],
+   "12e11a8590cdf470": [
+    "f1"
+   ],
+   "67778545111e5a40": [],
+   "343ce84fa3d00429": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "b62cb3c296d3925b",
+    "field": "f4",
+    "value": "אין בסיס להניח שהטיל שוגר במכוון",
+    "quote": "נשיא פינלנד: ככל הנראה יירטנו טיל שיוט רוסי",
+    "same": "no_intent_attack",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "12e11a8590cdf470",
+    "field": "f3",
+    "value": "נשא חומר נפץ",
+    "quote": "פינלנד מאשימה: טיל שיוט רוסי חדר לשטחנו - ויורט",
+    "same": "carrying_explosives",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "12e11a8590cdf470",
+    "field": "f4",
+    "value": "אין בסיס להניח שמדובר בתקיפה מכוונת",
+    "quote": "פינלנד מאשימה: טיל שיוט רוסי חדר לשטחנו - ויורט",
+    "same": "no_intent_attack",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "67778545111e5a40",
+    "field": "f1",
+    "value": "טיל שיוט חמוש רוסי",
+    "quote": "אחרי היירוט החריג בשמי פינלנד - התגלה מה באמת נפל בשטחה",
+    "same": "russian_missile",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "67778545111e5a40",
+    "field": "f2",
+    "value": "יורט",
+    "quote": "אחרי היירוט החריג בשמי פינלנד - התגלה מה באמת נפל בשטלה",
+    "same": "intercepted",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "343ce84fa3d00429",
+    "field": "f1",
+    "value": "טיל שיוט רוסי",
+    "quote": "בתוך יומיים: שתי תקריות מעוררות חשש מהסלמה בין רוסיה לנאט\"ו",
+    "same": "russian_missile",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "343ce84fa3d00429",
+    "field": "f3",
+    "value": "נשא חומר נפץ",
+    "quote": "בתוך יומיים: שתי תקריות מעוררות חשש מהסלמה בין רוסיה לנאט\"ו",
+    "same": "carrying_explosives",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "343ce84fa3d00429",
+    "field": "f4",
+    "value": "הסיכון להסלמה בלתי מכוונת הוא ממשי",
+    "quote": "בתוך יומיים: שתי תקריות מעוררות חשש מהסלמה בין רוסיה לנאט\"ו",
+    "same": "no_intent_attack",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "44d35b8bc3": {
+  "id": "44d35b8bc3",
+  "items": [
+   {
+    "id": "28afdeff502613e8",
+    "source": "ערוץ 7",
+    "title": "הושמדו שלושה אתרים של מערך אמצעי הלחימה של חמאס בעזה",
+    "summary": "<p>צה\"ל ושב\"כ השמידו אמש שני אתרים לייצור רכיבי רקטות נ\"ט ומטענים במרחב דראג' תופאח ומחסן אמצעי לחימה בג'באליה. </p><p>התקיפות בוצעו בעקבות זיהוי פעילות מחבלי חמאס באתרים, במטרה לסכל את ניסיונות הארגון לשקם את יכולות ייצור אמצעי הלחימה שלו.</p>",
+    "url": "https://www.inn.co.il/flashes/1147825",
+    "published": 1798192374.0,
+    "text": ""
+   },
+   {
+    "id": "d15d4a3d0235af0c",
+    "source": "ישראל היום",
+    "title": "צה\"ל ושב\"כ השמידו אתרי ייצור ומחסן אמל\"ח של חמאס בעזה",
+    "summary": "צה\"ל ושב\"כ השמידו אתרי ייצור ומחסן אמל\"ח של חמאס בעזה היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNemtlOEJzbk4zWWk3MGM2eG5RY3NsNWo2TUkxRDVPOFJnLXdYV0dtM294UGpYWkctekNSV0tFdXkwam94a3REMk1Od042LWxieTE5TjB4b01ra2FJS0d0OEIzRUpKU0U?oc=5",
+    "published": 1798192911.0,
+    "text": ""
+   },
+   {
+    "id": "e8a7b4e75977a55e",
+    "source": "סרוגים",
+    "title": "מפרקים את חמאס מנשק: צה\"ל השמיד אתרי ייצור אמצעי לחימה בעזה",
+    "summary": "כוחות צה\"ל תקפו והשמידו שני אתרי ייצור נשק, וכן מחסן אמצעי לחימה של חמאס ברצועת עזה. בצה\"ל אמרו כי האתרים שימשו לייצור רכבי רקטות, טילי נ\"ט ומטענים",
+    "url": "https://www.srugim.co.il/101019991-מפרקים-את-חמאס-מנשק-צהל-השמיד-אתרי-ייצור",
+    "published": 1798192941.0,
+    "text": ""
+   },
+   {
+    "id": "3ba5791db5d77cc9",
+    "source": "זמן ישראל",
+    "title": "צה\"ל ושב\"כ השמידו בצפון רצועת עזה שני אתרים לייצור אמצעי לחימה ואתר לאחסונם",
+    "summary": "צה\"ל ושב\"כ השמידו בצפון רצועת עזה שני אתרים לייצור אמצעי לחימה ואתר לאחסונם זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85Tjg4SnZneWN0NW5qdm5xRDZGR1cwOHRYWW5sY0Y1M3VaLUdNUngzVGtIQnFTd2hBck9KM2FzSThOdHNWY2t1c0Exdw?oc=5",
+    "published": 1798194460.0,
+    "text": ""
+   },
+   {
+    "id": "d9a82d1e0c29f9b0",
+    "source": "i24NEWS",
+    "title": "צה״ל מודה: חמאס משקם את יכולת ייצור הרקטות | גיא עזריאל",
+    "summary": "דובר צה\"ל הודיע כי בתקיפת צה\"ל ברצועה, הושמדו אמש שני אתרים לייצור רכיבי רקטות נ\"ט ומטענים • ארגוני העוטף מתריעים כי חמאס מנצל את הסיוע לייצור מחודש של אמצעי לחימה",
+    "url": "https://www.i24news.tv/he/news/news/diplomacy/idf-admits-hamas-rebuilding-rocket-production",
+    "published": 1798221205.0,
+    "text": ""
+   }
+  ],
+  "title": "השמדת אתרים של חמאס בעזה",
+  "section": "ביטחון",
+  "latest": 1798221205.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "אחריות"
+   },
+   {
+    "key": "f2",
+    "label": "מספר אתרים"
+   },
+   {
+    "key": "f3",
+    "label": "סוג אתרים"
+   }
+  ],
+  "table": {
+   "28afdeff502613e8": {},
+   "d15d4a3d0235af0c": {
+    "f1": {
+     "item_id": "d15d4a3d0235af0c",
+     "field": "f1",
+     "value": "צה\"ל ושב\"כ",
+     "quote": "צה\"ל ושב\"כ השמידו אתרי ייצור ומחסן אמל\"ח של חמאס בעזה",
+     "same": "responsibility"
+    },
+    "f3": {
+     "item_id": "d15d4a3d0235af0c",
+     "field": "f3",
+     "value": "אתרי ייצור ומחסן",
+     "quote": "צה\"ל ושב\"כ השמידו אתרי ייצור ומחסן אמל\"ח של חמאס בעזה",
+     "same": "site_type"
+    }
+   },
+   "e8a7b4e75977a55e": {
+    "f1": {
+     "item_id": "e8a7b4e75977a55e",
+     "field": "f1",
+     "value": "צה\"ל",
+     "quote": "מפרקים את חמאס מנשק: צה\"ל השמיד אתרי ייצור אמצעי לחימה בעזה",
+     "same": "responsibility"
+    }
+   },
+   "3ba5791db5d77cc9": {
+    "f1": {
+     "item_id": "3ba5791db5d77cc9",
+     "field": "f1",
+     "value": "צה\"ל ושב\"כ",
+     "quote": "צה\"ל ושב\"כ השמידו בצפון רצועת עזה שני אתרים לייצור אמצעי לחימה ואתר לאחסונם",
+     "same": "responsibility"
+    },
+    "f2": {
+     "item_id": "3ba5791db5d77cc9",
+     "field": "f2",
+     "value": "שני אתרים",
+     "quote": "צה\"ל ושב\"כ השמידו בצפון רצועת עזה שני אתרים לייצור אמצעי לחימה ואתר לאחסונם",
+     "same": "site_count"
+    }
+   },
+   "d9a82d1e0c29f9b0": {}
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "28afdeff502613e8": [],
+   "d15d4a3d0235af0c": [],
+   "e8a7b4e75977a55e": [],
+   "3ba5791db5d77cc9": [],
+   "d9a82d1e0c29f9b0": []
+  },
+  "in_headline": {
+   "28afdeff502613e8": [],
+   "d15d4a3d0235af0c": [
+    "f1",
+    "f3"
+   ],
+   "e8a7b4e75977a55e": [
+    "f1"
+   ],
+   "3ba5791db5d77cc9": [
+    "f1",
+    "f2"
+   ],
+   "d9a82d1e0c29f9b0": []
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "28afdeff502613e8",
+    "field": "f1",
+    "value": "צה\"ל ושב\"כ",
+    "quote": "הושמדו שלושה אתרים של מערך אמצעי הלחימה של חמאס בעזה",
+    "same": "responsibility",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "28afdeff502613e8",
+    "field": "f2",
+    "value": "שני אתרים",
+    "quote": "הושמדו שלושה אתרים של מערך אמצעי הלחימה של חמאס בעזה",
+    "same": "site_count",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "28afdeff502613e8",
+    "field": "f3",
+    "value": "אתרים לייצור",
+    "quote": "הושמדו שלושה אתרים של מערך אמצעי הלחימה של חמאס בעזה",
+    "same": "site_type",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "e8a7b4e75977a55e",
+    "field": "f2",
+    "value": "שני אתרים",
+    "quote": "מפרקים את חמאס מנשק: צה\"ל השמיד אתרי ייצור אמצעי לחימה בעזה",
+    "same": "site_count",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "e8a7b4e75977a55e",
+    "field": "f3",
+    "value": "אתרים לייצור נשק",
+    "quote": "מפרקים את חמאס מנשק: צה\"ל השמיד אתרי ייצור אמצעי לחימה בעזה",
+    "same": "site_type",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "d9a82d1e0c29f9b0",
+    "field": "f2",
+    "value": "שני אתרים",
+    "quote": "צה\"ל מודה: חמאס משקם את יכולת ייצור הרקטות | גיא עזריאל",
+    "same": "site_count",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "d9a82d1e0c29f9b0",
+    "field": "f3",
+    "value": "אתרים לייצור רכיבי רקטות",
+    "quote": "צה\"ל מודה: חמאס משקם את יכולת ייצור הרקטות | גיא עזריאל",
+    "same": "site_type",
+    "reason": "value_not_supported"
+   }
+  ],
+  "check_status": "off"
+ },
+ "484c0a019e": {
+  "id": "484c0a019e",
+  "items": [
+   {
+    "id": "c480f63349c983c7",
+    "source": "ישראל היום",
+    "title": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חברת כנסת",
+    "summary": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חברת כנסת היום",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5S01SM3RvOWtjQ3A2amxsOUo4TXgzY2hQNzdIZ0c0bWxyUkhGSGIwZ3RIZFJ0QjJfaWgwVWk1NmZYck9icjV5Wko0YlBsTUtsQWdmd1E1SFZhYXBIdjIwNFdpNTNUWE0?oc=5",
+    "published": 1798196081.0,
+    "text": ""
+   },
+   {
+    "id": "80ecfa48f944390c",
+    "source": "סרוגים",
+    "title": "גבר ערבי נעצר בחשד שאיים על חייה של ח\"כית מהדמוקרטים",
+    "summary": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של חברת כנסת ממפלגת \"הדמוקרטים\". בבית המשפט האריכו את מעצרו ביומיים, כשחקירת הרקע נמשכת",
+    "url": "https://www.srugim.co.il/101019993-גבר-ערבי-נעצר-בחשד-שאיים-על-חייה-של-חכית",
+    "published": 1798198121.0,
+    "text": ""
+   },
+   {
+    "id": "58322f2750c2bf2f",
+    "source": "דבר",
+    "title": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של ח\"כ סומיה בשיר מהדמוקרטים",
+    "summary": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של ח\"כ סומיה בשיר מהדמוקרטים אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5lQWdpV3NLWDNCclZweXU2QklsNUxKT3Z6S0lrRHZCUnRGTml4MFRlSDBCdDdPNVIzNkpmZm1UUEwtUFhVY0VB?oc=5",
+    "published": 1798206480.0,
+    "text": ""
+   },
+   {
+    "id": "d4a4f347d96612c3",
+    "source": "זמן ישראל",
+    "title": "המשטרה: תושב באקה אל־גרבייה נעצר בחשד שאיים על חברת כנסת",
+    "summary": "המשטרה: תושב באקה אל־גרבייה נעצר בחשד שאיים על חברת כנסת זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jc2xXb1p3eXRjMEdUaERSUWl3ZlZPRnhGLVJHOUJBbjZ3QmlFWTZDclp5b28tWVh1YXZsUlBnVHNQM29ycDEtSnpKUQ?oc=5",
+    "published": 1798261244.0,
+    "text": ""
+   }
+  ],
+  "title": "מעצר תושב באקה אל-גרבייה בחשד לאיום על חברת כנסת",
+  "section": "חדשות בארץ",
+  "latest": 1798261244.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "זהות העצור"
+   },
+   {
+    "key": "f2",
+    "label": "סיבת המעצר"
+   },
+   {
+    "key": "f3",
+    "label": "זהות הח\"כ/מפלגה"
+   }
+  ],
+  "table": {
+   "c480f63349c983c7": {
+    "f1": {
+     "item_id": "c480f63349c983c7",
+     "field": "f1",
+     "value": "תושב באקה אל-גרבייה",
+     "quote": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חברת כנסת",
+     "same": "arrestee_identity"
+    },
+    "f2": {
+     "item_id": "c480f63349c983c7",
+     "field": "f2",
+     "value": "איים על חברת כנסת",
+     "quote": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חברת כנסת",
+     "same": "arrest_reason"
+    }
+   },
+   "80ecfa48f944390c": {
+    "f3": {
+     "item_id": "80ecfa48f944390c",
+     "field": "f3",
+     "value": "מהדמוקרטים",
+     "quote": "גבר ערבי נעצר בחשד שאיים על חייה של ח\"כית מהדמוקרטים",
+     "same": "mk_identity"
+    }
+   },
+   "58322f2750c2bf2f": {},
+   "d4a4f347d96612c3": {
+    "f2": {
+     "item_id": "d4a4f347d96612c3",
+     "field": "f2",
+     "value": "איים על חברת כנסת",
+     "quote": "המשטרה: תושב באקה אל־גרבייה נעצר בחשד שאיים על חברת כנסת",
+     "same": "arrest_reason"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "c480f63349c983c7": [],
+   "80ecfa48f944390c": [],
+   "58322f2750c2bf2f": [],
+   "d4a4f347d96612c3": []
+  },
+  "in_headline": {
+   "c480f63349c983c7": [
+    "f1",
+    "f2"
+   ],
+   "80ecfa48f944390c": [
+    "f3"
+   ],
+   "58322f2750c2bf2f": [],
+   "d4a4f347d96612c3": [
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [
+   {
+    "item_id": "80ecfa48f944390c",
+    "field": "f1",
+    "value": "תושב באקה אל-גרבייה",
+    "quote": "גבר ערבי נעצר בחשד שאיים על חייה של ח\"כית מהדמוקרטים",
+    "same": "arrestee_identity",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "80ecfa48f944390c",
+    "field": "f2",
+    "value": "איים על חייה של חברת כנסת",
+    "quote": "גבר ערבי נעצר בחשד שאיים על חייה של ח\"כית מהדמוקרטים",
+    "same": "arrest_reason",
+    "reason": "value_not_supported"
+   },
+   {
+    "item_id": "58322f2750c2bf2f",
+    "field": "f1",
+    "value": "תושב באקה אל-גרבייה",
+    "quote": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של ח\"כ סומיה מהדמוקרטים",
+    "same": "arrestee_identity",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "58322f2750c2bf2f",
+    "field": "f2",
+    "value": "איים על חייה של ח\"כ סומיה",
+    "quote": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של ח\"כ סומיה מהדמוקרטים",
+    "same": "arrest_reason",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "58322f2750c2bf2f",
+    "field": "f3",
+    "value": "ח\"כ סומיה מהדמוקרטים",
+    "quote": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של ח\"כ סומיה מהדמוקרטים",
+    "same": "mk_identity",
+    "reason": "quote_not_found"
+   },
+   {
+    "item_id": "d4a4f347d96612c3",
+    "field": "f1",
+    "value": "תושב באקה אל-גרבייה",
+    "quote": "המשטרה: תושב באקה אל־גרבייה נעצר בחשד שאיים על חברת כנסת",
+    "same": "arrestee_identity",
     "reason": "value_not_supported"
    }
   ],
