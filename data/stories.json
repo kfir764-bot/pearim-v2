@@ -572,136 +572,192 @@
   "dropped": [],
   "check_status": "off"
  },
- "e0ceeb4b20": {
-  "id": "e0ceeb4b20",
+ "dbb20b3d38": {
+  "id": "dbb20b3d38",
   "items": [
    {
-    "id": "259968aa584456fb",
-    "source": "ישראל היום",
-    "title": "דיווחים בלבנון: שלוש תקיפות ברובע הדאחייה שבביירות | היום",
-    "summary": "דיווחים בלבנון: שלוש תקיפות ברובע הדאחייה שבביירות | היום היום",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85aXZ5OWVncEN4dWZhWHVWVklKaVhCVGtzZnVYZjNqeGZ6OVh2eUFldllnLWQ2T1ZQMEpGSmFwMWFaY09DTFh4N2ZKMElOWnhUVEplSnJibFBMS1V4YllSMHdQRUM0TDNUMzJF?oc=5",
-    "published": 1798415143.0,
-    "text": ""
-   },
-   {
-    "id": "82995c9468fcadd3",
-    "source": "i24NEWS",
-    "title": "דיווחים בלבנון: תקיפות ישראליות בדאחייה",
-    "summary": "בלבנון מדווחים על לפחות שלוש תקיפות, ומייחסים אותן לישראל",
-    "url": "https://www.i24news.tv/he/news/international/middle-east/dahiyeh-strikes-lebanon-israel",
-    "published": 1798415257.0,
-    "text": ""
-   },
-   {
-    "id": "88c3e015d4c2fb44",
+    "id": "8487dbb2ced527dd",
     "source": "הארץ",
-    "title": "פיצוצים נשמעו בדאחייה; צה\"ל הכחיש כי מדובר בתקיפה ישראלית",
-    "summary": "פיצוצים נשמעו בדאחייה; צה\"ל הכחיש כי מדובר בתקיפה ישראלית הארץ",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHNMLWktTjlqWTNtd0xlUGVGUUVsemRGSl9jQ1FYSnltdnc4cUV0UjR2aEx0a3pMd3VzZWxkcDlQdUZ1cWNxVmdZN0tEdUpJUEd5VWZWODJkWk00YW1kdzFRemo2clVueWRMUnFSQlFISUF1d2VvSHpNczhSdDRNYzdQYXJLS2lsaVdqUjJNeGVlTFh1OUIyUnc5Z0x4dW95WEtoRlJyNE9mZVk?oc=5",
-    "published": 1798416840.0,
+    "title": "טראמפ לפוקס ניוז: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+    "summary": "טראמפ לפוקס ניוז: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה הארץ",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1dKb1lxVEZpeGQtVmVrd283R2Q0em5oUGZmalZDUi1FX0ZraGp6Vkx2eWxHZno0T0J0Q2VTN3luTVVreVNnZ0s1VUdOSEN1OFljczJTOGwtZ0pLTDFMUWZUYnBGRnJyeGRWX29PNzJuOTJOTnhLYm9WdTFRbWdEMlVERWo4M0RWejc0MXozeUlYRFFBQUEzZWdNQnRLdTZ5ZmxyVWRESlFoRkk?oc=5",
+    "published": 1798404360.0,
     "text": ""
    },
    {
-    "id": "7c32138b6cd7b1c7",
+    "id": "3b95511cd996c852",
+    "source": "וואלה",
+    "title": "טראמפ: ביקשתי מאיזנקוט לנרמל יחסים עם סוריה",
+    "summary": "בשיחה עם פוקס ניוז הזהיר נשיא ארצות הברית את איראן בעקבות הצהרותיה על המשך פעילות הגרעין בעוצמה גדולה מבעבר. טראמפ הבהיר כי המגעים העקיפים עם טהראן נמשכים, אך לדבריו לא ניתן לסמוך על האיראנים",
+    "url": "https://www.walla.co.il/news/world/383968094",
+    "published": 1798404681.0,
+    "text": ""
+   },
+   {
+    "id": "fcf41746a378c4f0",
     "source": "סרוגים",
-    "title": "לא צה\"ל: זו הסיבה לפיצוצים שעוררו פאניקה בביירות",
-    "summary": "אחרי הדיווחים הליליים על תקיפה ישראלית באמצעות פצצות חודרות בונקרים ברובע הדאחייה וההכחשה הגורפת מירושלים, מתבררת הסיבה האמיתית לבהלה שגרמה לאלפי תושבים להימלט מבתיהם",
-    "url": "https://www.srugim.co.il/101020155-לא-צהל-זו-הסיבה-לפיצוצים-שעוררו-פאניקה",
-    "published": 1798433389.0,
+    "title": "טראמפ: \"ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה\"",
+    "summary": "הנשיא האמריקני גם מסר כי עודכן מראש על התקיפה נגד אבו עיסא. הדברים פורסמו הלילה בפוקס ניוז",
+    "url": "https://www.srugim.co.il/101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
+    "published": 1798404760.0,
     "text": ""
    },
    {
-    "id": "379e87241a44ed10",
+    "id": "14a2e178065aa11c",
+    "source": "זמן ישראל",
+    "title": "טראמפ: ביקשתי מאיזנקוט שישראל תנרמל את יחסיה עם סוריה",
+    "summary": "טראמפ: ביקשתי מאיזנקוט שישראל תנרמל את יחסיה עם סוריה זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtWlB4RlZvbUtQQm9iX0hEcmtyUzlQSC1QOXh1RC1mS3ZlZmw3WDRsMGZSUW11Vk1OeC14b09nMDRDNUxRQW5Hdlo0RQ?oc=5",
+    "published": 1798404859.0,
+    "text": ""
+   },
+   {
+    "id": "2c433064ebc942e2",
     "source": "כיפה",
-    "title": "שלושה פיצוצים הרעידו את ביירות: בצה\"ל הכחישו תקיפה ישראלית",
-    "summary": "שעות אחרי הלוויית רמטכ\"ל חיזבאללה, שני גורמים ביטחוניים בלבנון ייחסו לישראל שלוש תקיפות בדאחייה. בחיזבאללה ובצה\"ל הכחישו: \"לא מדובר בתקיפה ישראלית",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239874-0/",
-    "published": 1798435860.0,
+    "title": "אחרי הכחשת איזנקוט: טראמפ חושף - \"ביקשתי לקדם נורמליזציה עם סוריה\"",
+    "summary": "ראש הממשלה הכחיש כי סוגיית הדרוזים בסוריה עלתה בביקורו בארה\"ב. כעת מספר טראמפ כי ביקש מאיזנקוט לנרמל את היחסים עם דמשק. איזנקוט הבהיר כי לא התבקש לסגת",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239872-0/",
+    "published": 1798405387.0,
+    "text": ""
+   },
+   {
+    "id": "6c91ea480bcbc49b",
+    "source": "ישראל היום",
+    "title": "טראמפ קרא לאיזנקוט לנרמל את היחסים עם סוריה - וטען: \"כמו תאום של נתניהו\"",
+    "summary": "לדברי כתב פוקס ניוז טריי יינגסט, הנשיא תיאר את ראש הממשלה גדי איזנקוט כ\"תאום\" של בנימין נתניהו בכל הנוגע לאיראן ונתן אור ירוק לחיסול רמטכ\"ל חיזבאללה בלאל אבו עיסא • במקביל חשף טראמפ כי ביקש מאיזנקוט לנרמל את היחסים עם סוריה",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22154461",
+    "published": 1798412313.0,
+    "text": ""
+   },
+   {
+    "id": "5077f19fe25c9f47",
+    "source": "דבר",
+    "title": "טראמפ: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+    "summary": "טראמפ: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlWHRWbWJhTzFtWHFjZWZFc0dZNFYwb2pRb3d6X1ZHQjJwSkQxLXgwbDQ2d0U2VHh2RkhHRWFacUFZYXFlZWhj?oc=5",
+    "published": 1798437660.0,
     "text": ""
    }
   ],
-  "title": "תקיפות ברובע הדאחייה בביירות",
+  "title": "דיווחים על בקשת טראמפ מאיזנקוט לנרמל יחסים עם סוריה",
   "section": "ביטחון",
-  "latest": 1798435860.0,
+  "latest": 1798437660.0,
   "provider": "openrouter",
   "fields": [
    {
     "key": "f1",
-    "label": "תקיפות בדאחייה"
+    "label": "הבקשה של טראמפ"
+   },
+   {
+    "key": "f2",
+    "label": "מקור הדיווח"
    }
   ],
   "table": {
-   "259968aa584456fb": {
+   "8487dbb2ced527dd": {
     "f1": {
-     "item_id": "259968aa584456fb",
+     "item_id": "8487dbb2ced527dd",
      "field": "f1",
-     "value": "שלוש תקיפות ברובע הדאחייה שבביירות | היום",
-     "quote": "דיווחים בלבנון: שלוש תקיפות ברובע הדאחייה שבביירות | היום",
-     "same": "תקיפות בדאחייה"
+     "value": "לנרמל את היחסים עם סוריה",
+     "quote": "ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+     "same": "נורמליזציה עם סוריה"
+    },
+    "f2": {
+     "item_id": "8487dbb2ced527dd",
+     "field": "f2",
+     "value": "פוקס ניוז",
+     "quote": "טראמפ לפוקס ניוז",
+     "same": "פוקס ניוז"
     }
    },
-   "82995c9468fcadd3": {
-    "f1": {
-     "item_id": "82995c9468fcadd3",
-     "field": "f1",
-     "value": "דיווחים בלבנון: תקיפות ישראליות בדאחייה",
-     "quote": "דיווחים בלבנון: תקיפות ישראליות בדאחייה",
-     "same": "תקיפות בדאחייה"
+   "3b95511cd996c852": {
+    "f2": {
+     "item_id": "3b95511cd996c852",
+     "field": "f2",
+     "value": "פוקס ניוז",
+     "quote": "בשיחה עם פוקס ניוז",
+     "same": "פוקס ניוז"
     }
    },
-   "88c3e015d4c2fb44": {
-    "f1": {
-     "item_id": "88c3e015d4c2fb44",
-     "field": "f1",
-     "value": "פיצוצים נשמעו בדאחייה; צה\"ל הכחיש כי מדובר בתקיפה ישראלית",
-     "quote": "פיצוצים נשמעו בדאחייה; צה\"ל הכחיש כי מדובר בתקיפה ישראלית",
-     "same": "תקיפות בדאחייה"
+   "fcf41746a378c4f0": {
+    "f2": {
+     "item_id": "fcf41746a378c4f0",
+     "field": "f2",
+     "value": "פוקס ניוז",
+     "quote": "הדברים פורסמו הלילה בפוקס ניוז",
+     "same": "פוקס ניוז"
     }
    },
-   "7c32138b6cd7b1c7": {
+   "14a2e178065aa11c": {
     "f1": {
-     "item_id": "7c32138b6cd7b1c7",
+     "item_id": "14a2e178065aa11c",
      "field": "f1",
-     "value": "לא צה\"ל: זו הסיבה לפיצוצים שעוררו פאניקה בביירות",
-     "quote": "לא צה\"ל: זו הסיבה לפיצוצים שעוררו פאניקה בביירות",
-     "same": "תקיפות בדאחייה"
+     "value": "שישראל תנרמל את יחסיה עם סוריה",
+     "quote": "ביקשתי מאיזנקוט שישראל תנרמל את יחסיה עם סוריה",
+     "same": "נורמליזציה עם סוריה"
     }
    },
-   "379e87241a44ed10": {
+   "2c433064ebc942e2": {
     "f1": {
-     "item_id": "379e87241a44ed10",
+     "item_id": "2c433064ebc942e2",
      "field": "f1",
-     "value": "שלושה פיצוצים הרעידו את ביירות: בצה\"ל הכחישו תקיפה ישראלית",
-     "quote": "שלושה פיצוצים הרעידו את ביירות: בצה\"ל הכחישו תקיפה ישראלית",
-     "same": "תקיפות בדאחייה"
+     "value": "לנרמל את היחסים עם דמשק",
+     "quote": "ביקש מאיזנקוט לנרמל את היחסים עם דמשק",
+     "same": "נורמליזציה עם סוריה"
+    }
+   },
+   "6c91ea480bcbc49b": {
+    "f1": {
+     "item_id": "6c91ea480bcbc49b",
+     "field": "f1",
+     "value": "לנרמל את היחסים עם סוריה",
+     "quote": "ביקש מאיזנקוט לנרמל את היחסים עם סוריה",
+     "same": "נורמליזציה עם סוריה"
+    },
+    "f2": {
+     "item_id": "6c91ea480bcbc49b",
+     "field": "f2",
+     "value": "פוקס ניוז",
+     "quote": "לדברי כתב פוקס ניוז טריי יינגסט",
+     "same": "פוקס ניוז"
+    }
+   },
+   "5077f19fe25c9f47": {
+    "f1": {
+     "item_id": "5077f19fe25c9f47",
+     "field": "f1",
+     "value": "לנרמל את היחסים עם סוריה",
+     "quote": "ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+     "same": "נורמליזציה עם סוריה"
     }
    }
   },
   "gaps": {
-   "f1": false
+   "f1": false,
+   "f2": false
   },
   "outliers": {
-   "259968aa584456fb": [],
-   "82995c9468fcadd3": [],
-   "88c3e015d4c2fb44": [],
-   "7c32138b6cd7b1c7": [],
-   "379e87241a44ed10": []
+   "8487dbb2ced527dd": [],
+   "3b95511cd996c852": [],
+   "fcf41746a378c4f0": [],
+   "14a2e178065aa11c": [],
+   "2c433064ebc942e2": [],
+   "6c91ea480bcbc49b": [],
+   "5077f19fe25c9f47": []
   },
   "in_headline": {
-   "259968aa584456fb": [
+   "8487dbb2ced527dd": [
+    "f1",
+    "f2"
+   ],
+   "3b95511cd996c852": [],
+   "fcf41746a378c4f0": [],
+   "14a2e178065aa11c": [
     "f1"
    ],
-   "82995c9468fcadd3": [
-    "f1"
-   ],
-   "88c3e015d4c2fb44": [
-    "f1"
-   ],
-   "7c32138b6cd7b1c7": [
-    "f1"
-   ],
-   "379e87241a44ed10": [
+   "2c433064ebc942e2": [],
+   "6c91ea480bcbc49b": [],
+   "5077f19fe25c9f47": [
     "f1"
    ]
   },
@@ -709,432 +765,447 @@
   "dropped": [],
   "check_status": "off"
  },
- "bb651c88ff": {
-  "id": "bb651c88ff",
+ "1e1baebbfa": {
+  "id": "1e1baebbfa",
   "items": [
    {
-    "id": "cbd2eb458948be8a",
-    "source": "הארץ",
-    "title": "איזנקוט מינה את דניאל הגרי לדובר הלאומי ולראש מערך ההסברה",
-    "summary": "איזנקוט מינה את דניאל הגרי לדובר הלאומי ולראש מערך ההסברה הארץ",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0dIQXh0d1U2Z3NQQ3hkRGw1WVpwb3hSc3hLZFp5ZTFDb0FJV0FSSXZTaV9OeGxyWTNHNjFBQlJoekNXSFBSV0ozUGhOZ2tqM1BlMGZUQW4ya1BFRDQ1bnp4cFRsV3hvU3FhMkJRNGNLbHJleVBocG5yU2ZhMl95VllGakhNWGxTeFp4OXQ4UnozdWdhbU1VVXJXd1NzVVgzNmd4X0k0M3k?oc=5",
-    "published": 1798390560.0,
-    "text": ""
-   },
-   {
-    "id": "051ab2b232379788",
-    "source": "ישראל היום",
-    "title": "המינוי של איזנקוט: דניאל הגרי יהיה הדובר הלאומי וראש מערך ההסברה",
-    "summary": "המינוי של איזנקוט: דניאל הגרי יהיה הדובר הלאומי וראש מערך ההסברה היום",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55M1dXVTdiTTJHVkgzSVJSS2g4TUJ3Z3J2MTFTUTJfYlVpVmJ2UktSOUVHemJicjlrWjM4cUIxVk55X1hIWFhJQkxaejliQXNMTkNRUFVvbXBMRUJmWXM1bVBKWS03bFFqVHVzTA?oc=5",
-    "published": 1798390703.0,
-    "text": ""
-   },
-   {
-    "id": "0c232f2f4c470231",
+    "id": "f625610917b9e860",
     "source": "דבר",
-    "title": "איזנקוט הודיע על מינויו של דניאל הגרי לדובר הלאומי ולראש מערך ההסברה",
-    "summary": "איזנקוט הודיע על מינויו של דניאל הגרי לדובר הלאומי ולראש מערך ההסברה אתר החדשות דבר",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VcF9YUU1lbkVrWmJIRlBpZWFxRTAzZU5WTm41MXdrOUc2RGhWN2xDbUVrTjhmdjhFUS13NFFXNjZORlpYQkdR?oc=5",
-    "published": 1798390800.0,
+    "title": "מהומות במודיעין עילית: חפצים הושלכו לעבר אוטובוסים, שוטר וחייל נפצעו, 7 עצורים",
+    "summary": "מהומות במודיעין עילית: חפצים הושלכו לעבר אוטובוסים, שוטר וחייל נפצעו, 7 עצורים אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9EZUE1dFlMc0MyajROVFhSTVNDNmxfZzRlekFJUklqR3J5cUlaVXdHc25VYmRHOEdyVlRsVzMyOXU5eGNtNEtN?oc=5",
+    "published": 1798407780.0,
     "text": ""
    },
    {
-    "id": "a0bc37b78366b908",
-    "source": "ערוץ 14",
-    "title": "איזנקוט מינה את דניאל הגרי לדובר הלאומי של מדינת ישראל",
-    "summary": "איזנקוט מינה את דניאל הגרי לדובר הלאומי של מדינת ישראל C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56dmRTUDFrMXdFbmIyS29nR3BQYVZ0dVplWFY2NU1RY1M4RFdxQlFaSHlubFNYcUljUjV2T3p3UnQxZmR1clBINzJlb256QQ?oc=5",
-    "published": 1798390856.0,
-    "text": ""
-   },
-   {
-    "id": "a6df6ef6b3579085",
-    "source": "זמן ישראל",
-    "title": "איזנקוט הודיע שימנה את דניאל הגרי לראש מערך ההסברה",
-    "summary": "איזנקוט הודיע שימנה את דניאל הגרי לראש מערך ההסברה זמן ישראל",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xbWxfU1JuelhnU1FaY25Gdk1yWFI4YkdOVFR3RWhfU2lMb240RjdEckdiLTVncTR3WlBURm9nNTZJb0dIWkZ1bFRTOA?oc=5",
-    "published": 1798390886.0,
-    "text": ""
-   },
-   {
-    "id": "3d4340ae47f2f6f2",
-    "source": "מעריב",
-    "title": "כפי שנחשף במעריב: התפקיד החדש של דניאל הגרי",
-    "summary": "דובר צה\"ל לשעבר צפוי לעמוד בראש מערך ההסברה ולערוך תדרוכים קבועים לתקשורת הישראלית והבינלאומית, כשבועיים לאחר סיום תפקידה של ציפי חוטובלי. איזנקוט: \"עידן חדש של שקיפות\"",
-    "url": "https://www.maariv.co.il/news/politics/article-1403003",
-    "published": 1798391435.0,
-    "text": ""
-   },
-   {
-    "id": "f1dd2ffa7365917f",
-    "source": "i24NEWS",
-    "title": "רה\"מ איזנקוט הודיע: דובר צה\"ל לשעבר הגרי ימונה לראש מערך ההסברה ולדובר הלאומי",
-    "summary": "איזנקוט הודיע כי דובר צה\"ל ב-7 באוקטובר ובראשית המלחמה - ימונה לתפקיד ראש מערך ההסברה ולדובר הלאומי של ישראל • \"דניאל הגרי הוכיח מנהיגות בתפקידיו השונים, ובפרט בתפקידו כדובר צה״ל, כאשר התייצב מול הציבור ברגעים הקשים ביותר\"",
-    "url": "https://www.i24news.tv/he/news/news/local/daniel-hagari-named-national-spokesperson",
-    "published": 1798391623.0,
-    "text": ""
-   },
-   {
-    "id": "6976a1916fa20ead",
-    "source": "כיפה",
-    "title": "כתב ערוץ 13 מתפוצץ על איזנקוט: \"תרבות השקר נשארה בלשכת רה\"מ\"",
-    "summary": "עם ההודעה על הכוונה למנות את דניאל הגרי לדובר הלאומי, יובל שגב שיתף ציוץ של בן כספית, שטען כי עד אז איש מטעם ראש הממשלה לא שוחח עם הגרי על התפקיד",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239863-0/",
-    "published": 1798393020.0,
-    "text": ""
-   },
-   {
-    "id": "423e5842656f0c67",
-    "source": "וואלה",
-    "title": "כמו במלחמה: מאחורי הקלעים של מינוי דניאל הגרי לדובר הלאומי",
-    "summary": "חמישה ימים לאחר שהציג איזנקוט את תוכניתו לשיקום מעמדה של ישראל בעולם, בחר בדובר צה\"ל לשעבר להוביל אותה. הגרי יקיים תדרוכים קבועים לציבור ולתקשורת הזרה ויפעל להסדרת סמכויות מערך ההסברה",
-    "url": "https://www.walla.co.il/news/politics/383968069",
-    "published": 1798401381.0,
-    "text": ""
-   },
-   {
-    "id": "7139bf2e5b974d79",
-    "source": "סרוגים",
-    "title": "התגעגעתם? דניאל הגרי חוזר למסך בתדרוך שבועי לציבור",
-    "summary": "ראש מערך ההסברה הלאומי והדובר הלאומי הנכנס, תא\"ל (במיל') דניאל הגרי, חוזר למסך בפורמט חדש: מסיבות עיתונאים שבועיות פתוחות לשאלות בעברית ובאנגלית על מהלכי הממשלה ונושאים מדיניים-ביטחוניים – שיועברו על ידו או על ידי ראש הממשלה גדי איזנקוט",
-    "url": "https://www.srugim.co.il/101020202-התגעגעתם-דניאל-הגרי-חוזר-למסך-בתדרוך",
-    "published": 1798450458.0,
-    "text": ""
-   }
-  ],
-  "title": "מינוי דניאל הגרי לתפקידים בהסברה",
-  "section": "פוליטיקה",
-  "latest": 1798450458.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "זהות הנמון"
-   }
-  ],
-  "table": {
-   "cbd2eb458948be8a": {
-    "f1": {
-     "item_id": "cbd2eb458948be8a",
-     "field": "f1",
-     "value": "דניאל הגרי",
-     "quote": "איזנקוט מינה את דניאל הגרי לדובר הלאומי ולראש מערך ההסברה הארץ",
-     "same": "דניאל הגרי"
-    }
-   },
-   "051ab2b232379788": {
-    "f1": {
-     "item_id": "051ab2b232379788",
-     "field": "f1",
-     "value": "דניאל הגרי",
-     "quote": "המינוי של איזנקוט: דניאל הגרי יהיה הדובר הלאומי וראש מערך ההסברה היום",
-     "same": "דניאל הגרי"
-    }
-   },
-   "0c232f2f4c470231": {
-    "f1": {
-     "item_id": "0c232f2f4c470231",
-     "field": "f1",
-     "value": "דניאל הגרי",
-     "quote": "איזנקוט הודיע על מינויו של דניאל הגרי לדובר הלאומי ולראש מערך ההסברה אתר החדשות דבר",
-     "same": "דניאל הגרי"
-    }
-   },
-   "a0bc37b78366b908": {
-    "f1": {
-     "item_id": "a0bc37b78366b908",
-     "field": "f1",
-     "value": "דניאל הגרי",
-     "quote": "איזנקוט מינה את דניאל הגרי לדובר הלאומי של מדינת ישראל C14",
-     "same": "דניאל הגרי"
-    }
-   },
-   "a6df6ef6b3579085": {
-    "f1": {
-     "item_id": "a6df6ef6b3579085",
-     "field": "f1",
-     "value": "דניאל הגרי",
-     "quote": "איזנקוט הודיע שימנה את דניאל הגרי לראש מערך ההסברה זמן ישראל",
-     "same": "דניאל הגרי"
-    }
-   },
-   "3d4340ae47f2f6f2": {},
-   "f1dd2ffa7365917f": {
-    "f1": {
-     "item_id": "f1dd2ffa7365917f",
-     "field": "f1",
-     "value": "דניאל הגרי",
-     "quote": "איזנקוט הודיע כי דובר צה\"ל ב-7 באוקטובר ובראשית המלחמה - ימונה לתפקיד ראש מערך ההסברה ולדובר הלאומי של ישראל • \"דניאל הגרי הוכיח מנהיגות בתפקידיו השונים, ובפרט בתפקידו כדובר צה״ל, כאשר התייצב מול הציבור ברגעים הקשים ביותר\"",
-     "same": "דניאל הגרי"
-    }
-   },
-   "6976a1916fa20ead": {
-    "f1": {
-     "item_id": "6976a1916fa20ead",
-     "field": "f1",
-     "value": "דניאל הגרי",
-     "quote": "עם ההודעה על הכוונה למנות את דניאל הגרי לדובר הלאומי, יובל שגב שיתף ציוץ של בן כספית, שטען כי עד אז איש מטעם ראש הממשלה לא שוחח עם הגרי על התפקיד",
-     "same": "דניאל הגרי"
-    }
-   },
-   "423e5842656f0c67": {},
-   "7139bf2e5b974d79": {}
-  },
-  "gaps": {
-   "f1": false
-  },
-  "outliers": {
-   "cbd2eb458948be8a": [],
-   "051ab2b232379788": [],
-   "0c232f2f4c470231": [],
-   "a0bc37b78366b908": [],
-   "a6df6ef6b3579085": [],
-   "3d4340ae47f2f6f2": [],
-   "f1dd2ffa7365917f": [],
-   "6976a1916fa20ead": [],
-   "423e5842656f0c67": [],
-   "7139bf2e5b974d79": []
-  },
-  "in_headline": {
-   "cbd2eb458948be8a": [],
-   "051ab2b232379788": [],
-   "0c232f2f4c470231": [],
-   "a0bc37b78366b908": [],
-   "a6df6ef6b3579085": [],
-   "3d4340ae47f2f6f2": [],
-   "f1dd2ffa7365917f": [],
-   "6976a1916fa20ead": [],
-   "423e5842656f0c67": [],
-   "7139bf2e5b974d79": []
-  },
-  "gap_count": 0,
-  "dropped": [
-   {
-    "item_id": "3d4340ae47f2f6f2",
-    "field": "f1",
-    "value": "דניאל הגרי",
-    "quote": "דובר צה\"ל לשעבר צפוי לעמוד בראש מערך ההסברה ולערוך תדרוכים קבועים לתקשורת הישראלית והבינלאומית, כשבועיים לאחר סיום תפקידה של ציפי חוטובלי. איזנקוט: \"עידן חדש של שקיפות\"",
-    "same": "דניאל הגרי",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "423e5842656f0c67",
-    "field": "f1",
-    "value": "דניאל הגרי",
-    "quote": "חמישה ימים לאחר שהציג איזנקוט את תוכניתו לשיקום מעמדה של ישראל בעולם, בחר בדובר צה\"ל לשעבר להוביל אותה. הגרי יקיים תדרוכים קבועים לציבור ולתקשורת הזרה ויפעל להסדרת סמכויות מערך ההסברה",
-    "same": "דניאל הגרי",
-    "reason": "value_not_supported"
-   },
-   {
-    "item_id": "7139bf2e5b974d79",
-    "field": "f1",
-    "value": "דניאל הגרי",
-    "quote": "ראש מערך ההסברה הלאומי והדובר הלאומי הנכנס, תא\"ל (במיל') דניאל הגרי, חוזר למסך בפורמט חדש: מסיבות עיתונאים שבועיות פתוחות לשאלות בעברית ובאנגלית על מהלכי הממשלה ונושאים מדיניים-ביטחוניים – שיועברו על ידי הגרי או על ידי ראש הממשלה גדי איזנקוט",
-    "same": "דניאל הגרי",
-    "reason": "quote_not_found"
-   }
-  ],
-  "check_status": "off"
- },
- "8f21c3cca3": {
-  "id": "8f21c3cca3",
-  "items": [
-   {
-    "id": "aa8e0a6c4f2c4e69",
+    "id": "d384db0c593e14ff",
     "source": "ישראל היום",
-    "title": "רונן בר נגד נתניהו: \"החסינות אינה מתירה לפרסם שקר עובדתי ביודעין\"",
-    "summary": "רונן בר נגד נתניהו: \"החסינות אינה מתירה לפרסם שקר עובדתי ביודעין\" היום",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kQ0kxM1ItVHRBMjhQVzBUS1AxblgtRTdsSVBldldFNlc2UnBLeW8xdXRTNkFvVDh0bGxxZ240THZsc1hQMkNqSzFUdlFpY3ByU3dIcVE4WXdMVWoxTGlGblpBMmc1TmdN?oc=5",
-    "published": 1798379524.0,
+    "title": "מהומות במודיעין עילית בעקבות מעצר תוקפי נהגים: קצין משטרה וחייל נפצעו",
+    "summary": "מהומות במודיעין עילית בעקבות מעצר תוקפי נהגים: קצין משטרה וחייל נפצעו היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlSnNMNWt4cjJUWUt6aXV4S05NUFBtRTBnQzNFeTc2QXY3OC1jbFVWQ1BWak1NdlQ4N2hQczhhbmZnejJuWXRnSmRwdEoyWnQzWVpDdHJUT21NUUg2WGxZRVQ1cW1nd1pG?oc=5",
+    "published": 1798424471.0,
     "text": ""
    },
    {
-    "id": "cfbbdbc13dfdaf27",
+    "id": "224863ea4f1e2eca",
+    "source": "הארץ",
+    "title": "חייל ושוטר נפצעו בהתפרעות במודיעין עילית: עשרות ניסו לחסום ניידת",
+    "summary": "חייל ושוטר נפצעו בהתפרעות במודיעין עילית: עשרות ניסו לחסום ניידת הארץ",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWItMWdpRFN2eVlwSEZiVUp2dFlwYkxQRnZRNzBZVTRMRXVkUThuMHE0MlYyR2J1OExXN09zanhfUk9vNl8zUkNjay1JMTJPTTFrZmNxRng5Q0lTemVWb0dXdnE5RUNkSzlvZkZLc19zU0hnRjZqdkNoa1puMDNyeEpBcWp1cGJ1cGFDbmtDNUp1VEM3LWJDeQ?oc=5",
+    "published": 1798425960.0,
+    "text": ""
+   },
+   {
+    "id": "7eafa0e28474eb65",
     "source": "סרוגים",
-    "title": "התפתחות בתביעת הענק נגד בנימין נתניהו",
-    "summary": "ראש השב\"כ לשעבר רונן בר, הגיש את תגובתו לבקשת ראש הממשלה לשעבר בנימין נתניהו, לדחות על הסף את התביעה נגדו בנימוק של חסינות מהותית ושמירה על סודות המדינה",
-    "url": "https://www.srugim.co.il/101020097-התפתחות-בתביעת-הענק-נגד-בנימין-נתניהו",
-    "published": 1798379876.0,
+    "title": "לילה סוער במודיעין עילית",
+    "summary": "מהומות פרצו בעיר החרדית לאחר שהמשטרה עצרה שני חשודים בהשלכת חפצים לעבר אוטובוסים. עשרות התקהלו סביב הניידת בניסיון למנוע את יציאתה והשליכו אבנים; קצין משטרה פונה לבית החולים הדסה הר הצופים וחייל נפצע קל. כוחות יס\"מ ומג\"ב פיזרו את ההתפרעות",
+    "url": "https://www.srugim.co.il/101020151-לילה-סוער-במודיעין-עילית",
+    "published": 1798430572.0,
     "text": ""
    },
    {
-    "id": "b65a5130159d5e91",
-    "source": "וואלה",
-    "title": "\"עזות מצח\": המתקפה של רונן בר על נתניהו",
-    "summary": "ראש השב\"כ לשעבר טוען כי הפרסום נגדו נועד לשרת את קמפיין הבחירות של ראש האופוזיציה, וכי אינו חוסה תחת חסינות. בר מבקש מבית המשפט לדחות גם את הבקשה לעיכוב הגשת כתב ההגנה",
-    "url": "https://www.walla.co.il/news/israel/383968027",
-    "published": 1798380126.0,
+    "id": "9f920bd7b13d6584",
+    "source": "מעריב",
+    "title": "קצין משטרה וחייל נפצעו בהתפרעויות במודיעין עילית, שבעה נעצרו",
+    "summary": "קצין המשטרה פונה לקבלת טיפול רפואי בבית החולים הדסה הר הצופים בירושלים, וחייל נפצע באורח קל במהלך התפרעויות אלימות בעיר מודיעין עילית שהחלוט בשל מעצר חשודים בהשלכת חפצים לעבר אוטובוסים",
+    "url": "https://www.maariv.co.il/news/law/article-1403087",
+    "published": 1798433011.0,
     "text": ""
    },
    {
-    "id": "c6f4440ed659b78f",
-    "source": "i24NEWS",
-    "title": "\"עושה הכל כדי למנוע את חשיפת האמת\": רונן בר מתנגד לבקשת נתניהו לדחות את תביעת הדיבה נגדו",
-    "summary": "ראש השב\"כ לשעבר כתב לבית המשפט כי הפרסום של ראש הממשלה לעבר - אינו חוסה תחת חסינות חברי הכנסת • עוד הדגיש כי סילוק על הסף של תביעה הוא \"סעד נדיר וקיצוני\" • התשובה המלאה",
-    "url": "https://www.i24news.tv/he/news/news/law/ronen-bar-opposes-netanyahu-libel-suit-delay",
-    "published": 1798380784.0,
-    "text": ""
-   },
-   {
-    "id": "1f88de950bbfaf25",
-    "source": "כיפה",
-    "title": "רונן בר עוקץ את נתניהו: \"כיום נושא אדם אחר בתפקיד\"",
-    "summary": "ראש השב\"כ לשעבר השיב לבקשת נתניהו לדחות על הסף את תביעת הדיבה בסך 3 מיליון שקלים. לטענתו, נתניהו עצמו אישר לפרסם \"ציטוטים מגמתיים ומטעים\" מדיוני הקבינט",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239846-0/",
-    "published": 1798381025.0,
-    "text": ""
-   },
-   {
-    "id": "b8d6d4886780cbd3",
-    "source": "ערוץ 14",
-    "title": "רונן בר יוצא נגד נתניהו ומבקש מביהמ\"ש לדחות את טענת החסינות",
-    "summary": "רונן בר יוצא נגד נתניהו ומבקש מביהמ\"ש לדחות את טענת החסינות C14",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iNWJ6Rzc2STRJVjFYdjJSZkVvUTJsamIwa1RDM3g4UE9GazBHUWVteENHLXpHaFZueVRtQm1ORHY5aHRMdXFBOFV5bDdCUQ?oc=5",
-    "published": 1798384072.0,
+    "id": "14c7decc93e6282a",
+    "source": "זמן ישראל",
+    "title": "שבעה נעצרו בהתפרעות במודיעין עילית; שוטר וחייל נפצעו קל",
+    "summary": "שבעה נעצרו בהתפרעות במודיעין עילית; שוטר וחייל נפצעו קל זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEQUE2VUhpOHdQWHJhUEZxLWtUMDROMHdVNkloaEIySHZmeVozM0tiaWxQY2I2TWxmSDRmT3lRLUUxeHplYTI0WmtSOA?oc=5",
+    "published": 1798433744.0,
     "text": ""
    }
   ],
-  "title": "Ronen Bar submits response to Netanyahu's immunity claim in defamation case",
-  "section": "חדשות",
-  "latest": 1798384072.0,
+  "title": "אירועים במודיעין עילית ופצועים",
+  "section": "חדשות בארץ",
+  "latest": 1798433744.0,
   "provider": "openrouter",
   "fields": [
    {
     "key": "f1",
-    "label": "immunity_status"
+    "label": "מי נפצע"
    },
    {
     "key": "f2",
-    "label": "dismissal_request"
+    "label": "מספר עצורים"
    },
    {
     "key": "f3",
-    "label": "lawsuit_amount"
-   },
-   {
-    "key": "f4",
-    "label": "court_ruling_char"
+    "label": "סיבת האירוע"
    }
   ],
   "table": {
-   "aa8e0a6c4f2c4e69": {
+   "f625610917b9e860": {
     "f1": {
-     "item_id": "aa8e0a6c4f2c4e69",
+     "item_id": "f625610917b9e860",
      "field": "f1",
-     "value": "שקר עובדתי",
-     "quote": "החסינות אינה מתירה לפרסם שקר עובדתי ביודעין",
-     "same": "immunity_status"
-    }
-   },
-   "cfbbdbc13dfdaf27": {
-    "f1": {
-     "item_id": "cfbbdbc13dfdaf27",
-     "field": "f1",
-     "value": "חסינות",
-     "quote": "חסינות מהותית",
-     "same": "immunity_status"
+     "value": "שוטר וחייל נפצעו",
+     "quote": "שוטר וחייל נפצעו",
+     "same": "שוטר וחייל"
     },
     "f2": {
-     "item_id": "cfbbdbc13dfdaf27",
+     "item_id": "f625610917b9e860",
      "field": "f2",
-     "value": "לדחות על הסף",
-     "quote": "לדחות על הסף את התביעה",
-     "same": "dismissal_request"
+     "value": "7 עצורים",
+     "quote": "7 עצורים",
+     "same": "7 עצורים"
     }
    },
-   "b65a5130159d5e91": {
+   "d384db0c593e14ff": {
     "f1": {
-     "item_id": "b65a5130159d5e91",
+     "item_id": "d384db0c593e14ff",
      "field": "f1",
-     "value": "אינו חוסה תחת חסינות",
-     "quote": "אינו חוסה תחת חסינות",
-     "same": "immunity_status"
-    }
-   },
-   "c6f4440ed659b78f": {
-    "f1": {
-     "item_id": "c6f4440ed659b78f",
-     "field": "f1",
-     "value": "חסינות חברי הכנסת",
-     "quote": "אינו חוסה תחת חסינות חברי הכנסת",
-     "same": "immunity_status"
-    },
-    "f2": {
-     "item_id": "c6f4440ed659b78f",
-     "field": "f2",
-     "value": "סילוק על הסף",
-     "quote": "סילוק על הסף של תביעה",
-     "same": "dismissal_request"
-    },
-    "f4": {
-     "item_id": "c6f4440ed659b78f",
-     "field": "f4",
-     "value": "סעד נדיר וקיצוני",
-     "quote": "סעד נדיר וקיצוני",
-     "same": "court_ruling_char"
-    }
-   },
-   "1f88de950bbfaf25": {
-    "f2": {
-     "item_id": "1f88de950bbfaf25",
-     "field": "f2",
-     "value": "לדחות על הסף",
-     "quote": "לדחות על הסף את תביעת הדיבה",
-     "same": "dismissal_request"
+     "value": "קצין משטרה וחייל נפצעו",
+     "quote": "קצין משטרה וחייל נפצעו",
+     "same": "שוטר וחייל"
     },
     "f3": {
-     "item_id": "1f88de950bbfaf25",
+     "item_id": "d384db0c593e14ff",
      "field": "f3",
-     "value": "3 מיליון שקלים",
-     "quote": "תביעת הדיבה בסך 3 מיליון שקלים",
-     "same": "lawsuit_amount"
+     "value": "מעצר תוקפי נהגים",
+     "quote": "בעקבות מעצר תוקפי נהגים",
+     "same": "מעצר חשודים בהשלכת חפצים"
     }
    },
-   "b8d6d4886780cbd3": {
+   "224863ea4f1e2eca": {
     "f1": {
-     "item_id": "b8d6d4886780cbd3",
+     "item_id": "224863ea4f1e2eca",
      "field": "f1",
-     "value": "טענת החסינות",
-     "quote": "טענת החסינות",
-     "same": "immunity_status"
+     "value": "חייל ושוטר נפצעו",
+     "quote": "חייל ושוטר נפצעו",
+     "same": "שוטר וחייל"
+    }
+   },
+   "7eafa0e28474eb65": {
+    "f1": {
+     "item_id": "7eafa0e28474eb65",
+     "field": "f1",
+     "value": "קצין משטרה פונה לבית החולים הדסה הר הצופים וחייל נפצע קל",
+     "quote": "קצין משטרה פונה לבית החולים הדסה הר הצופים וחייל נפצע קל",
+     "same": "שוטר וחייל"
+    },
+    "f3": {
+     "item_id": "7eafa0e28474eb65",
+     "field": "f3",
+     "value": "המשטרה עצרה שני חשודים בהשלכת חפצים לעבר אוטובוסים",
+     "quote": "לאחר שהמשטרה עצרה שני חשודים בהשלכת חפצים לעבר אוטובוסים",
+     "same": "מעצר חשודים בהשלכת חפצים"
+    }
+   },
+   "9f920bd7b13d6584": {
+    "f1": {
+     "item_id": "9f920bd7b13d6584",
+     "field": "f1",
+     "value": "קצין משטרה וחייל נפצעו",
+     "quote": "קצין משטרה וחייל נפצעו",
+     "same": "שוטר וחייל"
+    },
+    "f2": {
+     "item_id": "9f920bd7b13d6584",
+     "field": "f2",
+     "value": "שבעה נעצרו",
+     "quote": "שבעה נעצרו",
+     "same": "7 עצורים"
+    },
+    "f3": {
+     "item_id": "9f920bd7b13d6584",
+     "field": "f3",
+     "value": "מעצר חשודים בהשלכת חפצים לעבר אוטובוסים",
+     "quote": "בשל מעצר חשודים בהשלכת חפצים לעבר אוטובוסים",
+     "same": "מעצר חשודים בהשלכת חפצים"
+    }
+   },
+   "14c7decc93e6282a": {
+    "f1": {
+     "item_id": "14c7decc93e6282a",
+     "field": "f1",
+     "value": "שוטר וחייל נפצעו קל",
+     "quote": "שוטר וחייל נפצעו קל",
+     "same": "שוטר וחייל"
+    },
+    "f2": {
+     "item_id": "14c7decc93e6282a",
+     "field": "f2",
+     "value": "שבעה נעצרו",
+     "quote": "שבעה נעצרו",
+     "same": "7 עצורים"
     }
    }
   },
   "gaps": {
    "f1": false,
    "f2": false,
-   "f3": false,
-   "f4": false
+   "f3": false
   },
   "outliers": {
-   "aa8e0a6c4f2c4e69": [],
-   "cfbbdbc13dfdaf27": [],
-   "b65a5130159d5e91": [],
-   "c6f4440ed659b78f": [],
-   "1f88de950bbfaf25": [],
-   "b8d6d4886780cbd3": []
+   "f625610917b9e860": [],
+   "d384db0c593e14ff": [],
+   "224863ea4f1e2eca": [],
+   "7eafa0e28474eb65": [],
+   "9f920bd7b13d6584": [],
+   "14c7decc93e6282a": []
   },
   "in_headline": {
-   "aa8e0a6c4f2c4e69": [
+   "f625610917b9e860": [
+    "f1",
+    "f2"
+   ],
+   "d384db0c593e14ff": [
+    "f1",
+    "f3"
+   ],
+   "224863ea4f1e2eca": [
     "f1"
    ],
-   "cfbbdbc13dfdaf27": [],
-   "b65a5130159d5e91": [],
-   "c6f4440ed659b78f": [],
-   "1f88de950bbfaf25": [],
-   "b8d6d4886780cbd3": [
-    "f1"
+   "7eafa0e28474eb65": [],
+   "9f920bd7b13d6584": [
+    "f1",
+    "f2"
+   ],
+   "14c7decc93e6282a": [
+    "f1",
+    "f2"
    ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "9e6bcfce62": {
+  "id": "9e6bcfce62",
+  "items": [
+   {
+    "id": "00e0f62064a8f4d2",
+    "source": "וואלה",
+    "title": "הכי צעירה בתולדות הכנסת: שי פישר בת ה-24 תיכנס למשכן",
+    "summary": "סגן ראש הממשלה יורם כהן יתפטר במסגרת החוק הנורווגי, ובמקומו תושבע פישר (ישר!), פראמדיקית קרבית במילואים וממובילות המאבק לשיקום הגליל וחיזוק ההתיישבות בצפון",
+    "url": "https://www.walla.co.il/news/israel/383968172",
+    "published": 1798454460.0,
+    "text": ""
+   },
+   {
+    "id": "ab6856ac56f9bebd",
+    "source": "i24NEWS",
+    "title": "יונתן שלו, מאחוריך: זו חברת הכנסת הצעירה אי פעם שתיכנס למשכן",
+    "summary": "סגן ראש הממשלה והשר במשרד ראש הממשלה יורם כהן יתפטר מהכנסת במסגרת החוק הנורווגי • במקומו, תיכנס לכנסת שי פישר - שתהיה לחברת הכנסת הצעירה ביותר בתולדות מדינת ישראל",
+    "url": "https://www.i24news.tv/he/news/news/politics/youngest-female-mk-ever-enters-knesset",
+    "published": 1798454549.0,
+    "text": ""
+   },
+   {
+    "id": "a33e4b8b056b7395",
+    "source": "ישראל היום",
+    "title": "אחרי יונתן שלו: זו חברת הכנסת הצעירה ביותר אי פעם - שתושבע במקום יורם כהן",
+    "summary": "סגן ראש הממשלה יגיש היום את התפטרותו מהכנסת במסגרת החוק הנורווגי וימשיך לכהן כשר • שי פישר, סטודנטית למשפטים וממשל בת 24, תתפוס את מקומו • ב-7 באוקטובר יצאה מביתה בכפר יובל לקיבוץ כיסופים וטיפלה בפצועים תחת אש • בינואר 2024 איבדה את סבתה ואת דודה מפגיעת טילי נ\"ט בבית המשפחה",
+    "url": "https://www.israelhayom.co.il/news/politics/article/22157341",
+    "published": 1798454581.0,
+    "text": ""
+   },
+   {
+    "id": "f950e023af1a6daa",
+    "source": "דבר",
+    "title": "השר יורם כהן יתפטר מהכנסת, ובמקומו תיכנס שי פישר בת ה-24",
+    "summary": "השר יורם כהן יתפטר מהכנסת, ובמקומו תיכנס שי פישר בת ה-24 אתר החדשות דבר",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aWVRhNlZLNzdLLTFpMzQ3X1pNbmEzZURrQTdFa3drMEs1WjBFcllZeVA3QWd2N3E5d2RiUTNyb2FzTTJvWDVN?oc=5",
+    "published": 1798455060.0,
+    "text": ""
+   },
+   {
+    "id": "12f4f16e131b0db0",
+    "source": "זמן ישראל",
+    "title": "השר יורם כהן התפטר כדי להכניס לכנסת את שי פישר",
+    "summary": "השר יורם כהן התפטר כדי להכניס לכנסת את שי פישר זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PR0FaOWFQWUZleFRuOC1sVm1fOHlhdUpfX3ZYOEwxTkJhX25YRGxVckF6TjVzV1l3M0tMa3VQTDhLaXhhMjhPa2xIOA?oc=5",
+    "published": 1798456401.0,
+    "text": ""
+   },
+   {
+    "id": "a2db92aee53fec5f",
+    "source": "סרוגים",
+    "title": "הלם מממשלת איזנקוט: \"זה יצא משליטה, אין סיבה שיתפטר\"",
+    "summary": "סגן ראש הממשלה והשר במשרד ראש הממשלה יורם כהן יתפטר מהכנסת במסגרת החוק הנורווגי; שי פישר תושבע כחברת הכנסת הצעירה ביותר בתולדות המשכן ותצטרף לסיעת ישר!. ברשת זעמו על כך: \"זה יצא משליטה\"",
+    "url": "https://www.srugim.co.il/101020222-ממשלת-איזנקוט-מותקפת-זה-יצא-משליטה-אין",
+    "published": 1798456947.0,
+    "text": ""
+   }
+  ],
+  "title": "שי פישר תיכנס לכנסת במקום יורם כהן",
+  "section": "פוליטיקה",
+  "latest": 1798456947.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מי נכנס לכנסת"
+   },
+   {
+    "key": "f2",
+    "label": "במקום מי"
+   },
+   {
+    "key": "f3",
+    "label": "גיל הנכנסת"
+   }
+  ],
+  "table": {
+   "00e0f62064a8f4d2": {
+    "f2": {
+     "item_id": "00e0f62064a8f4d2",
+     "field": "f2",
+     "value": "יורם כהן",
+     "quote": "סגן ראש הממשלה יורם כהן יתפטר",
+     "same": "יורם כהן"
+    },
+    "f3": {
+     "item_id": "00e0f62064a8f4d2",
+     "field": "f3",
+     "value": "בת ה-24",
+     "quote": "שי פישר בת ה-24",
+     "same": "24"
+    }
+   },
+   "ab6856ac56f9bebd": {
+    "f1": {
+     "item_id": "ab6856ac56f9bebd",
+     "field": "f1",
+     "value": "שי פישר",
+     "quote": "תיכנס לכנסת שי פישר",
+     "same": "שי פישר"
+    },
+    "f2": {
+     "item_id": "ab6856ac56f9bebd",
+     "field": "f2",
+     "value": "יורם כהן",
+     "quote": "יורם כהן יתפטר מהכנסת",
+     "same": "יורם כהן"
+    }
+   },
+   "a33e4b8b056b7395": {
+    "f1": {
+     "item_id": "a33e4b8b056b7395",
+     "field": "f1",
+     "value": "שי פישר",
+     "quote": "שי פישר",
+     "same": "שי פישר"
+    },
+    "f2": {
+     "item_id": "a33e4b8b056b7395",
+     "field": "f2",
+     "value": "יורם כהן",
+     "quote": "במקום יורם כהן",
+     "same": "יורם כהן"
+    },
+    "f3": {
+     "item_id": "a33e4b8b056b7395",
+     "field": "f3",
+     "value": "בת 24",
+     "quote": "בת 24",
+     "same": "24"
+    }
+   },
+   "f950e023af1a6daa": {
+    "f1": {
+     "item_id": "f950e023af1a6daa",
+     "field": "f1",
+     "value": "שי פישר",
+     "quote": "תיכנס שי פישר",
+     "same": "שי פישר"
+    },
+    "f2": {
+     "item_id": "f950e023af1a6daa",
+     "field": "f2",
+     "value": "יורם כהן",
+     "quote": "השר יורם כהן יתפטר",
+     "same": "יורם כהן"
+    },
+    "f3": {
+     "item_id": "f950e023af1a6daa",
+     "field": "f3",
+     "value": "בת ה-24",
+     "quote": "בת ה-24",
+     "same": "24"
+    }
+   },
+   "12f4f16e131b0db0": {
+    "f1": {
+     "item_id": "12f4f16e131b0db0",
+     "field": "f1",
+     "value": "שי פישר",
+     "quote": "להכניס לכנסת את שי פישר",
+     "same": "שי פישר"
+    },
+    "f2": {
+     "item_id": "12f4f16e131b0db0",
+     "field": "f2",
+     "value": "יורם כהן",
+     "quote": "השר יורם כהן התפטר",
+     "same": "יורם כהן"
+    }
+   },
+   "a2db92aee53fec5f": {
+    "f1": {
+     "item_id": "a2db92aee53fec5f",
+     "field": "f1",
+     "value": "שי פישר",
+     "quote": "שי פישר תושבע",
+     "same": "שי פישר"
+    },
+    "f2": {
+     "item_id": "a2db92aee53fec5f",
+     "field": "f2",
+     "value": "יורם כהן",
+     "quote": "יורם כהן יתפטר מהכנסת",
+     "same": "יורם כהן"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false,
+   "f3": false
+  },
+  "outliers": {
+   "00e0f62064a8f4d2": [],
+   "ab6856ac56f9bebd": [],
+   "a33e4b8b056b7395": [],
+   "f950e023af1a6daa": [],
+   "12f4f16e131b0db0": [],
+   "a2db92aee53fec5f": []
+  },
+  "in_headline": {
+   "00e0f62064a8f4d2": [
+    "f3"
+   ],
+   "ab6856ac56f9bebd": [],
+   "a33e4b8b056b7395": [
+    "f2"
+   ],
+   "f950e023af1a6daa": [
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "12f4f16e131b0db0": [
+    "f1",
+    "f2"
+   ],
+   "a2db92aee53fec5f": []
   },
   "gap_count": 0,
   "dropped": [
    {
-    "item_id": "b8d6d4886780cbd3",
-    "field": "f2",
-    "value": "מבקש... לדחות",
-    "quote": "מבקש מביהמ״ש לדחות את טענת החסינות",
-    "same": "dismissal_request",
+    "item_id": "00e0f62064a8f4d2",
+    "field": "f1",
+    "value": "שי פישר",
+    "quote": "תושבע פישר",
+    "same": "שי פישר",
     "reason": "value_not_supported"
    }
   ],
