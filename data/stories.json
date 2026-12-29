@@ -1611,90 +1611,6 @@
   "dropped": [],
   "check_status": "off"
  },
- "2ae7b9c679": {
-  "id": "2ae7b9c679",
-  "items": [
-   {
-    "id": "bfb7742cb9c66b97",
-    "source": "הארץ",
-    "title": "טראמפ: ייתכנו תקיפות נוספות נגד קובה; מוכנים לשיחות עם הוואנה",
-    "summary": "טראמפ: ייתכנו תקיפות נוספות נגד קובה; מוכנים לשיחות עם הוואנה הארץ",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcU81emJWZElGNmwzekhtOUtZWHJEcnFveFB0VmptNk81aV9MNFJudXZ1dHZ1OWlMWHFVbmEzVU51V0Jta3NrR2c2anI2SElVcjVSNnBFWVlvNFpLcUdQZm5sSEdaNXBiNmIyRllEQmVhbGNmQnVaTkVWbGRiN19qaFJGOWZxcjlkOE9fVHdVUldRNWtEdU9XM0o3bl9RU2hrUDZycFVvX3Q0c0toMDhJWFZB?oc=5",
-    "published": 1798468260.0,
-    "text": ""
-   },
-   {
-    "id": "837ff60b92b45c70",
-    "source": "זמן ישראל",
-    "title": "טראמפ אמר כי ייתכנו תקיפות אמריקאיות נוספות נגד קובה",
-    "summary": "טראמפ אמר כי ייתכנו תקיפות אמריקאיות נוספות נגד קובה זמן ישראל",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aNHNKWVUxVUcySm1weHVfYVk3NENaS25XcWVsMUxoc0pWWUVfeWI4VkttMzE4ZHJkQkZjdjNGN19NLXYxOE4tWW42TQ?oc=5",
-    "published": 1798469006.0,
-    "text": ""
-   }
-  ],
-  "title": "טראמפ אמר על תקיפות אפשריות נגד קובה",
-  "section": "חדשות בארץ",
-  "latest": 1798469006.0,
-  "provider": "openrouter",
-  "fields": [
-   {
-    "key": "f1",
-    "label": "תקיפות אפשריות נגד קובה"
-   },
-   {
-    "key": "f2",
-    "label": "מוכנים לשיחות עם הוואנה"
-   }
-  ],
-  "table": {
-   "bfb7742cb9c66b97": {
-    "f1": {
-     "item_id": "bfb7742cb9c66b97",
-     "field": "f1",
-     "value": "תקיפות נוספות נגד קובה",
-     "quote": "תקיפות נוספות נגד קובה",
-     "same": "תקיפות אפשריות נגד קובה"
-    },
-    "f2": {
-     "item_id": "bfb7742cb9c66b97",
-     "field": "f2",
-     "value": "מוכנים לשיחות עם הוואנה",
-     "quote": "מוכנים לשיחות עם הוואנה",
-     "same": "מוכנים לשיחות עם הוואנה"
-    }
-   },
-   "837ff60b92b45c70": {
-    "f1": {
-     "item_id": "837ff60b92b45c70",
-     "field": "f1",
-     "value": "תקיפות אמריקאיות נוספות נגד קובה",
-     "quote": "תקיפות אמריקאיות נוספות נגד קובה",
-     "same": "תקיפות אפשריות נגד קובה"
-    }
-   }
-  },
-  "gaps": {
-   "f1": false,
-   "f2": false
-  },
-  "outliers": {
-   "bfb7742cb9c66b97": [],
-   "837ff60b92b45c70": []
-  },
-  "in_headline": {
-   "bfb7742cb9c66b97": [
-    "f1",
-    "f2"
-   ],
-   "837ff60b92b45c70": [
-    "f1"
-   ]
-  },
-  "gap_count": 0,
-  "dropped": [],
-  "check_status": "off"
- },
  "f9b4b8a97e": {
   "id": "f9b4b8a97e",
   "items": [
@@ -1924,6 +1840,387 @@
     "f4"
    ],
    "7e17b4b4134d3e02": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "1ef3575cd7": {
+  "id": "1ef3575cd7",
+  "items": [
+   {
+    "id": "e92794bd83cf3e37",
+    "source": "ערוץ 7",
+    "title": "נעצרו 9 תושבי טייבה בחשד להפרת סדר בהפגנה תמיכה בח\"כ טיבי",
+    "summary": "<p>המשטרה עצרה הלילה 9 תושבי טייבה בחשד למעורבות בהפרת סדר בעיר בשבוע שעבר במהלך הפגנת תמיכה בח\"כ אחמד טיבי. כמה מהעצורים שוחררו בתום חקירתם.</p>",
+    "url": "https://www.inn.co.il/flashes/1148430",
+    "published": 1798531080.0,
+    "text": ""
+   },
+   {
+    "id": "e50ca2d92136cfb0",
+    "source": "ישראל היום",
+    "title": "9 נעצרו בחשד להפרות סדר בהפגנה למען אחמד טיבי",
+    "summary": "9 נעצרו בחשד להפרות סדר בהפגנה למען אחמד טיבי היום",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zVzNyY2drOVhuN25DMG1hRmlhbFZBdUtYRVBLRFVDOGlyU1V1Rm9uRkJLYW9EN29IekpMSzRtNGhfTHRDcm9ROGJjNW9URGYxSEVHbmFZME1fb3VzTkFtWmNTMnByVUFr?oc=5",
+    "published": 1798532785.0,
+    "text": ""
+   },
+   {
+    "id": "4765468e54a13c5e",
+    "source": "זמן ישראל",
+    "title": "תשעה חשודים נעצרו הלילה בחשד למעורבות בהפרות סדר בטייבה",
+    "summary": "תשעה חשודים נעצרו הלילה בחשד למעורבות בהפרות סדר בטייבה זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEWjlRR2JXcWI0VGRZNlQyZFVfOG1uN2NKNHFGaUhhOHliVkV4OGpQalk4aEpWSmV6NTNDaTJQLU9KU2V3ZEczT25tVQ?oc=5",
+    "published": 1798541208.0,
+    "text": ""
+   }
+  ],
+  "title": "עצורים בחשד להפרת סדר בטייבה",
+  "section": "פוליטיקה",
+  "latest": 1798541208.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מספר עצורים"
+   },
+   {
+    "key": "f2",
+    "label": "חשד להפרת סדר"
+   }
+  ],
+  "table": {
+   "e92794bd83cf3e37": {
+    "f1": {
+     "item_id": "e92794bd83cf3e37",
+     "field": "f1",
+     "value": "9 תושבי טייבה",
+     "quote": "המשטרה עצרה הלילה 9 תושבי טייבה בחשד למעורבות בהפרת סדר בעיר בשבוע שעבר במהלך הפגנת תמיכה בח\"כ אחמד טיבי.",
+     "same": "9 עצורים"
+    },
+    "f2": {
+     "item_id": "e92794bd83cf3e37",
+     "field": "f2",
+     "value": "חשד למעורבות בהפרת סדר",
+     "quote": "חשד למעורבות בהפרת סדר",
+     "same": "חשד להפרת סדר"
+    }
+   },
+   "e50ca2d92136cfb0": {
+    "f1": {
+     "item_id": "e50ca2d92136cfb0",
+     "field": "f1",
+     "value": "9 נעצרו",
+     "quote": "9 נעצרו בחשד להפרות סדר בהפגנה למען אחמד טיבי היום",
+     "same": "9 עצורים"
+    },
+    "f2": {
+     "item_id": "e50ca2d92136cfb0",
+     "field": "f2",
+     "value": "חשד להפרות סדר",
+     "quote": "חשד להפרות סדר",
+     "same": "חשד להפרת סדר"
+    }
+   },
+   "4765468e54a13c5e": {
+    "f1": {
+     "item_id": "4765468e54a13c5e",
+     "field": "f1",
+     "value": "תשעה חשודים נעצרו",
+     "quote": "תשעה חשודים נעצרו הלילה בחשד למעורבות בהפרות סדר בטייבה זמן ישראל",
+     "same": "9 עצורים"
+    },
+    "f2": {
+     "item_id": "4765468e54a13c5e",
+     "field": "f2",
+     "value": "חשד למעורבות בהפרות סדר",
+     "quote": "חשד למעורבות בהפרות סדר",
+     "same": "חשד להפרת סדר"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "e92794bd83cf3e37": [],
+   "e50ca2d92136cfb0": [],
+   "4765468e54a13c5e": []
+  },
+  "in_headline": {
+   "e92794bd83cf3e37": [],
+   "e50ca2d92136cfb0": [
+    "f2"
+   ],
+   "4765468e54a13c5e": [
+    "f2"
+   ]
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "a5ed419fe7": {
+  "id": "a5ed419fe7",
+  "items": [
+   {
+    "id": "3c06b9e201df8a6a",
+    "source": "זמן ישראל",
+    "title": "יחידת האבטחה בתחבורה הציבורית החלה לפעול בשש ערים בעקבות תקיפות נהגים ערבים",
+    "summary": "יחידת האבטחה בתחבורה הציבורית החלה לפעול בשש ערים בעקבות תקיפות נהגים ערבים זמן ישראל",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMbnN2VUVRcnFqQ2xEQ3Jma3RkSGlWelZrZTJQNG9YWmp3VlZYY19UNmJ5VlZGdEJtTmtINGxLb3p2U19zeTVJdVl1QQ?oc=5",
+    "published": 1798526731.0,
+    "text": ""
+   },
+   {
+    "id": "51f12ea02b168e00",
+    "source": "ישראל היום",
+    "title": "כבר היום, ב-6 ערים: יחידת האבטחה חוזרת לאוטובוסים",
+    "summary": "כבר היום, ב-6 ערים: יחידת האבטחה חוזרת לאוטובוסים היום",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGZDNNblJNQlZGVkVpMHBfQ1NLWmtEOW43MHhDM3puWC1YMEZvR0hnNnlIT1hKdDBNcW9lXzRpU2pDcnEtbnpLQjdseTE2OUpmRmszQm1ibFBjbVdBQWEtQjVRXzk1SkpZMXB6UmVUN1NTanhj?oc=5",
+    "published": 1798543581.0,
+    "text": ""
+   },
+   {
+    "id": "50044692b570fac6",
+    "source": "כיפה",
+    "title": "אחרי האלימות באוטובוסים: הצעד החדש בתחבורה הציבורית",
+    "summary": "יחידת האבטחה בתחבורה הציבורית חוזרת לפעול, תחילה בשש ערים ברחבי הארץ. מטרת המהלך היא לתת מענה מהיר לאירועי אלימות ולחזק את ביטחונם האישי של הנהגים והנוסעים",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1240013-0/",
+    "published": 1798544520.0,
+    "text": ""
+   }
+  ],
+  "title": "יחידת אבטחה בתחבורה הציבורית",
+  "section": "ביטחון",
+  "latest": 1798544520.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "מספר ערים"
+   },
+   {
+    "key": "f2",
+    "label": "חזרה לפעילות"
+   }
+  ],
+  "table": {
+   "3c06b9e201df8a6a": {
+    "f1": {
+     "item_id": "3c06b9e201df8a6a",
+     "field": "f1",
+     "value": "שש ערים",
+     "quote": "יחידת האבטחה בתחבורה הציבורית החלה לפעול בשש ערים",
+     "same": "6 ערים"
+    },
+    "f2": {
+     "item_id": "3c06b9e201df8a6a",
+     "field": "f2",
+     "value": "חלה לפעול",
+     "quote": "חלה לפעול",
+     "same": "חוזרת לפעילות"
+    }
+   },
+   "51f12ea02b168e00": {
+    "f1": {
+     "item_id": "51f12ea02b168e00",
+     "field": "f1",
+     "value": "6 ערים",
+     "quote": "כבר היום, ב-6 ערים: יחידת האבטחה חוזרת לאוטובוסים",
+     "same": "6 ערים"
+    },
+    "f2": {
+     "item_id": "51f12ea02b168e00",
+     "field": "f2",
+     "value": "חוזרת לאוטובוסים",
+     "quote": "חוזרת לאוטובוסים",
+     "same": "חוזרת לפעילות"
+    }
+   },
+   "50044692b570fac6": {
+    "f1": {
+     "item_id": "50044692b570fac6",
+     "field": "f1",
+     "value": "שש ערים",
+     "quote": "יחידת האבטחה בתחבורה הציבורית חוזרת לפעול, תחילה בשש ערים ברחבי הארץ",
+     "same": "6 ערים"
+    },
+    "f2": {
+     "item_id": "50044692b570fac6",
+     "field": "f2",
+     "value": "חוזרת לפעול",
+     "quote": "חוזרת לפעול",
+     "same": "חוזרת לפעילות"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "3c06b9e201df8a6a": [],
+   "51f12ea02b168e00": [],
+   "50044692b570fac6": []
+  },
+  "in_headline": {
+   "3c06b9e201df8a6a": [
+    "f1",
+    "f2"
+   ],
+   "51f12ea02b168e00": [
+    "f1",
+    "f2"
+   ],
+   "50044692b570fac6": []
+  },
+  "gap_count": 0,
+  "dropped": [],
+  "check_status": "off"
+ },
+ "24663fdfdf": {
+  "id": "24663fdfdf",
+  "items": [
+   {
+    "id": "03739e841957ebfd",
+    "source": "סרוגים",
+    "title": "ריקול לתבלין אורגנו: עלול להכיל חומרי הדברה",
+    "summary": "משרד הבריאות הוציא הודעת אזהרה על תבלין אורגנו ממותג אלחסן. בעקבות בדיקה של שירות המזון נמצאו חריגות בשאריות חומרי הדברה. הציבור מתבקש שלא לצרוך את המוצר",
+    "url": "https://www.srugim.co.il/101020366-ריקול-לתבלין-אורגנו-עלול-להכיל-חומרי",
+    "published": 1798542982.0,
+    "text": ""
+   },
+   {
+    "id": "4e587e35d83bd1ab",
+    "source": "ישראל היום",
+    "title": "בשל חשש לשאריות חומרי הדברה: ריקול לתבלין הפופולרי",
+    "summary": "בשל חשש לשאריות חומרי הדברה: ריקול לתבלין הפופולרי היום",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4Z05HczdUUW8zMk42R1VEOFpPUHRVU0NIc0RvX25XbGZwNjFldGpydmdpN0k0OUs1OEVueGpzM0E0VEVza3ZnNGw0Slc1Y1U0TUpOVTgtcFpFMXZ4UDE2b1J1dw?oc=5",
+    "published": 1798543403.0,
+    "text": ""
+   },
+   {
+    "id": "780631949d5622c0",
+    "source": "ערוץ 7",
+    "title": "ריקול לאורגנו: חריגה בשאריות חומרי הדברה",
+    "summary": "<p>חברת ס.מ קסטל תעשיות מזון הודיעה על איסוף מוצרי אורגנו מהמדפים, בעקבות בדיקה של שירות המזון שבה נמצאו חריגות בשאריות חומרי הדברה.</p><p>ההודעה מתייחסת לאריזות במשקל 60 גרם, הנושאות את הברקוד 6934932657060 ותאריכי התפוגה 17.2.2027 ו-9.3.2027, וכן לברקוד 7771179 שתאריך תפוגתו 14.3.2027.</p><p>הציבור מתבקש שלא לצרוך את המוצרים. החברה פועלת לאיסופם בתיאום עם משרד הבריאות. לבירורים ניתן לפנות למוקד שירות הלקוחות בטלפון 04-6000435.</p>",
+    "url": "https://www.inn.co.il/flashes/1148482",
+    "published": 1798543967.0,
+    "text": ""
+   },
+   {
+    "id": "0df467601ff5e06f",
+    "source": "כיפה",
+    "title": "ריקול מיידי לתבלין האהוב: הצרכנים מתבקשים שלא לצרוך",
+    "summary": "ריקול מיידי לשני מוצרי אורגנו, זאת לאחר שמשרד הבריאות מצא בהם שאריות חומרי הדברה מעל לרף המותר. החברה אוספת את המוצרים וקוראת לציבור שלא לצרוך אותם",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1240017-0/",
+    "published": 1798545720.0,
+    "text": ""
+   }
+  ],
+  "title": "ריקול לתבלין אורגנו",
+  "section": "כלכלה",
+  "latest": 1798545720.0,
+  "provider": "openrouter",
+  "fields": [
+   {
+    "key": "f1",
+    "label": "תוצר"
+   },
+   {
+    "key": "f2",
+    "label": "סיבה"
+   }
+  ],
+  "table": {
+   "03739e841957ebfd": {
+    "f1": {
+     "item_id": "03739e841957ebfd",
+     "field": "f1",
+     "value": "תבלין אורגנו ממותג אלחסן",
+     "quote": "תבלין אורגנו ממותג אלחסן",
+     "same": "אורגנו"
+    },
+    "f2": {
+     "item_id": "03739e841957ebfd",
+     "field": "f2",
+     "value": "חריגות בשאריות חומרי הדברה",
+     "quote": "חריגות בשאריות חומרי הדברה",
+     "same": "חומרי הדברה"
+    }
+   },
+   "4e587e35d83bd1ab": {
+    "f1": {
+     "item_id": "4e587e35d83bd1ab",
+     "field": "f1",
+     "value": "תבלין הפופולרי",
+     "quote": "ריקול לתבלין הפופולרי",
+     "same": "אורגנו"
+    },
+    "f2": {
+     "item_id": "4e587e35d83bd1ab",
+     "field": "f2",
+     "value": "חשש לשאריות חומרי הדברה",
+     "quote": "חשש לשאריות חומרי הדברה",
+     "same": "חומרי הדברה"
+    }
+   },
+   "780631949d5622c0": {
+    "f1": {
+     "item_id": "780631949d5622c0",
+     "field": "f1",
+     "value": "אורגנו",
+     "quote": "אורגנו",
+     "same": "אורגנו"
+    },
+    "f2": {
+     "item_id": "780631949d5622c0",
+     "field": "f2",
+     "value": "חריגות בשאריות חומרי הדברה",
+     "quote": "חריגות בשאריות חומרי הדברה",
+     "same": "חומרי הדברה"
+    }
+   },
+   "0df467601ff5e06f": {
+    "f1": {
+     "item_id": "0df467601ff5e06f",
+     "field": "f1",
+     "value": "מוצרי אורגנו",
+     "quote": "ריקול מיידי לשני מוצרי אורגנו",
+     "same": "אורגנו"
+    },
+    "f2": {
+     "item_id": "0df467601ff5e06f",
+     "field": "f2",
+     "value": "שאריות חומרי הדברה מעל לרף המותר",
+     "quote": "שאריות חומרי הדברה מעל לרף המותר",
+     "same": "חומרי הדברה"
+    }
+   }
+  },
+  "gaps": {
+   "f1": false,
+   "f2": false
+  },
+  "outliers": {
+   "03739e841957ebfd": [],
+   "4e587e35d83bd1ab": [],
+   "780631949d5622c0": [],
+   "0df467601ff5e06f": []
+  },
+  "in_headline": {
+   "03739e841957ebfd": [],
+   "4e587e35d83bd1ab": [
+    "f1",
+    "f2"
+   ],
+   "780631949d5622c0": [
+    "f1"
+   ],
+   "0df467601ff5e06f": []
   },
   "gap_count": 0,
   "dropped": [],
